@@ -1,0 +1,116 @@
+{
+ "title": "Official tools and next steps",
+ "intro": "Free official sites where you can check your own situation:",
+ "items": [
+  {
+   "name": "Physical activity guidelines for older adults (CDC)",
+   "url": "https://www.cdc.gov/physical-activity-basics/guidelines/older-adults.html",
+   "note": "How much aerobic, strength and balance activity is recommended after 65.",
+   "match": [
+    "exercise",
+    "fitness",
+    "training",
+    "routine",
+    "strength",
+    "aerobic",
+    "walking",
+    "workout",
+    "active"
+   ],
+   "default": true
+  },
+  {
+   "name": "Exercise and physical activity (National Institute on Aging)",
+   "url": "https://www.nia.nih.gov/health/exercise-and-physical-activity",
+   "note": "Safe exercises, sample routines and tips for staying motivated.",
+   "match": [
+    "stretch",
+    "mobility",
+    "flexib",
+    "longevity",
+    "routine",
+    "at home",
+    "motivat"
+   ],
+   "default": true
+  },
+  {
+   "name": "Fall prevention for older adults (CDC)",
+   "url": "https://www.cdc.gov/falls/about/index.html",
+   "note": "Fall risk facts and the CDC's checklist for a safer home.",
+   "match": [
+    "balance",
+    "fall",
+    "steady",
+    "mobility",
+    "dizz",
+    "unsteady"
+   ]
+  },
+  {
+   "name": "How to start an exercise program with arthritis (Arthritis Foundation)",
+   "url": "https://www.arthritis.org/health-wellness/healthy-living/physical-activity/getting-started/how-to-start-an-exercise-program",
+   "note": "Joint-friendly exercise guides and local programs.",
+   "match": [
+    "arthritis",
+    "joint",
+    "pain",
+    "knee",
+    "hip",
+    "shoulder",
+    "low impact"
+   ]
+  },
+  {
+   "name": "Eldercare Locator",
+   "url": "https://eldercare.acl.gov/",
+   "note": "Find local senior centers, fitness classes and support services.",
+   "match": [
+    "community",
+    "class",
+    "program",
+    "local",
+    "senior center",
+    "support"
+   ],
+   "default": true
+  },
+  {
+   "name": "Medicare yearly wellness visit",
+   "url": "https://www.medicare.gov/coverage/yearly-wellness-visits",
+   "note": "A free yearly visit to review health risks, including falls.",
+   "match": [
+    "medicare",
+    "doctor",
+    "checkup",
+    "wellness",
+    "screening"
+   ]
+  },
+  {
+   "name": "Healthy eating as you age (National Institute on Aging)",
+   "url": "https://www.nia.nih.gov/health/healthy-eating-nutrition-and-diet",
+   "note": "Food group, protein and meal planning guidance for older adults.",
+   "match": [
+    "nutrition",
+    "protein",
+    "eat",
+    "diet",
+    "food",
+    "muscle"
+   ]
+  },
+  {
+   "name": "Osteoporosis (NIH NIAMS)",
+   "url": "https://www.niams.nih.gov/health-topics/osteoporosis",
+   "note": "Bone loss risks, testing and how exercise helps.",
+   "match": [
+    "bone",
+    "osteoporosis",
+    "fracture",
+    "density",
+    "woman"
+   ]
+  }
+ ]
+}
