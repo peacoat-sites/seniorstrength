@@ -94,7 +94,7 @@ Here's something that might surprise you: I think the Bosu ball, those half-sphe
 
 Grip strength gets treated like a party trick, but it's actually one of the better proxy measures for overall muscular health as we age. A 2018 study in the British Medical Journal found that low grip strength was associated with higher cardiovascular risk, lower bone density, and poorer mobility outcomes in older adults.
 
-You don't need special equipment. Squeeze a tennis ball 20 times each hand, twice a day. Or buy a hand grip strengthener: the Prohands Gripmaster runs about $18 on Amazon and lasts for years. A Theraband Hand Exerciser is another solid option at a similar price.
+You don't need special equipment. Squeeze a tennis ball 20 times each hand, twice a day. Or buy a [hand grip strengthener](https://www.amazon.com/s?k=hand+grip+strengthener&tag=contentportfo-20): the Prohands Gripmaster runs about $18 on Amazon and lasts for years. A [Theraband Hand Exerciser](https://www.amazon.com/s?k=theraband+hand+exerciser&tag=contentportfo-20) is another solid option at a similar price.
 
 The everyday carryover is real: opening jars, carrying bags, gripping a handrail, catching yourself on a stumble. Strong hands matter.
 
@@ -106,7 +106,7 @@ Attach new exercise habits to things you already do. Standing calf raises while 
 
 For a more structured approach, three 30-minute sessions per week is a solid target, backed by the American College of Sports Medicine's guidelines for older adults. Some people can't start at that level, and that's fine. Ten minutes a day, every day, beats an ambitious plan that falls apart after two weeks.
 
-The only equipment I'd actually recommend having at home: a resistance band set (the TheraBand Resistance Band Set runs about $20 for three levels), a sturdy chair, and comfortable non-slip shoes. That's genuinely enough to run a thorough functional program.
+The only equipment I'd actually recommend having at home: a [resistance band set](https://www.amazon.com/s?k=resistance+band+set&tag=contentportfo-20) (the TheraBand Resistance Band Set runs about $20 for three levels), a sturdy chair, and comfortable non-slip shoes. That's genuinely enough to run a thorough functional program.
 
 If you have osteoporosis, a recent joint replacement, or significant balance impairment, please work with a physical therapist before starting on your own. This isn't a disclaimer to brush past. A physical therapist can identify compensations and asymmetries that you'd never spot yourself, and they can keep you from reinforcing movement patterns that cause injury over time.
 

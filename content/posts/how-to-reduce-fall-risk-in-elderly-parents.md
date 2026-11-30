@@ -63,8 +63,8 @@ You don't need a major renovation. Just walk through with fresh eyes and think a
 
 **Bathroom safety tips:**
 
-* Install grab bars near the toilet and inside the shower or tub
-* Use a non-slip bath mat inside and outside the shower
+* Install [grab bars](https://www.amazon.com/s?k=grab+bars+for+bathroom&tag=contentportfo-20) near the toilet and inside the shower or tub
+* Use a [non-slip bath mat](https://www.amazon.com/s?k=non-slip+bath+mat+elderly&tag=contentportfo-20) inside and outside the shower
 * Consider a shower chair or bench for extra stability
 * Raise the toilet seat height with an inexpensive adapter
 
@@ -72,7 +72,7 @@ You don't need a major renovation. Just walk through with fresh eyes and think a
 
 * Remove throw rugs or secure them with non-slip tape
 * Keep pathways clear of clutter, cords, and pet toys
-* Add nightlights in hallways, bedrooms, and bathrooms
+* Add [nightlights](https://www.amazon.com/s?k=nightlights+for+hallways&tag=contentportfo-20) in hallways, bedrooms, and bathrooms
 * Make sure handrails on both sides of all staircases are secure
 * Keep frequently used items at waist height to avoid reaching overhead
 

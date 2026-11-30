@@ -85,7 +85,7 @@ Consider, for example, someone six weeks post-op who has been genuinely diligent
 
 The lesson: the class label doesn't protect you. Your own knowledge of which positions to refuse does.
 
-Cycling is another one that gets complicated. Stationary cycling is excellent after TKR, within the right seat height and resistance settings. Outdoor cycling is different. Road bikes require more extreme knee flexion, the seat is often lower, and a fall risk exists that doesn't on a stationary bike. Mountain biking is out for most TKR patients for the foreseeable future. The terrain variability alone creates joint stress that no implant study has called acceptable.
+Cycling is another one that gets complicated. Stationary cycling is excellent after TKR, within the right seat height and resistance settings. Outdoor cycling is different. Road bikes require more extreme knee flexion, the seat is often lower, and a fall risk exists that doesn't on a [stationary bike](https://www.amazon.com/s?k=stationary+exercise+bike&tag=contentportfo-20). Mountain biking is out for most TKR patients for the foreseeable future. The terrain variability alone creates joint stress that no implant study has called acceptable.
 
 ---
 
@@ -93,7 +93,7 @@ Cycling is another one that gets complicated. Stationary cycling is excellent af
 
 To be clear, avoiding the wrong things doesn't mean becoming sedentary. The opposite, actually. Inactivity after TKR is its own hazard: it leads to quad atrophy, stiffness, and weight gain that then stresses the joint.
 
-The short version of what works well: walking on flat surfaces (building gradually), stationary cycling with proper seat height, swimming and pool walking, partial squats (to 90 degrees), straight-leg raises, seated leg extensions (carefully and typically within a limited arc), and resistance band work targeting the hip abductors and glutes.
+The short version of what works well: walking on flat surfaces (building gradually), stationary cycling with proper seat height, swimming and pool walking, partial squats (to 90 degrees), straight-leg raises, seated leg extensions (carefully and typically within a limited arc), and [resistance band](https://www.amazon.com/s?k=resistance+bands+for+exercise&tag=contentportfo-20) work targeting the hip abductors and glutes.
 
 Strong glutes and hip abductors are, genuinely, the underrated factor in TKR recovery. They offload force from the knee by improving alignment throughout the entire lower extremity kinetic chain. Most rehab protocols underemphasize this. If your PT has you doing clamshells and side-lying hip abduction and it feels too easy, don't assume it doesn't matter. It matters.
 

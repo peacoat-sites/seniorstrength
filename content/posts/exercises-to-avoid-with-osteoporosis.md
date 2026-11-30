@@ -61,7 +61,7 @@ Leg press machines at high weight: the combination of spinal compression in the 
 
 The seated rowing machine and the lat pulldown both involve forward trunk lean or spinal loading in ways that can be problematic if your thoracic spine density is already compromised.
 
-Resistance bands are genuinely excellent here, by the way, because you control the resistance incrementally and the force profiles are more forgiving. The TheraBand Resistance Band set (around $15-25) is something I've recommended to dozens of people as a starting point for home strengthening work.
+[Resistance bands](https://www.amazon.com/s?k=resistance+bands+for+exercise&tag=contentportfo-20) are genuinely excellent here, by the way, because you control the resistance incrementally and the force profiles are more forgiving. The [TheraBand Resistance Band set](https://www.amazon.com/s?k=theraband+resistance+band+set&tag=contentportfo-20) (around $15-25) is something I've recommended to dozens of people as a starting point for home strengthening work.
 
 Pool exercises and water aerobics are underrated for this population. The buoyancy reduces fracture risk from falls while still allowing meaningful resistance work. Not every gym has a pool, I know. But if yours does, it's worth exploring.
 

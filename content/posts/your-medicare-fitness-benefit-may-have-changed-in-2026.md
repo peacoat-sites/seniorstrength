@@ -28,7 +28,7 @@ The practical result: a gym that was fully covered under your 2025 plan may now 
 
 Starting in 2026, Medicare Advantage plans implemented new tiered structures for fitness center access. Think of it like drug formulary tiers, applied to gyms. Tier 1 might mean free access to a basic community center or specific in-network gyms. Tier 2 might include larger commercial gyms with a monthly cost-share. Tier 3 might cover premium facilities with a steeper fee, or not at all.
 
-Where this gets frustrating: the tier your gym lands in depends on your specific plan, not the gym's quality or your doctor's recommendation. A medically appropriate facility, say, one with a warm-water pool for someone managing arthritis, might sit in a higher tier than a basic cardio-only gym down the street. Fitness need doesn't drive the placement. Contract negotiations do.
+Where this gets frustrating: the tier your gym lands in depends on your specific plan, not the gym's quality or your doctor's recommendation. A medically appropriate facility, say, one with a [warm-water pool](https://www.amazon.com/s?k=warm+water+pool+for+home&tag=contentportfo-20) for someone managing arthritis, might sit in a higher tier than a basic cardio-only gym down the street. Fitness need doesn't drive the placement. Contract negotiations do.
 
 Programs like SilverSneakers, SilverSneakers FLEX, and One Pass (formerly Renew Active) operate within these structures differently depending on your insurer. Some plans still bundle them with no extra cost. Others have renegotiated terms that limit class types, gym network size, or visit frequency. If you haven't logged into your plan's member portal and specifically checked fitness benefit details for 2026, you don't actually know what you have.
 

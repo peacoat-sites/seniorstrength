@@ -105,11 +105,11 @@ Before starting any new exercise routine, it's always a good idea to check in wi
 Here are some smart starting points:
 
 * **Start with 10-15 minutes:** If 30 minutes feels daunting, begin with shorter sessions and build up gradually over 2-4 weeks.
-* **Invest in proper footwear:** Supportive walking shoes with cushioning can prevent knee and hip discomfort significantly.
+* **Invest in proper footwear:** Supportive [walking shoes](https://www.amazon.com/s?k=supportive+walking+shoes+for+seniors&tag=contentportfo-20) with cushioning can prevent knee and hip discomfort significantly.
 * **Warm up first:** Spend 2-3 minutes walking slowly before picking up your pace to protect your joints.
 * **Stay hydrated:** Seniors are more prone to dehydration, so drink water before, during, and after your walk.
 * **Walk with a friend:** A walking buddy keeps you accountable and makes the activity far more enjoyable.
-* **Use a walking stick or trekking poles:** These can improve stability and even engage your upper body muscles.
+* **Use a [walking stick](https://www.amazon.com/s?k=walking+stick+for+seniors&tag=contentportfo-20) or [trekking poles](https://www.amazon.com/s?k=trekking+poles+for+seniors&tag=contentportfo-20):** These can improve stability and even engage your upper body muscles.
 
 Listening to your body is the most important rule of all. Some muscle soreness is normal when you start, but sharp joint pain is a signal to slow down and consult your doctor.
 

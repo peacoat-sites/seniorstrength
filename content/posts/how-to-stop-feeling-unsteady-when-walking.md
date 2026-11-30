@@ -65,7 +65,7 @@ Heel-to-toe walking (tandem gait) along a hallway wall. Ten feet down and back, 
 
 Seated ankle circles and dorsiflexion pumps, 20 repetitions, twice a day. Boring? Yes. Effective? More than almost anything else for the ankle stiffness problem.
 
-Side-lying hip abduction with a light resistance band. The Theraband Yellow (about $8 at any pharmacy) is a reasonable starting resistance for most people. Fifteen repetitions, two sets, three days a week.
+Side-lying hip abduction with a light resistance band. The [Theraband Yellow](https://www.amazon.com/s?k=theraband+yellow+resistance+band&tag=contentportfo-20) (about $8 at any pharmacy) is a reasonable starting resistance for most people. Fifteen repetitions, two sets, three days a week.
 
 Calf raises off a step, holding the railing. These train the ankle plantarflexors and improve your push-off, which is what propels you forward instead of shuffling.
 
@@ -77,7 +77,7 @@ People ask me all the time whether they should get a cane, a walking pole, or so
 
 A cane used correctly can reduce the load on a weak hip and genuinely improve stability. A cane used as a crutch, leaned on heavily with a shortened stride, can actually accelerate weakness by offloading the muscles you need to strengthen.
 
-Nordic walking poles (two poles, used like cross-country ski poles) are interesting because the research on them is more promising than most people expect. A 2022 study in *Gait & Posture* found that Nordic walking significantly improved walking speed and reduced postural sway in adults over 65, with effect sizes comparable to some supervised exercise programs. They also engage the upper body and core in ways a standard cane doesn't. Leki makes a solid adjustable set for around $70-$90 that holds up well.
+[Nordic walking poles](https://www.amazon.com/s?k=nordic+walking+poles+adjustable&tag=contentportfo-20) (two poles, used like cross-country ski poles) are interesting because the research on them is more promising than most people expect. A 2022 study in *Gait & Posture* found that Nordic walking significantly improved walking speed and reduced postural sway in adults over 65, with effect sizes comparable to some supervised exercise programs. They also engage the upper body and core in ways a standard cane doesn't. Leki makes a solid adjustable set for around $70-$90 that holds up well.
 
 Here's a rough breakdown of options and what they're actually suited for:
 
@@ -97,7 +97,7 @@ The medication angle is worth a direct conversation with whoever manages your pr
 
 Vitamin D deficiency also shows up in this conversation more than people expect. A meta-analysis in the *British Medical Journal* found that supplementing Vitamin D in deficient older adults reduced fall risk by about 22%. The threshold for deficiency is generally under 20 ng/mL on a serum 25(OH)D test. It's a routine blood test. If it's been more than a year since you had one, it's worth asking for.
 
-Unsupportive slip-ons and worn-down soles are common and can affect stability. A shoe with a firm heel counter, a slight taper, and no more than a half-inch heel-to-toe drop will serve you better than most "comfort" footwear marketed to seniors. The New Balance 928v3 (around $130) gets recommended by podiatrists frequently, and that reputation is well-supported by user and clinical feedback.
+Unsupportive slip-ons and worn-down soles are common and can affect stability. A shoe with a firm heel counter, a slight taper, and no more than a half-inch heel-to-toe drop will serve you better than most "comfort" footwear marketed to seniors. The [New Balance 928v3](https://www.amazon.com/s?k=new+balance+928v3+shoes&tag=contentportfo-20) (around $130) gets recommended by podiatrists frequently, and that reputation is well-supported by user and clinical feedback.
 
 ## Tracking Progress (Because It's Real)
 

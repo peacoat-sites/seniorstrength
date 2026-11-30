@@ -53,7 +53,7 @@ The exercise doesn't have to be extreme. The key word in that study is "progress
 
 For bone-specific stimulus, the activities that consistently show up in the literature are:
 
-Resistance training using compound movements like squats, deadlifts, rows, and overhead pressing. Not necessarily with heavy barbells. Resistance bands, body weight with progression, and cable machines all count. The load needs to be sufficient that your muscles are genuinely working.
+Resistance training using compound movements like squats, deadlifts, rows, and overhead pressing. Not necessarily with heavy barbells. [Resistance bands](https://www.amazon.com/s?k=resistance+bands+exercise&tag=contentportfo-20), body weight with progression, and [cable machines](https://www.amazon.com/s?k=cable+machine+home+gym&tag=contentportfo-20) all count. The load needs to be sufficient that your muscles are genuinely working.
 
 Impact activity like brisk walking, light jogging if your joints tolerate it, pickleball (which is having a genuine moment in the 65+ crowd), dancing, and stair climbing. The ground reaction force through your skeleton is the stimulus.
 

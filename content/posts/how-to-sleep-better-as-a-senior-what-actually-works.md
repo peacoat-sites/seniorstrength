@@ -51,7 +51,7 @@ Then there's what doctors call the "health condition" layer. Sleep apnea, restle
 
 Your bedroom should feel like the opposite of the rest of your life. Cool (around 65-68°F), dark, quiet. These things trigger your body's sleep signals automatically.
 
-Blackout curtains or an eye mask block light completely. Even dim light suppresses melatonin. If noise is an issue, white noise machines, earplugs, or a simple fan help. The difference is bigger than you'd expect.
+[Blackout curtains](https://www.amazon.com/s?k=blackout+curtains+bedroom&tag=contentportfo-20) or an [eye mask](https://www.amazon.com/s?k=sleep+eye+mask&tag=contentportfo-20) block light completely. Even dim light suppresses melatonin. If noise is an issue, [white noise machines](https://www.amazon.com/s?k=white+noise+machine&tag=contentportfo-20), earplugs, or a simple fan help. The difference is bigger than you'd expect.
 
 Your mattress and pillows actually matter. An old, sagging mattress will keep you awake with body ache. Get a pillow that keeps your neck neutral (cervical pillows are especially good for side sleepers). If you can swing it, memory foam or latex beats old spring mattresses by a lot.
 

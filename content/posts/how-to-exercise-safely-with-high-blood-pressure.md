@@ -49,7 +49,7 @@ So the goal isn't avoiding blood pressure increases during exercise. It's contro
 
 Not all exercise is created equal here, so let me rank them plainly.
 
-**Best: Moderate aerobic activity.** Walking, cycling, swimming, water aerobics, dancing. These produce the sustained BP-lowering adaptations shown in the research, and the temporary spikes are manageable. Aim for 150 minutes per week at moderate intensity. If you're using a heart rate monitor, that's roughly 50-70% of your max HR, or a rate of perceived exertion (RPE) of 5-6 out of 10 (the "I can still hold a conversation" test).
+**Best: Moderate aerobic activity.** Walking, cycling, swimming, water aerobics, dancing. These produce the sustained BP-lowering adaptations shown in the research, and the temporary spikes are manageable. Aim for 150 minutes per week at moderate intensity. If you're using a [heart rate monitor](https://www.amazon.com/s?k=heart+rate+monitor+watch&tag=contentportfo-20), that's roughly 50-70% of your max HR, or a rate of perceived exertion (RPE) of 5-6 out of 10 (the "I can still hold a conversation" test).
 
 **Good, with modifications: Resistance training.** Strength training done correctly, meaning moderate loads, controlled breathing, and no breath-holding, doesn't significantly elevate resting BP and can improve metabolic factors that help manage hypertension long-term. The key is lighter loads (think 12-20 reps per set rather than 4-6) and exhaling on the exertion phase. A 2016 meta-analysis in the *Journal of Human Hypertension* found that dynamic resistance training reduced resting systolic BP by about 1.8 mmHg and diastolic by 3.2 mmHg. Modest, but real.
 
@@ -82,7 +82,7 @@ Here's what we built for him, and the structure that works for most people in hi
 
 **Warmup (10-12 minutes, not 5).** This is non-negotiable. Cold muscle and cold cardiovascular system equals sharper BP spikes at the start of exercise. We did slow walking, progressing to a moderate pace, with some gentle range-of-motion work. No stretching-in-place as a warmup; actual movement. By minute ten, his body was ready.
 
-**Main session (20-30 minutes to start).** For David: stationary cycling at RPE 5, three days a week. We tracked his BP 15 minutes into exercise on the first few sessions using a wrist monitor (not ideal for accuracy, but useful for trend-watching). His systolic was hitting about 174 during moderate effort. Normal. Fine.
+**Main session (20-30 minutes to start).** For David: [stationary cycling](https://www.amazon.com/s?k=stationary+exercise+bike&tag=contentportfo-20) at RPE 5, three days a week. We tracked his BP 15 minutes into exercise on the first few sessions using a [wrist monitor](https://www.amazon.com/s?k=wrist+blood+pressure+monitor&tag=contentportfo-20) (not ideal for accuracy, but useful for trend-watching). His systolic was hitting about 174 during moderate effort. Normal. Fine.
 
 After six weeks, his resting BP had dropped from 148/92 to 139/86. His doctor reduced his medication dose. David told me the thing that surprised him most was how much calmer he felt generally. Which isn't surprising to me at all, because the vagal tone improvements from regular aerobic exercise are real, even if they're harder to measure.
 

@@ -47,7 +47,7 @@ I'll be honest: when I first started working with older adults, I thought I need
 
 **Goblet Squat**
 
-If you can only do one lower-body exercise, make it this one. Hold a single dumbbell or kettlebell at your chest, feet shoulder-width apart, and squat down until your thighs are roughly parallel to the floor (or as low as your knees and hips comfortably allow). The weight at your chest acts as a counterbalance, which actually makes it easier to maintain an upright torso than a bodyweight squat. For someone just starting out, a 10 to 15-pound dumbbell is a reasonable starting point. The goal over time is to work up to a weight that makes the last two or three reps of a set genuinely challenging.
+If you can only do one lower-body exercise, make it this one. Hold a single [dumbbell](https://www.amazon.com/s?k=adjustable+dumbbells&tag=contentportfo-20) or [kettlebell](https://www.amazon.com/s?k=kettlebell+weight&tag=contentportfo-20) at your chest, feet shoulder-width apart, and squat down until your thighs are roughly parallel to the floor (or as low as your knees and hips comfortably allow). The weight at your chest acts as a counterbalance, which actually makes it easier to maintain an upright torso than a bodyweight squat. For someone just starting out, a 10 to 15-pound dumbbell is a reasonable starting point. The goal over time is to work up to a weight that makes the last two or three reps of a set genuinely challenging.
 
 This exercise builds quad strength, glute strength, and hip mobility simultaneously. All three are directly correlated with fall prevention.
 
@@ -55,7 +55,7 @@ This exercise builds quad strength, glute strength, and hip mobility simultaneou
 
 Most people over 70 that I work with have significant weakness in the muscles that pull their shoulders back, which contributes to that rounded-forward posture you see and which puts constant strain on the lower back and neck. A seated cable row at the gym, or a resistance band row at home anchored to a door, addresses this directly. Pull the handles or band toward your lower ribcage, keep your shoulders down, and squeeze your shoulder blades together at the end of the movement.
 
-Bands are inexpensive and genuinely useful here. A set of TheraBand resistance bands runs about $25 to $35 on Amazon and gives you enough variety to progress over months.
+Bands are inexpensive and genuinely useful here. A set of [TheraBand resistance bands](https://www.amazon.com/s?k=theraband+resistance+bands&tag=contentportfo-20) runs about $25 to $35 on Amazon and gives you enough variety to progress over months.
 
 **Step-Up**
 

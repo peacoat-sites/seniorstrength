@@ -66,7 +66,7 @@ Do 10 reps, several times a day. You can do these while watching television. The
 
 This one has a high ceiling for benefit but requires some care in execution.
 
-Place a foam roller horizontally on the floor. Sit in front of it and lower yourself back so the roller sits at the middle of your upper back, roughly at shoulder blade level. Support your head with your hands. Gently extend back over the roller, letting your upper back arch over it. Hold 20-30 seconds, then shift slightly up or down to address different segments.
+Place a [foam roller](https://www.amazon.com/s?k=foam+roller+for+back&tag=contentportfo-20) horizontally on the floor. Sit in front of it and lower yourself back so the roller sits at the middle of your upper back, roughly at shoulder blade level. Support your head with your hands. Gently extend back over the roller, letting your upper back arch over it. Hold 20-30 seconds, then shift slightly up or down to address different segments.
 
 I'll be honest about this: it feels uncomfortable for most people the first few times, particularly if you have significant stiffness in the thoracic spine. Start with a softer option, like a rolled towel, before moving to a firm foam roller. And if you have osteoporosis, skip this one or discuss it with a physical therapist first. The gentle mobilization is great for most people; the compressive force at one point on a potentially fragile spine is not a risk worth taking without clearance.
 
@@ -88,7 +88,7 @@ The low lunge stretch (or a standing hip flexor stretch if getting to the floor 
 
 Resistance bands are genuinely one of the best tools for older adults, not because they're "easier" but because they allow strength training with a continuous, controllable load that's joint-friendly and adjustable.
 
-Sit in a sturdy chair, loop a resistance band around something stable at chest height (or use a door anchor), hold both ends with arms extended. Pull back, squeezing your shoulder blades together, elbows driving behind you. Hold 1-2 seconds at the peak. Slow, controlled return.
+Sit in a sturdy chair, loop a resistance band around something stable at chest height (or use a [door anchor](https://www.amazon.com/s?k=resistance+band+door+anchor&tag=contentportfo-20)), hold both ends with arms extended. Pull back, squeezing your shoulder blades together, elbows driving behind you. Hold 1-2 seconds at the peak. Slow, controlled return.
 
 This directly strengthens the mid and lower trapezius and rhomboids. Do 2-3 sets of 12-15 reps. As for bands, Theraband and TherEx are reliable. A 5-pack of varying resistance levels runs about $15-$25 online, which makes this one of the most cost-effective interventions on this list.
 

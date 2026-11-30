@@ -71,7 +71,7 @@ Hold for 15 to 30 seconds, then release slowly. Repeat three times on each foot.
 
 ### 4. Marble or Towel Pickup
 
-Place a small towel or a handful of marbles on the floor. Using only your toes, try to pick up the marbles one at a time and place them in a cup, or scrunch the towel toward you with your toes. It sounds simple, but this is a powerful workout for the small muscles throughout your foot and toes.
+Place a small towel or a handful of [marbles](https://www.amazon.com/s?k=marbles&tag=contentportfo-20) on the floor. Using only your toes, try to pick up the marbles one at a time and place them in a cup, or scrunch the towel toward you with your toes. It sounds simple, but this is a powerful workout for the small muscles throughout your foot and toes.
 
 Spend about two minutes on each foot. It's also a wonderful way to improve coordination and mind-body connection, which matters for fall prevention.
 
@@ -87,7 +87,7 @@ Strengthening exercises work best when paired with regular stretching. Tight cal
 
 Try a standing calf stretch by facing a wall, placing both hands flat against it, and stepping one foot back. Keep the back heel flat on the floor and gently lean forward until you feel a stretch in your calf. Hold for 30 seconds and switch sides. Do this two to three times per leg each day.
 
-Another helpful stretch involves rolling a frozen water bottle or tennis ball slowly under the arch of your foot while seated. This massages the plantar fascia and breaks up tension that builds up throughout the day.
+Another helpful stretch involves rolling a [frozen water bottle](https://www.amazon.com/s?k=frozen+water+bottle&tag=contentportfo-20) or [tennis ball](https://www.amazon.com/s?k=tennis+ball&tag=contentportfo-20) slowly under the arch of your foot while seated. This massages the plantar fascia and breaks up tension that builds up throughout the day.
 
 ## Lifestyle Changes That Support Foot Health
 

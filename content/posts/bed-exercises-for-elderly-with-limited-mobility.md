@@ -54,9 +54,9 @@ I want to be specific about what's actually worth doing here, because generic li
 
 **Glute bridges.** This one requires more strength, so it's not always the starting point. Lying on your back with knees bent and feet flat on the mattress, press through your heels and lift your hips a few inches off the bed. Hold briefly, lower slowly. The hip extensors and glutes are the most important muscles for rising from a seated position, and this exercise targets them directly. I'll be honest: some people over 60 with significant hip or lumbar pathology shouldn't do full bridges. A modified version, just a slight posterior pelvic tilt without actually lifting the hips, can be the safer entry point.
 
-**[Seated edge exercises](/seated-leg-exercises-for-seniors/).** If someone can sit at the edge of the bed with feet supported, either on the floor or a step stool, the options expand considerably. Seated knee extensions, seated marching, and supported standing practice all become available. The transition from lying-down exercises to edge-of-bed exercises is a significant milestone and worth celebrating.
+**[Seated edge exercises](/seated-leg-exercises-for-seniors/).** If someone can sit at the edge of the bed with feet supported, either on the floor or a [step stool](https://www.amazon.com/s?k=step+stool+for+bed+exercises&tag=contentportfo-20), the options expand considerably. Seated knee extensions, seated marching, and supported standing practice all become available. The transition from lying-down exercises to edge-of-bed exercises is a significant milestone and worth celebrating.
 
-**Hand and grip exercises.** These get ignored almost entirely, and I find that frustrating. Grip strength is an independent predictor of overall functional health and longevity in older adults, and it deteriorates during illness just like leg strength does. Squeezing a soft ball, towel, or even just interlacing fingers and pressing palms together provides genuine stimulus. It's also something a person can do without any assistance and with zero risk of falling.
+**Hand and grip exercises.** These get ignored almost entirely, and I find that frustrating. Grip strength is an independent predictor of overall functional health and longevity in older adults, and it deteriorates during illness just like leg strength does. Squeezing a [soft ball](https://www.amazon.com/s?k=soft+squeeze+ball+for+grip+strength&tag=contentportfo-20), towel, or even just interlacing fingers and pressing palms together provides genuine stimulus. It's also something a person can do without any assistance and with zero risk of falling.
 
 ## The Mattress Problem Nobody Talks About
 
@@ -64,7 +64,7 @@ Here's a take that might get some pushback: most home mattresses are actively ba
 
 A soft, pillow-top mattress absorbs force and makes it much harder to perform exercises like glute bridges or heel slides. The body sinks in, core engagement is harder to find, and the unstable surface actually increases injury risk during transitions. Hospital beds use firmer surfaces partly for this reason.
 
-If someone is spending significant time in bed at home, a mattress topper with higher firmness works well. Look for medium-firm or firm rated options, generally in the 5-7 range on a 1-10 firmness scale. It can genuinely change the exercise experience. This isn't a sponsored recommendation. It's just something I wish I'd told families earlier.
+If someone is spending significant time in bed at home, a [mattress topper](https://www.amazon.com/s?k=medium+firm+mattress+topper&tag=contentportfo-20) with higher firmness works well. Look for medium-firm or firm rated options, generally in the 5-7 range on a 1-10 firmness scale. It can genuinely change the exercise experience. This isn't a sponsored recommendation. It's just something I wish I'd told families earlier.
 
 ## What Good Progression Actually Looks Like
 

@@ -21,7 +21,7 @@ author_title: "Exercise Safety"
 author_bio: "Patricia Williams is the byline used at Senior Strength for articles on exercise safety for older adults and starting or progressing a program around common health conditions. It is a pen name, not a physician; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
-You step on the scale and the number stares back at you. But what does it actually mean at 65, 70, or 75 years old? Most seniors find themselves confused by **healthy weight seniors BMI** charts that were built with younger adults in mind. The real answer is that understanding your ideal weight after 65 requires more nuance than a single number on a chart.
+You step on the [scale](https://www.amazon.com/s?k=bathroom+scale+for+seniors&tag=contentportfo-20) and the number stares back at you. But what does it actually mean at 65, 70, or 75 years old? Most seniors find themselves confused by **healthy weight seniors BMI** charts that were built with younger adults in mind. The real answer is that understanding your ideal weight after 65 requires more nuance than a single number on a chart.
 
 Here's the encouraging part: you have more control over your health than you probably think. Let's break this down in plain language so you'll feel confident at your next doctor's visit.
 

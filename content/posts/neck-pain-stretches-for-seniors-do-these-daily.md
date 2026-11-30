@@ -113,7 +113,7 @@ Screen height matters too. Phone, tablet, computer, whatever, bring it up to eye
 
 Stand up every 30 to 45 minutes if you sit a lot. Move your neck and shoulders around. Your discs are mostly water, so drink enough throughout the day. Hydration actually helps them stay healthy and flexible.
 
-A heating pad on your neck for 10 to 15 minutes before you stretch loosens things up and makes the stretches work better.
+A [heating pad](https://www.amazon.com/s?k=heating+pad+for+neck&tag=contentportfo-20) on your neck for 10 to 15 minutes before you stretch loosens things up and makes the stretches work better.
 
 ## When to See a Doctor About Your Neck Pain
 

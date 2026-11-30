@@ -58,7 +58,7 @@ A reasonable starting structure, two to three days per week on non-consecutive d
 
 Each session should cover a lower-body push (squat variation), a lower-body hinge (deadlift or Romanian deadlift), an upper-body push (press), an upper-body pull (row or lat pulldown), and something for the core that isn't just crunches. That's your whole program. Five movement patterns, done consistently, is enough to produce real results for most people new to lifting.
 
-For equipment, [adjustable dumbbells](/dumbbell-exercises-for-seniors-at-home/) (Bowflex SelectTech 552s run around $429 for the pair and cover 5 to 52.5 pounds) or a basic barbell with plates handles the lower-body work well. If you're joining a gym, a cable machine is your best friend for upper-body pulling, because it maintains tension through the entire range of motion, which is easier on the joints than free weights in many cases.
+For equipment, [adjustable dumbbells](/dumbbell-exercises-for-seniors-at-home/) (Bowflex SelectTech 552s run around $429 for the pair and cover 5 to 52.5 pounds) or a basic [barbell with plates](https://www.amazon.com/s?k=barbell+with+weight+plates&tag=contentportfo-20) handles the lower-body work well. If you're joining a gym, a [cable machine](https://www.amazon.com/s?k=home+cable+machine+workout&tag=contentportfo-20) is your best friend for upper-body pulling, because it maintains tension through the entire range of motion, which is easier on the joints than free weights in many cases.
 
 Start with two sets of 10-12 reps per exercise. After two weeks, add a third set. After another two to three weeks, add a little weight to any exercise that feels easy by rep 8. You are now doing progressive overload. You are now doing what works.
 
@@ -70,7 +70,7 @@ A common way people new to lifting get hurt isn't from lifting heavy but from mi
 
 **Hinge, don't fold.** The Romanian deadlift is one of the single best exercises a person over 60 can do for [posterior chain strength](/lower-body-strength-exercises-for-seniors/), which translates directly to getting up from a chair and carrying groceries. But it confuses people. Push your hips backward, keep your back flat, and let the weights travel close to your legs. You're not rounding forward at the waist. You're hinging at the hip. These are different movements, and the difference matters enormously.
 
-**Knee tracking on squats.** Your knee should travel in the same direction as your second toe when you squat or do a step-up. It shouldn't cave inward. If it does, the culprit is usually weak hip abductors, not your knees, and the fix is lateral band walks and clamshells, not avoiding squats.
+**Knee tracking on squats.** Your knee should travel in the same direction as your second toe when you squat or do a step-up. It shouldn't cave inward. If it does, the culprit is usually weak hip abductors, not your knees, and the fix is [lateral band walks](https://www.amazon.com/s?k=resistance+loop+bands+exercise&tag=contentportfo-20) and clamshells, not avoiding squats.
 
 **Shoulder position on pressing.** When you press anything overhead or in front of you, think about pulling your shoulder blades slightly together and down before you start. This puts the shoulder joint in a mechanically safer position and dramatically reduces impingement risk. A lot of shoulder pain during pressing comes from letting the shoulder blade wing forward, which is a habit most people don't know they have until someone points it out.
 

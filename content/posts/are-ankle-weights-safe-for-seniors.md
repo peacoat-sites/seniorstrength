@@ -27,7 +27,7 @@ faqs:
     a: "Resistance bands anchored at the ankle are a strong alternative: they provide progressive resistance through the range of motion, they're adjustable, and they're less likely to shift gait mechanics during standing exercises. Bodyweight squats, step-ups, and sit-to-stand repetitions also build the functional strength that matters most for fall prevention, often more effectively than isolated ankle-weight exercises."
 ---
 
-Falls are the leading cause of injury-related death in [adults over](/how-exercise-fights-inflammaging-in-adults-over-60/) 65, according to the CDC, and that single fact shapes almost every piece of advice you'll read about ankle weights and seniors. Usually, that advice lands in one of two places: either "ankle weights are dangerous, full stop" or "they're fine, just start light." Both are too simple, and neither one helps you make an actual decision.
+Falls are the leading cause of injury-related death in [adults over](/how-exercise-fights-inflammaging-in-adults-over-60/) 65, according to the CDC, and that single fact shapes almost every piece of advice you'll read about [ankle weights](https://www.amazon.com/s?k=ankle+weights+for+seniors&tag=contentportfo-20) and seniors. Usually, that advice lands in one of two places: either "ankle weights are dangerous, full stop" or "they're fine, just start light." Both are too simple, and neither one helps you make an actual decision.
 
 Here's what most of that coverage misses: the question isn't whether ankle weights are safe in general. It's whether they're appropriate for *you*, doing *your* specific movements, at *your* current fitness level. That distinction matters enormously.
 

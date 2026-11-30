@@ -49,11 +49,11 @@ That said, there's a version of chair yoga that really is just going through mot
 
 One sturdy chair. That's mostly it.
 
-Don't use an office chair with wheels. Don't use a recliner. You want something that doesn't move when you shift your weight, with a seat height that lets your feet rest flat on the floor and your knees bend at roughly 90 degrees. A standard dining chair or folding chair usually works well. If the seat is too low and your hips drop below your knees, sit on a folded blanket or firm cushion.
+Don't use an office chair with wheels. Don't use a recliner. You want something that doesn't move when you shift your weight, with a seat height that lets your feet rest flat on the floor and your knees bend at roughly 90 degrees. A standard dining chair or folding chair usually works well. If the seat is too low and your hips drop below your knees, sit on a [folded blanket](https://www.amazon.com/s?k=folded+yoga+blanket&tag=contentportfo-20) or firm cushion.
 
 Wear comfortable clothes you can move in. Yoga pants work, but so does anything without a tight waistband or stiff fabric across the hips. Bare feet or non-slip socks are better than shoes with thick soles, because you want to feel the floor through your feet. This matters more than people realize. Thick-soled shoes muffle the sensory feedback your ankles and feet use to manage balance.
 
-You don't need a mat, special blocks, or equipment marketed specifically at seniors. I'd be skeptical of any product pitched as essential for beginner chair yoga. The only exception: if you have significant back issues, a lumbar support cushion can make longer sessions more comfortable. But that's optional, not required.
+You don't need a mat, special blocks, or equipment marketed specifically at seniors. I'd be skeptical of any product pitched as essential for beginner chair yoga. The only exception: if you have significant back issues, a [lumbar support cushion](https://www.amazon.com/s?k=lumbar+support+cushion&tag=contentportfo-20) can make longer sessions more comfortable. But that's optional, not required.
 
 A quiet space helps but isn't strictly necessary. What actually matters more is having enough room that you can extend both arms out to the sides without hitting anything.
 
@@ -79,7 +79,7 @@ This sequence takes about 25-30 minutes, which is plenty when you're starting ou
 
 ## The One Thing I'd Push Back On
 
-Here's a claim that'll get me disagreement from some corners: for most healthy beginners over 60, chair yoga alone is not a complete fitness program. It's an excellent component, but if you can walk and you have medical clearance, you also need some load-bearing activity, whether that's walking, resistance bands, or light weights, to maintain bone density and muscle mass. Yoga, chair or otherwise, doesn't do enough of that work on its own.
+Here's a claim that'll get me disagreement from some corners: for most healthy beginners over 60, chair yoga alone is not a complete fitness program. It's an excellent component, but if you can walk and you have medical clearance, you also need some load-bearing activity, whether that's walking, [resistance bands](https://www.amazon.com/s?k=resistance+bands&tag=contentportfo-20), or light weights, to maintain bone density and muscle mass. Yoga, chair or otherwise, doesn't do enough of that work on its own.
 
 What most people don't realize is that chair yoga and resistance training aren't competing options. They're genuinely complementary. The body awareness and flexibility you build in chair yoga makes your resistance training safer and more effective. The strength you build with bands or weights makes your chair yoga easier and deeper. I'd never tell someone to pick one.
 

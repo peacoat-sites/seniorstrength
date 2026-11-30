@@ -68,7 +68,7 @@ A safe starting point for most adults over 70 who are new or returning to resist
 
 Frequency: 2 days per week, non-consecutive (Monday and Thursday, for example). Not three. Not five. Two.
 
-Exercises: Focus on compound movements that mirror daily life. Sit-to-stand (essentially a squat), a pulling motion (seated row or lat pulldown), a pushing motion (chest press on a machine), and a hip hinge (Romanian deadlift with very light weight or a resistance band). These four patterns cover 80% of what your body needs functionally.
+Exercises: Focus on compound movements that mirror daily life. Sit-to-stand (essentially a squat), a pulling motion (seated row or [lat pulldown](https://www.amazon.com/s?k=lat+pulldown+machine&tag=contentportfo-20)), a pushing motion (chest press on a machine), and a hip hinge (Romanian deadlift with very light weight or a [resistance band](https://www.amazon.com/s?k=resistance+bands+for+seniors&tag=contentportfo-20)). These four patterns cover 80% of what your body needs functionally.
 
 Load: Start light enough that the last rep of a set of 12 is somewhat challenging but your form is still clean. If you're grimacing and your back is rounding at rep 8, the weight is too heavy. Research and clinical experience consistently show that older adults tend to underload far more than they overload, and both are problems.
 

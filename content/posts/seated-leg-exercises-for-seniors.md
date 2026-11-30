@@ -44,7 +44,7 @@ You might wonder whether sitting limits how many muscles you can work. It's fair
 
 From a seated position, you can target the quadriceps (the large muscles at the front of your thighs that do most of the work when you stand), the hamstrings, the hip flexors, the glutes, the calves, and the ankle muscles that contribute to balance. You won't load these muscles with the same intensity as a standing squat, but you're also not risking a fall or putting compressive force through an arthritic knee.
 
-The goal is progressive overload: gradually making the exercise harder so your muscles keep adapting. You do this by adding ankle weights, increasing repetitions, slowing down the movement tempo, or using resistance bands. All of that works from a chair.
+The goal is progressive overload: gradually making the exercise harder so your muscles keep adapting. You do this by adding [ankle weights](https://www.amazon.com/s?k=ankle+weights+for+exercise&tag=contentportfo-20), increasing repetitions, slowing down the movement tempo, or using resistance bands. All of that works from a chair.
 
 Pick a sturdy chair with no wheels. A firm seat beats a deep cushion that tilts your pelvis backward. Your feet should rest flat on the floor when seated. A kitchen or dining chair usually works well.
 
@@ -85,7 +85,7 @@ This also benefits ankle stability, which is critical for fall prevention.
 
 **Seated Hamstring Curls with Resistance Band**
 
-After two to three weeks of basic movements, a looped resistance band around your ankles adds real challenge here.
+After two to three weeks of basic movements, a looped [resistance band](https://www.amazon.com/s?k=resistance+bands+for+legs&tag=contentportfo-20) around your ankles adds real challenge here.
 
 1. Sit at the front edge of your chair.
 2. Place both feet flat on the floor with the resistance band looped around your ankles.

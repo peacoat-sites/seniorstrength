@@ -45,7 +45,7 @@ Here's what to look for:
   * **No wheels**, office chairs can slide unexpectedly
   * **Correct height**, your feet should rest flat on the floor with your knees at about a 90-degree angle
   * **Sturdy armrests**, helpful for balance during some movements
-  * **Placed on a non-slip surface**, put it on carpet or use a non-slip mat on hard floors
+  * **Placed on a non-slip surface**, put it on carpet or use a [non-slip mat](https://www.amazon.com/s?k=non-slip+mat+for+floor&tag=contentportfo-20) on hard floors
 
 A solid dining room chair or a straight-backed kitchen chair usually works perfectly.
 

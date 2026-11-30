@@ -80,7 +80,7 @@ You don't need fish at every meal to boost your omega-3s. Several plant-based fo
 These are easy to add to meals you probably already make:
 
 * **Flaxseeds and flaxseed oil**, one tablespoon of ground flaxseed has about 1,600 mg of ALA. Sprinkle it on oatmeal, yogurt, or blend it into smoothies.
-* **Chia seeds**, two tablespoons pack around 5,000 mg of ALA. Make a chia pudding the night before and grab it for breakfast.
+* **[Chia seeds](https://www.amazon.com/s?k=chia+seeds&tag=contentportfo-20)**, two tablespoons pack around 5,000 mg of ALA. Make a chia pudding the night before and grab it for breakfast.
 * **Walnuts**, a small handful (about one ounce) gives you roughly 2,500 mg of ALA. They also contain antioxidants that fight damage in your joints.
 * **Hemp seeds**, a good mix of omega-3 and omega-6 fatty acids. Toss them on salads or stir them into soups.
 * **Edamame**, young soybeans make a tasty snack with decent ALA and plenty of protein to support the [muscles around your joints](/best-protein-sources-for-seniors-building-muscle/).

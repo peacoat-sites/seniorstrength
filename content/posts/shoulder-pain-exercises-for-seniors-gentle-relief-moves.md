@@ -37,7 +37,7 @@ Talk to your doctor or physical therapist before starting any new exercise routi
 
 Follow these rules before each session:
 
-* Warm up with a hot shower or heating pad on your shoulder for 5-10 minutes
+* Warm up with a hot shower or [heating pad](https://www.amazon.com/s?k=heating+pad+for+shoulders&tag=contentportfo-20) on your shoulder for 5-10 minutes
 * Move slowly and never force your arm past a comfortable range
 * Stop immediately if you feel sharp or worsening pain
 * Breathe steadily throughout each movement (holding your breath only tightens everything)
@@ -85,7 +85,7 @@ Improves internal rotation, a movement that gets restricted with many shoulder c
 
 Use your top hand to gently pull the towel upward, stretching the lower arm's shoulder. Hold for 20 seconds, then switch. Do 3 sets each side. This one's especially helpful for frozen shoulder or rotator cuff tightness.
 
-**Pro Tip:** Apply a warm compress or heating pad for 10 minutes before exercising. Warmth increases blood flow and loosens tight tissue, making your movements easier and more effective. After exercising, switch to a cold pack for 10-15 minutes to reduce inflammation.
+**Pro Tip:** Apply a warm compress or heating pad for 10 minutes before exercising. Warmth increases blood flow and loosens tight tissue, making your movements easier and more effective. After exercising, switch to a [cold pack](https://www.amazon.com/s?k=cold+pack+for+shoulder+pain&tag=contentportfo-20) for 10-15 minutes to reduce inflammation.
 
 ## Strengthening Exercises to Prevent Future Pain
 
@@ -93,7 +93,7 @@ Once your pain eases, light strengthening moves protect your shoulder from futur
 
 Consider adding these:
 
-* **Resistance band rows:** Anchor a light resistance band and pull it toward your chest for rear shoulder and upper back strength
+* **Resistance band rows:** Anchor a light [resistance band](https://www.amazon.com/s?k=light+resistance+bands+for+seniors&tag=contentportfo-20) and pull it toward your chest for rear shoulder and upper back strength
 * **Wall push-ups:** Stand arm's length from a wall and perform slow, controlled push-ups to build shoulder and chest strength
 * **Scapular squeezes:** Sit or stand and gently squeeze your shoulder blades together, holding for 5 seconds. Repeat 15 times.
 * **Side arm raises with light weights:** Use a 1-2 pound weight or even a soup can and slowly raise your arm out to the side up to shoulder height

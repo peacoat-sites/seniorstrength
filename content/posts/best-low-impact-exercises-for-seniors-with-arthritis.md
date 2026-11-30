@@ -74,7 +74,7 @@ Regular yoga practice relieves stiffness in the hips, spine, shoulders, and hand
 
 ### 5. Cycling (Stationary or Outdoor)
 
-Cycling strengthens the muscles around your knees and hips without putting pressure directly on those joints. A stationary bike is often the safest choice for beginners, no balance issues, no falls.
+Cycling strengthens the muscles around your knees and hips without putting pressure directly on those joints. A [stationary bike](https://www.amazon.com/s?k=stationary+bike+for+seniors&tag=contentportfo-20) is often the safest choice for beginners, no balance issues, no falls.
 
 Aim for a resistance level that feels challenging but not painful. Even 15 to 20 minutes of cycling three times a week improves joint mobility and cardiovascular health significantly.
 
@@ -82,7 +82,7 @@ Aim for a resistance level that feels challenging but not painful. Even 15 to 20
 
 Resistance bands are inexpensive, lightweight, and gentle on your joints. They come in different resistance levels and can strengthen your arms, legs, and core, the muscles in your abdomen and back that support your entire body.
 
-Stronger muscles mean better joint support and less pain during daily activities like climbing stairs or getting up from a chair. Physical therapists often use resistance bands as a first step in arthritis rehabilitation.
+Stronger muscles mean better joint support and less pain during daily activities like climbing stairs or getting up from a chair. Physical therapists often use [resistance bands](https://www.amazon.com/s?k=resistance+bands+for+seniors&tag=contentportfo-20) as a first step in arthritis rehabilitation.
 
 ## Tips for Exercising Safely with Arthritis
 
@@ -92,7 +92,7 @@ Getting started is the hardest part. These tips will help you exercise smarter a
  * **Listen to your body:** A little muscle fatigue is normal. Sharp or sudden joint pain is a signal to stop and rest.
  * **Stay consistent:** Short, regular sessions beat occasional intense workouts. Aim for 30 minutes most days, broken into smaller chunks if needed.
  * **Stay hydrated:** Drink water before, during, and after exercise to keep your joints lubricated and your energy steady.
- * **Use ice or heat wisely:** A warm compress before exercise loosens stiff joints. An ice pack for 15 minutes after exercise reduces inflammation.
+ * **Use ice or heat wisely:** A [warm compress](https://www.amazon.com/s?k=warm+compress+heating+pad&tag=contentportfo-20) before exercise loosens stiff joints. An ice pack for 15 minutes after exercise reduces inflammation.
  * **Rest when needed:** On flare-up days when arthritis is more inflamed and painful than usual, stick to very gentle movements or take a rest day.
 
 ## How to Build a Weekly Exercise Routine

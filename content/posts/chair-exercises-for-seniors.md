@@ -64,7 +64,7 @@ Here's a practical, structured routine covering the major movement patterns. Wor
 
 ### Seated Leg Press (Marching with Resistance)
 
-Sit tall, feet flat, back away from the chair back. Lift one knee toward your chest, lower it with control. Alternate sides. When bodyweight gets easy, add light ankle weights (1 to 3 pounds). This targets hip flexors and quads, both critical for climbing stairs and getting up from the floor.
+Sit tall, feet flat, back away from the chair back. Lift one knee toward your chest, lower it with control. Alternate sides. When bodyweight gets easy, add light [ankle weights](https://www.amazon.com/s?k=ankle+weights+1+to+3+pounds&tag=contentportfo-20) (1 to 3 pounds). This targets hip flexors and quads, both critical for climbing stairs and getting up from the floor.
 
 ### Seated Calf Raises
 
@@ -76,11 +76,11 @@ This deserves its own section below. For now: include it in every session, witho
 
 ### Seated Hip Abduction
 
-Place your fists or a small folded towel between your knees. Push your knees outward against the resistance for 5 seconds, release. Or loop a light resistance band around both thighs just above the knee and push outward against the band. This targets the gluteus medius, the hip stabilizer most responsible for preventing that sideways stumble that causes falls.
+Place your fists or a small folded towel between your knees. Push your knees outward against the resistance for 5 seconds, release. Or loop a light [resistance band](https://www.amazon.com/s?k=resistance+bands+for+exercises&tag=contentportfo-20) around both thighs just above the knee and push outward against the band. This targets the gluteus medius, the hip stabilizer most responsible for preventing that sideways stumble that causes falls.
 
 ### Seated Row with Resistance Band
 
-Loop a resistance band around a door anchor or a sturdy table leg in front of you. Hold both ends, arms extended, elbows at shoulder height. Pull your elbows back toward your hips, squeezing your shoulder blades together. Slowly return. This builds upper back and postural strength, fighting the forward rounding that compresses breathing and shifts your center of gravity forward.
+Loop a resistance band around a [door anchor](https://www.amazon.com/s?k=resistance+band+door+anchor&tag=contentportfo-20) or a sturdy table leg in front of you. Hold both ends, arms extended, elbows at shoulder height. Pull your elbows back toward your hips, squeezing your shoulder blades together. Slowly return. This builds upper back and postural strength, fighting the forward rounding that compresses breathing and shifts your center of gravity forward.
 
 ### Seated Overhead Press
 

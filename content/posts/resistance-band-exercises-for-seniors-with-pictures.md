@@ -24,7 +24,7 @@ You want to stay strong and active, but the gym feels intimidating, and your joi
 
 ## Why Resistance Bands Are Perfect for Seniors
 
-Resistance bands work by creating tension your muscles have to push or pull against. Unlike dumbbells or barbells, the resistance increases gradually as you stretch the band, meaning there's no sudden jolt of weight that can strain a joint.
+[Resistance bands](https://www.amazon.com/s?k=resistance+bands+for+seniors&tag=contentportfo-20) work by creating tension your muscles have to push or pull against. Unlike dumbbells or barbells, the resistance increases gradually as you stretch the band, meaning there's no sudden jolt of weight that can strain a joint.
 
 This makes them ideal for older adults dealing with arthritis, osteoporosis, or recovering from an injury. Regular resistance training improves balance, reduces fall risk, and helps manage blood sugar and blood pressure.
 
@@ -44,7 +44,7 @@ Here's what makes resistance bands stand out for seniors:
 | Tube bands with handles | Arm and shoulder movements | Light, medium, heavy | Under $20 for full set |
 | Flat therapy bands | Rehabilitation, physical therapy | Light, medium, heavy | Under $20 for full set |
 
-Resistance bands come in several styles. Loop bands are continuous circles, great for leg and glute work. Tube bands with handles look like a jump rope with grips on each end and work well for arm and shoulder movements. Flat therapy bands are wide strips that physical therapists often recommend for rehabilitation.
+Resistance bands come in several styles. [Loop bands](https://www.amazon.com/s?k=loop+resistance+bands&tag=contentportfo-20) are continuous circles, great for leg and glute work. [Tube bands with handles](https://www.amazon.com/s?k=tube+resistance+bands+with+handles&tag=contentportfo-20) look like a jump rope with grips on each end and work well for arm and shoulder movements. Flat therapy bands are wide strips that physical therapists often recommend for rehabilitation.
 
 Bands come in different resistance levels, usually color-coded. Light bands (yellow or red) are perfect for beginners. Medium bands (green or blue) offer more challenge once you've built strength. Heavy bands (black or purple) are for advanced exercisers.
 

@@ -56,7 +56,7 @@ Fluid doesn't only come from water. Foods like cucumbers, watermelon, oranges, s
 
 Hot weather, exercise, fever, or illness will all increase your fluid needs. On those days, make a conscious effort to drink a little more than usual and check in with yourself regularly throughout the day.
 
-**Pro Tip:** Keep a large, easy-to-grip water bottle on your kitchen counter or beside your favorite chair as a visual reminder to sip throughout the day. Filling it each morning gives you a simple, trackable goal, and you don't have to count individual glasses.
+**Pro Tip:** Keep a large, easy-to-grip [water bottle](https://www.amazon.com/s?k=easy+grip+water+bottle+seniors&tag=contentportfo-20) on your kitchen counter or beside your favorite chair as a visual reminder to sip throughout the day. Filling it each morning gives you a simple, trackable goal, and you don't have to count individual glasses.
 
 ## Practical Hydration Tips for Seniors to Use Every Day
 

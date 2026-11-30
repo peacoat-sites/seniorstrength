@@ -68,7 +68,7 @@ No apps to download. No Bluetooth to connect. No confusing menus. You reset it e
 
 ### 2. Fitbit Inspire 3
 
-If you want a wristband that does a little more, the Fitbit Inspire 3 is a wonderful mid-range option. It tracks steps, heart rate, sleep quality, and calories, all displayed on a slim, comfortable wrist strap.
+If you want a wristband that does a little more, the [Fitbit Inspire 3](https://www.amazon.com/s?k=fitbit+inspire+3+wristband&tag=contentportfo-20) is a wonderful mid-range option. It tracks steps, heart rate, sleep quality, and calories, all displayed on a slim, comfortable wrist strap.
 
 The Fitbit app is more user-friendly than most, with large text settings available. The battery lasts up to 10 days, so you won't be charging it constantly.
 
@@ -86,7 +86,7 @@ The slim design is comfortable for all-day wear, and the Garmin Connect app offe
 
 ### 5. Apple Watch SE
 
-If you're already comfortable with an iPhone, the Apple Watch SE is a powerful option that doubles as a health companion. It tracks steps, heart rate, and even has fall detection, a major safety bonus for older adults.
+If you're already comfortable with an iPhone, the [Apple Watch SE](https://www.amazon.com/s?k=apple+watch+se&tag=contentportfo-20) is a powerful option that doubles as a health companion. It tracks steps, heart rate, and even has fall detection, a major safety bonus for older adults.
 
 Emergency SOS and fall alerts can automatically contact family members or 911, giving both you and your loved ones peace of mind. Setup with an iPhone is straightforward, and the display is crisp and easy to read.
 

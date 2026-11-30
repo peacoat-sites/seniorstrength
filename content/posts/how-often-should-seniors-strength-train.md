@@ -60,7 +60,7 @@ For someone who's been training consistently for a few months and is handling re
 
 Here's what I think gets skipped in most of these discussions: balance training and mobility work don't count as "rest" in the way people assume, but they also don't count as strength training. You can do balance work or gentle mobility sessions on your off days without compromising recovery from strength work. In fact, a 20-minute balance and stretching session on a Wednesday between your Monday and Friday strength days probably improves your outcomes overall. The research on this in older adults is genuinely encouraging, particularly around fall risk reduction.
 
-One thing I'd push back on: the idea that "light days" of strength training, meaning very low load, high rep work, are truly restorative. The evidence that very light strength training speeds recovery or reduces soreness is limited. If you need a light day, a walk and some hip mobility work will serve you better than a half-effort session with two-pound dumbbells.
+One thing I'd push back on: the idea that "light days" of strength training, meaning very low load, high rep work, are truly restorative. The evidence that very light strength training speeds recovery or reduces soreness is limited. If you need a light day, a walk and some hip mobility work will serve you better than a half-effort session with [two-pound dumbbells](https://www.amazon.com/s?k=2+pound+dumbbells&tag=contentportfo-20).
 
 ## The Signals Your Body Actually Sends
 

@@ -32,7 +32,7 @@ The guidelines also confirmed something that trainers who work with [older adult
 
 ## Equipment Doesn't Need to Be the Reason You Wait
 
-You don't need a gym. The new guidelines formally confirm that bodyweight exercises, resistance bands, and home-based routines produce meaningful improvements in strength and physical function. That's not a consolation prize for people who can't afford a membership. That's evidence-based guidance based on data from tens of thousands of participants.
+You don't need a gym. The new guidelines formally confirm that bodyweight exercises, [resistance bands](https://www.amazon.com/s?k=resistance+bands+for+seniors&tag=contentportfo-20), and home-based routines produce meaningful improvements in strength and physical function. That's not a consolation prize for people who can't afford a membership. That's evidence-based guidance based on data from tens of thousands of participants.
 
 | Training Setting | Equipment Needed | Validated for Strength Gains | Validated for Function Gains |
 | --- | --- | --- | --- |

@@ -59,8 +59,8 @@ Most seniors who garden say it's the place where they feel most like themselves.
 The biggest mistake? Overdoing it after time off. Start with 20 to 30 minutes and build slowly over weeks.
 
  * **Warm up first:** Walk and stretch your arms and legs before touching a tool.
- * **Use ergonomic tools:** Extended handles with padding reduce gripping and deep bending.
- * **Protect your knees:** A padded kneeling pad or garden kneeler with handles gets you up safely.
+ * **Use ergonomic tools:** [Extended handles with padding](https://www.amazon.com/s?k=extended+handle+garden+tools+padded&tag=contentportfo-20) reduce gripping and deep bending.
+ * **Protect your knees:** A [padded kneeling pad](https://www.amazon.com/s?k=padded+kneeling+pad+gardening&tag=contentportfo-20) or [garden kneeler with handles](https://www.amazon.com/s?k=garden+kneeler+with+handles&tag=contentportfo-20) gets you up safely.
  * **Wear gloves:** Shield your hands from cuts and soil bacteria.
  * **Stay sun-safe:** Wide-brimmed hat, sunscreen, water before you're thirsty.
  * **Alternate tasks:** Switch activities so you're not hammering the same muscles.

@@ -37,13 +37,13 @@ Here's what to actually do about it.
 
 Walk into any gym. You'll see rows of people doing chest presses and shoulder raises. You'll see almost nobody doing rows.
 
-This imbalance matters because most of us are already anterior-dominant from decades of sitting, driving, and looking at screens. The muscles across your chest and the front of your shoulders get chronically shortened and overworked; the muscles of your upper back and rear shoulders get long and weak. Then someone hands you a pair of dumbbells and says "do some presses" and you've just made an existing imbalance worse.
+This imbalance matters because most of us are already anterior-dominant from decades of sitting, driving, and looking at screens. The muscles across your chest and the front of your shoulders get chronically shortened and overworked; the muscles of your upper back and rear shoulders get long and weak. Then someone hands you a pair of [dumbbells](https://www.amazon.com/s?k=adjustable+dumbbells&tag=contentportfo-20) and says "do some presses" and you've just made an existing imbalance worse.
 
 Here's my strong preference: for every pushing exercise in your program, do at least one, ideally two, pulling exercises. If you do chest press, do seated rows and face pulls. If you do an overhead press, add a band pull-apart. This ratio shift alone changes outcomes noticeably over a few months.
 
 The best pulling exercises for this population, ranked by how easy they are to learn and how much payoff they deliver:
 
-**Seated cable row or resistance band row** tops the list. Anchor a resistance band to a door frame at chest height, sit in a chair or stand with soft knees, and pull the handles toward your lower ribs. Keep your elbows close to your sides, squeeze your shoulder blades together at the end. This trains the lats, mid-traps, and rhomboids, which are the exact muscles that keep you upright and pull your shoulders back.
+**Seated cable row or [resistance band](https://www.amazon.com/s?k=resistance+bands+for+exercise&tag=contentportfo-20) row** tops the list. Anchor a resistance band to a door frame at chest height, sit in a chair or stand with soft knees, and pull the handles toward your lower ribs. Keep your elbows close to your sides, squeeze your shoulder blades together at the end. This trains the lats, mid-traps, and rhomboids, which are the exact muscles that keep you upright and pull your shoulders back.
 
 **Single-arm dumbbell row** is slightly more demanding because it requires core stabilization on one side. Rest one hand and same-side knee on a bench, hold a dumbbell in the opposite hand, and row it to your hip. If "bench" sounds intimidating, a sturdy kitchen table works fine. Start light, maybe 8-10 pounds, and focus on the movement quality.
 
@@ -77,7 +77,7 @@ Your hand strength is a surprisingly loud signal about your overall musculoskele
 
 The practical implications go beyond opening jars. Falls during transfers (getting up from a toilet, stepping out of a tub) often happen because someone couldn't grip a rail firmly enough. Carrying groceries, gardening, managing medications with child-proof caps: grip is everywhere.
 
-**Farmer's carries** are simple and brutally effective. Pick up two dumbbells or kettlebells, hold them at your sides, and walk. That's it. Your grip, your traps, your core, and your posture all work simultaneously. Start with whatever you can comfortably carry for 20-30 feet and build from there.
+**Farmer's carries** are simple and brutally effective. Pick up two dumbbells or [kettlebells](https://www.amazon.com/s?k=kettlebells+for+exercise&tag=contentportfo-20), hold them at your sides, and walk. That's it. Your grip, your traps, your core, and your posture all work simultaneously. Start with whatever you can comfortably carry for 20-30 feet and build from there.
 
 **Dead hangs from a bar** (even a partial hang, toes touching the ground) build grip and decompress the shoulder at the same time. Many people over 60 haven't hung from anything in decades, so ease in carefully. Even 10-15 seconds at a time creates adaptation.
 

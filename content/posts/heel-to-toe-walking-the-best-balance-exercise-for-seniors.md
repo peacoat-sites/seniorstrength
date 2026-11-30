@@ -110,7 +110,7 @@ Photo by [Vitaly Gariev](https://unsplash.com/@silverkblack?utm_source=seniorstr
 
 Heel-to-toe walking is a wonderful foundation, but it works best as part of a broader balance routine. Pairing it with complementary exercises gives your body a more complete workout and faster results.
 
-Consider adding single-leg stands, side leg raises, or seated ankle circles to your weekly routine. Gentle yoga and tai chi are also excellent companions to tandem walking, as they develop strength, flexibility, and mindful movement all at once.
+Consider adding single-leg stands, side leg raises, or seated ankle circles to your weekly routine. Gentle [yoga](https://www.amazon.com/s?k=yoga+mat&tag=contentportfo-20) and tai chi are also excellent companions to tandem walking, as they develop strength, flexibility, and mindful movement all at once.
 
 If you have a history of falls, significant dizziness, or a neurological condition, speak with your doctor or a physical therapist before beginning any new balance program. A professional can tailor a plan specifically to your needs and health history.
 

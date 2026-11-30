@@ -74,7 +74,7 @@ Here's a practical starter structure for someone who's been fairly sedentary:
 
 Weeks 1 to 2: 15 to 20 minutes of walking at comfortable pace, 4 days a week. No other exercise. Just get the habit.
 
-Weeks 3 to 4: Add one session of simple bodyweight resistance work (chair squats, wall push-ups, step-ups) and begin a simple isometric routine (see below).
+Weeks 3 to 4: Add one session of simple bodyweight resistance work ([chair squats](https://www.amazon.com/s?k=chair+squat+exercise+equipment&tag=contentportfo-20), wall push-ups, step-ups) and begin a simple isometric routine (see below).
 
 Month 2 onward: Build walking to 30 minutes, add a second resistance session, begin monitoring blood pressure at home at the same time each morning.
 
@@ -86,7 +86,7 @@ That's not a miracle. That's physiology.
 
 Because isometric exercise is underused and the results are compelling enough to warrant real attention here.
 
-The most studied version for blood pressure is the handgrip protocol. You squeeze a handgrip dynamometer (a device you can find for $15 to $30 on Amazon, brands like Camry or Grip Pro Trainer work fine) at 30% of your maximum effort, hold for two minutes, rest two minutes, repeat four times. Do this three times per week.
+The most studied version for blood pressure is the handgrip protocol. You squeeze a [handgrip dynamometer](https://www.amazon.com/s?k=handgrip+dynamometer+blood+pressure&tag=contentportfo-20) (a device you can find for $15 to $30 on Amazon, brands like Camry or Grip Pro Trainer work fine) at 30% of your maximum effort, hold for two minutes, rest two minutes, repeat four times. Do this three times per week.
 
 That's it. The studies that showed 8+ mmHg reductions used essentially this protocol.
 

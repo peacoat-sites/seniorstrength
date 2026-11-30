@@ -52,7 +52,7 @@ A more appropriate approach for most beginners in this age group:
 
 **Start with bodyweight or very light resistance for the first 2 to 4 weeks.** This is not about going easy. It's about learning movement patterns correctly so that when you add load, your joints and connective tissue are prepared for it. Tendons and ligaments adapt more slowly than muscles. Respecting that timeline prevents the injuries that derail people for months.
 
-**Progress by increasing reps before increasing weight.** If you're doing 2 sets of 8 reps on a goblet squat, work toward 2 sets of 12 before adding weight. That extra four reps is still progressive overload, but it's gentler on joints.
+**Progress by increasing reps before increasing weight.** If you're doing 2 sets of 8 reps on a [goblet squat](https://www.amazon.com/s?k=goblet+squat+dumbbell+weight&tag=contentportfo-20), work toward 2 sets of 12 before adding weight. That extra four reps is still progressive overload, but it's gentler on joints.
 
 **Aim for 2 to 3 [resistance training sessions per week](/how-often-should-seniors-strength-train/).** Research supports this frequency as optimal for older adults. More than three sessions weekly doesn't produce proportionally better results and significantly increases injury risk at this stage.
 

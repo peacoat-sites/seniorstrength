@@ -73,7 +73,7 @@ This routine is designed for someone beginning from a relatively sedentary basel
 
 3. **Standing Hip Hinge:** Hold a countertop lightly for balance. Feet hip-width apart, soft bend in the knees. Push your hips backward while keeping your back flat and letting your torso tip forward. Feel a gentle stretch in the back of your thighs, then drive your hips forward to stand tall. 10 repetitions, 2 sets.
 
-4. **Bird Dog:** From a hands-and-knees position on a mat, extend your right arm forward and your left leg back simultaneously. Hold 3 seconds. Return and switch sides. Keep your hips level and avoid letting them rotate. 6 repetitions per side, 2 sets.
+4. **Bird Dog:** From a hands-and-knees position on a [mat](https://www.amazon.com/s?k=exercise+mat&tag=contentportfo-20), extend your right arm forward and your left leg back simultaneously. Hold 3 seconds. Return and switch sides. Keep your hips level and avoid letting them rotate. 6 repetitions per side, 2 sets.
 
 5. **Single-Leg Stand:** Stand near a wall or countertop for safety. Lift one foot an inch off the floor and hold for 10 seconds. Switch sides. Work toward 30-second holds without touching the support.
 

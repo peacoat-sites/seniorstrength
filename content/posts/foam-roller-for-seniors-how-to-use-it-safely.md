@@ -21,7 +21,7 @@ author_title: "Exercise Safety"
 author_bio: "Patricia Williams is the byline used at Senior Strength for articles on exercise safety for older adults and starting or progressing a program around common health conditions. It is a pen name, not a physician; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-07-07
 ---
-Do your muscles feel stiff and achy after a morning walk, or does your back tighten up after sitting for too long? You're not alone. Millions of adults over 60 deal with everyday muscle tension that makes simple activities feel harder than they should. The good news: a **foam roller for seniors** can offer a simple, affordable way to ease that tightness right at home, no gym membership required.
+Do your muscles feel stiff and achy after a morning walk, or does your back tighten up after sitting for too long? You're not alone. Millions of adults over 60 deal with everyday muscle tension that makes simple activities feel harder than they should. The good news: a **[foam roller for seniors](https://www.amazon.com/s?k=foam+roller+for+seniors&tag=contentportfo-20)** can offer a simple, affordable way to ease that tightness right at home, no gym membership required.
 
 ## What Is a Foam Roller and Why Should Seniors Care?
 
@@ -65,7 +65,7 @@ Here's what's actually available:
 * **Short rollers (12 inches):** Easier to handle and great for targeting specific areas like calves and IT bands.
 * **Full-length rollers (36 inches):** Better for the back and spine, as they provide a wider, more stable surface.
 
-**Pro Tip:** If you're brand new to foam rolling, start with a half-round roller. It's flat on one side, which makes it much more stable and far less intimidating than a full round roller. You'll feel confident and in control from your very first session.
+**Pro Tip:** If you're brand new to foam rolling, start with a [half-round roller](https://www.amazon.com/s?k=half-round+foam+roller&tag=contentportfo-20). It's flat on one side, which makes it much more stable and far less intimidating than a full round roller. You'll feel confident and in control from your very first session.
 
 ## How to Use a Foam Roller Safely: Step-by-Step
 
@@ -104,7 +104,7 @@ Knowing what not to do is just as important as knowing the right technique. Thes
 * **Don't roll too fast:** Slow, controlled movements allow tight tissue to actually release. Fast rolling is less effective and can cause bruising.
 * **Don't skip breathing:** Holding your breath increases tension in your body. Breathe slowly and steadily through every movement.
 * **Don't roll the lower back directly:** The lumbar vertebrae aren't supported from behind, and rolling there can strain the spine. Stick to the mid and upper back.
-* **Don't use a hard surface without a mat:** Always place your foam roller on a yoga mat or carpet to prevent slipping and to protect your joints.
+* **Don't use a hard surface without a mat:** Always place your foam roller on a [yoga mat](https://www.amazon.com/s?k=yoga+mat&tag=contentportfo-20) or carpet to prevent slipping and to protect your joints.
 * **Don't overdo it:** A little soreness the next day is normal. But if you're significantly sore, give your body 48 hours to recover before your next session.
 
 ## Getting Up and Down From the Floor Safely

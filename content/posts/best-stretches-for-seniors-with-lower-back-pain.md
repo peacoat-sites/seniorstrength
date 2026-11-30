@@ -40,7 +40,7 @@ Keep these guidelines in mind:
 
  * Move slowly. Discomfort is fine. Sharp pain means stop.
  * Breathe steadily and deeply the whole time
- * Use a yoga mat or carpet to protect your joints
+ * Use a [yoga mat](https://www.amazon.com/s?k=yoga+mat+for+seniors&tag=contentportfo-20) or carpet to protect your joints
  * Keep a sturdy chair nearby for balance
  * Warm up with a 5-minute walk around your house first
 
@@ -82,7 +82,7 @@ Sit at the front edge of a sturdy chair, feet flat. Lean forward slowly from you
 
 One of the most soothing stretches available. It gently decompresses your lumbar spine and calms your nervous system at the same time.
 
-Kneel on a padded mat and sit your hips back toward your heels. Stretch your arms forward and rest your forehead down. If your hips don't reach your heels, place a folded blanket between your thighs and calves. Hold 30 seconds or longer if it feels good.
+Kneel on a [padded mat](https://www.amazon.com/s?k=padded+mat+for+floor+exercises&tag=contentportfo-20) and sit your hips back toward your heels. Stretch your arms forward and rest your forehead down. If your hips don't reach your heels, place a folded blanket between your thighs and calves. Hold 30 seconds or longer if it feels good.
 
 ### 5\. Pelvic Tilt
 

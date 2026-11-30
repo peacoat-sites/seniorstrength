@@ -60,7 +60,7 @@ Before you start any new exercise program, including stretching, talk to your do
 
 This routine works for most healthy adults over 60, but "most" isn't "all." Use your judgment, listen to your body, and modify anything that doesn't feel right.
 
-**What you'll need:** A sturdy chair, a mat or carpeted surface, and 15 to 20 minutes.
+**What you'll need:** A sturdy chair, a [mat or carpeted surface](https://www.amazon.com/s?k=exercise+mat&tag=contentportfo-20), and 15 to 20 minutes.
 
 **When to do it:** After light activity like a short walk is ideal. Never stretch cold right after waking up, before your muscles have had a chance to warm up.
 

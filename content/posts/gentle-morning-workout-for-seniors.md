@@ -47,7 +47,7 @@ The good news: a genuinely gentle morning routine, done consistently, produces r
 
 ## The Actual Routine: What to Do, in What Order
 
-I'm going to give you a 20-to-25-minute routine. No floor work unless I flag it as optional. No equipment required, though I'll note where a chair or resistance band can upgrade things.
+I'm going to give you a 20-to-25-minute routine. No floor work unless I flag it as optional. No equipment required, though I'll note where a chair or [resistance band](https://www.amazon.com/s?k=resistance+bands+for+seniors&tag=contentportfo-20) can upgrade things.
 
 **Start with 3-5 minutes of seated joint circles.** Sit on the edge of a firm chair (not a soft couch). Roll your ankles five times each direction, then your wrists, then your shoulders. Finish with slow neck rotations, ear toward shoulder rather than full circles, which can strain the cervical spine. This sounds almost insultingly simple. It isn't. You're literally warming the joints before loading them.
 
@@ -105,7 +105,7 @@ Deep lunges. The range of motion required stresses the knee and hip in ways that
 
 Any exercise that requires lying on the floor unless you have a reliable way to get back up and it doesn't stress you out. The anxiety of being stuck on the floor is real, it affects breathing and effort, and it's not worth it for a morning routine. There are seated and standing alternatives for everything.
 
-Overly complex balance challenges marketed as beginner-friendly. Standing on a folded yoga mat or wobble board with no support when you're still building basic balance is a fall waiting to happen.
+Overly complex balance challenges marketed as beginner-friendly. Standing on a folded [yoga mat](https://www.amazon.com/s?k=folded+yoga+mat&tag=contentportfo-20) or wobble board with no support when you're still building basic balance is a fall waiting to happen.
 
 ---
 

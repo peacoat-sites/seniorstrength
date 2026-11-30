@@ -47,7 +47,7 @@ Finding one takes 10 minutes:
 
 Can't find one? Start your own. Two or three neighbors, three mornings a week. That's genuinely life-changing.
 
-**Pro Tip:** Wear supportive walking shoes and bring a small water bottle on every group walk. Comfortable footwear reduces fall risk and keeps your feet and ankles feeling strong for miles to come.
+**Pro Tip:** Wear [supportive walking shoes](https://www.amazon.com/s?k=supportive+walking+shoes+seniors&tag=contentportfo-20) and bring a [small water bottle](https://www.amazon.com/s?k=small+water+bottle&tag=contentportfo-20) on every group walk. Comfortable footwear reduces fall risk and keeps your feet and ankles feeling strong for miles to come.
 
 ## Dance Classes and Social Dancing Events
 

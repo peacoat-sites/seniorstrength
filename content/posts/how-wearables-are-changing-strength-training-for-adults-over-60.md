@@ -31,7 +31,7 @@ Heart rate variability sounds technical. It isn't, really. It's a measure of the
 
 For adults over 60, this matters enormously. The recovery window after strength training lengthens with age. A 35-year-old might bounce back from a heavy squat session in 36 hours. A 68-year-old might need 72. The problem is that most older adults either don't know this and overtrain, or they do know it and undertrain out of excessive caution. HRV data gives you something concrete to act on. If your score drops significantly, you pull back. If it's strong, you load the bar.
 
-The research here is mixed on precise thresholds, and any trainer who tells you there's one magic HRV number is oversimplifying. But the directional value, tracking your own trends over time rather than comparing to population averages, is well-supported. Devices like the Oura Ring Gen3 and Garmin's newer fitness watches now make this data accessible without requiring a clinical setting.
+The research here is mixed on precise thresholds, and any trainer who tells you there's one magic HRV number is oversimplifying. But the directional value, tracking your own trends over time rather than comparing to population averages, is well-supported. Devices like the [Oura Ring Gen3](https://www.amazon.com/s?k=oura+ring+gen3+smart+ring&tag=contentportfo-20) and Garmin's newer fitness watches now make this data accessible without requiring a clinical setting.
 
 ## What Devices Are Actually Worth Your Attention
 

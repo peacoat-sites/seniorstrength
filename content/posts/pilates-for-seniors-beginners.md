@@ -29,7 +29,7 @@ faqs:
 
 Seventy percent of fall-related deaths in the U.S. occur in [adults over](/how-exercise-fights-inflammaging-in-adults-over-60/) 65, and weak core muscles are one of the most consistent contributors. That number stopped me cold the first time I read it in a CDC injury report, because I had spent years watching patients chase cardio goals while their stability went quietly to pieces.
 
-Pilates doesn't get the attention it deserves for [older adults](/fitness-programs-for-older-adults-just-hit-their-highest-acsm-ranking/). People hear "Pilates" and picture young women in lululemon contorting themselves on a Reformer machine. What most people don't realize is that the foundational principles, breath, spinal alignment, controlled movement, and slow load progression, are almost perfectly matched to what happens to the body after 60. A consistent beginner Pilates practice often produces functional improvements that rival far more expensive and elaborate programs.
+Pilates doesn't get the attention it deserves for [older adults](/fitness-programs-for-older-adults-just-hit-their-highest-acsm-ranking/). People hear "Pilates" and picture young women in lululemon contorting themselves on a [Reformer machine](https://www.amazon.com/s?k=pilates+reformer+machine+home&tag=contentportfo-20). What most people don't realize is that the foundational principles, breath, spinal alignment, controlled movement, and slow load progression, are almost perfectly matched to what happens to the body after 60. A consistent beginner Pilates practice often produces functional improvements that rival far more expensive and elaborate programs.
 
 If you've been told "just do some [chair yoga](/chair-yoga-for-seniors-beginners/)" and found it unsatisfying, or if you tried a group fitness class and felt lost or left behind, this is for you.
 
@@ -55,7 +55,7 @@ The movements you actually want to start with:
 
 1. **Pelvic tilts** (lying on your back, feet flat): basic spinal mobility, zero load on the neck.
 2. **Supine leg slides**: one leg slides out along the mat while the low back stays still. Trains hip flexor control without hip flexor tightness.
-3. **Clam shells with a light resistance band**: lateral hip stability, critical for knee tracking and walking mechanics.
+3. **Clam shells with a light [resistance band](https://www.amazon.com/s?k=light+resistance+bands+exercise&tag=contentportfo-20)**: lateral hip stability, critical for knee tracking and walking mechanics.
 4. **Seated spine twist**: rotational mobility, done in a chair if needed.
 5. **Standing wall roll-down**: spinal segmentation, gentle hamstring lengthening.
 

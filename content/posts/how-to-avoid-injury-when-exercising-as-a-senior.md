@@ -100,9 +100,9 @@ As of July 2026, a certified personal trainer specializing in senior fitness typ
 
 You don't need much. But a few things matter.
 
-Footwear is the one I push hardest on. Exercising in flat, worn-out shoes is a genuinely avoidable risk. You want a shoe with adequate cushioning, a slightly elevated heel-to-toe drop (between 8mm and 12mm works well for most seniors), and a firm heel counter. The Brooks Ghost 16 (around $140) and the New Balance Fresh Foam 1080v14 (around $165) are both solid options I've recommended regularly. Avoid fashion sneakers. Those flat soles that look like running shoes but have zero cushioning do nothing for you.
+Footwear is the one I push hardest on. Exercising in flat, worn-out shoes is a genuinely avoidable risk. You want a shoe with adequate cushioning, a slightly elevated heel-to-toe drop (between 8mm and 12mm works well for most seniors), and a firm heel counter. The [Brooks Ghost 16](https://www.amazon.com/s?k=brooks+ghost+16+running+shoes&tag=contentportfo-20) (around $140) and the [New Balance Fresh Foam 1080v14](https://www.amazon.com/s?k=new+balance+fresh+foam+1080v14&tag=contentportfo-20) (around $165) are both solid options I've recommended regularly. Avoid fashion sneakers. Those flat soles that look like running shoes but have zero cushioning do nothing for you.
 
-For resistance training at home, a set of resistance bands (a quality set from TheraBand or Perform Better runs about $20-45) is a genuinely useful investment. The tension is predictable, the failure mode is benign (a snapped band is annoying, not dangerous), and they travel easily.
+For resistance training at home, a set of [resistance bands](https://www.amazon.com/s?k=resistance+bands+set+exercise&tag=contentportfo-20) (a quality set from TheraBand or Perform Better runs about $20-45) is a genuinely useful investment. The tension is predictable, the failure mode is benign (a snapped band is annoying, not dangerous), and they travel easily.
 
 One small thing only people who've actually used resistance bands regularly know: they degrade in direct sunlight and near heat sources faster than you'd expect. Check yours every few months for small nicks or discoloration near the handles. A band that's about to snap will often show you before it does.
 

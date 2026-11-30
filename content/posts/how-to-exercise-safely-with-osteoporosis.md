@@ -57,7 +57,7 @@ This is the section that never makes it into the cheerful fitness pamphlets.
 
 Resistance training is the headline. Specifically, progressive resistance training that loads the skeleton in ways that stimulate bone remodeling. The LIFTMOR trial out of the University of Queensland, published in the *Journal of Bone and Mineral Research* in 2017, showed that high-intensity resistance and impact training (supervised deadlifts, overhead press, back squats, drop landings) in postmenopausal women with low bone mass produced significant improvements in lumbar spine and femoral neck BMD, along with improvements in functional performance, and no adverse events. That finding runs completely counter to the "be gentle, avoid loading" messaging most women with osteoporosis receive.
 
-The key word is *supervised*, and the key element is *progressive*. Lifting the same 3-pound dumbbells for two years won't do anything for your bones. The stimulus has to increase.
+The key word is *supervised*, and the key element is *progressive*. Lifting the same 3-pound [dumbbells](https://www.amazon.com/s?k=dumbbells+weights&tag=contentportfo-20) for two years won't do anything for your bones. The stimulus has to increase.
 
 For hip protection specifically, single-leg work matters more than bilateral squats: step-ups, single-leg balance with slight knee bend, lateral step-downs. These load the femoral neck directly, which is what you want.
 
@@ -85,7 +85,7 @@ If your T-score is -2.5 or below (osteoporosis range), working with a physical t
 
 The hip hinge is the single most important movement pattern to master. Every time you bend to pick something up, you're doing a hip hinge. Getting that pattern right, weight back, spine neutral, movement from the hips not the waist, protects your lumbar spine on every single repetitive daily task.
 
-For example, someone with a T-score of -2.7 at the lumbar spine who had been doing a twice-weekly general yoga class for three years might switch to a Fishman-protocol yoga DVD and add twice-weekly resistance training (goblet squats, banded hip abduction, wall-supported overhead press) with a trainer for 10 weeks, and see a follow-up DEXA at 12 months showing improved BMD at the lumbar spine along with fewer near-fall moments.
+For example, someone with a T-score of -2.7 at the lumbar spine who had been doing a twice-weekly general yoga class for three years might switch to a Fishman-protocol [yoga DVD](https://www.amazon.com/s?k=osteoporosis+yoga+dvd&tag=contentportfo-20) and add twice-weekly resistance training (goblet squats, banded hip abduction, wall-supported overhead press) with a trainer for 10 weeks, and see a follow-up DEXA at 12 months showing improved BMD at the lumbar spine along with fewer near-fall moments.
 
 For example, someone with a femoral neck T-score of -2.1 who was told to stop all running might be cleared by a physician for a supervised LIFTMOR-style protocol, starting with bodyweight deadlifts and progressing to meaningful loads over 16 weeks, with no adverse events and a return to regular walking.
 

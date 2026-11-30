@@ -64,7 +64,7 @@ Distributing protein across meals instead of backloading it at dinner produces b
 So what does 30 to 40 grams of protein actually look like at breakfast? Here are a few realistic options:
 
 - Two eggs plus a cup of Greek yogurt (around 30 grams)
-- A protein smoothie with one scoop of whey protein, a cup of milk, and half a cup of cottage cheese (around 40 to 45 grams)
+- A [protein smoothie](https://www.amazon.com/s?k=protein+smoothie+blender&tag=contentportfo-20) with one scoop of whey protein, a cup of milk, and half a cup of cottage cheese (around 40 to 45 grams)
 - Three eggs scrambled with two ounces of smoked salmon (around 35 grams)
 
 Lunch and dinner can carry similar loads without much difficulty if you're anchoring the meal around a meaningful protein source. A six-ounce chicken breast has roughly 50 grams. A can of tuna packs about 25. A cup of cooked lentils gets you 18, though plant proteins come with additional considerations (more on that in a moment).

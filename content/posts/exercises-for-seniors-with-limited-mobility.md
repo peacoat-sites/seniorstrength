@@ -53,7 +53,7 @@ I used to cringe a little when patients handed me a printout of "chair exercises
 
 Done properly, chair-based training can build real leg strength, improve core stability, and maintain shoulder mobility. The chair isn't a limitation. It's a tool.
 
-**Seated leg press (using a resistance band)**
+**Seated leg press (using a [resistance band](https://www.amazon.com/s?k=resistance+bands+for+seniors&tag=contentportfo-20))**
 
 Loop a resistance band around a sturdy chair leg and around your foot. Start with very light resistance. From a seated position with good posture, press your foot forward as if pushing a wall away, extending the knee fully. Hold for one second at full extension, return slowly. Two sets of ten on each leg is a reasonable starting point. The slow return is where a lot of people cheat themselves. That eccentric phase (the return) is where much of the strength-building happens.
 

@@ -68,7 +68,7 @@ Starting a meditation practice doesn't require a yoga mat, a special cushion, or
 
 **Step 2: Get comfortable.** Sit in a position that feels stable and relaxed. You don't need to sit cross-legged on the floor. Upright in a chair with both feet flat is perfectly fine. Your back doesn't need to be rigid either.
 
-**Step 3: Set a gentle timer.** Start with just 5 minutes. Use a soft chime alarm on your phone or a simple kitchen timer. Knowing you'll be reminded to stop lets your mind relax.
+**Step 3: Set a gentle timer.** Start with just 5 minutes. Use a soft chime alarm on your phone or a [simple kitchen timer](https://www.amazon.com/s?k=kitchen+timer&tag=contentportfo-20). Knowing you'll be reminded to stop lets your mind relax.
 
 **Step 4: Focus on your breath.** Close your eyes or soften your gaze downward. Breathe naturally. Notice the sensation of air entering your nose, your chest rising, and the gentle release of each exhale.
 
@@ -100,7 +100,7 @@ The secret to getting benefits from meditation is consistency, not duration. A 5
 
 Try "habit stacking." Attach your meditation to something you already do every day. Meditate right after your morning cup of tea, or before you brush your teeth at night. This makes the habit stick naturally without requiring extra willpower.
 
-Keep a simple notebook nearby. After each session, jot down one word about how you feel. Over time, you'll notice patterns. Maybe you feel less tense, sleep better on days you meditate, or feel more patient with family members.
+Keep a [simple notebook](https://www.amazon.com/s?k=notebook&tag=contentportfo-20) nearby. After each session, jot down one word about how you feel. Over time, you'll notice patterns. Maybe you feel less tense, sleep better on days you meditate, or feel more patient with family members.
 
 Be gentle with yourself on days you miss. Simply begin again the next day without guilt. Meditation practice isn't about being perfect. It's about returning, just like returning your attention to the breath during a session.
 

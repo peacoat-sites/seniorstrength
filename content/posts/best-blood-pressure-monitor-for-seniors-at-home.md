@@ -48,7 +48,7 @@ The display has to be large enough to read without pulling out your glasses. Big
 
 Here's what actually matters:
 
-* **Upper arm cuff design**, More accurate than wrist monitors for most seniors
+* **[Upper arm cuff](https://www.amazon.com/s?k=upper+arm+blood+pressure+cuff&tag=contentportfo-20) design**, More accurate than wrist monitors for most seniors
 * **Large digit display**, You shouldn't have to squint
 * **Irregular heartbeat detection**, Flags potential atrial fibrillation
 * **Memory storage**, Saves readings so you can spot trends

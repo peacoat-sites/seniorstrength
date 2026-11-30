@@ -39,7 +39,7 @@ This is the category most people underestimate. White bread, white rice, standar
 
 Sugary drinks are the worst offenders, and not just soda. Many flavored coffees, sports drinks, sweetened teas, and commercial fruit juices deliver 25 to 40 grams of sugar in a single serving with nothing to slow absorption. Research published in the Annals of the Rheumatic Diseases has tracked associations between high sugar-sweetened beverage consumption and elevated levels of C-reactive protein (CRP), one of the most common blood markers for inflammation.
 
-The practical fix isn't perfection. It's substitution. Swap white rice for brown or wild rice, swap sweetened drinks for sparkling water with a splash of citrus, and choose whole grain bread with an ingredient list where "whole" is the first word. That said, even whole grains vary enormously. Some people with significant joint issues find that moderating total carbohydrate intake, not just switching grain types, produces better results. Worth discussing with your doctor before making big changes.
+The practical fix isn't perfection. It's substitution. Swap white rice for brown or wild rice, swap sweetened drinks for [sparkling water](https://www.amazon.com/s?k=sparkling+water+bottles&tag=contentportfo-20) with a splash of citrus, and choose whole grain bread with an ingredient list where "whole" is the first word. That said, even whole grains vary enormously. Some people with significant joint issues find that moderating total carbohydrate intake, not just switching grain types, produces better results. Worth discussing with your doctor before making big changes.
 
 ## Seed Oils, Processed Fats, and the Omega-6 Overload
 
@@ -47,7 +47,7 @@ This one is a little more complicated, so stay with me for a moment.
 
 Your body needs both omega-6 and omega-3 fatty acids. The problem is the ratio. Most adults in Western countries consume far more omega-6 than omega-3, and high omega-6 intake drives the production of pro-inflammatory compounds called eicosanoids. Corn oil, soybean oil, sunflower oil, cottonseed oil, and safflower oil are extremely high in omega-6. They're also in almost every packaged snack food, fast food, and commercial salad dressing.
 
-The solution isn't to avoid fat. It's to shift your sources. Olive oil (especially extra virgin), avocado oil, and small amounts of butter or ghee are far better for joint health than a "low-fat" packaged product swimming in soybean oil. Adding fatty fish (salmon, sardines, mackerel) a couple of times a week supplies omega-3s that counterbalance the omega-6 load.
+The solution isn't to avoid fat. It's to shift your sources. Olive oil (especially extra virgin), [avocado oil](https://www.amazon.com/s?k=avocado+oil+cooking&tag=contentportfo-20), and small amounts of butter or ghee are far better for joint health than a "low-fat" packaged product swimming in soybean oil. Adding fatty fish (salmon, sardines, mackerel) a couple of times a week supplies omega-3s that counterbalance the omega-6 load.
 
 Partially hydrogenated oils (trans fats) are worth a separate mention. While the FDA banned most added trans fats in the United States and enforcement has phased them out of most products, some older packaged goods and imported foods still contain them. They're more inflammatory, gram for gram, than any naturally occurring fat. Check the ingredient list, not just the nutrition label; a product can legally list 0g trans fat per serving if it contains less than 0.5g.
 

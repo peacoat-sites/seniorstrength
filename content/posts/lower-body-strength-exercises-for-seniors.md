@@ -80,7 +80,7 @@ Three sets of 8 per leg, twice a week. Concrete example: a 68-year-old client of
 
 Floor-based, which some clients resist at first (partly because getting down is its own challenge). But glute bridges are irreplaceable for hip extensor strength, which is directly tied to climbing stairs, recovering from a stumble, and getting up from a low seat.
 
-Lie on your back, knees bent, feet flat on the floor about hip-width apart. Press through your heels and lift your hips until your body forms a straight line from knees to shoulders. Squeeze your glutes at the top for two seconds. Lower slowly. If getting to the floor is difficult, a firm exercise mat and a plan for getting back up (rolling to the side, pushing up to hands and knees) takes the anxiety out of it. Start with 2 sets of 12. Progress by adding a 3-second hold at the top, then by placing a light resistance band above the knees.
+Lie on your back, knees bent, feet flat on the floor about hip-width apart. Press through your heels and lift your hips until your body forms a straight line from knees to shoulders. Squeeze your glutes at the top for two seconds. Lower slowly. If getting to the floor is difficult, a firm [exercise mat](https://www.amazon.com/s?k=firm+exercise+mat+floor&tag=contentportfo-20) and a plan for getting back up (rolling to the side, pushing up to hands and knees) takes the anxiety out of it. Start with 2 sets of 12. Progress by adding a 3-second hold at the top, then by placing a light [resistance band](https://www.amazon.com/s?k=resistance+loop+band+exercise&tag=contentportfo-20) above the knees.
 
 **Mini-Band Lateral Walks**
 

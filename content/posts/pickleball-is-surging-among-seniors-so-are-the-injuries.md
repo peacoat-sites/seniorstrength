@@ -30,7 +30,7 @@ So why are falls happening at this rate? Pickleball involves sudden lateral cuts
 
 ## What "Getting Ready for Pickleball" Actually Means
 
-This is where I want to be direct with you, because the standard advice tends to be vague. Stretch first. Wear good shoes. Warm up. That's all fine, and none of it is the point.
+This is where I want to be direct with you, because the standard advice tends to be vague. Stretch first. Wear [good shoes](https://www.amazon.com/s?k=pickleball+court+shoes&tag=contentportfo-20). Warm up. That's all fine, and none of it is the point.
 
 The research increasingly points to specific types of training that actually move the needle on fall prevention and overuse injury reduction. Sports Medicine Weekly reported in May 2026 that two sessions per week of targeted leg strengthening, core work, and balance training can significantly reduce falls and overuse injuries in pickleball players ([Sports Medicine Weekly, May 2026](https://sportsmedicineweekly.com/fitness/pickleball-injuries-rising-2026-prevention-tips/)). Two sessions. That's it. The problem is most people aren't doing even that before they show up to play four days a week.
 

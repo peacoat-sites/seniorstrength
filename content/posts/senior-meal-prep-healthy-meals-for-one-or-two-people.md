@@ -45,9 +45,9 @@ You don't need a professional kitchen or eight free hours. Start small. Even pre
 
 Before you start, grab a few tools that'll make the work easier and safer.
 
-* **Portion-friendly storage containers:** BPA-free, 1- to 2-cup sizes work best
-* **A sharp chef's knife:** Sharp knives are safer because they need less force and pressure
-* **A slow cooker or Instant Pot:** Perfect for hands-off cooking of soups and stews
+* **Portion-friendly [storage containers](https://www.amazon.com/s?k=bpa-free+storage+containers+1-2+cup&tag=contentportfo-20):** BPA-free, 1- to 2-cup sizes work best
+* **A sharp [chef's knife](https://www.amazon.com/s?k=sharp+chef%27s+knife+kitchen&tag=contentportfo-20):** Sharp knives are safer because they need less force and pressure
+* **A [slow cooker or Instant Pot](https://www.amazon.com/s?k=instant+pot+pressure+cooker&tag=contentportfo-20):** Perfect for hands-off cooking of soups and stews
 * **Measuring cups and a kitchen scale:** Help you nail portion sizes
 * **Freezer-safe bags or containers:** Great for batching meals you won't eat immediately
 

@@ -49,7 +49,7 @@ The second thing happening is motor unit dropout. Muscle fibers, particularly th
 
 For years, senior wellness programs commonly printed handouts listing "activities like walking, gardening, and swimming" as sarcopenia prevention strategies. That approach falls short. Not because those activities don't have value, they absolutely do, but because they don't create the mechanical tension in muscle fibers required to actually reverse sarcopenia. Walking is aerobic conditioning. It will not rebuild the quadriceps of someone who's lost significant mass. The distinction matters enormously, and the research has been consistent on this point for at least the last decade.
 
-What works is progressive resistance training. That means lifting weights, using resistance bands, doing bodyweight exercises against gravity, or using weight machines, and doing it in a way that progressively overloads the muscle. The "progressive" part is where most people drop the ball. If the weight isn't challenging you in the 8-15 rep range, your muscles have no reason to adapt.
+What works is progressive resistance training. That means lifting weights, using [resistance bands](https://www.amazon.com/s?k=resistance+bands+for+exercise&tag=contentportfo-20), doing bodyweight exercises against gravity, or using weight machines, and doing it in a way that progressively overloads the muscle. The "progressive" part is where most people drop the ball. If the weight isn't challenging you in the 8-15 rep range, your muscles have no reason to adapt.
 
 A practical starting framework for someone returning to strength training after 60:
 

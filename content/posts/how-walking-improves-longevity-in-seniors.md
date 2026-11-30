@@ -39,7 +39,7 @@ One important clarification before going further: "walking more is always better
 
 A lot of people think they're walking at a moderate intensity when they're actually strolling. The clinical threshold matters here. Moderate intensity means you're breathing noticeably harder than at rest, your heart rate is elevated, and you can hold a conversation but couldn't sing a full line of a song without pausing for breath. That's sometimes called the "talk test," and it's a legitimate screening tool used in exercise physiology.
 
-If you have a fitness tracker, a rough heart rate target for moderate intensity is 50-70% of your estimated maximum heart rate. For a 70-year-old, that estimated maximum is around 150 beats per minute (using the standard 220 minus age formula), so the moderate-intensity zone sits roughly between 75 and 105 bpm. These are estimates with real individual variation, so treat the talk test as your primary guide and the numbers as a rough check.
+If you have a [fitness tracker](https://www.amazon.com/s?k=fitness+tracker+for+seniors&tag=contentportfo-20), a rough heart rate target for moderate intensity is 50-70% of your estimated maximum heart rate. For a 70-year-old, that estimated maximum is around 150 beats per minute (using the standard 220 minus age formula), so the moderate-intensity zone sits roughly between 75 and 105 bpm. These are estimates with real individual variation, so treat the talk test as your primary guide and the numbers as a rough check.
 
 Slower walking still has value, particularly for people recovering from illness or just returning to exercise. But the longevity data is stronger for moderate-intensity walking than for a leisurely pace. If you've been walking slowly and wondering why you're not seeing much change, pace is probably part of the answer.
 
@@ -76,7 +76,7 @@ The table below outlines a reasonable 8-week ramp for someone starting from low 
 | 5-6 | 1 x 25-30 min | ~125-150 min | Focus on maintaining brisk pace |
 | 7-8 | 30 min most days | 150+ min | At full guideline target |
 
-The biggest risk at each stage isn't cardiovascular; it's musculoskeletal. Shin splints, knee discomfort, and hip flexor strain are the most common reasons people quit in the first month. Footwear matters more than most people expect. A supportive, properly fitted walking shoe (not a running shoe, which has different cushioning geometry, and not a worn-out sneaker) prevents a significant share of these problems.
+The biggest risk at each stage isn't cardiovascular; it's musculoskeletal. Shin splints, knee discomfort, and hip flexor strain are the most common reasons people quit in the first month. Footwear matters more than most people expect. A supportive, properly fitted [walking shoe](https://www.amazon.com/s?k=supportive+walking+shoes+for+women&tag=contentportfo-20) (not a running shoe, which has different cushioning geometry, and not a worn-out sneaker) prevents a significant share of these problems.
 
 ## Walking and Fall Prevention
 

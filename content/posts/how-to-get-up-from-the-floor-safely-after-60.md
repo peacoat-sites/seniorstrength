@@ -62,7 +62,7 @@ I teach a version of what physical therapists call the "Turkish get-up" pattern,
 
 **Step 8: Stand still for 10 to 15 seconds before moving.** This is where people get the second fall. They stand up and immediately start walking, get dizzy, and go down again. Just stand. Let your blood pressure settle.
 
-Practice this on a soft surface, like carpet or a yoga mat, with a chair nearby, until the sequence feels automatic. Muscle memory here is not optional. It's what protects you at 2 a.m. when you get up to use the bathroom and the cat trips you.
+Practice this on a soft surface, like carpet or a [yoga mat](https://www.amazon.com/s?k=yoga+mat+exercise&tag=contentportfo-20), with a chair nearby, until the sequence feels automatic. Muscle memory here is not optional. It's what protects you at 2 a.m. when you get up to use the bathroom and the cat trips you.
 
 ---
 
@@ -82,7 +82,7 @@ The best long-term strategy is to keep a solid, stable chair accessible in any r
 
 If you genuinely cannot get up after a fall, and you're not injured in a way that makes movement dangerous, try this: crawl to the nearest sturdy piece of furniture and work through the sequence from there. Rooms that seem obstacle-heavy when you're standing are actually navigable when you're moving at floor level.
 
-If you can't get up and you're alone, use your phone. Keeping your phone on your person rather than left on a counter is important for this reason. A medical alert device (something like a Life Alert or Apple Watch with fall detection) is worth every penny if you live alone. That's not a fall injury. That's a preventable catastrophe.
+If you can't get up and you're alone, use your phone. Keeping your phone on your person rather than left on a counter is important for this reason. A [medical alert device](https://www.amazon.com/s?k=medical+alert+device+fall+detection&tag=contentportfo-20) (something like a Life Alert or Apple Watch with fall detection) is worth every penny if you live alone. That's not a fall injury. That's a preventable catastrophe.
 
 And if you've been on the floor for more than 15 minutes and can't get up, call 911. Not because you're dying, but because the muscle damage from prolonged floor contact (a condition called rhabdomyolysis) can cause serious kidney damage. This isn't common knowledge and most people wait far too long.
 

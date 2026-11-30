@@ -74,7 +74,7 @@ Exercise is one of the most powerful tools you have to prevent osteoporosis natu
 * Stair climbing: targets hips and spine
 * Low-impact aerobics classes designed for seniors
 
-**Resistance training** matters just as much and often gets overlooked by older adults. Lifting light weights, using resistance bands, or doing bodyweight exercises like squats and wall push-ups signals your bones to strengthen.
+**Resistance training** matters just as much and often gets overlooked by older adults. Lifting light weights, using [resistance bands](https://www.amazon.com/s?k=resistance+bands+exercise&tag=contentportfo-20), or doing bodyweight exercises like squats and wall push-ups signals your bones to strengthen.
 
 Aim for at least **30 minutes of weight-bearing activity most days**, plus two resistance training sessions per week. Start gently and progress slowly. Talk to your doctor before beginning any new exercise program.
 
@@ -121,7 +121,7 @@ Beyond calcium and Vitamin D, a few other supplements have solid research suppor
 
 **Magnesium glycinate or citrate** absorbs well and supports hundreds of enzymatic reactions involved in bone metabolism. Many older adults are mildly deficient. Aim for 320-420 mg per day from food and supplements combined.
 
-**Collagen peptides** are gaining attention in bone research. Collagen makes up about 30% of bone structure. Collagen supplements paired with calcium and Vitamin D may help support bone density and reduce joint discomfort.
+**[Collagen peptides](https://www.amazon.com/s?k=collagen+peptides+powder&tag=contentportfo-20)** are gaining attention in bone research. Collagen makes up about 30% of bone structure. Collagen supplements paired with calcium and Vitamin D may help support bone density and reduce joint discomfort.
 
 **Strontium** (the non-radioactive form: strontium ranelate or citrate) has been extensively studied in Europe for osteoporosis. It appears to slow bone breakdown and stimulate new formation. Talk to your doctor before considering this.
 

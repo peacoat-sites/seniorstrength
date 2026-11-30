@@ -38,7 +38,7 @@ Deep squats below 90 degrees. Full-range leg extensions on a machine. Lunges wit
 
 Traditional high-impact step routines are worth pausing on until you have done eight or more weeks of targeted strength work. The landing forces are real. The knee position in a lot of step choreography is compromised. You can return to it, but build the foundation first.
 
-The movements I'd substitute immediately: wall sits (isometric loading, no movement at the joint), terminal knee extensions with a resistance band, straight-leg raises, clamshells, and seated or standing heel raises. None of these are glamorous. All of them are genuinely effective.
+The movements I'd substitute immediately: wall sits (isometric loading, no movement at the joint), terminal knee extensions with a [resistance band](https://www.amazon.com/s?k=resistance+bands+exercise&tag=contentportfo-20), straight-leg raises, clamshells, and seated or standing heel raises. None of these are glamorous. All of them are genuinely effective.
 
 ## Building a Knee-Safe Workout: What This Actually Looks Like
 
@@ -48,7 +48,7 @@ For example, someone starting this approach might follow an eight-week progressi
 
 **Weeks 1-2:** Wall sits (3 sets, 20-30 seconds), straight-leg raises (3 sets of 12), seated calf raises, and clamshells with a light resistance band. Pool walking 20 minutes twice a week.
 
-**Weeks 3-5:** Add terminal knee extensions (TKEs) with a green Theraband (roughly $8 at any pharmacy), progress wall sits to 45-60 seconds, and introduce a partial squat to a chair (not sitting down fully, just touching and returning up).
+**Weeks 3-5:** Add terminal knee extensions (TKEs) with a [green Theraband](https://www.amazon.com/s?k=theraband+green+resistance+band&tag=contentportfo-20) (roughly $8 at any pharmacy), progress wall sits to 45-60 seconds, and introduce a partial squat to a chair (not sitting down fully, just touching and returning up).
 
 **Weeks 6-8:** Introduce mini-lunges keeping the front knee directly over the ankle, add a step-up onto a 4-inch platform, and increase pool walking to 30 minutes.
 
@@ -66,7 +66,7 @@ The market here is genuinely confusing, and some of it is expensive for no reaso
 | Rigid custom brace | $400-1,200+ | Post-surgical or severe instability | Requires prescription and professional fitting |
 | Kinesiology tape (KT Tape, etc.) | $12-18/roll | Mild support, psychological benefit | Mixed research; some people swear by it |
 
-For most people doing general fitness exercise, a basic neoprene sleeve in the $20-35 range is a good starting point. The Bauerfeind GenuTrain (around $80-90 as of mid-2026) is a well-regarded option for people who want something more structured without needing a prescription. The research on kinesiology tape is mixed enough that trying a sleeve first makes more sense before spending money on tape.
+For most people doing general fitness exercise, a basic [neoprene sleeve](https://www.amazon.com/s?k=neoprene+knee+sleeve&tag=contentportfo-20) in the $20-35 range is a good starting point. The Bauerfeind GenuTrain (around $80-90 as of mid-2026) is a well-regarded option for people who want something more structured without needing a prescription. The research on kinesiology tape is mixed enough that trying a sleeve first makes more sense before spending money on tape.
 
 One important note: rigid braces and unloader braces should really be fitted with guidance from a physical therapist or orthotist. An improperly fitted OA brace can actually increase pain if it's applying pressure in the wrong places.
 

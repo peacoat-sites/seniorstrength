@@ -59,7 +59,7 @@ You want a weight that's challenging by rep 8 or 10, not by rep 3. As a rough gu
 
 These are starting points, not prescriptions. If 12 lb feels genuinely easy on goblet squats from day one, go to 15. If 15 lb makes your form collapse, drop back. Your form is the data.
 
-For brands: Rogue Fitness kettlebells are the gold standard (cast iron, smooth handle, accurate weight markings), running roughly $2.25-$2.50 per pound as of August 2026. Rep Fitness and Yes4All are solid budget options at $1.50-$1.80 per pound. Avoid the powder-coated plastic-handle versions you'll find at big-box stores. The handles are often too wide for smaller hands and chip within months.
+For brands: [Rogue Fitness kettlebells](https://www.amazon.com/s?k=rogue+fitness+kettlebells&tag=contentportfo-20) are the gold standard (cast iron, smooth handle, accurate weight markings), running roughly $2.25-$2.50 per pound as of August 2026. [Rep Fitness](https://www.amazon.com/s?k=rep+fitness+kettlebells&tag=contentportfo-20) and [Yes4All](https://www.amazon.com/s?k=yes4all+kettlebells&tag=contentportfo-20) are solid budget options at $1.50-$1.80 per pound. Avoid the powder-coated plastic-handle versions you'll find at big-box stores. The handles are often too wide for smaller hands and chip within months.
 
 ## The Four Moves Worth Your Time
 

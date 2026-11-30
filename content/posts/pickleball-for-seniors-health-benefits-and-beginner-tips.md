@@ -26,7 +26,7 @@ Finding an exercise routine that's genuinely fun, social, and easy on aging join
 
 ## What Makes Pickleball Perfect for Older Adults?
 
-Pickleball is a paddle sport that combines elements of tennis, badminton, and ping-pong. You play on a smaller court than tennis, with a lightweight paddle and a perforated plastic ball. The slower ball speed and compact court size make it far more accessible than tennis for people who haven't been athletes for decades.
+Pickleball is a paddle sport that combines elements of tennis, badminton, and ping-pong. You play on a smaller court than tennis, with a [lightweight paddle](https://www.amazon.com/s?k=lightweight+pickleball+paddle&tag=contentportfo-20) and a [perforated plastic ball](https://www.amazon.com/s?k=perforated+pickleball+ball&tag=contentportfo-20). The slower ball speed and compact court size make it far more accessible than tennis for people who haven't been athletes for decades.
 
 The basics can be learned in a single afternoon. Most beginners feel comfortable rallying with a partner within their first session. That immediate sense of accomplishment is what brings people back week after week.
 
@@ -54,7 +54,7 @@ The court is only 44 feet long and 20 feet wide, about one-quarter the size of a
 
 There's a unique scoring feature called the "kitchen," a 7-foot non-volley zone at the net, that naturally slows down the pace of play and encourages strategic, controlled rallying rather than explosive power moves. This makes the game sustainable even for those managing arthritis or past joint replacements.
 
-**Pro Tip:** Before your first game, invest in a pair of court shoes with good lateral support. Running shoes are designed for forward motion, but pickleball involves frequent side-to-side movement. The right footwear dramatically reduces your ankle injury risk and helps you move with more confidence on the court.
+**Pro Tip:** Before your first game, invest in a pair of [court shoes](https://www.amazon.com/s?k=court+shoes+lateral+support&tag=contentportfo-20) with good lateral support. Running shoes are designed for forward motion, but pickleball involves frequent side-to-side movement. The right footwear dramatically reduces your ankle injury risk and helps you move with more confidence on the court.
 
 ## Social Benefits That Are Just as Important as Physical Ones
 

@@ -36,7 +36,7 @@ For someone recovering from knee replacement surgery, hitting 8,000 steps in wee
 
 Steps are a useful proxy, but they don't capture intensity. Ten minutes of flat sidewalk strolling is not the same as ten minutes walking uphill, and your body knows the difference even if your step counter doesn't. Research from the University of Massachusetts Amherst, using cadence tracking, found that walking at 100 steps per minute or faster corresponds to moderate intensity for most adults. That's a pace where you can still talk but you're working a little.
 
-If you use a fitness tracker, check cadence alongside total steps. Someone with 9,000 daily steps walked entirely at under 70 steps per minute (a slow amble) could see cardiovascular gains by increasing pace for just 20 minutes of the walk, without raising total step count.
+If you use a [fitness tracker](https://www.amazon.com/s?k=fitness+tracker+for+seniors&tag=contentportfo-20), check cadence alongside total steps. Someone with 9,000 daily steps walked entirely at under 70 steps per minute (a slow amble) could see cardiovascular gains by increasing pace for just 20 minutes of the walk, without raising total step count.
 
 Step counters also miss swimming, cycling, and strength training entirely. If you're doing two days of resistance training per week, which I'd argue is more important for fall prevention than walking mileage, those sessions don't show up in your daily step total at all.
 
@@ -68,7 +68,7 @@ The detail that only comes from actually doing this work: soreness in the first 
 
 I'll be honest, this section gets almost no attention in mainstream fitness writing, and it should get a lot more.
 
-Walking on grass or packed dirt is meaningfully different from walking on concrete. The impact forces on concrete are harder on joints over time, and for older adults with osteoarthritis or any history of stress fractures, surface matters. A treadmill at a 1% incline is widely considered the closest match to outdoor flat-ground walking in terms of energy expenditure, and it removes the curb-hopping and uneven pavement variables that contribute to falls.
+Walking on grass or packed dirt is meaningfully different from walking on concrete. The impact forces on concrete are harder on joints over time, and for older adults with osteoarthritis or any history of stress fractures, surface matters. A [treadmill](https://www.amazon.com/s?k=treadmill+for+seniors&tag=contentportfo-20) at a 1% incline is widely considered the closest match to outdoor flat-ground walking in terms of energy expenditure, and it removes the curb-hopping and uneven pavement variables that contribute to falls.
 
 The CDC reports that falls are the leading cause of injury-related death among adults 65 and older, with over 36,000 deaths annually. Walking reduces fall risk by improving balance and leg strength, but only in safe conditions. Wet pavement, loose gravel, and distracted walking (looking at your phone) create real hazards. Extreme heat is also underappreciated as a risk for older walkers; adjusting walking times during hot months can be the safer choice.
 
@@ -96,7 +96,7 @@ For cardiovascular benefit, research suggests that accumulating steps in bouts o
 
 #### Should I use a cane or walking poles?
 
-Walking poles (often called Nordic walking poles) have solid evidence behind them for older adults: a 2019 study in the Journal of Geriatric Physical Therapy found they increased upper-body muscle activation by up to 22% compared to regular walking and improved stability. If you have any history of falls or significant balance issues, they're worth considering, not as a sign of limitation but as a tool that makes walking both safer and harder.
+[Walking poles](https://www.amazon.com/s?k=nordic+walking+poles+seniors&tag=contentportfo-20) (often called Nordic walking poles) have solid evidence behind them for older adults: a 2019 study in the Journal of Geriatric Physical Therapy found they increased upper-body muscle activation by up to 22% compared to regular walking and improved stability. If you have any history of falls or significant balance issues, they're worth considering, not as a sign of limitation but as a tool that makes walking both safer and harder.
 
 #### How do I know if I'm walking fast enough to get a real benefit?
 

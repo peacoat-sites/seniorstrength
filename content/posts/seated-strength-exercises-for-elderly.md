@@ -68,11 +68,11 @@ What it's actually doing: strengthening your hip flexors, which are chronically 
 
 Sit upright, same position. Slowly straighten one leg until it's roughly parallel with the floor, hold for two seconds, lower it slowly. The "slowly" part matters more than most people realize, and rushing through it is the most common mistake made with this exercise. The lowering phase (the eccentric) is where a significant portion of strength gains happen, 
 
-If this becomes easy after a few weeks, you can add a light ankle weight. The Ankle Toner weights from Amazon, which run about $12-20 for a basic pair, work fine. You don't need anything fancy.
+If this becomes easy after a few weeks, you can add a light ankle weight. The [Ankle Toner weights](https://www.amazon.com/s?k=ankle+weights+for+seniors&tag=contentportfo-20) from Amazon, which run about $12-20 for a basic pair, work fine. You don't need anything fancy.
 
 **Seated Row with Resistance Band**
 
-This one requires a resistance band, which you can get from any sporting goods store or online for under $15. Anchor the band around a table leg in front of you, or have someone hold the ends. Hold one end in each hand, arms extended forward, then pull your elbows back like you're trying to pinch something between your shoulder blades. Hold briefly, then return slowly.
+This one requires a [resistance band](https://www.amazon.com/s?k=resistance+bands+exercise&tag=contentportfo-20), which you can get from any sporting goods store or online for under $15. Anchor the band around a table leg in front of you, or have someone hold the ends. Hold one end in each hand, arms extended forward, then pull your elbows back like you're trying to pinch something between your shoulder blades. Hold briefly, then return slowly.
 
 This targets the mid-back muscles (rhomboids and mid-trapezius) that become critically weak in people who spend hours at a computer or slouched in chairs. Weak mid-back is a major driver of the forward-hunched posture you see in a lot of older adults, and that posture in turn affects breathing, balance, and digestion. This one exercise addresses something that almost nobody talks about in senior fitness content.
 

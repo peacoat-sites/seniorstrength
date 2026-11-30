@@ -60,7 +60,7 @@ Lie on your back. Bend one knee with that foot flat on the floor. Keep the other
 
 **Seated Knee Extensions (Short Arc)**
 
-Sit in a chair. Place a rolled-up towel or foam roller under your knee so your leg is elevated slightly. Slowly straighten your knee from that elevated angle to full extension. Hold for 2 seconds, lower slowly. This is a short arc movement, meaning you're only moving through the last 30 to 40 degrees of extension, which keeps force manageable while still targeting the quads effectively.
+Sit in a chair. Place a rolled-up towel or [foam roller](https://www.amazon.com/s?k=foam+roller+for+knee+exercises&tag=contentportfo-20) under your knee so your leg is elevated slightly. Slowly straighten your knee from that elevated angle to full extension. Hold for 2 seconds, lower slowly. This is a short arc movement, meaning you're only moving through the last 30 to 40 degrees of extension, which keeps force manageable while still targeting the quads effectively.
 
 **Wall Sits (Partial)**
 

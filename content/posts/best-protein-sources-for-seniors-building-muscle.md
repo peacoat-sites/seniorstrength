@@ -110,7 +110,7 @@ Whey protein is genuinely effective. It's fast-digesting, high in leucine, and h
 
 Collagen protein is where I pump the brakes. It's everywhere right now, marketed heavily to the 60-plus crowd for joints and skin. Collagen is a real and useful protein for connective tissue support, but it's not a complete protein and it's very low in leucine. Use it for joint health under medical guidance if that's your goal. Don't count it toward your muscle-building protein targets.
 
-Creatine monohydrate is one of the most underused supplements in older adults and one of the most researched. A standard dose of 3 to 5 grams per day has been shown in multiple studies to improve strength gains and muscle mass in older adults when combined with resistance training. It's inexpensive, safe for most healthy people, and works synergistically with high-protein eating. Talk to your doctor before starting, particularly if you have kidney concerns.
+[Creatine monohydrate](https://www.amazon.com/s?k=creatine+monohydrate+powder&tag=contentportfo-20) is one of the most underused supplements in older adults and one of the most researched. A standard dose of 3 to 5 grams per day has been shown in multiple studies to improve strength gains and muscle mass in older adults when combined with resistance training. It's inexpensive, safe for most healthy people, and works synergistically with high-protein eating. Talk to your doctor before starting, particularly if you have kidney concerns.
 
 ---
 

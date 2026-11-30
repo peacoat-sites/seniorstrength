@@ -44,12 +44,12 @@ Get clearance from your surgeon or physical therapist first. Recovery timelines 
 
 Pay attention to pain during exercise. Mild discomfort happens. Sharp or severe pain means stop and call your healthcare provider.
 
-**Pro Tip:** Wrap an ice pack in a thin towel and apply it to your knee for 15 to 20 minutes after exercising. This cuts down post-exercise swelling noticeably and keeps you comfortable.
+**Pro Tip:** Wrap an [ice pack](https://www.amazon.com/s?k=ice+pack+for+knee&tag=contentportfo-20) in a thin towel and apply it to your knee for 15 to 20 minutes after exercising. This cuts down post-exercise swelling noticeably and keeps you comfortable.
 
 Safety guidelines that matter:
 
 * Never skip your warm-up, even light ankle pumps count
-* Use a sturdy chair or walker for balance during standing exercises
+* Use a sturdy chair or [walker](https://www.amazon.com/s?k=walker+for+balance+support&tag=contentportfo-20) for balance during standing exercises
 * Wear supportive, non-slip shoes
 * Stop if you see redness, warmth, or sudden swelling
 * Rest days matter. Your body needs them between sessions
@@ -124,7 +124,7 @@ Set the bike seat high enough that your knee only bends gently at the bottom of 
 
 ### Step-Ups
 
-Using a low step or sturdy aerobic stepper, step up with your recovering leg first, followed by the other foot. Step back down and repeat 10 times. Hold a railing for safety. Direct preparation for climbing stairs confidently.
+Using a low step or sturdy [aerobic stepper](https://www.amazon.com/s?k=aerobic+stepper+for+step+ups&tag=contentportfo-20), step up with your recovering leg first, followed by the other foot. Step back down and repeat 10 times. Hold a railing for safety. Direct preparation for climbing stairs confidently.
 
 ## Tips for Staying Motivated During Recovery
 

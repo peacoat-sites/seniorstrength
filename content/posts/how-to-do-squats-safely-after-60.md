@@ -59,7 +59,7 @@ Here's how to do it correctly, step by step:
 
 Start with 2 sets of 8 reps, twice a week. Once that feels easy (usually 2 to 3 weeks in), add a third set. After 4 to 6 weeks, try doing the same movement without the chair as a target, going only to the depth where you'd just barely touch it.
 
-For example, someone recovering from bilateral knee replacement who was advised to avoid deep squats might start with chair squats, progress to bodyweight squats, then to a low box. Over 8 weeks, this kind of progression can improve lower body strength measurably on standard clinical tests like the 30-second chair stand.
+For example, someone recovering from bilateral knee replacement who was advised to avoid deep squats might start with chair squats, progress to bodyweight squats, then to a [low box](https://www.amazon.com/s?k=low+box+step+platform&tag=contentportfo-20). Over 8 weeks, this kind of progression can improve lower body strength measurably on standard clinical tests like the 30-second chair stand.
 
 ## Comparing Your Squat Options
 

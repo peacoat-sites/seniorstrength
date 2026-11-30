@@ -93,11 +93,11 @@ The specific activity matters less than your actual effort level. "Brisk walking
 
 You don't need a gym membership to do this well. But you do need a few things.
 
-A set of adjustable dumbbells costs around $80-150 and is genuinely worth it. The PowerBlock Sport 24 and the Bowflex SelectTech 552 are both solid options in the $150-200 range. Resistance bands in light, medium, and heavy sets run $15-25 on Amazon and handle a lot of the pulling work.
+A set of [adjustable dumbbells](https://www.amazon.com/s?k=adjustable+dumbbells+women&tag=contentportfo-20) costs around $80-150 and is genuinely worth it. The PowerBlock Sport 24 and the Bowflex SelectTech 552 are both solid options in the $150-200 range. [Resistance bands](https://www.amazon.com/s?k=resistance+bands+set+amazon&tag=contentportfo-20) in light, medium, and heavy sets run $15-25 on Amazon and handle a lot of the pulling work.
 
 If you want access to machines, a basic gym membership at a YMCA typically costs $40-65 per month depending on your location. Many YMCAs offer Silver Sneakers, a fitness benefit included with many Medicare Advantage plans that covers the membership entirely. Check your plan benefits before paying out of pocket.
 
-One piece of equipment I think is underrated for this age group: a sturdy weight bench, or even a firm, non-slip step platform. Being able to do incline and decline variations, step exercises, and seated presses safely at home is genuinely useful. A basic adjustable bench from Rep Fitness runs about $150.
+One piece of equipment I think is underrated for this age group: a sturdy weight bench, or even a firm, non-slip step platform. Being able to do incline and decline variations, step exercises, and seated presses safely at home is genuinely useful. A basic [adjustable bench](https://www.amazon.com/s?k=adjustable+weight+bench+home&tag=contentportfo-20) from Rep Fitness runs about $150.
 
 ## What About Joint Pain?
 

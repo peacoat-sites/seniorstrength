@@ -107,7 +107,7 @@ Single-leg standing, done consistently, is cheap, requires no equipment, and has
 
 For example, consider a 77-year-old flagged on a fall-risk screening with no recent falls but worrying patterns on a Berg Balance Scale assessment.  Adding 10 minutes of daily single-leg standing practice plus two weekly tai chi classes is a straightforward intervention. After 12 weeks, this combination has been shown to produce improvements on the order of 9 Berg Balance Score points, moving a person from moderate to low fall risk by standard clinical thresholds.
 
-The overrated intervention? Grip rails and grab bars installed without any accompanying balance training. They're not harmful, and for someone already at high fall risk in the home, they're sensible. Families sometimes invest heavily in home modifications while skipping balance training, which typically offers greater functional improvement. The bars are a safety net; they don't address the underlying problem.
+The overrated intervention? Grip rails and [grab bars](https://www.amazon.com/s?k=safety+grab+bars+elderly&tag=contentportfo-20) installed without any accompanying balance training. They're not harmful, and for someone already at high fall risk in the home, they're sensible. Families sometimes invest heavily in home modifications while skipping balance training, which typically offers greater functional improvement. The bars are a safety net; they don't address the underlying problem.
 
 ---
 

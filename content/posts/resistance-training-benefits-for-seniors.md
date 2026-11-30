@@ -63,7 +63,7 @@ A safe, effective starting program for an older adult with no acute injuries loo
 
 **Frequency:** 2 to 3 non-consecutive days per week. Muscles need 48 hours to recover, especially when you're starting out.
 
-**Exercise selection:** Prioritize compound movements. Squats (or a leg press if squats are off the table), hip hinges like a Romanian deadlift or a kettlebell deadlift, a push (chest press or wall pushup), a pull (seated row, band pull-apart, or lat pulldown), and single-leg or balance work. Six exercises cover most of what matters.
+**Exercise selection:** Prioritize compound movements. Squats (or a leg press if squats are off the table), hip hinges like a Romanian deadlift or a [kettlebell](https://www.amazon.com/s?k=kettlebell+weight+training&tag=contentportfo-20) deadlift, a push (chest press or wall pushup), a pull (seated row, band pull-apart, or lat pulldown), and single-leg or balance work. Six exercises cover most of what matters.
 
 **Volume:** 2 to 3 sets of 8 to 15 repetitions per exercise to start. The last 2 reps of each set should feel genuinely difficult. If they don't, you're not getting the stimulus you need.
 
@@ -75,7 +75,7 @@ After a fall that doesn't result in a break, fear of movement often keeps people
 
 ## Equipment: What You Actually Need vs. What Gets Marketed
 
-Honestly? You can do an effective resistance program with a $30 set of resistance bands and your own bodyweight. The fitness industry desperately wants you to believe otherwise, but the research doesn't support a meaningful superiority of machines over free weights over bands for older beginners, at least not at the level of intensity most people are working at.
+Honestly? You can do an effective resistance program with a $30 set of [resistance bands](https://www.amazon.com/s?k=resistance+bands+set+exercise&tag=contentportfo-20) and your own bodyweight. The fitness industry desperately wants you to believe otherwise, but the research doesn't support a meaningful superiority of machines over free weights over bands for older beginners, at least not at the level of intensity most people are working at.
 
 That said, here's a realistic comparison of your options as of August 2026:
 

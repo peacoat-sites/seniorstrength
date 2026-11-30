@@ -59,7 +59,7 @@ A clinical trial currently led by Rice University and The Methodist Hospital Res
 
 The Affinity Whole Health 2026 update on GLP-1 and muscle loss reinforces this, noting that resistance training combined with adequate protein intake, typically a target of 1.2 to 1.6 grams per kilogram of body weight daily, is the most evidence-supported strategy for preserving lean mass during GLP-1-driven weight loss. For a 170-pound person, that's roughly 93 to 123 grams of protein per day. On a drug that suppresses appetite significantly, hitting that number takes real planning.
 
-The exercise piece doesn't require a gym membership or heavy barbells. Seated resistance band work, bodyweight squats, wall push-ups, and step-ups are legitimate starting points for deconditioned older adults. What matters is progressive overload, meaning gradually increasing the challenge over time, and frequency. Two to three resistance sessions per week is the clinical minimum. Three is better.
+The exercise piece doesn't require a gym membership or heavy barbells. Seated [resistance band](https://www.amazon.com/s?k=resistance+bands+exercise&tag=contentportfo-20) work, bodyweight squats, wall push-ups, and step-ups are legitimate starting points for deconditioned older adults. What matters is progressive overload, meaning gradually increasing the challenge over time, and frequency. Two to three resistance sessions per week is the clinical minimum. Three is better.
 
 ## The Prescribing Conversation That Needs to Happen
 

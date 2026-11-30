@@ -66,7 +66,7 @@ Here are six beginner-friendly exercises to build your foundation:
 * **Seated dumbbell curls:** Sitting in a chair with light dumbbells (even 2-5 lbs to start), bend your arms up toward your shoulders and lower slowly. This builds bicep strength for lifting and carrying.
 * **Standing calf raises:** Hold a counter or chair back for balance, rise up on your toes, then slowly lower. This strengthens the calves and improves ankle stability.
 * **Glute bridges:** Lie on your back with knees bent and feet flat. Press your hips up toward the ceiling, hold briefly, then lower. This strengthens hips, glutes, and lower back.
-* **Resistance band rows:** Attach a light resistance band to a door handle, hold both ends, and pull toward your chest. This builds upper back strength that supports good posture.
+* **Resistance band rows:** Attach a light [resistance band](https://www.amazon.com/s?k=resistance+bands+exercise&tag=contentportfo-20) to a door handle, hold both ends, and pull toward your chest. This builds upper back strength that supports good posture.
 
 Aim for 10 to 15 repetitions of each exercise. Rest for 60 seconds between exercises. Two or three sets per exercise is plenty when you're starting out.
 
@@ -96,7 +96,7 @@ Safety is the top priority when strength training at any age, but especially as 
 * **Breathe properly:** Exhale during the effort (the lifting part), inhale on the return. Never hold your breath during exertion.
 * **Stop if something hurts:** Mild muscle fatigue is expected. Sharp, sudden, or joint pain is a signal to stop immediately and check with your doctor.
 * **Stay hydrated:** Drink water before, during, and after exercise. Older adults are more susceptible to dehydration during physical activity.
-* **Wear supportive shoes:** Good footwear with a firm sole and ankle support helps prevent falls during standing exercises.
+* **Wear [supportive shoes](https://www.amazon.com/s?k=supportive+shoes+women&tag=contentportfo-20):** Good footwear with a firm sole and ankle support helps prevent falls during standing exercises.
 
 Progress in strength training is rarely dramatic week to week. Over months, the changes are genuinely transformative. Trust the process and be patient with yourself.
 

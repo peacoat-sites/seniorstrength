@@ -37,7 +37,7 @@ Starting any new exercise routine deserves a little preparation. A quick convers
 
 Keep these in mind as you get started:
 
-  * **Wear supportive shoes**, even indoors. Good footwear protects your joints and helps prevent slipping.
+  * **Wear [supportive shoes](https://www.amazon.com/s?k=supportive+shoes+for+seniors&tag=contentportfo-20)**, even indoors. Good footwear protects your joints and helps prevent slipping.
   * **Have a sturdy chair nearby** for balance support during standing exercises.
   * **Start slow and easy.** Two or three sessions per week is plenty to begin with.
   * **Listen to your body.** Mild muscle soreness the next day is normal. Sharp or joint pain is a signal to stop and rest.

@@ -75,7 +75,7 @@ The fitness industry will sell you a lot of equipment you don't need. Let me be 
 
 For a beginner over 65, here's the honest priority ranking:
 
-A set of resistance bands (light, medium, heavy) will run you $15 to $35 and handles most pulling and upper-body work elegantly. One or two adjustable dumbbells (something like the Bowflex SelectTech 552s, currently around $279-$349 for the pair) or a set of fixed dumbbells from 5 to 25 pounds covers the rest. A stable chair is your squat rack. A mat for floor work. That's a functional home setup for under $400.
+A set of [resistance bands](https://www.amazon.com/s?k=resistance+bands+set+exercise&tag=contentportfo-20) (light, medium, heavy) will run you $15 to $35 and handles most pulling and upper-body work elegantly. One or two [adjustable dumbbells](https://www.amazon.com/s?k=bowflex+selecttech+552+dumbbells&tag=contentportfo-20) (something like the Bowflex SelectTech 552s, currently around $279-$349 for the pair) or a set of fixed dumbbells from 5 to 25 pounds covers the rest. A stable chair is your squat rack. A mat for floor work. That's a functional home setup for under $400.
 
 If you're joining a gym, a standard membership at a YMCA runs $45 to $75 per month depending on location, and most YMCAs offer Silver Sneakers programming which is often covered by Medicare Advantage plans. That matters. Working with a trainer two times per month (not every session, just for check-ins and form correction) is probably the highest-return investment you can make in your first six months.
 

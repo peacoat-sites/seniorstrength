@@ -22,7 +22,7 @@ Wearable technology just ranked number one on the American College of Sports Med
 
 ## What Your Watch Can Actually Track Now (and Why It Matters for Strength)
 
-This isn't your 2019 Fitbit counting steps and calling it a day. The Apple Watch Series 11 now tracks ECG readings, blood pressure trends, heart rate variability, sleep apnea detection, and automatic fall detection. The ACSM specifically calls these features "particularly important for aging adults." That's not marketing language. It reflects a genuine shift in what these devices can tell you about recovery, readiness, and risk.
+This isn't your 2019 Fitbit counting steps and calling it a day. The [Apple Watch Series 11](https://www.amazon.com/s?k=apple+watch+series+11&tag=contentportfo-20) now tracks ECG readings, blood pressure trends, heart rate variability, sleep apnea detection, and automatic fall detection. The ACSM specifically calls these features "particularly important for aging adults." That's not marketing language. It reflects a genuine shift in what these devices can tell you about recovery, readiness, and risk.
 
 Heart rate variability, or HRV, is the one I want to spend a moment on, because most people skip right past it. HRV measures the variation in time between your heartbeats. A higher, more variable number generally signals that your nervous system is recovering well and that your body can handle training stress. A low or dropping HRV, especially across several days, is often a sign to dial back intensity. For someone over 60 who's been ignoring soreness signals or pushing through fatigue, this single number can be the difference between a productive strength session and a tweaked back.
 

@@ -65,7 +65,7 @@ The thing that trips people up: they let their pelvis tip and rotate, which is c
 
 This is a two-for-one. It builds glute strength while opening the hip under light load.
 
-Lie on your back, knees bent, feet flat on the floor about hip-width apart. Place a resistance band just above your knees (a light band, around 10-15 lbs resistance for most people starting out). Drive your hips toward the ceiling into a bridge. At the top, press your knees outward against the band 1-2 inches, hold two seconds, release. Lower down slowly.
+Lie on your back, knees bent, feet flat on the floor about hip-width apart. Place a [resistance band](https://www.amazon.com/s?k=resistance+bands+for+legs&tag=contentportfo-20) just above your knees (a light band, around 10-15 lbs resistance for most people starting out). Drive your hips toward the ceiling into a bridge. At the top, press your knees outward against the band 1-2 inches, hold two seconds, release. Lower down slowly.
 
 The 2021 edition of the NSCA's guidelines for resistance training in older adults specifically recommends band-resisted glute exercises as both safe and effective for this population when performed through a comfortable range. The "comfortable range" piece matters a lot. If the bridge itself causes hip pinching or groin discomfort, reduce the height. Half a bridge is still a useful bridge.
 

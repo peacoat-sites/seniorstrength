@@ -26,7 +26,7 @@ author_bio: "Patricia Williams is the byline used at Senior Strength for article
 
 Most people have no idea if they're strong.
 
-You hit a personal record on deadlift and feel great. But is it actually good? Or average? Or below average for your age?
+You hit a personal record on [deadlift](https://www.amazon.com/s?k=deadlift+barbell+weight&tag=contentportfo-20) and feel great. But is it actually good? Or average? Or below average for your age?
 
 This guide gives you the actual numbers, CDC/ACSM strength standards by age and gender. So you can stop guessing.
 
@@ -72,7 +72,7 @@ Most people lose flexibility with age. Stretching 3x/week stops (or reverses) th
 
 **Track yourself, not others.**
 
-1. Test one lift (squat, bench, deadlift)
+1. Test one lift ([squat](https://www.amazon.com/s?k=squat+rack+barbell&tag=contentportfo-20), [bench](https://www.amazon.com/s?k=weight+bench+barbell&tag=contentportfo-20), deadlift)
 2. Compare to your age/gender benchmark
 3. Train consistently for 12 weeks
 4. Retest and compare

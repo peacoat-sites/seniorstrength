@@ -105,7 +105,7 @@ Smart strategies for exercising with physical limitations include:
  * **Choose low-impact activities:** Swimming, cycling, and chair exercises protect your joints.
  * **Warm up properly:** Five minutes of gentle movement before exercise reduces injury risk.
  * **Listen to your body:** Distinguish between "good discomfort" (muscle effort) and pain that signals a problem.
- * **Use assistive tools:** Walking poles, resistance bands, and supportive footwear make exercise safer.
+ * **Use assistive tools:** [Walking poles](https://www.amazon.com/s?k=walking+poles+for+seniors&tag=contentportfo-20), [resistance bands](https://www.amazon.com/s?k=resistance+bands+for+seniors&tag=contentportfo-20), and [supportive footwear](https://www.amazon.com/s?k=supportive+shoes+for+seniors&tag=contentportfo-20) make exercise safer.
  * **Modify, don't quit:** If an exercise hurts, find an alternative, not an excuse to stop entirely.
 
 Remember, movement is medicine. Even gentle, modified exercise delivers real benefits for your heart, brain, bones, and mental health.

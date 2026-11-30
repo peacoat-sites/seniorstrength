@@ -47,7 +47,7 @@ Three components. That's it. [Resistance training](/what-the-new-acsm-resistance
 
 **Days 1, 3, and 5: Resistance training, 30-40 minutes**
 
-Focus on compound movements. Squats (bodyweight or goblet squat with a light kettlebell), seated rows with a resistance band, step-ups onto a low step, wall push-ups or incline push-ups, and a hip hinge like a Romanian deadlift with light dumbbells. These exercises recruit large muscle groups simultaneously, which matters because more muscle mass means a higher resting metabolic rate.
+Focus on compound movements. Squats (bodyweight or goblet squat with a light kettlebell), seated rows with a [resistance band](https://www.amazon.com/s?k=resistance+band&tag=contentportfo-20), step-ups onto a low step, wall push-ups or incline push-ups, and a hip hinge like a Romanian deadlift with light dumbbells. These exercises recruit large muscle groups simultaneously, which matters because more muscle mass means a higher resting metabolic rate.
 
 Start squats by squatting *to* a chair, not all the way down. Sit gently, then stand. This is called a box squat, and it removes the fear of falling that kills form in older beginners. Also, use tempo. Slow the lowering phase to a 3-second count. That's not a warmup drill, that's the actual workout. Research from McMaster University has shown that slow-tempo resistance work with lighter loads produces comparable muscle gains to heavier lifting in older adults, which means you don't need to go heavy to get results.
 

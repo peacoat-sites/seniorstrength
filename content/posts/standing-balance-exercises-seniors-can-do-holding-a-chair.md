@@ -35,7 +35,7 @@ Balance is a skill you can retrain at any age. Targeted [balance training reduce
 
 Before starting any new exercise routine, check in with your doctor or physical therapist, especially if you've had a recent fall, dizziness, or joint replacement. Safety comes first.
 
-Choose a sturdy, non-wheeled chair and place it against a wall for extra security. Wear supportive, flat-soled shoes, or exercise barefoot if your doctor approves. Bare feet actually improve proprioception, your body's sense of where it is in space.
+Choose a sturdy, non-wheeled chair and place it against a wall for extra security. Wear [supportive, flat-soled shoes](https://www.amazon.com/s?k=supportive+flat+soled+shoes&tag=contentportfo-20), or exercise barefoot if your doctor approves. Bare feet actually improve proprioception, your body's sense of where it is in space.
 
  * Clear the area around you of rugs, cords, or clutter
  * Exercise near a phone in case you need help

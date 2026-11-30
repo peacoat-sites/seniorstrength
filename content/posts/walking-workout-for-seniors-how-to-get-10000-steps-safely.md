@@ -33,7 +33,7 @@ Think of 10,000 steps as a direction to head, not a finish line you must cross p
 
 ## How Many Steps Are You Starting With?
 
-Before you build anything up, figure out your baseline. That means finding out how many steps you currently take on an average day. A simple pedometer (clip-on device) or a smartphone app works fine.
+Before you build anything up, figure out your baseline. That means finding out how many steps you currently take on an average day. A simple [pedometer](https://www.amazon.com/s?k=clip-on+pedometer+step+counter&tag=contentportfo-20) (clip-on device) or a smartphone app works fine.
 
 Wear it for three days without changing your routine. Add up the steps and divide by three. That's your starting point.
 
@@ -63,7 +63,7 @@ Three 10-minute walks add up to the same benefit as one 30-minute walk, accordin
 
 ## What to Wear and How to Walk Safely
 
-Your footwear matters more than almost anything else. Wear supportive, well-cushioned athletic shoes that fit properly. Not sandals. Not dress shoes. Definitely not worn-out sneakers with flat soles.
+Your footwear matters more than almost anything else. Wear supportive, well-cushioned [athletic shoes](https://www.amazon.com/s?k=supportive+cushioned+athletic+shoes&tag=contentportfo-20) that fit properly. Not sandals. Not dress shoes. Definitely not worn-out sneakers with flat soles.
 
 Proper walking form matters for comfort and safety:
 
@@ -73,7 +73,7 @@ Proper walking form matters for comfort and safety:
  * Land on your heel and roll forward through the ball of your foot.
  * Breathe naturally. If you can't hold a short conversation, you're going too fast.
 
-Use a cane or walking stick if you need one. There's no shame in using the tools that keep you stable and safe.
+Use a [cane or walking stick](https://www.amazon.com/s?k=walking+cane+or+stick&tag=contentportfo-20) if you need one. There's no shame in using the tools that keep you stable and safe.
 
 ## Sneaky Ways to Add More Steps to Your Day
 

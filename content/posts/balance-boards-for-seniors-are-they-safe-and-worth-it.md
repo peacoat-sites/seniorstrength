@@ -21,7 +21,7 @@ author_title: "Balance and Mobility"
 author_bio: "Linda Chen is the byline used at Senior Strength for articles on balance, mobility and fall prevention. It is a pen name, not a physical therapist; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
-You reach for something on the top shelf, and for just a moment, your feet feel unsure beneath you. Or maybe you've caught yourself grabbing the counter more often than you used to. Balance issues are one of the most common concerns for adults over 60, and many seniors are now turning to a **balance board for seniors** as a simple, at-home tool to rebuild stability and confidence.
+You reach for something on the top shelf, and for just a moment, your feet feel unsure beneath you. Or maybe you've caught yourself grabbing the counter more often than you used to. Balance issues are one of the most common concerns for adults over 60, and many seniors are now turning to a **[balance board for seniors](https://www.amazon.com/s?k=balance+board+for+seniors&tag=contentportfo-20)** as a simple, at-home tool to rebuild stability and confidence.
 
 But are these wobbly-looking boards actually safe? Worth your time and money? Let's break it down plainly so you can decide what makes sense for your body.
 
@@ -94,7 +94,7 @@ Starting the right way makes all the difference between a helpful new habit and 
 
 **Step 1: Choose the right board.** For most seniors, an inflatable balance disc or a simple rocker board is the best starting point. These offer gentle instability that's easier to manage than a full wobble board.
 
-**Step 2: Set up a safe environment.** Place the board near a kitchen counter, sturdy table, or chair back. Never use it on a slippery floor. Carpet or a yoga mat underneath works well.
+**Step 2: Set up a safe environment.** Place the board near a kitchen counter, sturdy table, or chair back. Never use it on a slippery floor. Carpet or a [yoga mat](https://www.amazon.com/s?k=yoga+mat&tag=contentportfo-20) underneath works well.
 
 **Step 3: Start with short sessions.** Begin with just 1 to 2 minutes of standing on the board while holding onto your support. Your stabilizing muscles will tire quickly at first, and that's completely normal.
 
@@ -106,7 +106,7 @@ Starting the right way makes all the difference between a helpful new habit and 
 
 Not all balance boards are created equal when it comes to senior fitness. When shopping, look for:
 
-* **Non-slip surface**, essential for safety; look for textured tops or grip tape
+* **Non-slip surface**, essential for safety; look for textured tops or [grip tape](https://www.amazon.com/s?k=grip+tape&tag=contentportfo-20)
 * **Low tilt angle**, beginner boards should tilt no more than 15 degrees
 * **Wide platform**, a larger standing area gives you more room to adjust your stance
 * **Weight capacity**, check that the board comfortably supports your weight

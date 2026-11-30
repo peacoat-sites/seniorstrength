@@ -53,7 +53,7 @@ These aren't competing options. A well-designed program touches all four. But if
 
 More than half of adults 65 and older are physically inactive, according to the April 2026 narrative review in Aging Advances. That's not a character flaw. It's a structural problem. People weren't given good information early enough, or they had a bad experience with generic programming that didn't account for their actual starting point, or a health event scared them away from loading their body at all.
 
-The ACSM's 2026 fitness trend survey ranked fitness programs specifically for older adults as the second most popular fitness trend globally, behind only wearable technology. That tells you two things: the demand is real, and the industry is finally responding with programming designed for this population rather than scaled-down versions of what they offer 30-year-olds.
+The ACSM's 2026 fitness trend survey ranked fitness programs specifically for older adults as the second most popular fitness trend globally, behind only [wearable technology](https://www.amazon.com/s?k=wearable+fitness+tracker&tag=contentportfo-20). That tells you two things: the demand is real, and the industry is finally responding with programming designed for this population rather than scaled-down versions of what they offer 30-year-olds.
 
 The difference matters enormously. A program built for adults over 60 accounts for things like joint loading tolerance, balance during movement, recovery time between sessions, and the fact that many people are managing one or more chronic conditions alongside their training. Generic programs don't do that. Good ones do.
 

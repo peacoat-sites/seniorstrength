@@ -58,7 +58,7 @@ But it shouldn't be *all* you do.
 
 Here's a loose sense of what an effective weekly structure might look like for someone managing arthritis (keeping in mind that individual circumstances vary enormously and you should always work with your own healthcare provider to tailor this):
 
-Strengthening work two to three days a week. Think chair-assisted squats, wall sits, resistance band exercises for the hips and shoulders, and heel raises. Start with bodyweight or very light resistance and progress slowly, over weeks and months, not days. Pain during exercise should stay at a 3 out of 10 or lower on a subjective scale. Soreness 24 hours later is normal; sharp pain during is a signal to stop and reassess.
+Strengthening work two to three days a week. Think chair-assisted squats, wall sits, [resistance band](https://www.amazon.com/s?k=resistance+bands+exercise&tag=contentportfo-20) exercises for the hips and shoulders, and heel raises. Start with bodyweight or very light resistance and progress slowly, over weeks and months, not days. Pain during exercise should stay at a 3 out of 10 or lower on a subjective scale. Soreness 24 hours later is normal; sharp pain during is a signal to stop and reassess.
 
 Low-impact aerobic activity most other days. Walking, cycling (stationary or outdoor), swimming, tai chi. Thirty minutes is a great target, but 10-minute segments count, too. The research is clear that accumulated daily movement produces similar benefits to one longer session.
 

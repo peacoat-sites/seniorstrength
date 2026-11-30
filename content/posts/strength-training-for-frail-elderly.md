@@ -59,7 +59,7 @@ That downward slope is real. Gains are smaller at 88 than at 68. But 11% strengt
 
 This is the section most articles get wrong, so I'm going to be specific.
 
-The single most common mistake I see is beginning with too much resistance, too fast. A well-meaning family member buys a set of 5-pound dumbbells because that "sounds light," and within a week the program is abandoned because the person's shoulder hurts or they're simply exhausted. For a genuinely frail adult who hasn't trained, starting with 1-pound wrist weights, or even just the weight of their own limbs, is appropriate and evidence-backed.
+The single most common mistake I see is beginning with too much resistance, too fast. A well-meaning family member buys a set of [5-pound dumbbells](https://www.amazon.com/s?k=5+pound+dumbbells&tag=contentportfo-20) because that "sounds light," and within a week the program is abandoned because the person's shoulder hurts or they're simply exhausted. For a genuinely frail adult who hasn't trained, starting with 1-pound wrist weights, or even just the weight of their own limbs, is appropriate and evidence-backed.
 
 Here's a practical starting framework, based on what actually works in supervised settings:
 
@@ -67,7 +67,7 @@ Here's a practical starting framework, based on what actually works in supervise
 
 **Weeks 3-4:** Add 1-2 lb resistance to leg movements. Introduce sit-to-stand from a firm chair (this is one of the most functional exercises that exists, by the way). Three sets of 8 repetitions is a reasonable starting target, but honestly, three sets of 5 is fine if that's what's manageable.
 
-**Weeks 5-8:** If the person is tolerating the above without excess soreness (mild muscle fatigue the day after is normal; sharp pain is not), increase resistance by the smallest available increment. TheraBand resistance bands in yellow and red are my go-to for this phase, around $10-$14 for a set. Ankle weights in 1-lb increments, like the SPRI brand available at most sporting goods stores for about $12-$18 a pair, work well for lower body work.
+**Weeks 5-8:** If the person is tolerating the above without excess soreness (mild muscle fatigue the day after is normal; sharp pain is not), increase resistance by the smallest available increment. [TheraBand resistance bands](https://www.amazon.com/s?k=theraband+resistance+bands&tag=contentportfo-20) in yellow and red are my go-to for this phase, around $10-$14 for a set. [Ankle weights](https://www.amazon.com/s?k=ankle+weights+1+lb&tag=contentportfo-20) in 1-lb increments, like the SPRI brand available at most sporting goods stores for about $12-$18 a pair, work well for lower body work.
 
 When someone is genuinely deconditioned, the first week often produces disproportionate soreness, even from movements that look trivially easy. Warn your person about this. For example, someone doing seated leg lifts might experience leg stiffness that feels surprising relative to the effort. Setting this expectation upfront helps people stick with the program.
 

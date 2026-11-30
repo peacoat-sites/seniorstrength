@@ -71,13 +71,13 @@ The leather upper stretches to accommodate bunions, and the cushioned insole han
 
 ### Brooks Addiction Walker 2
 
-If you need maximum support, the Brooks Addiction Walker 2 is the premium pick. It's got a wide platform, an extended progressive diagonal rollbar, and comes in up to 4E width.
+If you need maximum support, the [Brooks Addiction Walker 2](https://www.amazon.com/s?k=brooks+addiction+walker+2+shoes&tag=contentportfo-20) is the premium pick. It's got a wide platform, an extended progressive diagonal rollbar, and comes in up to 4E width.
 
 Seniors with plantar fasciitis and flat feet report serious pain relief after switching to this shoe. It looks elegant, feels solid, and lasts through thousands of miles.
 
 ### Saucony Echelon 9
 
-Want lightweight cushioning? The Saucony Echelon 9 delivers. Available in 2E width with PWRRUN cushioning that genuinely feels soft under your feet.
+Want lightweight cushioning? The [Saucony Echelon 9](https://www.amazon.com/s?k=saucony+echelon+9+walking+shoes&tag=contentportfo-20) delivers. Available in 2E width with PWRRUN cushioning that genuinely feels soft under your feet.
 
 The wide base and soft upper work best for seniors with mild to moderate width needs and an active pace.
 

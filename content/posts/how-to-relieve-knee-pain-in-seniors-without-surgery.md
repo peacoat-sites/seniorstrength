@@ -58,14 +58,14 @@ Start slow. Consistency beats intensity. Even 15 to 20 minutes a day adds up fas
 
 Your best tools might already be in your house. Heat and cold are simple and genuinely effective for managing knee pain between doctor visits.
 
-**Cold therapy** works right after activity or during a flare-up. Wrap an ice pack in a thin towel, apply it to your knee for 15 to 20 minutes to reduce swelling and dull sharp pain. Don't put ice directly on bare skin.
+**Cold therapy** works right after activity or during a flare-up. Wrap an [ice pack](https://www.amazon.com/s?k=reusable+ice+pack&tag=contentportfo-20) in a thin towel, apply it to your knee for 15 to 20 minutes to reduce swelling and dull sharp pain. Don't put ice directly on bare skin.
 
-**Heat therapy** works better for stiff, achy joints, especially mornings. A warm compress, heating pad, or warm bath relaxes the muscles and gets blood flowing to the area.
+**Heat therapy** works better for stiff, achy joints, especially mornings. A warm compress, [heating pad](https://www.amazon.com/s?k=heating+pad+for+knee+pain&tag=contentportfo-20), or warm bath relaxes the muscles and gets blood flowing to the area.
 
 A few other options worth trying:
 
  * **Topical creams:** Menthol, capsaicin, and diclofenac can ease pain in the spot where it hurts
- * **Compression sleeves:** Gentle support that reduces mild swelling
+ * **[Compression sleeves](https://www.amazon.com/s?k=knee+compression+sleeves&tag=contentportfo-20):** Gentle support that reduces mild swelling
  * **Elevation:** Propping your leg up after activity drains fluid from the joint
  * **Epsom salt soaks:** A warm foot or leg soak eases muscle tension
 

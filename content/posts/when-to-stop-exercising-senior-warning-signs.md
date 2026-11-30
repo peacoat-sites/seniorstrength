@@ -29,7 +29,7 @@ faqs:
 
 Many older adults are afraid of stopping too soon. They push through discomfort because they've been told exercise is supposed to be hard, and they don't want to seem like they're making excuses. I get it. But after years of working with adults in their 60s, 70s, and 80s, I'll be honest: the mistake I see far more often is the opposite. People ignore warning signs that are genuinely serious, and sometimes that costs them dearly.
 
-Consider a situation that illustrates why this matters. For example, a 71-year-old adult halfway through a light resistance circuit might mention that a left arm feels "a little strange." The person almost doesn't say anything. They had been told that mild discomfort was normal. What they were feeling wasn't normal. Stopping immediately and sitting down is the right call, and in a case like this, the person could be in an ambulance within 20 minutes. A cardiac event is exactly what that symptom pattern can signal. Recovery is possible, but the outcome could be very different if someone pushes through that "mild discomfort" for another 30 minutes.
+Consider a situation that illustrates why this matters. For example, a 71-year-old adult halfway through a light [resistance circuit](https://www.amazon.com/s?k=resistance+circuit+equipment+seniors&tag=contentportfo-20) might mention that a left arm feels "a little strange." The person almost doesn't say anything. They had been told that mild discomfort was normal. What they were feeling wasn't normal. Stopping immediately and sitting down is the right call, and in a case like this, the person could be in an ambulance within 20 minutes. A cardiac event is exactly what that symptom pattern can signal. Recovery is possible, but the outcome could be very different if someone pushes through that "mild discomfort" for another 30 minutes.
 
 Knowing when to stop isn't weakness. It's the skill that keeps you in the game long-term.
 
@@ -82,7 +82,7 @@ A single episode of unexplained balance disruption in an adult over 65 can be an
 
 A key part of fitness work with older adults is knowing when not to push, and being specific enough about why that the person understands the reasoning.
 
-For example, if a 68-year-old reports sharp knee pain during a leg press at 40 lbs, the right response is to stop immediately and switch to an unloaded movement to test range of motion. If discomfort resolves, a referral to an orthopedist is still appropriate, as early-stage osteoarthritis is a common finding in cases like this and program adjustments can support years of continued training.
+For example, if a 68-year-old reports sharp knee pain during a [leg press](https://www.amazon.com/s?k=leg+press+machine&tag=contentportfo-20) at 40 lbs, the right response is to stop immediately and switch to an unloaded movement to test range of motion. If discomfort resolves, a referral to an orthopedist is still appropriate, as early-stage osteoarthritis is a common finding in cases like this and program adjustments can support years of continued training.
 
 For example, if a 74-year-old reports unusual arm heaviness during a morning walk, the right response is to stop immediately, have the person rest, and contact emergency services. Early response in cardiac situations like this can prevent a more serious outcome.
 

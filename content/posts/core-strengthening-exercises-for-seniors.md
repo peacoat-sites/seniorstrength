@@ -63,7 +63,7 @@ The key is that your lower back should not arch away from the mat at any point. 
 
 **Bird Dog**
 
-You may have heard of this one, but most people do it wrong. Start on hands and knees. Brace first. Then extend one arm and the opposite leg until they're roughly parallel to the floor. Hold for 3 to 5 seconds. Return slowly. The mistake most people make is extending the arm and leg while letting the hips rotate and the lower back sag. If you put a foam roller across your lower back while doing this, it shouldn't roll off. That's your cue.
+You may have heard of this one, but most people do it wrong. Start on hands and knees. Brace first. Then extend one arm and the opposite leg until they're roughly parallel to the floor. Hold for 3 to 5 seconds. Return slowly. The mistake most people make is extending the arm and leg while letting the hips rotate and the lower back sag. If you put a [foam roller](https://www.amazon.com/s?k=foam+roller+for+back&tag=contentportfo-20) across your lower back while doing this, it shouldn't roll off. That's your cue.
 
 People with wrist issues can do a modified version from a bench or a countertop.
 
@@ -73,9 +73,9 @@ Don't underestimate this one. Sit tall in a firm chair, feet flat on the floor. 
 
 **Standing Anti-Rotation Press**
 
-You'll need a resistance band anchored to a door handle or a sturdy post at about chest height. Stand sideways to the anchor point, feet shoulder-width apart. Hold the band with both hands at your chest, elbows bent, then press straight out in front of you slowly, hold 2 seconds, and return. The force is trying to rotate your torso toward the anchor. Your job is to resist that without holding your breath.
+You'll need a [resistance band](https://www.amazon.com/s?k=resistance+bands+door+anchor&tag=contentportfo-20) anchored to a door handle or a sturdy post at about chest height. Stand sideways to the anchor point, feet shoulder-width apart. Hold the band with both hands at your chest, elbows bent, then press straight out in front of you slowly, hold 2 seconds, and return. The force is trying to rotate your torso toward the anchor. Your job is to resist that without holding your breath.
 
-This exercise is about as functional as core training gets. It mirrors the demands of nearly every real-world movement: reaching for something across your body, catching yourself from falling, carrying a bag on one side. A set of TheraBand CLX bands runs around $15 to $20 and is sufficient for most people starting out.
+This exercise is about as functional as core training gets. It mirrors the demands of nearly every real-world movement: reaching for something across your body, catching yourself from falling, carrying a bag on one side. A set of [TheraBand CLX bands](https://www.amazon.com/s?k=theraband+clx+bands&tag=contentportfo-20) runs around $15 to $20 and is sufficient for most people starting out.
 
 **Modified Plank (on Knees or from a Bench)**
 

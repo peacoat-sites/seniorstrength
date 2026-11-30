@@ -75,7 +75,7 @@ For someone with [knee or hip arthritis](/exercises-for-seniors-with-arthritis/)
 
 You don't have to fix all of these overnight. But knowing they exist, and watching for them, changes everything.
 
-**Worked example:** Persistent medial knee pain from squat-pattern valgus collapse can often be addressed without stopping squats entirely. Instead, try widening your stance slightly, adding a resistance band just above the knees to activate the glutes and prevent inward knee collapse, and reducing the load, for instance, using a goblet squat with a 15-pound kettlebell. With these adjustments, pain levels typically drop from moderate intensity to minimal over about 8 weeks, and leg strength improves measurably. Scenario: knee pain from squat-pattern valgus collapse → adjusted alignment, reduced load, targeted glute activation → pain reduced by approximately 70% over 8 weeks.
+**Worked example:** Persistent medial knee pain from squat-pattern valgus collapse can often be addressed without stopping squats entirely. Instead, try widening your stance slightly, adding a [resistance band](https://www.amazon.com/s?k=resistance+bands+set+exercise&tag=contentportfo-20) just above the knees to activate the glutes and prevent inward knee collapse, and reducing the load, for instance, using a goblet squat with a 15-pound kettlebell. With these adjustments, pain levels typically drop from moderate intensity to minimal over about 8 weeks, and leg strength improves measurably. Scenario: knee pain from squat-pattern valgus collapse → adjusted alignment, reduced load, targeted glute activation → pain reduced by approximately 70% over 8 weeks.
 
 ---
 
@@ -97,7 +97,7 @@ As of July 2026, the general consensus from major physical therapy organizations
 
 Let me be direct: most joint-protection equipment marketed to seniors is either unnecessary or addressing the wrong problem.
 
-Knee sleeves? The compression can help with proprioception and mild swelling management, but don't expect them to stabilize a joint that has genuinely weak surrounding musculature. They're a complement to strength training, not a substitute. A decent neoprene sleeve runs $15 to $30 at most sporting goods stores. You don't need the $80 "orthopedic support" version unless your doctor has a specific reason for recommending it.
+Knee sleeves? The compression can help with proprioception and mild swelling management, but don't expect them to stabilize a joint that has genuinely weak surrounding musculature. They're a complement to strength training, not a substitute. A decent [neoprene sleeve](https://www.amazon.com/s?k=neoprene+knee+sleeve+support&tag=contentportfo-20) runs $15 to $30 at most sporting goods stores. You don't need the $80 "orthopedic support" version unless your doctor has a specific reason for recommending it.
 
 Supportive footwear, on the other hand, is genuinely worth money. Worn-out shoes are one of the most common and most overlooked contributors to knee and hip stress during exercise. If your walking shoes are more than a year old and you walk regularly, replace them. The midsole foam compresses over time in ways that aren't always visible. A good pair from brands like ASICS, Brooks, or New Balance typically runs $90 to $130, and it's one of the best joint-protection investments you can make.
 
