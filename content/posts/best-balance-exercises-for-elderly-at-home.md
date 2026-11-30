@@ -2,7 +2,7 @@
 title: "Stay Steady: 5 Balance Exercises Seniors Can Do At Home"
 date: 2026-06-12T21:43:13.113987+00:00
 draft: false
-description: "Discover the best balance exercises for elderly at home to prevent falls, boost stability, and improve confidence with safe, easy routines you can do daily."
+description: "Balance exercises for seniors at home work best with the right setup. Covers exercises ranked by where to begin, routine building and dual-task training."
 image: "/img/heroes/8899507.jpg"
 categories: ["Balance & Mobility"]
 tags: ["best", "balance", "exercises", "elderly", "home"]
