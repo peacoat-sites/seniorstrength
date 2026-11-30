@@ -1,1 +1,603 @@
-{"products":[{"asin":"B006NZZH18","title":"Bodylastics PRO Resistance Band Set","desc":"7-band resistance set with handles, ankle straps, and door anchor for full-body senior strength training.","tags":["resistance bands","senior fitness","strength training","home exercise"]},{"asin":"B0D5ZVQJFG","title":"Resistance Bands for Seniors with Exercise Videos","desc":"Moderate-strength resistance bands designed for seniors with printable exercise instructions and video guides.","tags":["senior exercise","resistance bands","strength training","balance"]},{"asin":"B07Q6BZQZC","title":"TREKOLOGY Trek-Z Collapsible Trekking Poles 2-Pack","desc":"Compact folding trekking poles providing balance support for seniors on walks and hikes.","tags":["walking poles","senior balance","trekking poles","outdoor fitness"]},{"asin":"B08QFL6YMY","title":"Fanwer Hand Grip Strengthener Set for Seniors","desc":"Silicone grip trainers with resistance bands and finger stretchers specifically designed to relieve arthritis.","tags":["grip strength","arthritis relief","hand exercise","senior fitness"]},{"asin":"B01DYSE27G","title":"Rollga High-Density Foam Roller","desc":"Contoured foam roller for back pain relief, deep tissue massage, and muscle recovery after senior workouts.","tags":["foam roller","muscle recovery","back pain","senior fitness"]},{"asin":"B0DN5ZMQ51","title":"OMRON Iron Upper Arm Blood Pressure Monitor","desc":"Doctor-recommended home blood pressure monitor to track cardiovascular health during a senior fitness program.","tags":["blood pressure","cardiovascular health","senior health","fitness tracking"]}]}
+{
+  "products": [
+    {
+      "asin": "B006NZZH18",
+      "title": "Bodylastics PRO Resistance Band Set",
+      "desc": "7-band resistance set with handles, ankle straps, and door anchor for full-body senior strength training.",
+      "tags": [
+        "resistance bands",
+        "senior fitness",
+        "strength training",
+        "home exercise"
+      ]
+    },
+    {
+      "asin": "B0D5ZVQJFG",
+      "title": "Resistance Bands for Seniors with Exercise Videos",
+      "desc": "Moderate-strength resistance bands designed for seniors with printable exercise instructions and video guides.",
+      "tags": [
+        "senior exercise",
+        "resistance bands",
+        "strength training",
+        "balance"
+      ]
+    },
+    {
+      "asin": "B07Q6BZQZC",
+      "title": "TREKOLOGY Trek-Z Collapsible Trekking Poles 2-Pack",
+      "desc": "Compact folding trekking poles providing balance support for seniors on walks and hikes.",
+      "tags": [
+        "walking poles",
+        "senior balance",
+        "trekking poles",
+        "outdoor fitness"
+      ]
+    },
+    {
+      "asin": "B08QFL6YMY",
+      "title": "Fanwer Hand Grip Strengthener Set for Seniors",
+      "desc": "Silicone grip trainers with resistance bands and finger stretchers specifically designed to relieve arthritis.",
+      "tags": [
+        "grip strength",
+        "arthritis relief",
+        "hand exercise",
+        "senior fitness"
+      ]
+    },
+    {
+      "asin": "B01DYSE27G",
+      "title": "Rollga High-Density Foam Roller",
+      "desc": "Contoured foam roller for back pain relief, deep tissue massage, and muscle recovery after senior workouts.",
+      "tags": [
+        "foam roller",
+        "muscle recovery",
+        "back pain",
+        "senior fitness"
+      ]
+    },
+    {
+      "asin": "B0DN5ZMQ51",
+      "title": "OMRON Iron Upper Arm Blood Pressure Monitor",
+      "desc": "Doctor-recommended home blood pressure monitor to track cardiovascular health during a senior fitness program.",
+      "tags": [
+        "blood pressure",
+        "cardiovascular health",
+        "senior health",
+        "fitness tracking"
+      ]
+    },
+    {
+      "query": "adjustable dumbbells seniors",
+      "title": "Adjustable Dumbbells for Seniors",
+      "desc": "Lightweight dumbbells with easy weight adjustment for strength training.",
+      "tags": [
+        "seniors",
+        "strength",
+        "exercise"
+      ]
+    },
+    {
+      "query": "balance board for seniors",
+      "title": "Balance Board for Seniors",
+      "desc": "Wobble board to improve stability and core strength safely.",
+      "tags": [
+        "balance",
+        "seniors",
+        "safely"
+      ]
+    },
+    {
+      "query": "yoga mat non-slip",
+      "title": "Non-Slip Yoga Mat",
+      "desc": "Cushioned mat for floor exercises with secure grip surface.",
+      "tags": [
+        "exercise",
+        "home",
+        "safely"
+      ]
+    },
+    {
+      "query": "chair yoga cushion",
+      "title": "Chair Yoga Cushion",
+      "desc": "Supportive cushion for seated exercises and stretching routines.",
+      "tags": [
+        "chair",
+        "seated",
+        "routine"
+      ]
+    },
+    {
+      "query": "walker with seat elderly",
+      "title": "Walker with Seat for Elderly",
+      "desc": "Four-wheeled walker with brakes and padded seat for safety.",
+      "tags": [
+        "elderly",
+        "safe",
+        "prevent"
+      ]
+    },
+    {
+      "query": "compression knee sleeve",
+      "title": "Compression Knee Sleeve",
+      "desc": "Supportive sleeve for knee stability during walking and exercise.",
+      "tags": [
+        "knee",
+        "pain",
+        "strengthen"
+      ]
+    },
+    {
+      "query": "exercise step platform",
+      "title": "Exercise Step Platform",
+      "desc": "Adjustable aerobic step for cardio and lower body workouts.",
+      "tags": [
+        "cardio",
+        "lower",
+        "home"
+      ]
+    },
+    {
+      "query": "senior fitness jump rope",
+      "title": "Senior Fitness Jump Rope",
+      "desc": "Lightweight jump rope for low-impact cardio training.",
+      "tags": [
+        "seniors",
+        "cardio",
+        "training"
+      ]
+    },
+    {
+      "query": "arthritis gloves compression",
+      "title": "Arthritis Compression Gloves",
+      "desc": "Gloves providing warmth and gentle compression for arthritic hands.",
+      "tags": [
+        "arthritis",
+        "pain",
+        "seniors"
+      ]
+    },
+    {
+      "query": "protein powder seniors",
+      "title": "Protein Powder for Seniors",
+      "desc": "Easy-mix protein supplement for muscle building and recovery.",
+      "tags": [
+        "protein",
+        "muscle",
+        "building"
+      ]
+    },
+    {
+      "query": "standing desk converter",
+      "title": "Standing Desk Converter",
+      "desc": "Adjustable platform to alternate between sitting and standing work.",
+      "tags": [
+        "home",
+        "workout",
+        "mobility"
+      ]
+    },
+    {
+      "query": "balance bike adults",
+      "title": "Balance Bike for Adults",
+      "desc": "Low-seat cycling trainer to improve core stability safely.",
+      "tags": [
+        "balance",
+        "adults",
+        "safely"
+      ]
+    },
+    {
+      "query": "water bottle with time markers",
+      "title": "Water Bottle with Time Markers",
+      "desc": "Hydration tracker bottle for staying hydrated throughout the day.",
+      "tags": [
+        "stay",
+        "seniors"
+      ]
+    },
+    {
+      "query": "resistance loop bands set",
+      "title": "Resistance Loop Bands Set",
+      "desc": "Circular resistance bands in multiple strengths for training.",
+      "tags": [
+        "resistance",
+        "strength",
+        "home"
+      ]
+    },
+    {
+      "query": "foam roller muscle recovery",
+      "title": "Foam Roller Muscle Recovery",
+      "desc": "Self-massage tool for releasing muscle tension after exercise.",
+      "tags": [
+        "muscle",
+        "after",
+        "exercise"
+      ]
+    },
+    {
+      "query": "senior fitness tracker watch",
+      "title": "Senior Fitness Tracker Watch",
+      "desc": "Wearable device tracking steps, heart rate, and daily activity.",
+      "tags": [
+        "fitness",
+        "seniors"
+      ]
+    },
+    {
+      "query": "gentle yoga DVD",
+      "title": "Gentle Yoga DVD",
+      "desc": "Video instruction for low-impact flexibility and balance routines.",
+      "tags": [
+        "gentle",
+        "routine",
+        "exercise"
+      ]
+    },
+    {
+      "query": "fall alert pendant",
+      "title": "Fall Alert Pendant",
+      "desc": "Wearable emergency device for seniors living independently at home.",
+      "tags": [
+        "falls",
+        "elderly",
+        "safe"
+      ]
+    },
+    {
+      "query": "elliptical machine home",
+      "title": "Elliptical Machine Home",
+      "desc": "Low-impact cardio machine for safe indoor aerobic exercise.",
+      "tags": [
+        "home",
+        "aerobics",
+        "impact"
+      ]
+    },
+    {
+      "query": "anti-slip floor mat",
+      "title": "Anti-Slip Floor Mat",
+      "desc": "Protective mat to prevent slips during home exercise routines.",
+      "tags": [
+        "safely",
+        "home",
+        "prevent"
+      ]
+    },
+    {
+      "query": "recumbent exercise bike",
+      "title": "Recumbent Exercise Bike",
+      "desc": "Seated stationary bike for comfortable low-impact cardio training.",
+      "tags": [
+        "cardio",
+        "home"
+      ]
+    },
+    {
+      "query": "back support belt",
+      "title": "Back Support Belt",
+      "desc": "Lumbar support brace for maintaining proper posture during activity.",
+      "tags": [
+        "pain",
+        "strengthen"
+      ]
+    },
+    {
+      "query": "senior grip trainer",
+      "title": "Senior Grip Trainer",
+      "desc": "Hand strengthener for improving grip strength and finger mobility.",
+      "tags": [
+        "strength",
+        "seniors",
+        "training"
+      ]
+    },
+    {
+      "query": "mobility scooter cushion",
+      "title": "Mobility Scooter Cushion",
+      "desc": "Padded seat cushion for comfort during daily mobility use.",
+      "tags": [
+        "mobility",
+        "elderly"
+      ]
+    },
+    {
+      "query": "walking cane adjustable",
+      "title": "Adjustable Walking Cane",
+      "desc": "Lightweight cane with height adjustment for stable walking support.",
+      "tags": [
+        "walking",
+        "elderly",
+        "safely"
+      ]
+    },
+    {
+      "query": "rowing machine compact",
+      "title": "Compact Rowing Machine",
+      "desc": "Space-saving rower for full-body cardio and strength workouts.",
+      "tags": [
+        "training",
+        "cardio",
+        "home"
+      ]
+    },
+    {
+      "query": "seated exercise bike",
+      "title": "Seated Exercise Bike",
+      "desc": "Chair-based stationary bike for comfortable low-impact aerobics.",
+      "tags": [
+        "seated",
+        "aerobics",
+        "home"
+      ]
+    },
+    {
+      "query": "elastic resistance bands",
+      "title": "Elastic Resistance Bands",
+      "desc": "Stretchy bands for progressive resistance and mobility training.",
+      "tags": [
+        "resistance",
+        "training",
+        "strength"
+      ]
+    },
+    {
+      "query": "blood pressure monitor",
+      "title": "Blood Pressure Monitor",
+      "desc": "Home device for monitoring blood pressure health regularly.",
+      "tags": [
+        "blood"
+      ]
+    },
+    {
+      "query": "standing balance bar",
+      "title": "Standing Balance Bar",
+      "desc": "Wall-mounted bar for support during balance and strength exercises.",
+      "tags": [
+        "balance",
+        "safely",
+        "home"
+      ]
+    },
+    {
+      "query": "exercise ball chair",
+      "title": "Exercise Ball Chair",
+      "desc": "Inflatable ball with base for seated core and balance work.",
+      "tags": [
+        "chair",
+        "balance",
+        "strength"
+      ]
+    },
+    {
+      "query": "knee walker scooter",
+      "title": "Knee Walker Scooter",
+      "desc": "Four-wheeled mobility device for weight-free movement support.",
+      "tags": [
+        "mobility",
+        "elderly",
+        "safely"
+      ]
+    },
+    {
+      "query": "protein snack bar",
+      "title": "Protein Snack Bar",
+      "desc": "Convenient nutrition bar with protein for muscle recovery.",
+      "tags": [
+        "protein",
+        "after"
+      ]
+    },
+    {
+      "query": "water aerobics resistance",
+      "title": "Water Aerobics Resistance",
+      "desc": "Equipment for low-impact water exercise and cardio training.",
+      "tags": [
+        "aerobics",
+        "impact",
+        "training"
+      ]
+    },
+    {
+      "query": "posture corrector brace",
+      "title": "Posture Corrector Brace",
+      "desc": "Shoulder support device to encourage proper alignment while moving.",
+      "tags": [
+        "strengthen",
+        "safely"
+      ]
+    },
+    {
+      "query": "muscle recovery drink",
+      "title": "Muscle Recovery Drink",
+      "desc": "Post-workout beverage with carbs and protein for muscle repair.",
+      "tags": [
+        "muscle",
+        "after"
+      ]
+    },
+    {
+      "query": "resistance band door anchor",
+      "title": "Resistance Band Door Anchor",
+      "desc": "Attachment allowing resistance band exercises using any doorway.",
+      "tags": [
+        "resistance",
+        "home",
+        "training"
+      ]
+    },
+    {
+      "query": "standing desk mat",
+      "title": "Standing Desk Mat",
+      "desc": "Cushioned mat to reduce fatigue during prolonged standing work.",
+      "tags": [
+        "home",
+        "workout"
+      ]
+    },
+    {
+      "query": "senior home safety grab bar",
+      "title": "Home Safety Grab Bar",
+      "desc": "Wall-mounted bar for secure handholds in bathrooms and hallways.",
+      "tags": [
+        "home",
+        "safely",
+        "prevent"
+      ]
+    },
+    {
+      "query": "light dumbbell set",
+      "title": "Light Dumbbell Set",
+      "desc": "Lightweight weights for beginners starting strength training safely.",
+      "tags": [
+        "weights",
+        "beginners",
+        "strength"
+      ]
+    },
+    {
+      "query": "senior cardio workout DVD",
+      "title": "Senior Cardio Workout DVD",
+      "desc": "Video instruction for low-impact aerobic exercise routines.",
+      "tags": [
+        "cardio",
+        "workout",
+        "seniors"
+      ]
+    },
+    {
+      "query": "adult fitness balance board",
+      "title": "Adult Fitness Balance Board",
+      "desc": "Wobble platform for core strengthening and balance training.",
+      "tags": [
+        "balance",
+        "adults",
+        "strengthen"
+      ]
+    },
+    {
+      "query": "lower body resistance bands",
+      "title": "Lower Body Resistance Bands",
+      "desc": "Resistance loops for leg and glute strengthening exercises.",
+      "tags": [
+        "lower",
+        "resistance",
+        "strength"
+      ]
+    },
+    {
+      "query": "muscle building nutrition book",
+      "title": "Muscle Building Nutrition Book",
+      "desc": "Guide to foods and supplements for muscle development.",
+      "tags": [
+        "muscle",
+        "build"
+      ]
+    },
+    {
+      "query": "home gym weight set",
+      "title": "Home Gym Weight Set",
+      "desc": "Complete dumbbell and barbell set for home strength training.",
+      "tags": [
+        "home",
+        "weights",
+        "strength"
+      ]
+    },
+    {
+      "query": "yoga blocks props",
+      "title": "Yoga Blocks Props",
+      "desc": "Support aids for safe alignment during yoga stretching.",
+      "tags": [
+        "exercise",
+        "home",
+        "safely"
+      ]
+    },
+    {
+      "query": "resistance band knee strengthening",
+      "title": "Resistance Band Knee Strengthening",
+      "desc": "Resistance loops for targeted knee and leg strengthening work.",
+      "tags": [
+        "knees",
+        "resistance",
+        "strengthen"
+      ]
+    },
+    {
+      "query": "elderly meal replacement",
+      "title": "Elderly Meal Replacement",
+      "desc": "Nutritional shake formulated for senior dietary needs.",
+      "tags": [
+        "elderly"
+      ]
+    },
+    {
+      "query": "strength training for older adults",
+      "title": "Strength Training for Older Adults",
+      "desc": "Comprehensive guide to building strength safely after age sixty.",
+      "tags": [
+        "strength",
+        "older",
+        "adults"
+      ]
+    },
+    {
+      "query": "indoor walking mat",
+      "title": "Indoor Walking Mat",
+      "desc": "Cushioned mat surface for low-impact walking exercise indoors.",
+      "tags": [
+        "walking",
+        "home",
+        "impact"
+      ]
+    },
+    {
+      "query": "joint replacement recovery",
+      "title": "Joint Replacement Recovery",
+      "desc": "Exercise guide for rehabilitation after joint surgery.",
+      "tags": [
+        "replacement",
+        "strengthen"
+      ]
+    },
+    {
+      "query": "senior diet nutrition plan",
+      "title": "Senior Diet Nutrition Plan",
+      "desc": "Meal planning guide focusing on nutritious food choices.",
+      "tags": [
+        "foods",
+        "seniors"
+      ]
+    },
+    {
+      "query": "light weight kettlebell",
+      "title": "Light Weight Kettlebell",
+      "desc": "Small kettlebell for functional strength training exercises.",
+      "tags": [
+        "weights",
+        "strength",
+        "training"
+      ]
+    },
+    {
+      "query": "senior workout clothes",
+      "title": "Senior Workout Clothes",
+      "desc": "Comfortable athletic wear designed for older exercisers.",
+      "tags": [
+        "workout",
+        "seniors"
+      ]
+    },
+    {
+      "query": "reduced impact aerobics",
+      "title": "Reduced Impact Aerobics",
+      "desc": "Video or guide for low-impact cardio exercise routines.",
+      "tags": [
+        "impact",
+        "aerobics",
+        "reduce"
+      ]
+    }
+  ]
+}
