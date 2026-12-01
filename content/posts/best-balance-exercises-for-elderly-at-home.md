@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Most balance guides for older adults list the same five exercises, tell you to hold a chair, and call it a day. That's not useless advice. It's just incomplete in ways that matter.
 
-Here's what usually gets left out: balance isn't one thing. It's a system. Your inner ear, your vision, the pressure sensors in your feet and ankles, your hip muscles, your brain processing all of it simultaneously. When someone falls, it's rarely because they failed at one of these. It's because two or three weakened at the same time and there was nothing to catch the gap. So training "balance" by standing on one leg for 30 seconds while gripping a countertop isn't wrong, it's just training a very narrow slice of a wide system.
+Here's what usually gets left out: balance isn't one thing. It's a system. Your inner ear, your vision, the pressure sensors in your feet and ankles, your hip muscles, your brain processing all of it simultaneously. When someone falls, it's rarely because they failed at one of these. It's because two or three weakened at the same time and there was nothing to catch the gap. So training "balance" by standing on one leg for 30 seconds while gripping a countertop isn't wrong, it's just training a very narrow slice of a wide system. For how often falls turn deadly where you live, see our [senior fall deaths by state](/senior-fall-deaths-by-state/) table from CDC data.
 
 This article is about training the whole thing, at home, without equipment you don't already have.
 

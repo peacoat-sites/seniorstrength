@@ -43,5 +43,17 @@
       "bathroom"
     ],
     "desc": "Room-by-room home safety and health steps that lower fall risk, with a free PDF."
+  },
+  {
+    "label": "Fall Deaths by State",
+    "url": "/senior-fall-deaths-by-state/",
+    "icon": "📊",
+    "match": [
+      "fall",
+      "balance",
+      "steady",
+      "stability"
+    ],
+    "desc": "How your state compares on senior falls, from CDC data."
   }
 ]

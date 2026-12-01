@@ -1,0 +1,517 @@
+{
+ "title": "Older Adult Fall Deaths by State, 2024",
+ "as_of": "CDC fall death data for 2018-2024 and BRFSS 2020/2022, retrieved 2026-12-01",
+ "source": "CDC National Center for Health Statistics (fall deaths) and CDC Behavioral Risk Factor Surveillance System via the Healthy Aging Data Portal",
+ "source_url": "https://www.cdc.gov/falls/data-research/index.html",
+ "findings": [
+  "43,196 adults 65 and older died from falls in 2024, up 32% from 32,731 in 2018.",
+  "Highest fall death rates per 100,000 older adults (age-adjusted): Wisconsin (181.0), Minnesota (158.7), Vermont (148.2). Lowest: Alabama (28.6), New Jersey (38.2), California (41.3).",
+  "The fall death rate for older adults rose in 45 of 51 places (the 50 states and DC) between 2018 and 2024.",
+  "In CDC's 2020 survey, 10.1% of adults 65 and older said they had fallen and been injured in the past year, about 1 in 10. State rates ranged from 7.6% to 13.8%.",
+  "31.0% of adults 65 and older reported no leisure-time physical activity in the past month (2022). CDC lists lower-body weakness and balance problems among the fall risk factors that can be changed."
+ ],
+ "bars": {
+  "title": "Highest fall death rates for adults 65+, 2024 (per 100,000, age-adjusted)",
+  "items": [
+   {
+    "label": "Wisconsin",
+    "value": 181.0,
+    "display": "181.0"
+   },
+   {
+    "label": "Minnesota",
+    "value": 158.7,
+    "display": "158.7"
+   },
+   {
+    "label": "Vermont",
+    "value": 148.2,
+    "display": "148.2"
+   },
+   {
+    "label": "Maine",
+    "value": 144.5,
+    "display": "144.5"
+   },
+   {
+    "label": "Oklahoma",
+    "value": 140.6,
+    "display": "140.6"
+   },
+   {
+    "label": "Oregon",
+    "value": 127.1,
+    "display": "127.1"
+   },
+   {
+    "label": "Rhode Island",
+    "value": 126.7,
+    "display": "126.7"
+   },
+   {
+    "label": "Iowa",
+    "value": 122.2,
+    "display": "122.2"
+   },
+   {
+    "label": "Idaho",
+    "value": 121.9,
+    "display": "121.9"
+   },
+   {
+    "label": "South Dakota",
+    "value": 117.5,
+    "display": "117.5"
+   },
+   {
+    "label": "New Hampshire",
+    "value": 110.8,
+    "display": "110.8"
+   },
+   {
+    "label": "North Carolina",
+    "value": 107.4,
+    "display": "107.4"
+   }
+  ]
+ },
+ "note": "Fall deaths and rates cover adults 65 and older and come from death certificates (CDC WONDER, as published on CDC's older adult falls data page). Rates are age-adjusted per 100,000 residents 65 and older, so states with older populations are not penalized. The fall-injury and inactivity columns are self-reported shares of adults 65 and older from CDC's Behavioral Risk Factor Surveillance System (2020 and 2022, the latest years published for those questions). Differences between states partly reflect how deaths are coded on death certificates.",
+ "search_placeholder": "Search your state…",
+ "columns": [
+  {
+   "key": "state",
+   "label": "State",
+   "primary": true
+  },
+  {
+   "key": "deaths",
+   "label": "Fall deaths 2024"
+  },
+  {
+   "key": "rate",
+   "label": "Deaths per 100k (65+)"
+  },
+  {
+   "key": "chg",
+   "label": "Rate change since 2018"
+  },
+  {
+   "key": "fall",
+   "label": "Fell and injured (2020)"
+  },
+  {
+   "key": "inact",
+   "label": "No exercise (2022)"
+  }
+ ],
+ "rows": [
+  {
+   "state": "Wisconsin",
+   "deaths": "1,820",
+   "rate": "181.0",
+   "chg": "+15%",
+   "fall": "8.5%",
+   "inact": "28.4%"
+  },
+  {
+   "state": "Minnesota",
+   "deaths": "1,541",
+   "rate": "158.7",
+   "chg": "+28%",
+   "fall": "8.8%",
+   "inact": "26.7%"
+  },
+  {
+   "state": "Vermont",
+   "deaths": "182",
+   "rate": "148.2",
+   "chg": "+4%",
+   "fall": "9.2%",
+   "inact": "27.6%"
+  },
+  {
+   "state": "Maine",
+   "deaths": "413",
+   "rate": "144.5",
+   "chg": "+2%",
+   "fall": "9.5%",
+   "inact": "30.0%"
+  },
+  {
+   "state": "Oklahoma",
+   "deaths": "860",
+   "rate": "140.6",
+   "chg": "+33%",
+   "fall": "9.8%",
+   "inact": "39.3%"
+  },
+  {
+   "state": "Oregon",
+   "deaths": "926",
+   "rate": "127.1",
+   "chg": "+24%",
+   "fall": "10.0%",
+   "inact": "23.3%"
+  },
+  {
+   "state": "Rhode Island",
+   "deaths": "255",
+   "rate": "126.7",
+   "chg": "+15%",
+   "fall": "8.6%",
+   "inact": "31.3%"
+  },
+  {
+   "state": "Iowa",
+   "deaths": "712",
+   "rate": "122.2",
+   "chg": "+42%",
+   "fall": "8.5%",
+   "inact": "34.9%"
+  },
+  {
+   "state": "Idaho",
+   "deaths": "355",
+   "rate": "121.9",
+   "chg": "+47%",
+   "fall": "9.0%",
+   "inact": "27.7%"
+  },
+  {
+   "state": "South Dakota",
+   "deaths": "183",
+   "rate": "117.5",
+   "chg": "+36%",
+   "fall": "9.4%",
+   "inact": "31.5%"
+  },
+  {
+   "state": "New Hampshire",
+   "deaths": "286",
+   "rate": "110.8",
+   "chg": "+1%",
+   "fall": "8.9%",
+   "inact": "27.1%"
+  },
+  {
+   "state": "North Carolina",
+   "deaths": "1,798",
+   "rate": "107.4",
+   "chg": "+38%",
+   "fall": "10.9%",
+   "inact": "28.4%"
+  },
+  {
+   "state": "Colorado",
+   "deaths": "863",
+   "rate": "107.0",
+   "chg": "-5%",
+   "fall": "10.6%",
+   "inact": "21.3%"
+  },
+  {
+   "state": "Utah",
+   "deaths": "364",
+   "rate": "104.7",
+   "chg": "+52%",
+   "fall": "10.5%",
+   "inact": "24.0%"
+  },
+  {
+   "state": "Massachusetts",
+   "deaths": "1,246",
+   "rate": "102.2",
+   "chg": "+48%",
+   "fall": "10.3%",
+   "inact": "28.6%"
+  },
+  {
+   "state": "Tennessee",
+   "deaths": "1,069",
+   "rate": "97.6",
+   "chg": "+47%",
+   "fall": "9.8%",
+   "inact": "39.0%"
+  },
+  {
+   "state": "Ohio",
+   "deaths": "1,959",
+   "rate": "97.2",
+   "chg": "+43%",
+   "fall": "10.5%",
+   "inact": "33.3%"
+  },
+  {
+   "state": "West Virginia",
+   "deaths": "332",
+   "rate": "96.9",
+   "chg": "+4%",
+   "fall": "11.6%",
+   "inact": "40.5%"
+  },
+  {
+   "state": "Washington",
+   "deaths": "1,143",
+   "rate": "96.7",
+   "chg": "+10%",
+   "fall": "10.7%",
+   "inact": "22.9%"
+  },
+  {
+   "state": "Montana",
+   "deaths": "195",
+   "rate": "96.5",
+   "chg": "+12%",
+   "fall": "8.3%",
+   "inact": "26.2%"
+  },
+  {
+   "state": "Pennsylvania",
+   "deaths": "2,305",
+   "rate": "93.5",
+   "chg": "+40%",
+   "fall": "10.8%",
+   "inact": "33.3%"
+  },
+  {
+   "state": "Kansas",
+   "deaths": "450",
+   "rate": "92.8",
+   "chg": "+16%",
+   "fall": "10.0%",
+   "inact": "30.6%"
+  },
+  {
+   "state": "Michigan",
+   "deaths": "1,554",
+   "rate": "91.4",
+   "chg": "+36%",
+   "fall": "10.6%",
+   "inact": "30.8%"
+  },
+  {
+   "state": "Missouri",
+   "deaths": "926",
+   "rate": "87.4",
+   "chg": "+26%",
+   "fall": "10.2%",
+   "inact": "34.4%"
+  },
+  {
+   "state": "Arizona",
+   "deaths": "1,194",
+   "rate": "86.3",
+   "chg": "+2%",
+   "fall": "10.0%",
+   "inact": "29.8%"
+  },
+  {
+   "state": "Maryland",
+   "deaths": "822",
+   "rate": "82.1",
+   "chg": "+21%",
+   "fall": "8.6%",
+   "inact": "28.8%"
+  },
+  {
+   "state": "Florida",
+   "deaths": "4,093",
+   "rate": "82.0",
+   "chg": "+23%",
+   "fall": "9.7%",
+   "inact": "29.2%"
+  },
+  {
+   "state": "Wyoming",
+   "deaths": "78",
+   "rate": "81.0",
+   "chg": "-28%",
+   "fall": "10.9%",
+   "inact": "28.7%"
+  },
+  {
+   "state": "North Dakota",
+   "deaths": "109",
+   "rate": "80.3",
+   "chg": "+43%",
+   "fall": "8.2%",
+   "inact": "31.8%"
+  },
+  {
+   "state": "Mississippi",
+   "deaths": "361",
+   "rate": "78.0",
+   "chg": "+40%",
+   "fall": "9.9%",
+   "inact": "40.1%"
+  },
+  {
+   "state": "South Carolina",
+   "deaths": "696",
+   "rate": "76.5",
+   "chg": "+15%",
+   "fall": "9.9%",
+   "inact": "31.7%"
+  },
+  {
+   "state": "Alaska",
+   "deaths": "57",
+   "rate": "73.3",
+   "chg": "+60%",
+   "fall": "11.9%",
+   "inact": "29.6%"
+  },
+  {
+   "state": "Nevada",
+   "deaths": "342",
+   "rate": "71.5",
+   "chg": "+4%",
+   "fall": "13.8%",
+   "inact": "30.8%"
+  },
+  {
+   "state": "Nebraska",
+   "deaths": "218",
+   "rate": "68.3",
+   "chg": "-1%",
+   "fall": "8.3%",
+   "inact": "30.8%"
+  },
+  {
+   "state": "Illinois",
+   "deaths": "1,412",
+   "rate": "67.5",
+   "chg": "+35%",
+   "fall": "7.6%",
+   "inact": "30.9%"
+  },
+  {
+   "state": "Indiana",
+   "deaths": "721",
+   "rate": "66.7",
+   "chg": "+47%",
+   "fall": "10.3%",
+   "inact": "36.0%"
+  },
+  {
+   "state": "Kentucky",
+   "deaths": "471",
+   "rate": "66.4",
+   "chg": "+40%",
+   "fall": "12.5%",
+   "inact": "32.5%"
+  },
+  {
+   "state": "Virginia",
+   "deaths": "903",
+   "rate": "65.4",
+   "chg": "-5%",
+   "fall": "9.9%",
+   "inact": "28.8%"
+  },
+  {
+   "state": "New Mexico",
+   "deaths": "248",
+   "rate": "64.8",
+   "chg": "-37%",
+   "fall": "12.6%",
+   "inact": "27.3%"
+  },
+  {
+   "state": "Connecticut",
+   "deaths": "434",
+   "rate": "64.6",
+   "chg": "+21%",
+   "fall": "7.7%",
+   "inact": "30.7%"
+  },
+  {
+   "state": "Texas",
+   "deaths": "2,253",
+   "rate": "60.3",
+   "chg": "+11%",
+   "fall": "11.4%",
+   "inact": "34.5%"
+  },
+  {
+   "state": "Arkansas",
+   "deaths": "290",
+   "rate": "57.2",
+   "chg": "+30%",
+   "fall": "11.0%",
+   "inact": "39.4%"
+  },
+  {
+   "state": "Georgia",
+   "deaths": "855",
+   "rate": "57.1",
+   "chg": "+18%",
+   "fall": "9.0%",
+   "inact": "34.1%"
+  },
+  {
+   "state": "District of Columbia",
+   "deaths": "49",
+   "rate": "55.2",
+   "chg": "-3%",
+   "fall": "10.7%",
+   "inact": "25.7%"
+  },
+  {
+   "state": "Hawaii",
+   "deaths": "175",
+   "rate": "54.7",
+   "chg": "+1%",
+   "fall": "8.5%",
+   "inact": "24.5%"
+  },
+  {
+   "state": "New York",
+   "deaths": "1,880",
+   "rate": "52.2",
+   "chg": "+19%",
+   "fall": "10.3%",
+   "inact": "31.3%"
+  },
+  {
+   "state": "Delaware",
+   "deaths": "98",
+   "rate": "50.9",
+   "chg": "+27%",
+   "fall": "11.3%",
+   "inact": "28.5%"
+  },
+  {
+   "state": "Louisiana",
+   "deaths": "351",
+   "rate": "49.2",
+   "chg": "+14%",
+   "fall": "10.3%",
+   "inact": "38.2%"
+  },
+  {
+   "state": "California",
+   "deaths": "2,497",
+   "rate": "41.3",
+   "chg": "+3%",
+   "fall": "10.4%",
+   "inact": "26.1%"
+  },
+  {
+   "state": "New Jersey",
+   "deaths": "608",
+   "rate": "38.2",
+   "chg": "+29%",
+   "fall": "9.9%",
+   "inact": "29.3%"
+  },
+  {
+   "state": "Alabama",
+   "deaths": "244",
+   "rate": "28.6",
+   "chg": "+2%",
+   "fall": "8.3%",
+   "inact": "39.4%"
+  }
+ ]
+}
