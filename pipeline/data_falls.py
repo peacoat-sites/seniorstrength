@@ -24,12 +24,21 @@ def brfss(q):
     return int(yr), {('United States' if r['locationabbr'] == 'US' else r['locationdesc']): float(r['data_value']) for r in rs if r.get('data_value')}
 
 
+CACHE = Path('pipeline/cache/cdc_fall_deaths.json')
+m, errs = None, []
 for y in range(date.today().year, date.today().year - 5, -1):
     try:
         m = get(MAP.format(y=y))
         break
-    except Exception:
-        continue
+    except Exception as e:
+        errs.append(f'{y}: {e}')
+if m:
+    CACHE.parent.mkdir(parents=True, exist_ok=True)
+    CACHE.write_text(json.dumps({'data': m['data']}), encoding='utf-8')
+else:
+    # cdc.gov blocks some cloud runner IPs; fall deaths only change yearly, so reuse the last copy fetched from a normal connection
+    print('::warning::CDC fall death file unreachable (' + '; '.join(errs[-2:]) + '), using pipeline/cache copy')
+    m = json.loads(CACHE.read_text(encoding='utf-8'))
 d = {}
 for r in m['data']:
     d.setdefault(int(r['Year']), {})[r['Location']] = (float(r['Age Adjusted Rate per 100,000']), int(str(r['Number of Deaths']).replace(',', '')))
