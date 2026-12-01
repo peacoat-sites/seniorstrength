@@ -51,7 +51,7 @@ The situations where I'd confidently recommend ankle weights for older adults ar
 
 **Low chair exercises and bed mobility.** Anyone doing ankle pumps, heel slides, or quad sets post-surgery or during recovery can often use very light cuffs (0.5-1 lb) to maintain muscle activation. That said, this should really be guided by a physical therapist, not self-prescribed from an article.
 
-Where I'd tell you to skip the ankle weight entirely: walking, any exercise that involves balance, stair climbing, and anything that makes you feel even slightly unsteady. I had a client, a 72-year-old retired teacher, who had been walking her neighborhood with 2-pound ankle weights for six months because a neighbor told her it would "tone her legs." Her gait had shifted noticeably, and she'd had two near-falls she hadn't connected to the weights at all. We took them off, spent three weeks on body-weight hip work, and her stability came back fast. She felt the difference within two weeks.
+Skip the ankle weight entirely for walking, any exercise that involves balance, stair climbing, and anything that makes you feel even slightly unsteady. A common pattern is someone who walks around the neighborhood with 2-pound cuffs because a friend said it would tone the legs. Stride and hip movement shift, and the first sign is often a couple of near-trips that nobody connects to the weights. If you have been walking with cuffs, take them off and watch whether your steps feel steadier. Swap in body-weight hip work such as side-lying leg lifts, and save the cuffs for seated or lying exercises.
 
 ## The Weight Question
 
@@ -69,7 +69,7 @@ Most guidelines, including those from the American College of Sports Medicine, s
 | Stair climbing | No | 0 lbs | Avoid entirely |
 | Aqua aerobics | Conditional | 1-2 lbs | Water reduces fall risk; buoyancy offsets some load |
 
-One thing nobody warns you about when you first start using cuffs: the velcro wears out faster than the weight itself. The $12 pair from a discount store will have you re-fastening every few minutes by month two. Brands like Bala, Cap Barbell, and Gaiam make versions with reinforced closures. Current retail prices (as of July 2026) run from about $15 for basic neoprene cuffs up to $45 for adjustable sets. The adjustable ones are worth the extra cost if you're serious, since jumping from 1 lb straight to 3 lbs because the lighter option isn't challenging enough is one of the most common mistakes I see.
+One thing product pages rarely mention: the velcro on cheap cuffs can wear out faster than the weight itself. Before you buy, check that the closure is wide and reinforced, and test it by fastening and unfastening it several times. Brands like Bala, Cap Barbell, and Gaiam make versions with reinforced closures. Current retail prices (as of July 2026) run from about $15 for basic neoprene cuffs up to $45 for adjustable sets. The adjustable ones are worth the extra cost if you're serious, since jumping from 1 lb straight to 3 lbs because the lighter option isn't challenging enough is one of the most common mistakes people make.
 
 ## Medical Conditions That Change the Calculus
 
@@ -77,7 +77,7 @@ Osteoporosis and ankle weights make for an uncomfortable combination. Not becaus
 
 Hip replacement history is the other major flag. The specific movement restrictions after total hip arthroplasty vary by surgical approach (anterior vs. posterior), but most surgeons maintain restrictions for 6-12 weeks, and some activities carry ongoing caution. Adding external resistance at the ankle during the healing period changes the torque through that hip joint. Your surgical team should weigh in, full stop.
 
-Peripheral neuropathy deserves mention too. If your proprioception is already compromised, you're relying more heavily on visual cues to maintain balance. Adding ankle weights in any standing context makes a challenging situation harder. The research here is less settled than I'd like, but clinically, I'm more conservative with neuropathy patients than with anyone else.
+Peripheral neuropathy deserves mention too. If your proprioception is already compromised, you're relying more heavily on visual cues to maintain balance. Adding ankle weights in any standing context makes a challenging situation harder. The research here is less settled than it could be, so the safer approach is to be more conservative with neuropathy than with any other condition. Keep ankle weights to seated or lying exercises, and ask your doctor or physical therapist before trying anything standing.
 
 ## A Practical Framework for Getting Started
 
@@ -87,7 +87,7 @@ Start with 0.5-1 lb and spend at least two weeks there before considering an inc
 
 Do your ankle-weight exercises at the beginning of your session, not the end. Tired muscles make sloppy form, and sloppy form is where injuries live.
 
-Work through the full range of motion slowly. A controlled 3-second lift and 3-second lower beats a quick kick every time, and it's better for the joints. The first time I really applied slow eccentrics consistently with an older client, she told me the exercises "felt completely different" by week two. They were harder. That's the point.
+Work through the full range of motion slowly. A controlled 3-second lift and 3-second lower beats a quick kick every time, and it's better for the joints. Slowing the lowering phase, known as the eccentric phase, is where many people notice the biggest change. The same exercise can feel completely different within a couple of weeks. It will be harder. That's the point.
 
 If anything feels unstable, take the weight off. That's not failure; that's correct judgment.
 

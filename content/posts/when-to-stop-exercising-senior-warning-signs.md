@@ -27,7 +27,7 @@ faqs:
     a: "Mild symptoms like a mild headache or feeling slightly 'off' are judgment calls. But if you have a fever, active chest symptoms, significant fatigue, or any active infection, skip it. Exercising with a fever in particular raises your core temperature and cardiac demand simultaneously, and in older adults that combination can escalate quickly. There's no workout worth that risk."
 ---
 
-Many older adults are afraid of stopping too soon. They push through discomfort because they've been told exercise is supposed to be hard, and they don't want to seem like they're making excuses. I get it. But after years of working with adults in their 60s, 70s, and 80s, I'll be honest: the mistake I see far more often is the opposite. People ignore warning signs that are genuinely serious, and sometimes that costs them dearly.
+Many older adults are afraid of stopping too soon. They push through discomfort because they've been told exercise is supposed to be hard, and they don't want to seem like they're making excuses. That worry is understandable. But the more common and more costly mistake is the opposite one: ignoring warning signs that are genuinely serious. Hard effort and a warning sign feel different, and learning that difference is worth the time.
 
 Consider a situation that illustrates why this matters. For example, a 71-year-old adult halfway through a light [resistance circuit](https://www.amazon.com/s?k=resistance+circuit+equipment+seniors&tag=contentportfo-20) might mention that a left arm feels "a little strange." The person almost doesn't say anything. They had been told that mild discomfort was normal. What they were feeling wasn't normal. Stopping immediately and sitting down is the right call, and in a case like this, the person could be in an ambulance within 20 minutes. A cardiac event is exactly what that symptom pattern can signal. Recovery is possible, but the outcome could be very different if someone pushes through that "mild discomfort" for another 30 minutes.
 
@@ -51,7 +51,7 @@ This is where the judgment calls live, and I'll be honest: the research here is 
 
 **Dizziness or lightheadedness.** This one is common and commonly dismissed. Some dizziness when you stand up quickly is postural hypotension and is fairly benign, especially if it resolves within 15 to 20 seconds. But dizziness that hits you mid-exercise, while you're already moving? That's different. If dizziness occurs during exercise, stop completely and sit down for a full two minutes. If it clears quickly and doesn't return, you might continue at a lighter intensity. If it lingers, stop for the day.
 
-**Pain that's sharp, not burning.** Here's the distinction I teach every client: muscle fatigue burns. Joints that are being worked feel pressure. Neither of those is reason to stop, as long as the intensity is appropriate. But sharp pain, stabbing pain, pain that makes you flinch or hold your breath, that is your body flagging something structural. For example, allowing someone to continue through what they describe as "a little sharp feeling" in a knee can have serious consequences. What feels minor can turn out to be a small meniscal tear that becomes a bigger one. Sharp pain during movement is always a reason to stop.
+**Pain that's sharp, not burning.** Here's the distinction to learn: muscle fatigue burns. Joints that are being worked feel pressure. Neither of those is reason to stop, as long as the intensity is appropriate. But sharp pain, stabbing pain, pain that makes you flinch or hold your breath, that is your body flagging something structural. For example, if you keep going through what feels like "a little sharp feeling" in a knee, the consequences can be serious. What feels minor can turn out to be a small meniscal tear that becomes a bigger one. Sharp pain during movement is always a reason to stop.
 
 **Nausea during exercise.** Mild nausea can happen with overexertion. Actual vomiting or severe nausea in someone exercising at a moderate intensity is not normal, and in older adults it can be a sign of cardiac stress. Stop, hydrate cautiously, and if it doesn't resolve in five minutes, get medical attention.
 
@@ -65,7 +65,7 @@ Unusual fatigue often appears as a pre-event symptom in older adults, especially
 
 This doesn't mean every tired day is a cardiac warning. You might be under-sleeping, fighting a mild illness, or simply overdoing it. But if the fatigue is accompanied by anything else (slightly more breathlessness than normal, a vague feeling of unwellness), I'd call your doctor that day, not next week.
 
-Here's a comparison of fatigue types that I use when explaining this to clients:
+Here's a comparison of fatigue types that can help you sort out what you're feeling:
 
 | Type of fatigue | Characteristics | What to do |
 |---|---|---|
@@ -74,7 +74,7 @@ Here's a comparison of fatigue types that I use when explaining this to clients:
 | Unusual disproportionate fatigue | Far more tired than effort warrants, during your normal routine | Stop activity, call doctor same day |
 | Fatigue plus other symptoms | Any combination with dizziness, nausea, arm discomfort, breathlessness | Stop immediately, call 911 or seek urgent care |
 
-## The Mistakes I See Constantly
+## The Most Common Mistakes
 
 That scenario is one example. Here is another common pattern: someone notices that their balance feels off during a session, maybe they wobble on a single-leg stand they normally handle fine, and they chalk it up to a "bad day." They finish the workout. They go home. The next day they feel fine. And they never mention it to their doctor.
 
@@ -90,7 +90,7 @@ For example, if a 70-year-old with well-managed hypertension experiences dizzine
 
 ## A Note on Medications and Exercise
 
-This deserves its own conversation, honestly, but briefly: if you're on beta-blockers, ACE inhibitors, diuretics, or any blood pressure medication, your physiological response to exercise is different from someone who isn't. Your heart rate will not rise the same way. Your RPE (rate of perceived exertion) becomes more important than your pulse as a guide. And some side effects, dizziness, unusual fatigue, lightheadedness, overlap with the warning signs above in ways that require medical guidance to sort out. Anyone on these medications should tell their trainer exactly what they are taking. I can't count the number of times I've discovered mid-session that a client was on a new medication that directly affected how we should be reading their symptoms.
+This deserves its own conversation, but briefly: if you're on beta-blockers, ACE inhibitors, diuretics, or any blood pressure medication, your physiological response to exercise is different from someone who isn't. Your heart rate will not rise the same way. Your RPE (rate of perceived exertion) becomes more important than your pulse as a guide. And some side effects, dizziness, unusual fatigue, lightheadedness, overlap with the warning signs above in ways that require medical guidance to sort out. Anyone on these medications should tell their trainer exactly what they are taking, and should mention any new prescription or dose change right away, since a new medication can change how your symptoms should be read.
 
 ## Sources
 

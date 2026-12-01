@@ -41,7 +41,7 @@ Starting slow doesn't mean staying slow. And it definitely doesn't mean avoiding
 
 The research on strength training in older adults is actually pretty striking. A landmark study published in the Journal of the American Medical Association followed adults in their late 70s and 80s through a progressive resistance program and found meaningful gains in muscle strength and walking speed. These weren't athletes. Several were nursing home residents. The takeaway is that muscle responds to load at any age, even in people who haven't exercised in decades.
 
-What surprised me, though, was how often well-meaning caregivers and even some clinicians interpret "start slow" as "avoid anything that feels like effort." That's not protective. That's actually harmful. Muscle loss accelerates with inactivity. Falls become more likely, not less. The goal should be finding the minimum effective dose of challenge, not minimizing challenge altogether.
+Well-meaning caregivers and even some clinicians often interpret "start slow" as "avoid anything that feels like effort." That's not protective. That's actually harmful. Muscle loss accelerates with inactivity. Falls become more likely, not less. The goal should be finding the minimum effective dose of challenge, not minimizing challenge altogether. A useful check: if an exercise feels easy for two sessions in a row, it is time to add a few reps, a little resistance, or a slower lowering phase.
 
 So yes, start slow. But build. That's the part that usually gets left out.
 
@@ -49,7 +49,7 @@ So yes, start slow. But build. That's the part that usually gets left out.
 
 ## Chair-Based Exercises: More Serious Than They Sound
 
-I used to cringe a little when patients handed me a printout of "chair exercises" from a well-meaning doctor's office. Twelve pictures of someone doing tiny movements that looked more like fidgeting than fitness. I've completely reversed that opinion.
+Printouts of "chair exercises" from a doctor's office are easy to dismiss. Twelve pictures of someone doing tiny movements can look more like fidgeting than fitness. But the idea behind them holds up when the exercises are done with effort and progressed over time.
 
 Done properly, chair-based training can build real leg strength, improve core stability, and maintain shoulder mobility. The chair isn't a limitation. It's a tool.
 
@@ -63,7 +63,7 @@ This one is not flashy and it is absolutely worth doing every single day. From a
 
 If that's too hard, start with your hands on the armrests. Progress to no hands over weeks or months. If ten reps gets easy, try a slightly lower surface (a firm couch cushion reduces the height by a few inches and meaningfully increases difficulty).
 
-I make this the centerpiece of almost every limited-mobility program I design, because the ability to get out of a chair is one of the strongest predictors of independence and fall risk we have. A 2019 study in the European Journal of Preventive Cardiology used a sit-to-stand test as a mortality predictor. The results were sobering. It matters.
+Make this the centerpiece of a limited-mobility routine, because the ability to get out of a chair is one of the strongest predictors of independence and fall risk we have. A 2019 study in the European Journal of Preventive Cardiology used a sit-to-stand test as a mortality predictor. The results were sobering. It matters. To track your own progress, count how many clean stands you can do in 30 seconds and note the number every few weeks.
 
 **Seated torso rotation**
 
@@ -87,7 +87,7 @@ Start with ten reps. When you can do three sets of fifteen without the wall feel
 
 Both hands lightly on the counter. Shift weight slowly onto one foot and lift the other foot just an inch off the ground. Hold for ten seconds. Switch sides. This is the foundation of balance training. It sounds almost laughably easy. Try it with your eyes closed for two seconds and tell me how it goes.
 
-One thing I've noticed: people with inner ear issues (very common in adults over 65) will find this disproportionately hard on certain days. That's not a failure. It's information. If balance feels dramatically worse than usual, it's worth mentioning to a doctor.
+People with inner ear issues (very common in adults over 65) may find this disproportionately hard on certain days. That's not a failure. It's information. If balance feels dramatically worse than usual, it's worth mentioning to a doctor.
 
 **Hip abduction with counter support**
 
@@ -101,13 +101,13 @@ Some people push through pain that they shouldn't, because they've been told "no
 
 But the other direction is just as common and less discussed. A lot of people with arthritis, old injuries, or chronic conditions avoid exercise because they expect pain, or because mild discomfort makes them afraid they're causing damage. The research here is actually pretty clear: for most forms of osteoarthritis, gentle progressive exercise reduces pain over time. Rest tends to make it worse. The discomfort of starting a movement program after a long period of inactivity is real, but it's different from injury pain.
 
-The rule I use with clients: if pain during exercise is a 3 or less on a 1-10 scale and resolves within an hour or two of finishing, you're likely okay to continue. If it's 4 or above, persists for more than a few hours, or is in a joint that's been surgically repaired or currently inflamed, stop and check with your provider first. That's not a medical diagnosis. It's common sense formalized into a guideline you can actually use.
+Here is a simple rule: if pain during exercise is a 3 or less on a 1-10 scale and resolves within an hour or two of finishing, you're likely okay to continue. If it's 4 or above, persists for more than a few hours, or is in a joint that's been surgically repaired or currently inflamed, stop and check with your provider first. That's not a medical diagnosis. It's common sense formalized into a guideline you can actually use.
 
 ---
 
 ## Breathing and Effort: The Overlooked Variable
 
-Most of the clients I work with who have been sedentary for years have also developed the habit of holding their breath during any physical effort. It's almost universal. And it spikes blood pressure in a way that's genuinely problematic for anyone with cardiovascular concerns.
+Many people who have been sedentary for years develop the habit of holding their breath during any physical effort. It's very common. And it spikes blood pressure in a way that's genuinely problematic for anyone with cardiovascular concerns. A quick check: if you can't talk or count out loud during a set, you are probably holding your breath.
 
 The fix is simple but requires attention: exhale on the effort. When you push up from the chair, breathe out. When you do the hard part of a heel raise, breathe out. In through the nose on the easy part, out through the mouth on the hard part. It takes about two weeks of conscious practice before it starts to feel natural.
 

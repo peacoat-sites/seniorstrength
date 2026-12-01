@@ -45,7 +45,7 @@ A 2020 study published in the Journal of Aging and Physical Activity found that 
 
 ## The Exercises That Actually Work
 
-I want to be direct: there are dozens of hip mobility exercises. Most of them are fine. These are the ones that produce consistent, real-world results in adults over 60, not because they're exotic, but because they address the specific patterns that fail first in this population.
+There are dozens of hip mobility exercises, and most of them are fine. The ones below are chosen because they address the patterns that tend to fail first in adults over 60: tight hip flexors, weak glutes, and lost rotation. They are not exotic, and that is the point. Simple movements you can repeat three days a week beat clever ones you skip.
 
 **Standing Hip Flexor Stretch (Active, Not Passive)**
 
@@ -100,7 +100,7 @@ Not every starting point is the same. The table below sequences the approach bas
 
 One thing I want to be honest about: if you have diagnosed hip OA, the goals shift. You're optimizing for pain management and functional range, not maximum degrees of motion. That's not failure. For example, someone with bilateral hip OA might go from barely managing a flight of stairs to hiking 2.5 miles on flat terrain after 10 weeks of the OA-modified program above. She didn't achieve the ROM of a 40-year-old. She achieved the function she needed for her life.
 
-## The Mistakes I See Most Often
+## The Most Common Mistakes
 
 Bouncing during stretches. Still happening. It triggers a protective muscle reflex (the stretch reflex) that does the opposite of what you want. Slow and controlled, every time.
 

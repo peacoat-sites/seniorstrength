@@ -73,7 +73,7 @@ I want to be honest that this list won't fix everything for everyone. If you hav
 
 ## The Equipment Question
 
-People ask me all the time whether they should get a cane, a walking pole, or some kind of balance aid. My honest answer: it depends, and any PT or physician worth listening to will say the same thing.
+Many people wonder whether they should get a cane, a walking pole, or some kind of balance aid. The honest answer is that it depends on your strength, your balance, and where you walk. A physical therapist or physician can match the aid to your situation, and it is worth asking for that assessment before you buy anything.
 
 A cane used correctly can reduce the load on a weak hip and genuinely improve stability. A cane used as a crutch, leaned on heavily with a shortened stride, can actually accelerate weakness by offloading the muscles you need to strengthen.
 

@@ -77,7 +77,7 @@ What I find more interesting, and what doesn't get enough attention, is the meta
 
 ---
 
-## The Brain Stuff. This Is the Part I Find Genuinely Remarkable.
+## The Brain Stuff. This Is the Genuinely Remarkable Part.
 
 Exercise grows your brain. Literally. A 2011 study from the University of Pittsburgh found that older adults who did aerobic exercise three times per week for a year actually increased hippocampal volume by about 2%. The hippocampus is the brain region most associated with memory and spatial navigation, and it's the first area hit by Alzheimer's disease. The sedentary control group showed the expected age-related decline.
 
@@ -92,14 +92,6 @@ That's usually how it works.
 ---
 
 ## Getting Started Without Hurting Yourself
-
-## Sources
-
-- [Marcus Aurelius](https://www.pexels.com/@marcus-aurelius)
-- supports for adults 60+
-- published in the *Journal of Physiology* in 2018 found that lifelong recreationa
-- in *Osteoporosis International* covering over 10
-- backs this up
 
 The most common mistake I see older adults make isn't doing too little. It's doing too much too fast, usually in January, after some kind of motivational moment, then getting hurt and quitting.
 

@@ -102,11 +102,6 @@ Progress in strength training is rarely dramatic week to week. Over months, the 
 
 ## Your Stronger Chapter Starts Now
 
-## Sources
-
-- consistently shows women in their 60s
-- the American College of Sports Medicine
-
 
 Starting something new at any stage of life takes courage, and choosing to invest in your strength and health is one of the most empowering decisions you can make. Strength training for women over 65 isn't just about exercise. It's about reclaiming your energy, your independence, and your confidence.
 

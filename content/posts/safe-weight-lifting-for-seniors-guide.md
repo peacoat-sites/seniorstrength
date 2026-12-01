@@ -64,7 +64,7 @@ Start with two sets of 10-12 reps per exercise. After two weeks, add a third set
 
 ## The Form Points That Actually Matter
 
-A common way people new to lifting get hurt isn't from lifting heavy but from missing a few specific pointers. These are the ones I come back to most often.
+A common way people new to lifting get hurt isn't from lifting heavy but from missing a few specific pointers. These four cues cover most of what goes wrong, so check each one before you add weight.
 
 **Brace before you move.** Before any lift, take a breath in and tighten your core like you're bracing for a punch. This is called intra-abdominal pressure, and it stabilizes your spine under load. Most lower back problems during lifting trace back to skipping this step.
 
@@ -88,7 +88,7 @@ The barbell is where I'd urge genuine caution for most people starting out after
 
 ## How to Handle Pain vs. Discomfort
 
-This is the question I get most often, and it's the most important one to get right.
+Telling pain apart from discomfort is the most important skill to get right, because it decides whether you keep training or back off.
 
 Muscle soreness 24-48 hours after a session is normal, especially early on. It's called delayed onset muscle soreness (DOMS), and it means you stressed the tissue enough to trigger adaptation. It's uncomfortable but not alarming.
 
@@ -106,7 +106,7 @@ Rest between sessions matters more for older adults than younger ones. Muscle pr
 
 Protein intake is deeply underappreciated. You need more of it to trigger the same muscle-building response as a younger person, and most people over 60 eat substantially less than the current research suggests (around 1.6 grams per kilogram of body weight per day for someone actively training). If you weigh 170 pounds, that's roughly 123 grams of protein per day. Most people are nowhere near that. Greek yogurt, eggs, cottage cheese, chicken, canned fish. Pick the ones you'll actually eat.
 
-The longer I do this work, the more convinced I am that the biggest obstacle for most people over 60 isn't ability or even motivation. It's that the information they've been given was too cautious to be useful. Your body responds to challenge. Give it one.
+For most people over 60, the biggest obstacle isn't ability or even motivation. It's that the information they've been given was too cautious to be useful. Your body responds to challenge. Give it one.
 
 *Photo: [Ketut Subiyanto](https://www.pexels.com/@ketut-subiyanto) via Pexels*
 

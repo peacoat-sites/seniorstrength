@@ -27,7 +27,7 @@ faqs:
     a: "No. Flexibility and joint mobility are relatively resilient to one or two missed days, especially once you've been consistent for a few weeks. The risk of skipping is more behavioral than physiological: missing a few days makes it easier to miss a few more. If you miss a session, the only right move is to do the next one."
 ---
 
-Thirty percent of adults over 65 fall each year, and of those who fall, roughly half can't get back up without help. That number comes from the CDC's injury data, and I think about it constantly. Not because it's scary, though it is. Because it's almost entirely preventable, and the intervention most likely to help costs nothing and takes about twelve minutes.
+Thirty percent of adults over 65 fall each year, and of those who fall, roughly half can't get back up without help. That number comes from the CDC's injury data. It matters not only because it's frightening, but because falls are largely preventable, and the intervention most likely to help costs nothing and takes about twelve minutes.
 
 A consistent morning stretching and mobility routine does more to protect independence than almost anything else a person can do. The problem is that generic advice on senior stretching tends to be either dangerously aggressive or so gentle it barely qualifies as movement.
 
@@ -39,7 +39,7 @@ Here's what most people don't realize: your body is at its stiffest roughly 30 t
 
 There's also a neurological argument here. A 2019 study in the *Journal of Aging and Physical Activity* found that older adults who performed morning mobility work showed measurably better proprioceptive accuracy (your body's sense of where it is in space) throughout the day compared to days they skipped it. Proprioception is exactly what keeps you from catching your foot on a curb or losing your balance stepping off a bus.
 
-I'll be honest: I didn't fully believe the proprioception argument until I started tracking my own mobility on days I stretched versus days I didn't. At 52, I notice the difference in my ankle stability by mid-morning. It's subtle but real.
+The proprioception argument is easy to doubt, so test it yourself. For two weeks, stretch on some mornings and skip others, and note how steady your ankles feel by mid-morning, for example when you stand on one leg while brushing your teeth, with a counter within reach. If you feel steadier on stretching days, the effect is showing up in your own routine. The difference may be subtle, but it is worth noticing.
 
 ## The Actual Routine (With Real Cues)
 
@@ -55,7 +55,7 @@ Sit toward the front edge of the chair, feet hip-width apart. Place both hands o
 Stand in a doorway, placing both forearms on the frame at roughly shoulder height. Lean gently forward until you feel a mild stretch across your chest and the fronts of your shoulders. Hold for 20 to 30 seconds, three times. This one matters because prolonged sitting and driving create chronic shortening of the pectoralis minor, which pulls the shoulder blades forward and contributes to the rounded-shoulder posture you see in so many people over 70. That forward posture shifts your center of gravity, making falls more likely. Stretching it isn't cosmetic. It's structural.
 
 **Standing Hip Flexor Stretch (2 minutes)**
-Hold the back of the chair with both hands. Step one foot back about 18 inches, keeping both feet facing forward. Bend the front knee slightly while tucking your pelvis gently (think about pulling your belt buckle toward your navel). You should feel a mild pull at the front of the back hip. Hold 20 to 30 seconds per side. The hip flexors are the single most chronically shortened muscle group in people who sit regularly, and shortened hip flexors directly inhibit glute activation, which is your primary fall-prevention muscle group. This is the one I tell every single client to do, no exceptions.
+Hold the back of the chair with both hands. Step one foot back about 18 inches, keeping both feet facing forward. Bend the front knee slightly while tucking your pelvis gently (think about pulling your belt buckle toward your navel). You should feel a mild pull at the front of the back hip. Hold 20 to 30 seconds per side. The hip flexors are the single most chronically shortened muscle group in people who sit regularly, and shortened hip flexors directly inhibit glute activation, which is your primary fall-prevention muscle group. If you only have time for a few moves, make this one a priority, especially if you spend much of the day sitting.
 
 **Seated Hamstring Reach (90 seconds)**
 Scoot forward on the chair. Straighten one leg out in front of you, heel on the floor, toes pointing up. Sit tall, then hinge slightly forward from the hips (not your waist) until you feel a gentle pull behind the knee and thigh. Hold 20 to 30 seconds. Switch legs. Do not bounce. Ballistic stretching first thing in the morning, before the muscle is fully warmed, is a legitimate injury risk.
@@ -77,7 +77,7 @@ That 6% for stretching alone isn't nothing. But it tells you that stretching is 
 
 ## Morning Routine Comparison: Approaches and Time Investment
 
-Different clients I've worked with have found success with different versions of this routine, depending on their starting point and their physical limitations. Here's a realistic breakdown of what to expect at different intensity levels.
+Different people do well with different versions of this routine, depending on their starting point and their physical limitations. Here's a realistic breakdown of what to expect at different intensity levels.
 
 | Routine Level | Time Required | Equipment Needed | Best For | Expected Improvement (8 weeks) |
 |---|---|---|---|---|
@@ -86,11 +86,11 @@ Different clients I've worked with have found success with different versions of
 | Standing with props | 15-18 min | Chair, yoga block, strap | Active older adults, post-rehab | Full range gains, posture improvement |
 | Full standing | 18-22 min | Optional mat | Highly active, no balance concerns | Maximum flexibility and proprioceptive benefit |
 
-A few caveats on that table. "Expected improvement" is based on outcomes I've tracked with clients in a clinical setting, not a controlled trial. Individual results vary significantly based on starting mobility, consistency, medication side effects, and whether you're also doing any strengthening work. If you have osteoporosis, spinal stenosis, or a recent joint replacement, please check with your physical therapist before adding the standing or forward-bending exercises. Some of these moves need modification.
+A few caveats on that table. "Expected improvement" is a general estimate, not the result of a controlled trial. Individual results vary significantly based on starting mobility, consistency, medication side effects, and whether you're also doing any strengthening work. If you have osteoporosis, spinal stenosis, or a recent joint replacement, please check with your physical therapist before adding the standing or forward-bending exercises. Some of these moves need modification.
 
 ## A Few Things That Surprise People
 
-Stretching does not "tear" scar tissue in any meaningful sense. I hear this constantly from clients who believe that pushing through sharp pain in the morning will eventually break up old injuries. It won't, and sharp pain is always a signal to stop. What stretching does is improve the extensibility of healthy connective tissue and reduce neural tension (the nervous system's protective resistance to movement). Different things entirely.
+Stretching does not "tear" scar tissue in any meaningful sense. A common belief is that pushing through sharp pain in the morning will eventually break up old injuries. It won't, and sharp pain is always a signal to stop. What stretching does is improve the extensibility of healthy connective tissue and reduce neural tension (the nervous system's protective resistance to movement). Different things entirely.
 
 Warmth helps dramatically. If your bathroom has a heated floor, do your routine there. If not, a warm shower before stretching changes the experience noticeably. This aligns with basic physiology.
 

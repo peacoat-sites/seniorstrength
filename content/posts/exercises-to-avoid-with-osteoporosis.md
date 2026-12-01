@@ -33,7 +33,7 @@ Here's what most people don't realize: many fractures from osteoporosis don't ca
 
 Your doctor may have told you to "be careful" and "[avoid falls](/home-safety-tips-to-prevent-senior-falls/)." That's necessary but nowhere near sufficient. Let's get specific.
 
-## The exercises I'd cut first
+## The exercises to cut first
 
 **Spinal flexion under load.** This is the big one. Sit-ups, crunches, the "hundred" in Pilates, toe touches with a rounded back, and any seated machine crunch at the gym. All of these put your thoracic and lumbar spine into flexion while adding load or momentum. If you have established osteoporosis, especially in the spine, these are the exercises I'd remove immediately.
 
@@ -65,7 +65,7 @@ The seated rowing machine and the lat pulldown both involve forward trunk lean o
 
 Pool exercises and water aerobics are underrated for this population. The buoyancy reduces fracture risk from falls while still allowing meaningful resistance work. Not every gym has a pool, I know. But if yours does, it's worth exploring.
 
-## What I actually want you to take away from this
+## What to actually take away from this
 
 Avoid high-impact without appropriate clearance. Avoid spinal flexion under load. Be thoughtful about deep spinal rotation. And please, please don't let a vague fear of "doing something wrong" push you toward doing nothing.
 
@@ -76,11 +76,6 @@ Walking, strength training with proper technique, Tai Chi (a 2020 Cochrane revie
 Which brings me to the most important recommendation I can make: get a physical therapy evaluation from someone who works regularly with osteoporosis. One or two PT sessions to build a safe, personalized program is worth far more than months of YouTube workouts that weren't designed with your bone density in mind. Many insurance plans, including Medicare, cover PT visits for this, so check your benefits before assuming it's out of pocket.
 
 ### Frequently Asked Questions
-
-## Sources
-
-- [水 金](https://www.pexels.com/@531194097)
-- on impact thresholds is still developing
 
 #### Is walking safe with osteoporosis?
 

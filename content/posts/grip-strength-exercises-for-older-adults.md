@@ -85,7 +85,7 @@ Step-by-step farmers carry for beginners:
 4. Set down, rest 60-90 seconds, repeat 3 times per side.
 5. Add weight only when you can complete all three passes without the weight rotating or your shoulder hiking up. That rotation, by the way, is the thing most people miss: if the dumbbell starts twisting in your palm, you've hit your actual working weight.
 
-## Common Mistakes (Including One I Made)
+## Common Mistakes (Including One Easy to Make)
 
 A common programming habit is to place grip work at the end of a session, almost as an afterthought. The logic seemed sound: save grip for last so it doesn't fatigue your hands for bigger lifts. The problem is that for many older adults, the end of a session is when attention, energy, and form quality all drop. The result is often rushed, sloppy repetitions and stalled progress. Moving grip work to mid-session, after a warmup but before anything truly fatiguing, tends to improve quality and consistency noticeably. Small change, real difference.
 

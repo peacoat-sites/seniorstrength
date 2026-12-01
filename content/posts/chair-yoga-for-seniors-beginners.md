@@ -77,7 +77,7 @@ This sequence takes about 25-30 minutes, which is plenty when you're starting ou
 
 **Closing: seated forward fold with breath (2-3 minutes).** Sit at the front of the chair, feet wider than hip-width, turned slightly outward. Slowly hinge forward from the hips, letting your hands drop toward the floor between your feet. Let your head hang. Breathe deeply. Don't force anything. This is where you let the work settle.
 
-## The One Thing I'd Push Back On
+## The One Thing Worth Pushing Back On
 
 Here's a claim that'll get me disagreement from some corners: for most healthy beginners over 60, chair yoga alone is not a complete fitness program. It's an excellent component, but if you can walk and you have medical clearance, you also need some load-bearing activity, whether that's walking, [resistance bands](https://www.amazon.com/s?k=resistance+bands&tag=contentportfo-20), or light weights, to maintain bone density and muscle mass. Yoga, chair or otherwise, doesn't do enough of that work on its own.
 

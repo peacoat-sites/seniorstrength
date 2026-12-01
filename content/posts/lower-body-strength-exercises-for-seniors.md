@@ -46,7 +46,7 @@ Muscle loss after 60 isn't linear. It accelerates. The research on sarcopenia (a
 
 The lower body takes the hardest hit for a few reasons. One, it's the furthest from your heart. Two, the fast-twitch muscle fibers responsible for power and quick reactions atrophy disproportionately with age. And three, most people reduce walking distances before they reduce arm activities, so the legs get less daily stimulation without anyone really noticing.
 
-What this means practically: by the time someone tells me their balance has gotten "a little shaky," they've often already lost 15-20% of their functional lower body strength. That's not a rounding error. That's the difference between catching yourself on a slippery floor and falling.
+What this means practically: by the time your balance feels "a little shaky," you may already have lost a meaningful share of your functional lower body strength. That's not a rounding error. That's the difference between catching yourself on a slippery floor and falling. Treat the first wobble as a signal to start resistance training, not as a reason to wait and see.
 
 ## The Exercises That Actually Move the Needle
 
@@ -54,7 +54,7 @@ Let me be specific here, because generic lists don't help anyone.
 
 **Sit-to-Stand (Chair Squats)**
 
-This is the single most functional exercise I prescribe, bar none. Not because it's easy (done correctly, it's genuinely hard), but because it directly trains the exact movement pattern that determines whether you can get up from a chair, a toilet, or the floor without help.
+This is the single most functional exercise on the list. Not because it's easy (done correctly, it's genuinely hard), but because it directly trains the exact movement pattern that determines whether you can get up from a chair, a toilet, or the floor without help.
 
 The technique matters enormously. Most people cheat by rocking forward aggressively and using momentum. That feels like a workout but it's mostly hip flexors doing the work, not the quadriceps and glutes you're trying to build.
 
@@ -64,9 +64,9 @@ Start with a higher chair or firm cushion if needed. Work toward 3 sets of 10. W
 
 **Heel Raises (Standing Calf Raises)**
 
-I undervalued these for years. I'm admitting that plainly. I thought of calf raises as cosmetic, a vanity exercise for younger clients. What changed my mind was reading the research on ankle proprioception and fall prevention. A 2020 study in *Age and Ageing* found that calf strength and ankle stability were among the strongest predictors of balance recovery in adults over 65. Your calves are your first line of defense when your weight shifts unexpectedly.
+Calf raises are easy to dismiss as a cosmetic exercise, but the research on ankle proprioception and fall prevention says otherwise. A 2020 study in *Age and Ageing* found that calf strength and ankle stability were among the strongest predictors of balance recovery in adults over 65. Your calves are your first line of defense when your weight shifts unexpectedly.
 
-Stand behind a sturdy chair, hands resting lightly on the back (not gripping). Rise onto the balls of your feet as high as you can, hold for two seconds, then lower slowly. Do 15-20 reps. If you can do 20 bilaterally without effort, try single-leg heel raises. That progression is humbling for most people, myself included the first time I really tested my own balance here.
+Stand behind a sturdy chair, hands resting lightly on the back (not gripping). Rise onto the balls of your feet as high as you can, hold for two seconds, then lower slowly. Do 15-20 reps. If you can do 20 bilaterally without effort, try single-leg heel raises. That progression is humbling for most people, so keep a hand near the chair and stop a set early if your ankle starts to wobble.
 
 **Step-Ups**
 
@@ -74,7 +74,7 @@ A box or bottom stair step works fine. Step-ups are essentially a single-leg squ
 
 Place your right foot fully on the step. Push through that heel to stand up, bringing the left foot up to tap the step before stepping back down. The key is pushing through the front (stepping) leg rather than pushing off the back leg. Start with a 4-6 inch step height. Work up to 8 inches. Hold light dumbbells (2-5 lbs) once the movement feels stable.
 
-Three sets of 8 per leg, twice a week. Concrete example: a 68-year-old client of mine (former nurse, had been sedentary for about four years post-retirement) started step-ups at 4 inches in October and was comfortably working with a 7-inch step and 3 lb dumbbells by December. Her score on the Berg Balance Scale, a standardized clinical balance assessment, went from 42/56 to 50/56 in that same period. That's clinically meaningful progress.
+Three sets of 8 per leg, twice a week. Concrete example (hypothetical): say a 68-year-old who has been sedentary for several years starts step-ups at 4 inches. Over about two months, they work up to a 7-inch step holding 3 lb dumbbells. Tracking progress with the Berg Balance Scale, a standardized clinical balance assessment scored out of 56, gives a clear measure. A physical therapist can administer it, and a rise of several points over a training block would be a meaningful sign of progress.
 
 **Glute Bridges**
 

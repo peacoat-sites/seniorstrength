@@ -51,7 +51,7 @@ Interstitial fluid in the spinal discs is higher in the morning. Core structures
 
 The fix is simple but counterintuitive: stretch after movement, not before it. A 10-minute walk, a few minutes of gentle marching in place, even a warm shower first. The research on this is pretty clear. A 2022 review in *Sports Medicine* confirmed that warm tissue has significantly better extensibility, and that the gains from stretching cold tissue are smaller and come with higher injury risk.
 
-## What Actually Works: The Approach I've Seen Hold Up
+## What Actually Works: The Approach That Holds Up
 
 The method that consistently produces results for adults in their 60s, 70s, and 80s looks nothing like what most people picture when they think "[stretching routine](/gentle-stretching-routine-for-seniors/)." It's slower, it uses props, and it borrows heavily from both physical therapy and yoga traditions.
 

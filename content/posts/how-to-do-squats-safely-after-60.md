@@ -18,7 +18,7 @@ faqs:
   - q: "How deep should I squat if I have knee problems?"
     a: "Start with just 20 to 30 degrees of knee bend, which is roughly the depth of sitting slightly back in a chair. You don't need to hit 90 degrees to build meaningful strength. Depth is something you earn over weeks and months, not something you force on day one."
   - q: "Is it safe to do squats every day after 60?"
-    a: "For most people, no, at least not loaded squats. Muscle tissue repairs and strengthens during rest, and that process takes longer as we age. Twice a week with at least 48 hours between sessions is the standard recommendation from the ACSM, and it's what I use with my own clients."
+    a: "For most people, no, at least not loaded squats. Muscle tissue repairs and strengthens during rest, and that process takes longer as we age. Twice a week with at least 48 hours between sessions is the standard recommendation from the ACSM. A simple schedule is Monday and Thursday, or Tuesday and Friday, which leaves two full rest days between sessions and keeps the recovery window intact."
   - q: "My knees crack and pop when I squat. Should I stop?"
     a: "Probably not. Crepitus (joint noise without pain) is extremely common in adults over 60 and is generally considered benign. If the cracking is accompanied by pain, swelling, or locking, stop and see your doctor. Noise alone is not a red flag."
   - q: "Can I do squats if I've had a knee replacement?"

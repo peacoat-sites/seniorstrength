@@ -27,7 +27,7 @@ lastmod: 2026-07-08
 ---
 Most advice about core training for older adults is wrong. Not dangerous, exactly, just wrong in a way that wastes time and sometimes makes things worse. The standard recommendation you'll hear at most gyms goes something like this: "Do some planks, maybe a few crunches, try a bird dog." And sure, those exercises exist on a spectrum somewhere between fine and useful. But they're almost never taught in the right order, for the right reasons, and they skip over the foundational work that actually makes a difference when you're 65, 72, or 84.
 
-I spent years defaulting to the same cookie-cutter progressions before I started paying closer attention to what was actually happening with my older clients. What surprised me was how often someone would come in after months of doing "core work" at their previous gym and still have almost no ability to generate stability when standing on one leg, reaching overhead, or getting up from a low chair. They'd done hundreds of crunches. It hadn't translated.
+Cookie-cutter progressions are the usual default, and they often miss what matters. It is common for someone to finish months of "core work" and still have almost no ability to generate stability when standing on one leg, reaching overhead, or getting up from a low chair. Hundreds of crunches don't automatically translate into those skills. A quick check: stand on one leg near a counter for 10 seconds, then try a chair stand without using your hands. If either feels shaky, your core training isn't yet carrying over to daily life.
 
 Here's why that happens, and what to do instead.
 
@@ -53,7 +53,7 @@ This isn't just warmup fluff. A 2018 paper in the *Journal of Strength and Condi
 
 ## The Exercises That Actually Work
 
-Once you've got the brace dialed in, the progression I've found most reliable with older clients goes roughly like this, moving from horizontal to vertical, from simple to complex.
+Once you've got the brace dialed in, the most reliable progression moves from horizontal to vertical, and from simple to complex.
 
 **Dead Bug**
 

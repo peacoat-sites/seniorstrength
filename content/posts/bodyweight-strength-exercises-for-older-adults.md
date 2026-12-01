@@ -86,7 +86,7 @@ Track your repetitions and how the sets felt each session. When a given number o
 
 ## Progressing Without a Gym: How to Keep Getting Stronger
 
-One of the most common mistakes I see is people finding a routine that feels comfortable and staying there. Comfort is the enemy of progress in strength training. Your body adapts to a given stimulus in roughly four to six weeks, after which the same exercise produces diminishing returns.
+One of the most common mistakes in strength training is finding a routine that feels comfortable and staying there. Comfort is the enemy of progress. Your body adapts to a given stimulus in roughly four to six weeks, after which the same exercise produces diminishing returns. A simple check: if your last two sessions felt easy and you finished every set with plenty left in reserve, it is time to change something.
 
 The good news: bodyweight exercise offers many ways to increase difficulty without adding weight.
 
@@ -103,11 +103,6 @@ The good news: bodyweight exercise offers many ways to increase difficulty witho
 Revisit your routine every three to four weeks and introduce at least one of these progressions.
 
 ## The Role of Consistency and Rest (Both Matter More Than You Think)
-
-## Sources
-
-- [Maksim Goncharenok](https://www.pexels.com/@maksgelatin)
-- consistently shows that strength training can reverse meaningful amounts of that
 
 Strength is built during recovery, not during exercise. This is true at every age, but it becomes more significant after 60 because recovery processes slow down. Muscles need adequate protein to rebuild. The American College of Sports Medicine recommends that older adults aim for 1.0 to 1.2 grams of protein per kilogram of body weight daily, and spreading protein intake across meals rather than concentrating it at dinner produces better muscle synthesis.
 

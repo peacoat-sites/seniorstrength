@@ -89,7 +89,7 @@ The point is: the progression matters as much as the routine itself.
 
 ---
 
-## One Thing I'd Add If You Have an Extra Two Minutes
+## One Thing to Add If You Have Two Extra Minutes
 
 Grip strength. I know it sounds random in an article about a standing routine, but grip strength is one of the best single predictors of overall functional health in older adults. A 2015 study in *The Lancet* that followed nearly 140,000 people across 17 countries found that grip strength was a stronger predictor of cardiovascular mortality than systolic blood pressure.
 

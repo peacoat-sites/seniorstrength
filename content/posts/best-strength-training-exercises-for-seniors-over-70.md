@@ -27,7 +27,7 @@ faqs:
     a: "Absolutely. A set of adjustable dumbbells (the Bowflex SelectTech 552s run around $350 to $400 and go from 5 to 52 pounds), a resistance band set, and a sturdy chair are enough to run a solid program indefinitely. A gym gives you more variety and access to machines that can be helpful for people with certain limitations, but it's not a requirement."
 ---
 
-Most people I work with who are 70 or older come in carrying one of two things: fear or frustration. Sometimes both. Fear that lifting anything heavier than a grocery bag will hurt them. Frustration that everything they've tried either felt pointless or left them sore in the wrong ways. You might be wondering right now whether strength training is even safe for you at this stage, or whether it's already too late to make real gains. I want to address that second thought first, because it's the one that does the most damage.
+Most people 70 or older start strength training carrying one of two things: fear or frustration. Sometimes both. Fear that lifting anything heavier than a grocery bag will hurt them. Frustration that everything they've tried either felt pointless or left them sore in the wrong ways. You might be wondering right now whether strength training is even safe for you at this stage, or whether it's already too late to make real gains. That second thought deserves an answer first, because it's the one that does the most damage.
 
 It's not too late. Not even close.
 
@@ -43,7 +43,7 @@ That said, I'm not suggesting you walk into a gym tomorrow and max out a leg pre
 
 ## The Exercises That Actually Matter
 
-I'll be honest: when I first started working with older adults, I thought I needed a completely different exercise library than what I used with younger clients. I was wrong. The movements that build real-world strength in a 75-year-old are largely the same ones that do it for a 40-year-old. The difference is in how you get there.
+It's tempting to think older adults need a completely different exercise library than younger people. They mostly don't. The movements that build real-world strength in a 75-year-old are largely the same ones that do it for a 40-year-old: squatting, pulling, stepping, hinging, pushing, and carrying. The difference is in how you get there, with lighter starting loads, slower progression, and more attention to form.
 
 **Goblet Squat**
 
@@ -53,7 +53,7 @@ This exercise builds quad strength, glute strength, and hip mobility simultaneou
 
 **Seated Row (or Resistance Band Row)**
 
-Most people over 70 that I work with have significant weakness in the muscles that pull their shoulders back, which contributes to that rounded-forward posture you see and which puts constant strain on the lower back and neck. A seated cable row at the gym, or a resistance band row at home anchored to a door, addresses this directly. Pull the handles or band toward your lower ribcage, keep your shoulders down, and squeeze your shoulder blades together at the end of the movement.
+Many people over 70 have significant weakness in the muscles that pull the shoulders back, which contributes to a rounded-forward posture and puts constant strain on the lower back and neck. A seated cable row at the gym, or a resistance band row at home anchored to a door, addresses this directly. Pull the handles or band toward your lower ribcage, keep your shoulders down, and squeeze your shoulder blades together at the end of the movement.
 
 Bands are inexpensive and genuinely useful here. A set of [TheraBand resistance bands](https://www.amazon.com/s?k=theraband+resistance+bands&tag=contentportfo-20) runs about $25 to $35 on Amazon and gives you enough variety to progress over months.
 
@@ -65,7 +65,7 @@ Start with just your bodyweight. Add dumbbells when stepping up with bodyweight 
 
 **Hip Hinge / Romanian Deadlift**
 
-This is the one I see done wrong most often, even in people who've been exercising for years. The hip hinge is the movement pattern where you push your hips back (not down) while keeping your spine neutral, then drive them forward to stand. In daily life, this is how you should be picking anything up off the floor. In the gym, it becomes a Romanian deadlift with dumbbells or a barbell.
+This is the one that's most often done wrong, even by people who have been exercising for years. The hip hinge is the movement pattern where you push your hips back (not down) while keeping your spine neutral, then drive them forward to stand. A common mistake is rounding the lower back or squatting down instead of sending the hips back. In daily life, this is how you should be picking anything up off the floor. In the gym, it becomes a Romanian deadlift with dumbbells or a barbell.
 
 The hamstrings and glutes are your body's primary hip stabilizers, and in most adults they're dramatically underdeveloped relative to the quads. Correcting that imbalance reduces back pain, improves balance, and protects your knees.
 
@@ -92,13 +92,13 @@ Here's a comparison of where most 70-plus beginners realistically start versus w
 | Push-Up (wall or floor) | Wall, 2x8 | Countertop or floor, 3x10 | Upper body pushing strength |
 | Farmer's Carry | 10 lbs each hand, 30 ft | 20–25 lbs each, 50 ft | Grip, core, whole-body stability |
 
-These numbers are ranges, not mandates. If you have arthritis, osteoporosis, a replaced hip or knee, or any recent injury, your trajectory will look different and you should be working with a physical therapist, at least initially, to dial in what's appropriate. I don't say that as a legal disclaimer. I say it because I've watched well-meaning people push through the wrong kind of discomfort and set themselves back months.
+These numbers are ranges, not mandates. If you have arthritis, osteoporosis, a replaced hip or knee, or any recent injury, your trajectory will look different and you should be working with a physical therapist, at least initially, to dial in what's appropriate. This is practical advice, not a legal disclaimer. Pushing through the wrong kind of discomfort, such as sharp or joint-centered pain, can set you back by months.
 
 ## What "Progressive Overload" Actually Means When You're 70
 
-You might have heard this term and assumed it was for 25-year-old gym enthusiasts. Progressive overload just means making your training slightly harder over time so your body keeps adapting. For most of the people I work with, this happens more slowly than it would at 35, and that's completely fine. Recovery takes longer. That's not a limitation to fight against. It's a variable to plan around.
+You might have heard this term and assumed it was for 25-year-old gym enthusiasts. Progressive overload just means making your training slightly harder over time so your body keeps adapting. For most people over 70, this happens more slowly than it would at 35, and that's completely fine. Recovery takes longer. That's not a limitation to fight against. It's a variable to plan around.
 
-Here's what I tell people: if you can complete all your sets and reps with good form and the last few reps don't feel hard, it's time to add a small amount of weight or an extra set. If you're still sore three or four days after a session, you went too hard and need to pull back. Muscle soreness the day after or two days after is normal. Soreness or joint pain that lingers past 72 hours is a signal.
+Use this simple rule: if you can complete all your sets and reps with good form and the last few reps don't feel hard, it's time to add a small amount of weight or an extra set. If you're still sore three or four days after a session, you went too hard and need to pull back. Muscle soreness the day after or two days after is normal. Soreness or joint pain that lingers past 72 hours is a signal.
 
 It's easy to lose sight of progress in the early weeks. Writing down your starting numbers and checking them regularly helps you see gains that don't feel obvious day-to-day.
 

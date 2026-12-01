@@ -27,7 +27,7 @@ faqs:
     a: "Exercise alone will produce some results, but the research is pretty clear that protein intake is the one dietary factor that meaningfully changes outcomes. You don't need a strict diet, but getting enough protein (roughly 1.2-1.6g per kg of body weight) while doing resistance training is what separates people who build muscle while losing fat from people who just lose weight and end up weaker."
 ---
 
-Belly fat in your 60s and 70s doesn't behave the way it did when you were 40. I wish someone had told me that clearly before I spent months watching clients grind through endless crunches and wonder why nothing was changing. The fat sitting around your midsection at this stage of life is largely visceral fat, the deep kind wrapped around your organs, and it responds to a very different set of signals than the subcutaneous fat of your younger years. The good news is it does respond. The frustrating news is that the approach most people try first is almost exactly wrong.
+Belly fat in your 60s and 70s doesn't behave the way it did when you were 40. Endless crunches are a common first move, and they rarely change much. The fat sitting around your midsection at this stage of life is largely visceral fat, the deep kind wrapped around your organs, and it responds to a very different set of signals than the subcutaneous fat of your younger years. The good news is it does respond. The frustrating news is that the approach most people try first is almost exactly wrong.
 
 People who make real progress on belly fat often aren't the ones doing the most ab work. They're the ones who figured out that strength training, not cardio marathons, is the engine that changes their body composition over time. That's not a trendy opinion. A 2017 study in the journal *Obesity* followed over 10,500 men across 12 years and found that those who added strength training to their routine gained significantly less abdominal fat than those who did equivalent amounts of aerobic exercise. The researchers measured visceral fat specifically. The difference was real.
 
@@ -37,7 +37,7 @@ Before we get into the actual routine, one more thing worth knowing: no exercise
 
 ## Why Your Belly Fat Is Different Now
 
-Cortisol is a big part of this story. After menopause in women, and as testosterone declines in men, cortisol's fat-storing effects become more pronounced, particularly around the abdomen. High cortisol tells your body to deposit fat centrally. And what raises cortisol? Long, exhausting cardio sessions. I've watched people do 45 minutes on the elliptical six days a week for months and gain inches on their waist. They're working hard and making things worse, at least partly because of the hormonal environment that kind of training creates at this age.
+Cortisol is a big part of this story. After menopause in women, and as testosterone declines in men, cortisol's fat-storing effects become more pronounced, particularly around the abdomen. High cortisol tells your body to deposit fat centrally. And what raises cortisol? Long, exhausting cardio sessions. Say you do 45 minutes on the elliptical six days a week for months, and your waist measurement creeps up instead of down. That is a sign to check, not a reason to push harder. You may be working hard and making things worse, at least partly because of the hormonal environment that kind of training creates at this age.
 
 Sleep deprivation also dumps cortisol into your system. So does skipping meals, paradoxically. This is why the "just eat less and move more" advice, while not entirely wrong, is wildly incomplete for adults in their 60s and beyond.
 
@@ -53,7 +53,7 @@ Start squats by squatting *to* a chair, not all the way down. Sit gently, then s
 
 **Days 2, 4, 6: Walking, 20-30 minutes**
 
-Not a long slow walk first thing in the morning, though that's not harmful. A short walk after each meal is what the research specifically supports for visceral fat reduction. A 2022 study in *Sports Medicine* found that 2-3 minute walks after eating significantly blunted post-meal blood sugar spikes compared to sitting. Chronically elevated post-meal blood sugar is a direct driver of visceral fat accumulation, and this one small habit is something I now recommend to every client over 60 regardless of their other goals.
+Not a long slow walk first thing in the morning, though that's not harmful. A short walk after each meal is what the research specifically supports for visceral fat reduction. A 2022 study in *Sports Medicine* found that 2-3 minute walks after eating significantly blunted post-meal blood sugar spikes compared to sitting. Chronically elevated post-meal blood sugar is a direct driver of visceral fat accumulation, and this one small habit is worth adopting whatever your other goals are, especially after 60. Start with one meal a day, then add the others.
 
 **Once or twice a week: Gentle intervals**
 
@@ -61,7 +61,7 @@ If your doctor has cleared you for moderate exertion, try this: during one of yo
 
 ## What to Expect, Week by Week
 
-These numbers are based on my own client tracking over several years, not a controlled trial, so take them as directional rather than guaranteed. What I can say is that the people who fall below these numbers are almost always under-eating protein, not sleeping enough, or doing the cardio-only version of this plan.
+These numbers are general ranges, not the results of a controlled trial, so take them as directional rather than guaranteed. If you fall below them, check the usual suspects first: under-eating protein, not sleeping enough, or doing the cardio-only version of this plan.
 
 ## The Protein Question
 
@@ -83,9 +83,9 @@ Protein supplements are often overlooked by older adults, but they're practical 
 
 ## A Few Worked Examples
 
-Working with a 68-year-old retired teacher in Portland who had knee osteoarthritis: replaced her daily 45-minute treadmill walks with 3 weekly resistance sessions plus short post-meal walks. At 14 weeks, her waist measurement dropped 1.8 inches and her knee pain had decreased because she'd strengthened the muscles around the joint. She was skeptical going in. So was I, honestly, about how quickly the knee piece would respond.
+Take a hypothetical example: a 68-year-old retired teacher with knee osteoarthritis replaces her daily 45-minute treadmill walks with 3 weekly resistance sessions plus short post-meal walks. Over 14 weeks, a result like a 1.8 inch drop in waist measurement would be a reasonable goal (example numbers only). Knee pain may also ease as the muscles around the joint get stronger. Knee response can take longer than waist changes, so give it time and tell your doctor or physical therapist if pain worsens.
 
-A 72-year-old man in my Thursday morning group class had been doing sit-ups every day for a year with zero change in his belly. We cut the sit-ups entirely, added goblet squats and banded rows three times a week, and increased his daily protein from an estimated 55g to around 100g using a morning protein shake and a chicken thigh at dinner. Twelve weeks: 2.2 inches off his waist, 6 pounds down on the scale. He kept asking what the "secret" was. There isn't one.
+Here is another example, with made-up numbers: a 72-year-old man has done sit-ups every day for a year with no change in his belly. He cuts the sit-ups entirely, adds goblet squats and banded rows three times a week, and raises his daily protein from an estimated 55g to around 100g with a morning protein shake and a chicken thigh at dinner. After twelve weeks, a result such as 2.2 inches off the waist and 6 pounds down on the scale would be a good outcome. There is no secret here. It comes down to strength work, enough protein, and consistency.
 
 A 65-year-old woman with mild osteoporosis started with bodyweight-only work, chair-assisted squats and wall push-ups, combined with 10-minute post-meal walks. After 20 weeks she'd lost 1.9 inches at the waist. Slow, but real, and her bone density scan at the end of that year showed a small improvement in her hip score, which her doctor noted was unusual at her age.
 

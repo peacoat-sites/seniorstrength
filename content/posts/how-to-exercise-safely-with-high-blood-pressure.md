@@ -70,7 +70,7 @@ There's a table worth having on your refrigerator.
 | 160-179 / 100-109 | Light activity only (easy walk); contact physician to review medication |
 | 180/110 or above | Do not exercise; contact your doctor today |
 
-These thresholds come from the 2023 American Heart Association exercise guidelines and are the numbers I give every hypertensive client I work with as of July 2026. They may seem conservative. They're not. At 180/110 resting, the margin between a workout and a cardiovascular event shrinks to territory I'm not comfortable managing in a gym setting.
+These thresholds are written to match the 2023 American Heart Association exercise guidelines, so treat them as a conservative starting point. They may seem cautious. They're not. At 180/110 resting, the margin between a workout and a cardiovascular event gets too thin for an unsupervised session, so skip training and call your doctor.
 
 One practical note: measure twice before accepting a high reading. Sit quietly for five minutes, then check again. White-coat anxiety is real, and so is the anxiety of checking your own BP before a workout you're looking forward to.
 
@@ -78,13 +78,13 @@ One practical note: measure twice before accepting a high reading. Sit quietly f
 
 A person with a resting BP of 148/92, already on one medication, might be nervous about exercise if their doctor gave vague guidance like "be careful" without specifics. That anxiety can lead to avoiding movement altogether, which tends to worsen blood pressure control.
 
-Here's what we built for him, and the structure that works for most people in his situation:
+Here's a structure that works for most people in a situation like this, using the example of someone with a resting BP of 148/92 who is on one medication:
 
 **Warmup (10-12 minutes, not 5).** This is non-negotiable. Cold muscle and cold cardiovascular system equals sharper BP spikes at the start of exercise. We did slow walking, progressing to a moderate pace, with some gentle range-of-motion work. No stretching-in-place as a warmup; actual movement. By minute ten, his body was ready.
 
-**Main session (20-30 minutes to start).** For David: [stationary cycling](https://www.amazon.com/s?k=stationary+exercise+bike&tag=contentportfo-20) at RPE 5, three days a week. We tracked his BP 15 minutes into exercise on the first few sessions using a [wrist monitor](https://www.amazon.com/s?k=wrist+blood+pressure+monitor&tag=contentportfo-20) (not ideal for accuracy, but useful for trend-watching). His systolic was hitting about 174 during moderate effort. Normal. Fine.
+**Main session (20-30 minutes to start).** For this example, try [stationary cycling](https://www.amazon.com/s?k=stationary+exercise+bike&tag=contentportfo-20) at RPE 5, three days a week. On the first few sessions, check your BP about 15 minutes into exercise with a [wrist monitor](https://www.amazon.com/s?k=wrist+blood+pressure+monitor&tag=contentportfo-20) (not ideal for accuracy, but useful for trend-watching). Say your systolic reaches about 174 during moderate effort. That is normal and expected. Write the number down and compare it from week to week.
 
-After six weeks, his resting BP had dropped from 148/92 to 139/86. His doctor reduced his medication dose. David told me the thing that surprised him most was how much calmer he felt generally. Which isn't surprising to me at all, because the vagal tone improvements from regular aerobic exercise are real, even if they're harder to measure.
+Give it six weeks and then recheck your resting numbers. As a hypothetical example, a drop from 148/92 to 139/86 would be a meaningful improvement, and it is worth bringing to your doctor, who may decide whether your medication dose still fits. Don't change doses on your own. Some people also report feeling calmer after a few weeks of regular aerobic exercise, which may relate to better vagal tone, though that is harder to measure than blood pressure.
 
 **Cooldown (10 minutes minimum).** Stopping abruptly after aerobic exercise can cause blood to pool in the legs and trigger a sudden BP drop. This is another place where incidents happen. Slow the pace gradually. Don't just step off the treadmill and sit down.
 
