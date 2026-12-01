@@ -27,7 +27,7 @@ faqs:
     a: "A single cast-iron kettlebell from a reputable brand runs roughly $30-$75 depending on weight, as of August 2026. That's genuinely all you need for six months of training. You do not need a set, a rack, or a subscription service. Buy one appropriate bell, learn the fundamentals, and upgrade when you've outgrown it."
 ---
 
-Most fitness content aimed at older adults either talks down to you or quietly assumes you should stick to chair yoga and [resistance bands](/best-resistance-bands-for-seniors-tested-and-ranked/) forever. That's frustrating, and honestly, it leaves a lot of real strength on the table. Kettlebells, used correctly, are one of the most effective tools available for building the kind of functional strength that keeps you upright, independent, and moving well into your seventies, eighties, and beyond.
+Most fitness content aimed at older adults either talks down to you or quietly assumes you should stick to chair yoga and resistance bands forever. That's frustrating, and honestly, it leaves a lot of real strength on the table. Kettlebells, used correctly, are one of the most effective tools available for building the kind of functional strength that keeps you upright, independent, and moving well into your seventies, eighties, and beyond.
 
 I won't pretend there's zero risk. Kettlebell training done sloppily hurts people of any age. But the answer to that isn't avoidance. It's learning the right progressions, picking appropriate weights, and being honest about where you're starting.
 
@@ -79,7 +79,7 @@ Scenario: A 71-year-old client who hadn't been able to squat past parallel in ye
 
 Falls are the leading cause of injury-related death in adults over 65, according to CDC data current as of 2026. That statistic gets cited constantly. What gets cited less often is the grip strength connection.
 
-Weak grip predicts [fall risk](/how-to-reduce-fall-risk-in-elderly-parents/) with uncomfortable accuracy. When grip goes, reaction time for catching yourself goes with it. Kettlebells, more than almost any other training tool, build grip strength progressively and consistently because you're holding an offset weight that constantly tries to rotate out of your hand.
+Weak grip predicts fall risk with uncomfortable accuracy. When grip goes, reaction time for catching yourself goes with it. Kettlebells, more than almost any other training tool, build grip strength progressively and consistently because you're holding an offset weight that constantly tries to rotate out of your hand.
 
 The farmer's carry is the most direct grip builder. The swing (once you're ready for it) is another. Even basic goblet squats, if you're squeezing the bell hard throughout, generate meaningful grip training stimulus.
 

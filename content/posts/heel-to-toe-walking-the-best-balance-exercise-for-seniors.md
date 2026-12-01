@@ -34,7 +34,7 @@ Balance naturally declines as we age. Changes in inner ear function, muscle stre
 
 Falls are the leading cause of injury among adults over 65, according to the Centers for Disease Control and Prevention. Even one fall can lead to a broken bone, reduced independence, or a fear of moving freely, which can make balance even worse over time.
 
-The encouraging truth is that [balance is trainable](/how-to-improve-balance-after-60/). Just like strength or flexibility, your balance can genuinely improve with consistent, targeted practice.
+The encouraging truth is that balance is trainable. Just like strength or flexibility, your balance can genuinely improve with consistent, targeted practice.
 
 You'll gain:
 

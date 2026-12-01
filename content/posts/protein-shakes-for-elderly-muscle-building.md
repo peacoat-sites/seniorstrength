@@ -29,7 +29,7 @@ faqs:
 
 After 65, your body loses muscle roughly three times faster than it did in your 30s.
 
-That's not a scare tactic. That's the actual rate. A landmark paper published in the *Journal of Cachexia, Sarcopenia and Muscle* put the average [muscle loss](/how-to-reverse-muscle-loss-in-old-age/) in adults over 60 at around 1 to 2 percent per year, but for many people who are sedentary or undereating protein, the rate climbs considerably higher. And here's the part that catches most people off guard: the muscle you lose in your 60s and 70s directly affects your balance, your bone density, and your ability to recover from illness. This isn't about vanity. It's about staying independent.
+That's not a scare tactic. That's the actual rate. A landmark paper published in the *Journal of Cachexia, Sarcopenia and Muscle* put the average muscle loss in adults over 60 at around 1 to 2 percent per year, but for many people who are sedentary or undereating protein, the rate climbs considerably higher. And here's the part that catches most people off guard: the muscle you lose in your 60s and 70s directly affects your balance, your bone density, and your ability to recover from illness. This isn't about vanity. It's about staying independent.
 
 You might be wondering whether protein shakes can actually do anything meaningful about this, or whether they're just expensive flavored powder sold to people who are worried. That's a fair question, and I want to give you a real answer, not a sales pitch.
 

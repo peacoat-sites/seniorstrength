@@ -73,7 +73,7 @@ Sit tall, arms crossed over chest or hands on shoulders. Rotate slowly to the ri
 
 ## Standing Exercises With Support: The Bridge Most People Skip
 
-There's a progression most programs miss entirely. Going from [chair-based exercise](/chair-exercises-for-seniors/) directly to unsupported standing work is too big a jump for a lot of people. The middle ground is supported standing: using a kitchen counter, a sturdy chair back, or a wall as a light support point.
+There's a progression most programs miss entirely. Going from chair-based exercise directly to unsupported standing work is too big a jump for a lot of people. The middle ground is supported standing: using a kitchen counter, a sturdy chair back, or a wall as a light support point.
 
 The goal here is not to grip for dear life. One or two fingers touching the surface for reassurance is ideal. You want your body doing the balance work while having a safety net nearby.
 

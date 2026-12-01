@@ -2,7 +2,7 @@
 title: "Gardening as exercise for seniors: benefits and tips"
 date: 2026-05-29T10:58:27.972207+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover how gardening exercise for seniors builds strength, improves balance, and boosts mental health. Get expert safety tips and practical advice to turn"
 image: "/img/heroes/7658794.jpg"
 categories: ["lifestyle"]

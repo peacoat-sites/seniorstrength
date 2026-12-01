@@ -39,7 +39,7 @@ Together, these three tests give you a picture of your functional mobility that 
 
 If your scores are **above average** across the board, that is excellent news, your job is to maintain it. Aim for strength training twice a week, balance practice daily, and regular aerobic activity like walking or cycling.
 
-If one or more scores fall in the **average or below-average range**, that is not a cause for alarm, it is a starting point. Many adults see meaningful improvements in chair stand counts and TUG times within 8 to 12 weeks of consistent exercise. Our guide to [balance exercises for seniors to prevent falls](/balance-exercises-for-seniors-to-prevent-falls/) outlines practical routines you can begin at home.
+If one or more scores fall in the **average or below-average range**, that is not a cause for alarm, it is a starting point. Many adults see meaningful improvements in chair stand counts and TUG times within 8 to 12 weeks of consistent exercise.
 
 If your TUG time is above 13.5 seconds, or your single-leg balance is very limited, please share these results with your primary care physician or ask for a referral to a physical therapist. A licensed PT can identify the specific weaknesses driving your scores and design a targeted program to address them.
 

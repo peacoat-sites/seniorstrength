@@ -43,7 +43,7 @@ Stop exercising immediately and call 911 if you experience chest pain or pressur
 
 The American Heart Association's current guidance (and as of 2026, this hasn't changed) is unambiguous: these are not "talk to your doctor at your next appointment" symptoms. They're 911 symptoms. Jaw and neck pain can accompany cardiac events even when chest pain is minimal or absent. Women in particular are documented to present with atypical symptoms more frequently.
 
-One more thing in this category: if you feel faint or actually faint [during exercise](/how-to-protect-joints-during-exercise-seniors/), don't let anyone tell you it was just dehydration or getting up too fast. It might be. But in adults over 60, exercise-induced syncope or near-syncope needs a medical evaluation before you exercise again.
+One more thing in this category: if you feel faint or actually faint during exercise, don't let anyone tell you it was just dehydration or getting up too fast. It might be. But in adults over 60, exercise-induced syncope or near-syncope needs a medical evaluation before you exercise again.
 
 ## The Signals That Mean Slow Down and Pay Attention
 

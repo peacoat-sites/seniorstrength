@@ -27,7 +27,7 @@ faqs:
     a: "Some people see modest reductions within two to four weeks of consistent aerobic exercise. More meaningful, sustained changes typically take six to twelve weeks. David's drop of 9 mmHg systolic came at the six-week mark, which lines up with what most studies show."
 ---
 
-Most exercise advice for people with high [blood pressure](/exercises-to-lower-blood-pressure-in-seniors/) is either terrifyingly vague or so cautious it's basically useless. "Check with your doctor before starting any exercise program" tells you nothing about what to actually do when you get to the gym. So let's talk specifics.
+Most exercise advice for people with high blood pressure is either terrifyingly vague or so cautious it's basically useless. "Check with your doctor before starting any exercise program" tells you nothing about what to actually do when you get to the gym. So let's talk specifics.
 
 Here's what the research actually shows: regular aerobic exercise can lower resting systolic blood pressure by 5 to 8 mmHg on average, according to data from the American College of Sports Medicine. That's roughly equivalent to one low-dose antihypertensive medication. Exercise isn't a substitute for medication when medication is warranted, but those numbers should get your attention.
 

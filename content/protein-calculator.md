@@ -42,6 +42,6 @@ Meeting your daily protein goal is less about precision counting and more about 
 
 If you find it hard to eat enough protein from whole foods, a whey or plant-based protein supplement can bridge the gap. Whey protein in particular has a high leucine content and rapid absorption profile that makes it especially effective for older adults.
 
-For more information on pairing nutrition with exercise for maximum muscle retention, visit our [balance exercises guide](/balance-exercises-for-seniors-to-prevent-falls/) and explore the resources in our [Nutrition](/categories/nutrition/) section. Good nutrition and consistent movement work together, neither alone is as effective as both in combination.
+For more information on pairing nutrition with exercise for maximum muscle retention, visit our balance exercises guide and explore the resources in our [Nutrition](/categories/nutrition/) section. Good nutrition and consistent movement work together, neither alone is as effective as both in combination.
 
 *Consult your registered dietitian or physician before making significant changes to your diet, especially if you have kidney disease, diabetes, or other conditions that affect protein metabolism.*
