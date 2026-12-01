@@ -47,6 +47,7 @@
   {
     "label": "Fall Deaths by State",
     "url": "/senior-fall-deaths-by-state/",
+    "spotlight": true,
     "icon": "📊",
     "match": [
       "fall",
