@@ -109,11 +109,9 @@ Overhead presses with a kettlebell are also worth setting aside initially if you
 
 ## Sources
 
-- Centers for Disease Control and Prevention: Falls data and fall-related mortality statistics for adults 65+, updated 2026.
-- Leong DP, et al. (2015): "Prognostic value of grip strength," *The Lancet*, large multinational cohort study, 140,000 participants.
-- Bohannon RW (2019): "Grip Strength: An Indispensable Biomarker for Older Adults," *Clinical Interventions in Aging*, review of grip as functional and mortality predictor.
-- Journal of Aging and Physical Activity: Resistance training and grip strength improvements in older adults, 12-week intervention data.
-- Journal of Hand Surgery (2020): Normative grip strength data by age and decade.
+- [Centers for Disease Control and Prevention: Older Adult Falls Data](https://www.cdc.gov/falls/data-research/index.html): CDC data and statistics on falls and fall deaths in adults 65 and older.
+- [Leong et al. (2015), The Lancet: Prognostic value of grip strength: findings from the PURE study](https://doi.org/10.1016/s0140-6736(14)62000-6): Large multinational cohort study of grip strength and prognosis.
+- [Bohannon (2019), Clinical Interventions in Aging: Grip Strength: An Indispensable Biomarker For Older Adults](https://doi.org/10.2147/cia.s194543): Review of grip strength as a biomarker in older adults.
 
 ---
 

@@ -107,11 +107,8 @@ Scenario: Say a 66-year-old retired teacher signs up for a twice-weekly online P
 
 ## Sources
 
-- Centers for Disease Control and Prevention: Fall prevention data and older adult injury statistics, CDC Injury Center, current as of 2026.
-- Oliveira, L.C. et al. (2023): "Pilates method and fall prevention in older adults," *Journal of Aging and Physical Activity*, Vol. 31, Issue 2.
-- Sherri R. Betz, PT: Published clinical protocols for Pilates-based exercise with osteoporosis, available through PhysicalMind Institute continuing education.
-- Cochrane Collaboration (2021): "Exercise for preventing falls in older people living in the community," Cochrane Database of Systematic Reviews.
-- Beck, B.R. et al. (2020): "Exercise and fracture risk in individuals with osteoporosis," *Osteoporosis International*, Vol. 31, Issue 4.
+- [Centers for Disease Control and Prevention](https://www.cdc.gov/falls/): fall prevention information and older adult fall injury data from the CDC Injury Center
+- [Sherrington et al. (2019), Cochrane Database of Systematic Reviews: Exercise for preventing falls in older people living in the community](https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD012424.pub2/references): systematic review
 
 ---
 

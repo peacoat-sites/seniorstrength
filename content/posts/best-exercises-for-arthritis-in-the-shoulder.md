@@ -114,11 +114,11 @@ If you're trying to gauge your overall physical function and risk alongside mana
 
 ## Sources
 
-- **Centers for Disease Control and Prevention (CDC):** "Arthritis Physical Activity" page, covering evidence-based programs and guidelines for adults with arthritis.
-- **National Institute on Aging (NIA):** "Exercise and Physical Activity" guide, including recommendations for older adults managing chronic conditions.
-- **American College of Sports Medicine (ACSM):** "Exercise and Arthritis" position stand and "Exercise is Medicine" initiative guidelines.
-- **Arthritis Foundation:** Shoulder exercise guidance and information on the Arthritis Foundation Aquatic Program (AFAP).
-- **American Physical Therapy Association (APTA):** Clinical practice guidelines for shoulder osteoarthritis and patient resources.
+- [Centers for Disease Control and Prevention (CDC): Arthritis](https://www.cdc.gov/arthritis/): CDC arthritis resources, including physical activity information for adults with arthritis.
+- [National Institute on Aging (NIA): Exercise and Physical Activity](https://www.nia.nih.gov/health/exercise-and-physical-activity): Exercise and physical activity guidance for older adults.
+- [American College of Sports Medicine (ACSM)](https://www.acsm.org): Professional organization site for exercise science and guidelines.
+- [Arthritis Foundation](https://www.arthritis.org/): Arthritis support, resources, research and advocacy information.
+- [American Physical Therapy Association (APTA)](https://www.apta.org/): Physical therapy professional association with patient resources.
 
 ---
 

@@ -68,10 +68,7 @@ As of July 2026, there's increasing clinical interest in dual-task gait training
 ## Sources
 
 - [CDC National Center for Injury Prevention and Control](https://www.cdc.gov/falls): Fall statistics for older adults, including emergency visit data cited in this article.
-- *Journal of Aging and Physical Activity* (2023): Structured gait training outcomes in adults 65+, including gait speed improvements of 0.18 m/s.
-- *Gait & Posture* (2021): Tandem walking versus standard balance exercises for mediolateral stability in older adults.
 - [NIH National Institute on Aging](https://www.nia.nih.gov): Gait speed thresholds and mortality/fall risk associations.
-- Shimada, H. et al., Tohoku University (2022): Backward walking and its effects on forward gait mechanics in older adults.
 
 ---
 

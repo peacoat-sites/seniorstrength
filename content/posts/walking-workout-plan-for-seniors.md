@@ -105,11 +105,11 @@ Don't track steps obsessively. Tracking time and perceived effort tells you more
 
 ## Sources
 
-- [Lee IM et al. (2019), JAMA Internal Medicine]: Association of step volume and intensity with mortality in older women; mortality benefits plateaued around 7,500 steps/day.
-- [Sherrington C et al. (2019), Cochrane Database of Systematic Reviews]: Systematic review of 108 trials on exercise for fall prevention in community-dwelling older adults.
-- [American College of Sports Medicine (ACSM) Position Stand, current as of 2026]: Physical activity guidelines for older adults, including recommended frequency, intensity, and type of exercise.
-- [National Institute on Aging (NIA), Go4Life Program materials]: Evidence-based walking and strength resources specifically for adults 65+.
-- [Tudor-Locke C and Bassett DR (2004), Sports Medicine]: Original analysis of step-count categories and their relationship to health outcomes; foundation for questioning the 10,000-step myth.
+- [Lee et al. (2019), JAMA Internal Medicine: Association of Step Volume and Intensity With All-Cause Mortality in Older Women](https://doi.org/10.1001/jamainternmed.2019.0899): step counts and mortality in older women
+- [Sherrington et al. (2016), Cochrane Database of Systematic Reviews: Exercise for preventing falls in older people living in the community](https://doi.org/10.1002/14651858.cd012424): Cochrane review of exercise for fall prevention in community-dwelling older adults.
+- [American College of Sports Medicine (ACSM)](https://www.acsm.org): Professional organization site, home of ACSM position stands and physical activity guidance.
+- [National Institute on Aging: Exercise and physical activity](https://www.nia.nih.gov/health/exercise-and-physical-activity): NIA walking and strength resources for older adults
+- [Tudor-Locke and Bassett (2004), Sports Medicine: How Many Steps/Day Are Enough?](https://doi.org/10.2165/00007256-200434010-00001): step-count categories and health outcomes
 
 ---
 

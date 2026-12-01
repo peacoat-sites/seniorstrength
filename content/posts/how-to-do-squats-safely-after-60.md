@@ -110,11 +110,11 @@ As of August 2026, the American College of Sports Medicine recommends that adult
 
 ## Sources
 
-- Escamilla, R.F. et al. (2001): "Knee biomechanics of the dynamic squat exercise," *Medicine & Science in Sports & Exercise* (widely cited benchmark for joint load comparisons by squat type)
-- Pahor, M. et al. (2014): "Effect of structured physical activity on prevention of mobility disability in frail, sedentary, older adults," *JAMA*, 311(23):2387-2396 (the LIFE Study, basis for mobility disability statistics)
-- Fransen, M. et al. (2015): "Exercise for osteoarthritis of the knee," *Cochrane Database of Systematic Reviews* (evidence for resistance training reducing knee OA pain)
-- American College of Sports Medicine (2024): "ACSM's Guidelines for Exercise Testing and Prescription, 11th Edition" (current physical activity recommendations for older adults)
-- Straight, C.R. et al. (2020): "Effects of resistance training on lower extremity muscle power in middle-aged and older adults," *Age and Ageing* (tempo training and injury rate comparison)
+- [Escamilla et al. (2001), Med Sci Sports Exerc: Knee biomechanics of the dynamic squat exercise](https://doi.org/10.1097/00005768-200101000-00020): Study of knee biomechanics during the dynamic squat.
+- [Pahor et al. (2014), JAMA: Effect of Structured Physical Activity on Prevention of Major Mobility Disability in Older Adults](https://doi.org/10.1001/jama.2014.5616): LIFE Study trial of structured physical activity and mobility disability.
+- [Fransen et al. (2008), Cochrane Database of Systematic Reviews: Exercise for osteoarthritis of the knee](https://doi.org/10.1002/14651858.cd004376.pub2): Cochrane review of exercise for knee osteoarthritis.
+- [ACSM's Guidelines for Exercise Testing and Prescription, 11th Edition](https://www.wolterskluwer.com/en/know/acsm/guidelines-for-exercise-testing-and-prescription): ACSM guidelines for exercise testing and prescription, published 2021.
+- [Straight et al. (2015), Sports Medicine: Effects of Resistance Training on Lower-Extremity Muscle Power in Middle-Aged and Older Adults: A Systematic Review and Meta-Analysis of Randomized Controlled Trials](https://doi.org/10.1007/s40279-015-0418-4): Meta-analysis of resistance training and muscle power in older adults.
 
 ---
 

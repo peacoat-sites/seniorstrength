@@ -91,11 +91,11 @@ If you haven't fallen but you're not confident in your balance during activity, 
 
 ## Sources
 
-- **CDC, Physical Activity for Adults Aged 65 or Older**: Official guidelines including aerobic, muscle-strengthening, and balance recommendations for older adults. Available at cdc.gov.
-- **National Institute on Aging (NIA), "Exercise and Physical Activity"**: Practical guidance on types, amounts, and safety considerations for older adults. Available at nia.nih.gov.
-- **American College of Sports Medicine (ACSM), ACSM's Guidelines for Exercise Testing and Prescription**: The reference standard for exercise intensity, programming, and clinical populations.
-- **Arthritis Foundation, "Water Exercise" resources**: Guidance on aquatic exercise specifically for joint conditions. Available at arthritis.org.
-- **SilverSneakers program information**: Gym access benefit available through many Medicare Advantage plans. Available at silversneakers.com.
+- [CDC: Physical Activity for Older Adults](https://www.cdc.gov/physical-activity-basics/adding-older-adults/index.html): CDC guidance on physical activity for adults 65 and older, including aerobic, strengthening, and balance.
+- [National Institute on Aging (NIA): Exercise and physical activity](https://www.nia.nih.gov/health/exercise-and-physical-activity): Practical guidance on exercise and physical activity for older adults.
+- [ACSM's Guidelines for Exercise Testing and Prescription](https://www.wolterskluwer.com/en/know/acsm/guidelines-for-exercise-testing-and-prescription): Publisher page for the ACSM reference guidelines on exercise testing and prescription.
+- [Arthritis Foundation](https://www.arthritis.org/): Arthritis resources, support, and guidance on living with joint conditions.
+- [SilverSneakers](https://tools.silversneakers.com): Fitness program for seniors offering live and on-demand classes.
 
 ---
 

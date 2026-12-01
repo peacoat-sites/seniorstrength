@@ -94,11 +94,10 @@ This deserves its own conversation, but briefly: if you're on beta-blockers, ACE
 
 ## Sources
 
-- American Heart Association (2026): Exercise guidelines and cardiac warning signs for older adults. heart.org
-- Framingham Heart Study (ongoing, data through 2025): Longitudinal data on cardiovascular event precursors including fatigue and prodromal symptoms. framinghamheartstudy.org
-- ACSM's Guidelines for Exercise Testing and Prescription, 11th Edition: Comprehensive clinical guidance on exercise contraindications, absolute and relative, for adults with chronic conditions
-- National Institute on Aging: Exercise and physical activity recommendations and safety guidance for adults 65 and older. nia.nih.gov
-- Journal of the American Geriatrics Society: Multiple peer-reviewed studies on syncope, fall risk, and cardiovascular symptoms during exercise in older populations
+- [American Heart Association](https://www.heart.org): exercise guidelines and cardiac warning signs information for older adults
+- [Framingham Heart Study](https://www.framinghamheartstudy.org/): longitudinal cardiovascular research study
+- [ACSM's Guidelines for Exercise Testing and Prescription, 11th Edition](https://www.wolterskluwer.com/en/know/acsm/guidelines-for-exercise-testing-and-prescription): clinical guidance including exercise contraindications (Wolters Kluwer, 2021)
+- [National Institute on Aging](https://www.nia.nih.gov/): exercise and physical activity recommendations and safety guidance for older adults
 
 ---
 

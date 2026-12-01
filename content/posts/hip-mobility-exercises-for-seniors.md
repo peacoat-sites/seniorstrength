@@ -122,11 +122,7 @@ Scenario 3: A physical therapy clinic integrating a structured hip mobility prog
 
 ## Sources
 
-- American Academy of Orthopaedic Surgeons: Hip fracture outcomes data, including post-fracture independent living statistics.
-- Centers for Disease Control and Prevention (CDC): Prevalence estimates of symptomatic hip osteoarthritis in U.S. adults 60 and older.
-- Journal of Aging and Physical Activity (2020): Association between hip extension ROM and gait speed in adults over 65.
-- Journal of Aging and Physical Activity (2022): Meta-analysis of 14 RCTs on hip mobility training frequency and range-of-motion outcomes in older adults.
-- National Strength and Conditioning Association (NSCA), 2021 Position Statement: Resistance training guidelines for older adult populations.
+- [Fragala et al. (2019), J Strength Cond Res: Resistance Training for Older Adults, NSCA Position Statement](https://www.ovid.com/jnls/nsca-jscr/fulltext/10.1519/jsc.0000000000003230~resistance-training-for-older-adults-position-statement-from): NSCA position statement on resistance training for older adults.
 
 ---
 

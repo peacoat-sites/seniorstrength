@@ -102,11 +102,8 @@ Strong data on very long-term intakes (10+ years) at the higher end of the range
 
 ## Sources
 
-- Bauer J et al. (2013): "Evidence-based recommendations for optimal dietary protein intake in older people." *Journal of the American Medical Directors Association*. PROT-AGE Study Group consensus on protein needs over 65.
-- Phillips SM, Van Loon LJC: Research from McMaster University and Maastricht University on leucine thresholds, anabolic resistance, and protein timing in older adults. Multiple papers 2010–2024.
-- Devries MC et al. (2018): "Changes in kidney function do not differ between healthy adults consuming higher- compared with lower- or normal-protein diets." *Journal of Nutrition*, 148(11).
-- NHANES Analysis (via National Institute on Aging data): Prevalence of protein undernutrition in adults over 70 in the United States.
-- Trommelen J, et al. (2021): Meta-analysis of protein timing and muscle protein synthesis in older adults. *Nutrients*, 13(8).
+- [Bauer et al. (2013), Journal of the American Medical Directors Association: Evidence-Based Recommendations for Optimal Dietary Protein Intake in Older People](https://doi.org/10.1016/j.jamda.2013.05.021): PROT-AGE Study Group position paper
+- [Devries et al. (2018), The Journal of Nutrition: Changes in Kidney Function Do Not Differ between Healthy Adults Consuming Higher- Compared with Lower- or Normal-Protein Diets](https://doi.org/10.1093/jn/nxy197): systematic review and meta-analysis
 
 ---
 

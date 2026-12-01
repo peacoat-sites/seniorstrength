@@ -110,11 +110,9 @@ As of July 2026, the National Institute on Aging recommends that adults over 65 
 
 ## Sources
 
-- Journal of Strength and Conditioning Research (multiple issues, 2018-2024): Research on resistance training adaptations in adults 65 and older
-- Straight, C.R. et al. (2019), Sports Medicine: Meta-analysis of 49 RCTs examining intensity thresholds in senior resistance training programs
-- National Institute on Aging, Go4Life Program: Official U.S. government guidelines and exercise resources for older adults, current as of 2026
-- Leong, D.P. et al., The Lancet (2015): Landmark cohort study across 17 countries linking grip strength to cardiovascular mortality and all-cause mortality
-- American College of Sports Medicine Position Stand on Exercise and Physical Activity for Older Adults: Evidence-based recommendations updated periodically; most recent major revision 2023
+- [National Institute on Aging: Exercise and Physical Activity](https://www.nia.nih.gov/health/exercise-and-physical-activity): Federal exercise guidance and resources for older adults.
+- [Leong et al. (2015), The Lancet: Prognostic value of grip strength: findings from the Prospective Urban Rural Epidemiology (PURE) study](https://doi.org/10.1016/s0140-6736(14)62000-6): Cohort study of grip strength and mortality outcomes.
+- [ACSM Position Stand, Exercise and Physical Activity for Older Adults (Medicine & Science in Sports & Exercise, 1998)](https://journals.lww.com/acsm-msse/Fulltext/1998/06000/ACSM_Position_Stand__Exercise_and_Physical.33.aspx): ACSM position stand on exercise for older adults.
 
 ---
 

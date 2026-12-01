@@ -79,10 +79,9 @@ Keep one sturdy chair in the workout area permanently. Chair-assisted squats, se
 
 ## Sources
 
-- American College of Sports Medicine (ACSM): Position Stand on Exercise and Physical Activity for Older Adults, available at acsm.org
-- National Institute on Aging (NIA): Exercise and physical activity resources and guidelines at nia.nih.gov/health/exercise-physical-activity
-- TheraBand Academy: resistance band exercise guidelines and progression resources at therабандacademy.com
-- Centers for Disease Control and Prevention (CDC): STEADI (Stopping Elderly Accidents, Deaths, and Injuries) fall prevention resources at cdc.gov/steadi
+- [ACSM (2009), Med Sci Sports Exerc: Exercise and Physical Activity for Older Adults](https://pubmed.ncbi.nlm.nih.gov/19516148/): ACSM position stand on exercise and physical activity for older adults (PubMed record).
+- [National Institute on Aging: Exercise and physical activity](https://www.nia.nih.gov/health/exercise-and-physical-activity): NIA exercise and physical activity resources and guidance for older adults.
+- [CDC STEADI](https://www.cdc.gov/steadi/): CDC fall prevention resources for older adults and health care providers (Stopping Elderly Accidents, Deaths and Injuries).
 
 ---
 

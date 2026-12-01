@@ -88,10 +88,10 @@ For people with a history of falls or significant balance concerns, talk to your
 
 ## Sources
 
-- **CDC, Physical Activity for Older Adults**: Guidelines and recommendations for adults 65 and older, including aerobic and muscle-strengthening activity targets.
-- **National Institute on Aging (NIA)**: "Exercise and Physical Activity" resource covering benefits of walking, strength, and balance training for older adults.
-- **American College of Sports Medicine (ACSM)**: Physical Activity Guidelines for older adults, including intensity thresholds and progression recommendations.
-- **CDC STEADI Initiative**: Stopping Elderly Accidents, Deaths, and Injuries program with fall risk screening tools and prevention recommendations.
+- [CDC: Physical Activity for Older Adults](https://www.cdc.gov/physical-activity-basics/adding-older-adults/index.html): CDC guidance on physical activity for adults 65 and older, including aerobic and muscle-strengthening activity.
+- [National Institute on Aging (NIA): Exercise and physical activity](https://www.nia.nih.gov/health/exercise-and-physical-activity): Resource on exercise and physical activity for older adults, including walking, strength, and balance.
+- [American College of Sports Medicine (ACSM)](https://www.acsm.org): Professional organization offering physical activity and exercise guidance for older adults.
+- [CDC STEADI Initiative](https://www.cdc.gov/steadi/): CDC program with fall risk screening tools and fall prevention resources for older adults.
 
 ---
 

@@ -94,10 +94,7 @@ If anything feels unstable, take the weight off. That's not failure; that's corr
 ## Sources
 
 - [CDC Older Adult Falls Data (2024)](https://www.cdc.gov/falls): National statistics on fall incidence, injury severity, and mortality in adults 65+.
-- Sherrington C, et al. (2021): Meta-analysis in JAMA Network Open covering resistance training and fall prevention across 40 RCTs, 12,000+ participants.
-- ACSM Guidelines for Exercise Testing and Prescription, 11th Edition: Resistance training load recommendations for older adult populations.
-- Journal of Aging and Physical Activity: Gait analysis study examining stride, cadence, and hip extension changes with ankle loading in adults over 65.
-- Liao CD, et al. (2023): Geriatrics & Gerontology International trial on seated ankle-weight resistance training outcomes in adults aged 68-79.
+- [ACSM's Guidelines for Exercise Testing and Prescription, 11th Edition](https://www.wolterskluwer.com/en/know/acsm/guidelines-for-exercise-testing-and-prescription): Retailer listing for the American College of Sports Medicine exercise guidelines book.
 
 ---
 

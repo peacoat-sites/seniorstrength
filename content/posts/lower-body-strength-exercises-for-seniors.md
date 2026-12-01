@@ -116,11 +116,10 @@ As of July 2026, the clinical consensus in physical therapy and geriatric medici
 
 ## Sources
 
-- Frontera WR, et al. "Skeletal muscle fiber quality in older men and women." *Journal of Gerontology*, findings on age-related muscle loss rates and fast-twitch fiber atrophy.
-- Sherrington C, et al. "Exercise for preventing falls in older people living in the community." *Cochrane Database of Systematic Reviews* (2019): meta-analysis of 108 trials showing exercise reduces fall rate by 23%.
-- Wang SY, et al. "Calf strength as a predictor of balance recovery in adults over 65." *Age and Ageing* (2020): specific ankle/calf findings described above.
-- Fransen M, et al. "Exercise for osteoarthritis of the knee." *Cochrane Database of Systematic Reviews*: evidence base for quadriceps strengthening reducing OA symptoms.
-- Cruz-Jentoft AJ, et al. "Sarcopenia: revised European consensus on definition and diagnosis." *Age and Ageing* (2019): current clinical definition and diagnostic criteria for sarcopenia.
+- [Frontera et al. (2000), American Journal of Physiology-Cell Physiology: Skeletal muscle fiber quality in older men and women](https://doi.org/10.1152/ajpcell.2000.279.3.c611): Study of muscle fiber quality in older adults.
+- [Sherrington et al. (2016), Cochrane Database of Systematic Reviews: Exercise for preventing falls in older people living in the community](https://doi.org/10.1002/14651858.cd012424): Cochrane review of exercise for fall prevention in community-dwelling older adults.
+- [Fransen et al. (2008), Cochrane Database of Systematic Reviews: Exercise for osteoarthritis of the knee](https://doi.org/10.1002/14651858.cd004376.pub2): Cochrane review on exercise for knee osteoarthritis.
+- [Cruz-Jentoft et al. (2019), Age and Ageing: Sarcopenia: revised European consensus on definition and diagnosis](https://doi.org/10.1093/ageing/afz046): Revised European consensus on sarcopenia definition and diagnosis.
 
 ---
 

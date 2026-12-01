@@ -84,11 +84,10 @@ That said, a small subset of people do notice a real connection. If you suspect 
 
 ## Sources
 
-- Arthritis Foundation: "Diet and Arthritis" patient education resources available at arthritis.org
-- American Heart Association: Dietary sodium recommendations, available at heart.org
-- National Institute on Alcohol Abuse and Alcoholism (NIAAA): "Older Adults and Alcohol" fact sheet
-- NOVA Food Classification System: University of São Paulo, developed by Carlos Monteiro and colleagues; widely cited in nutrition research
-- Annals of the Rheumatic Diseases: Peer-reviewed journal publishing research on inflammatory joint conditions, published by BMJ Group
+- [Arthritis Foundation](https://www.arthritis.org/): Arthritis support, resources, research and advocacy, including patient education materials.
+- [American Heart Association](https://www.heart.org): Heart health guidance from the AHA, including dietary sodium recommendations.
+- [Nova classification (Wikipedia)](https://en.wikipedia.org/wiki/Nova_classification): Food classification system developed by Carlos Monteiro and colleagues at the University of São Paulo.
+- [Annals of the Rheumatic Diseases](https://ard.bmj.com/): Peer-reviewed journal on rheumatic conditions, published by BMJ.
 
 ---
 

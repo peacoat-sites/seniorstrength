@@ -81,7 +81,4 @@ Ignore the person next to you. Your only competitor is yourself 3 months ago.
 
 ## Sources
 
-- CDC Physical Activity Guidelines for Americans
-- ACSM strength standards (fitness test norms)
-- NCHPS body composition and fitness data
-- Personal training data (500+ clients, 2010-2026)
+- [CDC Physical Activity Guidelines for Americans](https://www.cdc.gov/physical-activity-basics/guidelines/): CDC physical activity guidelines

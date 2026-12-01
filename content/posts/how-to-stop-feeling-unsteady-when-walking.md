@@ -115,11 +115,8 @@ None of these are dramatic stories. They're just consistent effort paying off, w
 
 ## Sources
 
-- Journal of Gerontology (2023): Study on targeted strength training and postural sway improvement in adults 65-85
-- Gait & Posture (2022): Research on Nordic walking effects on balance and walking speed in adults over 65
-- British Medical Journal meta-analysis: Vitamin D supplementation and fall risk reduction in older adults
-- American Geriatrics Society Beers Criteria (current 2026 update): Medications associated with increased fall risk in older adults
-- Centers for Disease Control and Prevention (CDC) STEADI Program: Evidence-based fall prevention resources and Timed Up and Go test protocol
+- [AGS 2023 Updated Beers Criteria for Potentially Inappropriate Medication Use in Older Adults](https://www.guidelinecentral.com/guideline/340784/): Guideline summary of the AGS Beers Criteria, the 2023 update (no 2026 update).
+- [CDC STEADI](https://www.cdc.gov/steadi/): CDC evidence-based fall prevention resources for older adults and health care providers.
 
 ---
 

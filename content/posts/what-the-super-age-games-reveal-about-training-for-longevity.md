@@ -70,11 +70,11 @@ The Super Age Games are almost certainly not a one-time event. The inaugural com
 
 ## Sources
 
-- [Super Age Games – event listing](https://findarace.com/us/events/super-age-games-2026) (November 2026)
-- [Fitness and Brain Health Brought Back to Basics With Super Age Games – Bloomberg](https://bloomberg.com/news/features/2026-11-17/fitness-and-brain-health-brought-back-to-basics-with-super-age-games-longevity) (November 17, 2026)
+- [Super Age Games 2026, FindARace](https://findarace.com/us/events/super-age-games-2026): Event listing for the Super Age Games in New York City on Nov 7, 2026
+- [Bloomberg, Fitness and Brain Health Brought Back to Basics With Super Age Games](https://www.bloomberg.com/news/features/2026-11-17/fitness-and-brain-health-brought-back-to-basics-with-super-age-games-longevity): Feature on the Super Age Games and longevity
 - [At the Super Age Games in New York, participants tested their longevity – NPR](https://www.npr.org/2026/11/15/nx-s1-6037844/at-the-super-age-games-in-new-york-participants-tested-their-longevity) (November 15, 2026)
 - [Training for a longer, healthier life: Eric Verdin takes on the Super Age Games – Buck Institute](https://www.buckinstitute.org/news/training-for-a-longer-healthier-life-eric-verdin-takes-on-the-super-age-games/) (November 2026)
-- [This weightlifting technique can help older adults stay fit and independent – MedicalXpress](https://medicalxpress.com/news/2026-11-weightlifting-technique-older-adults-stay.html) (November 6, 2026)
+- [MedicalXpress, This weightlifting technique can help older adults stay fit and independent as they age](https://medicalxpress.com/news/2026-11-weightlifting-technique-older-adults-stay.html): Article republished from The Conversation
 - [Stronger muscles after age 60 linked to longevity – Harvard Health](https://content.health.harvard.edu/blog/stronger-muscles-after-age-60-linked-to-longevity) (2026)
 
 *Photo: [Centre for Ageing Better](https://www.pexels.com/@centre-for-ageing-better-55954677) via Pexels*

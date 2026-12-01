@@ -98,11 +98,7 @@ Some calcium channel blockers can cause ankle swelling that worsens with heat an
 
 ## Sources
 
-- American College of Sports Medicine (ACSM): *Exercise and Hypertension Position Stand* (most recent update, 2022). Core guidelines on intensity, type, and contraindications.
-- American Heart Association (2023): *Physical Activity and Blood Pressure* scientific statement. Threshold values and session structure recommendations.
-- Cornelissen VA, Smart NA (2016): Meta-analysis in *Journal of Human Hypertension* on resistance training and resting blood pressure. 33 trials, dynamic resistance training effects.
-- Pescatello LS et al. (2018): Study in *Hypertension* on exaggerated exercise blood pressure response and cardiovascular outcomes.
-- Mayo Clinic: Blood pressure medications and exercise interactions reference guide. Practical drug-exercise interaction summaries.
+- [ACSM: Exercise and Hypertension](https://acsm.org/exercise-hypertension/): ACSM page on exercise and hypertension, following its position stand on the topic.
 
 ---
 

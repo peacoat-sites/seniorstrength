@@ -79,11 +79,10 @@ The caveat (and this one matters): if you're already hypertensive and not well-c
 
 ## Sources
 
-- British Journal of Sports Medicine (2022): Meta-analysis of 270 RCTs comparing isometric, aerobic, resistance, and HIIT exercise for blood pressure reduction across exercise modalities.
-- Rio E, et al., British Journal of Sports Medicine (2015): Original research on isometric exercise for tendon pain relief and its clinical application in tendinopathy.
-- Centers for Disease Control and Prevention, National Center for Health Statistics: Hypertension prevalence data in adults age 65 and older.
-- American Heart Association: Guidelines on blood pressure reduction thresholds and associated cardiovascular risk reduction.
-- Berg Balance Scale clinical reference data: Published normative values and minimal detectable change thresholds for fall risk assessment in older adults.
+- [Edwards et al. (2023), British Journal of Sports Medicine: Exercise training and resting blood pressure](https://www.researchgate.net/publication/372630517_Exercise_training_and_resting_blood_pressure_a_large-scale_pairwise_and_network_meta-analysis_of_randomised_controlled_trials): Network meta-analysis of RCTs comparing exercise types for blood pressure.
+- [Rio et al. (2015), British Journal of Sports Medicine: Isometric exercise induces analgesia and reduces inhibition in patellar tendinopathy](https://doi.org/10.1136/bjsports-2014-094386): Research on isometric exercise for tendon pain relief.
+- [CDC National Center for Health Statistics](https://www.cdc.gov/nchs/): Official U.S. health statistics, including data on hypertension in adults.
+- [American Heart Association](https://www.heart.org): Guidance on blood pressure and cardiovascular risk reduction.
 
 ---
 

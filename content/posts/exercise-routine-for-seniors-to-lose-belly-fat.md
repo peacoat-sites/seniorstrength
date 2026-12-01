@@ -91,11 +91,9 @@ A 65-year-old woman with mild osteoporosis started with bodyweight-only work, ch
 
 ## Sources
 
-- Mekary RA et al. (2015), *Obesity*: Long-term weight change and physical activity, including resistance training and belly fat outcomes in men.
-- Lowe DA, Wu N et al. (2022), *Sports Medicine*: Post-meal walking and glycemic response in adults.
-- Morton RW et al. (2018), *British Journal of Sports Medicine*: Protein supplementation and muscle hypertrophy across populations, including older adults.
-- Bhasin S et al. (2020), International Society of Sports Nutrition position statement on protein and older adults.
-- Westcott WL (2012), *Current Sports Medicine Reports*: Resistance training is medicine; effects on physical function and body composition in older adults.
+- [Mekary et al. (2014), Obesity: Weight training, aerobic physical activities, and long-term waist circumference change in men](https://doi.org/10.1002/oby.20949): Study of exercise types and waist circumference change in men.
+- [Morton et al. (2017), British Journal of Sports Medicine: A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults](https://doi.org/10.1136/bjsports-2017-097608): Meta-analysis of protein supplementation and resistance training.
+- [Westcott (2012), Current Sports Medicine Reports: Resistance Training is Medicine](https://doi.org/10.1249/jsr.0b013e31825dabb8): Review of resistance training as medicine, covering effects on health and function.
 
 ---
 

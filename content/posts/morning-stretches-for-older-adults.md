@@ -100,11 +100,9 @@ Scenario: Adult male, 74, moderate hip and lower back stiffness, history of one 
 
 ## Sources
 
-- CDC Injury Center: "Older Adult Falls" data and statistics, current as of 2026 (cdc.gov/falls)
-- Cochrane Review on Fall Prevention in Older People (2019): Sherrington et al., pooled analysis of 108 randomized trials covering exercise-based fall prevention programs
-- American College of Rheumatology: clinical guidance on morning stiffness duration as a diagnostic indicator for inflammatory arthritis
-- Lim HS et al. (2021), *Physical Therapy*: meta-analysis of 35 studies on static stretching outcomes in adults over 60
-- Granacher U et al. (2019), *Journal of Aging and Physical Activity*: proprioception and balance outcomes associated with morning mobility training in older adults
+- [CDC: Older Adult Falls](https://www.cdc.gov/falls/): CDC data and resources on falls among older adults.
+- [Sherrington et al. (2016), Cochrane Database of Systematic Reviews: Exercise for preventing falls in older people living in the community](https://doi.org/10.1002/14651858.cd012424): Cochrane review of exercise for fall prevention in community-dwelling older adults.
+- [American College of Rheumatology](https://rheumatology.org/): clinical guidance on morning stiffness duration as a diagnostic indicator for inflammatory arthritis
 
 ---
 

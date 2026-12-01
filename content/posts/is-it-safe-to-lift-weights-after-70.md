@@ -97,11 +97,10 @@ That gap isn't laziness. It's misinformation, access, and fear.
 
 ## Sources
 
-- Fiatarone MA et al. (1994): "Exercise training and nutritional supplementation for physical frailty in very elderly people," *JAMA*. Foundational study on resistance training in adults aged 72-98.
-- Lopez P et al. (2019): Meta-analysis of resistance training outcomes in adults over 60, *Sports Medicine*. Reviewed 49 RCTs across multiple fitness levels.
+- [Fiatarone et al. (1994), New England Journal of Medicine: Exercise Training and Nutritional Supplementation for Physical Frailty in Very Elderly People](https://doi.org/10.1056/nejm199406233302501): Foundational study on resistance training in frail elderly adults.
 - CDC (2022): Falls data and hip fracture outcome statistics for adults over 65. [cdc.gov/falls](https://www.cdc.gov/falls)
-- American College of Sports Medicine Position Stand (updated 2023): Physical activity guidelines for older adults, including resistance training frequency and intensity recommendations.
-- National Health Interview Survey (NHIS): Physical activity prevalence data for U.S. adults by age group, ongoing surveillance.
+- [ACSM Position Stand: Exercise and Physical Activity for Older Adults (2009)](https://pubmed.ncbi.nlm.nih.gov/19516148/): ACSM position stand on exercise and physical activity recommendations for older adults.
+- [National Health Interview Survey (NHIS)](https://www.cdc.gov/nchs/nhis/): Ongoing CDC National Center for Health Statistics survey with health data on U.S. adults, including physical activity.
 
 ---
 
