@@ -17,6 +17,8 @@ enableEmoji = true
   pagerSize = 12
 
 [params]
+  merch_query = "grandpa grandma workout t-shirt"
+  merch_until = "2026-12-15"
   hide_amazon = false
   amazon_tag = "contentportfo-20"
   beams_url = "https://playgama.ai/play/tjefnosq46dadt"
