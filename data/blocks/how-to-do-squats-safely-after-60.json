@@ -1,0 +1,17 @@
+{
+ "steps": {
+  "title": "Do a chair squat",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Place chair against wall",
+   "Lean torso slightly forward",
+   "Press through whole foot",
+   "Pause and squeeze glutes",
+   "Lower slowly over 3 seconds"
+  ],
+  "watch": {
+   "2": "A slight forward lean, maybe 30 to 45 degrees from vertical, is not only fine, it's preferable.",
+   "5": "A 3-second lowering phase isn't slow, it's correct."
+  }
+ }
+}

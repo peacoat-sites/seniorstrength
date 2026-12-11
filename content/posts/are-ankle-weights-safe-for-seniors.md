@@ -59,6 +59,7 @@ Skip the ankle weight entirely for walking, any exercise that involves balance, 
 
 Most guidelines, including those from the American College of Sports Medicine, suggest starting at 0.5 to 1 pound for beginners and never exceeding 3 pounds for ankle-weight exercises in older adults without professional supervision. That upper limit surprises people who've seen the 10-pound cuffs marketed on Amazon for about $18-25. Those are targeted at younger athletes doing specific training. For seniors doing unsupervised home exercise, 1-2 lbs is the practical ceiling for most applications.
 
+{{< ib "ranges" >}}
 | Exercise Type | Appropriate? | Suggested Max Weight | Notes |
 |---|---|---|---|
 | Supine leg raises | Yes | 2-3 lbs | Low fall risk; excellent for hip flexors |
@@ -68,6 +69,7 @@ Most guidelines, including those from the American College of Sports Medicine, s
 | Treadmill walking | No | 0 lbs | Same gait concerns; machine adds complexity |
 | Stair climbing | No | 0 lbs | Avoid entirely |
 | Aqua aerobics | Conditional | 1-2 lbs | Water reduces fall risk; buoyancy offsets some load |
+{{< /ib >}}
 
 One thing product pages rarely mention: the velcro on cheap cuffs can wear out faster than the weight itself. Before you buy, check that the closure is wide and reinforced, and test it by fastening and unfastening it several times. Brands like Bala, Cap Barbell, and Gaiam make versions with reinforced closures. Current retail prices (as of July 2026) run from about $15 for basic neoprene cuffs up to $45 for adjustable sets. The adjustable ones are worth the extra cost if you're serious, since jumping from 1 lb straight to 3 lbs because the lighter option isn't challenging enough is one of the most common mistakes people make.
 

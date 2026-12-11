@@ -71,6 +71,7 @@ The Reformer does offer some advantages. Spring resistance lets you work muscles
 
 The online subscription route, platforms like Pilatesanytime or MovewithNicole, has improved significantly. As of July 2026, Pilatesanytime has a dedicated "Mature Movers" category with instructors who focus on osteoporosis precautions and the cuing specificity that comes from working with older bodies. Quality varies between platforms, so check any service before paying. Look for instructors who state their credentials, classes labeled by level, and clear modifications for limited mobility or low bone density. Use a free trial if one is offered.
 
+{{< ib "ranges" >}}
 | Format | Best for | Cost range (monthly) | Access to modification? |
 |---|---|---|---|
 | Studio Reformer class | Those with arthritis limiting floor work | $240-$320 | Varies by instructor |
@@ -78,6 +79,7 @@ The online subscription route, platforms like Pilatesanytime or MovewithNicole, 
 | Private studio session | Anyone with specific injury history | $360-$520 | Yes, by design |
 | Online subscription | Independent learners, travel-friendly | $18-$30 | Depends on platform |
 | Senior center / YMCA | Best value, community environment | $30-$60 | Often yes, smaller groups |
+{{< /ib >}}
 
 If you're brand new and not sure whether your body tolerates floor work, I'd genuinely recommend starting at a YMCA or senior center program first. The classes are smaller, the instructors tend to be more comfortable with modification, and you won't feel like the odd one out.
 

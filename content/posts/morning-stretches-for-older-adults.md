@@ -79,12 +79,14 @@ That 6% for stretching alone isn't nothing. But it tells you that stretching is 
 
 Different people do well with different versions of this routine, depending on their starting point and their physical limitations. Here's a realistic breakdown of what to expect at different intensity levels.
 
+{{< ib "ranges" >}}
 | Routine Level | Time Required | Equipment Needed | Best For | Expected Improvement (8 weeks) |
 |---|---|---|---|---|
 | Chair-only (seated throughout) | 10-12 min | Sturdy chair | Recent surgery, balance concerns, early Parkinson's | Improved joint mobility, reduced morning pain |
 | Chair-assisted (standing with support) | 12-15 min | Chair, doorframe | Most adults 65-80, moderate stiffness | Mobility gains + early balance improvement |
 | Standing with props | 15-18 min | Chair, yoga block, strap | Active older adults, post-rehab | Full range gains, posture improvement |
 | Full standing | 18-22 min | Optional mat | Highly active, no balance concerns | Maximum flexibility and proprioceptive benefit |
+{{< /ib >}}
 
 A few caveats on that table. "Expected improvement" is a general estimate, not the result of a controlled trial. Individual results vary significantly based on starting mobility, consistency, medication side effects, and whether you're also doing any strengthening work. If you have osteoporosis, spinal stenosis, or a recent joint replacement, please check with your physical therapist before adding the standing or forward-bending exercises. Some of these moves need modification.
 

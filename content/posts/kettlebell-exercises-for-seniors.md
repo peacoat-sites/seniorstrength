@@ -49,6 +49,7 @@ A common mistake is starting with too light a weight, thinking it's safer. A wei
 
 You want a weight that's challenging by rep 8 or 10, not by rep 3. As a rough guide:
 
+{{< ib "ranges" >}}
 | Population | Suggested Starting Weight | Typical 6-week Progress |
 |---|---|---|
 | Women 60-70, moderate activity | 8-10 lb (4 kg) | Move to 12-15 lb |
@@ -56,6 +57,7 @@ You want a weight that's challenging by rep 8 or 10, not by rep 3. As a rough gu
 | Men 60-70, moderate activity | 15-18 lb (7-8 kg) | Move to 20-26 lb |
 | Men 70+, or limited strength base | 10-13 lb (5-6 kg) | Move to 15-18 lb |
 | Either, post-injury or neurological concern | 5 lb / work with PT first | Varies significantly |
+{{< /ib >}}
 
 These are starting points, not prescriptions. If 12 lb feels genuinely easy on goblet squats from day one, go to 15. If 15 lb makes your form collapse, drop back. Your form is the data.
 

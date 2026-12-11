@@ -51,11 +51,13 @@ The smartest starting point for most adults over 60 is what I call the chair squ
 
 Here's how to do it correctly, step by step:
 
+{{< ib "steps" >}}
 1. Place a chair against a wall so it won't slide. Sit at the front edge, feet hip-width apart, toes angled out about 15 to 30 degrees.
 2. Before standing, lean your torso slightly forward, so your nose is over your toes. This is the part people always skip, and it's the reason they strain their knees. Leaning forward shifts load to your glutes and away from the joint.
 3. Press through your whole foot, not just your toes, and stand to full height.
 4. Pause for one second at the top. Squeeze your glutes. This moment teaches your nervous system the "strong position."
 5. Lower yourself back down slowly, taking 3 seconds. Don't plop. The lowering phase is where most strength gains happen.
+{{< /ib >}}
 
 Start with 2 sets of 8 reps, twice a week. Once that feels easy (usually 2 to 3 weeks in), add a third set. After 4 to 6 weeks, try doing the same movement without the chair as a target, going only to the depth where you'd just barely touch it.
 

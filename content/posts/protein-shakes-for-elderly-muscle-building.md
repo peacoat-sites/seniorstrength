@@ -59,6 +59,7 @@ The timing piece also matters more than most people realize. A 2021 meta-analysi
 
 Not all protein powders are equal for older adults, and the differences actually matter. Here's how the main options stack up on the factors that matter most for muscle building after 60:
 
+{{< ib "ranges" >}}
 | Protein Type | Leucine Content | Digestibility | Typical Cost (per serving) | Best For |
 |---|---|---|---|---|
 | Whey Concentrate | ~10% leucine | High | $0.60–$1.10 | General use, good budget option |
@@ -67,6 +68,7 @@ Not all protein powders are equal for older adults, and the differences actually
 | Pea Protein | ~7% leucine | Moderate | $0.80–$1.50 | Plant-based preference |
 | Soy Protein | ~7.5% leucine | Moderate–High | $0.70–$1.20 | Plant-based, complete amino profile |
 | Collagen Peptides | Very Low | High | $0.90–$2.00 | Joint support, NOT for muscle building |
+{{< /ib >}}
 
 Leucine is the amino acid that actually flips the "build muscle" switch in your cells. The threshold for triggering muscle protein synthesis is roughly 2.5 to 3 grams of leucine per serving, according to research from Stuart Phillips' lab at McMaster University. Whey hits that threshold easily at a standard 25-gram serving. Pea protein, which is increasingly popular, requires a larger serving (around 35–40 grams) to match the same leucine dose. It can get you there, but you need to be deliberate about it.
 
