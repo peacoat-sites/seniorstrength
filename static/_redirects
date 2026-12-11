@@ -189,3 +189,7 @@
 # 2026-12-10: GA4 404s found by audit after restore
 /how-to-avoid-injury-when-exercising-as-a-senior /safe-weight-lifting-for-seniors-guide/ 301
 /how-to-avoid-injury-when-exercising-as-a-senior/ /safe-weight-lifting-for-seniors-guide/ 301
+
+# 2026-12-11 GA4 dead-end 301s
+/benefits-of-stretching-daily-for-seniors /morning-stretches-for-older-adults/ 301
+/benefits-of-stretching-daily-for-seniors/ /morning-stretches-for-older-adults/ 301
