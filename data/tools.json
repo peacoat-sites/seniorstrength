@@ -2,7 +2,7 @@
   {
     "label": "Fall Risk Assessment",
     "url": "/fall-risk-assessment/",
-    "icon": "🧮",
+    "icon": "🧭",
     "match": [
       "fall",
       "risk",
@@ -11,18 +11,18 @@
     "desc": "Answer a short assessment to gauge your fall risk and next steps."
   },
   {
-    "label": "Protein Calc",
+    "label": "Protein Calculator",
     "url": "/senior-protein-calculator/",
-    "icon": "🧮",
+    "icon": "🥚",
     "match": [
       "protein"
     ],
     "desc": "Find how much daily protein you need to preserve muscle as you age."
   },
   {
-    "label": "Strength Standards Age",
+    "label": "Strength Standards by Age",
     "url": "/strength-standards-by-age/",
-    "icon": "🧮",
+    "icon": "💪",
     "match": [
       "strength",
       "standards",
