@@ -2,7 +2,7 @@
 title: "Strength Training At Home: Dumbbell Workouts For Seniors"
 date: 2026-07-01T21:30:08.938339+00:00
 googlebot_noindex: true
-draft: true
+draft: false
 description: "Discover safe and effective dumbbell exercises for seniors to do at home. Build strength, improve balance, and boost energy with these easy routines."
 image: "/img/heroes/6922140.jpg"
 categories: ["Strength Training"]
@@ -100,11 +100,10 @@ If you have osteoporosis, spinal stenosis, or recent joint replacement surgery, 
 
 ## Sources
 
-- American College of Sports Medicine (ACSM): Position Stand on Exercise and Physical Activity for Older Adults, recommending progressive resistance training 2 or more days per week for adults 65 and older.
-- Fiatarone et al., *JAMA* (1990): Landmark study demonstrating significant strength gains in frail nursing home residents aged 72-98 through high-intensity resistance training.
-- Leong et al., *The Lancet* (2015): Prospective cohort study linking grip strength to cardiovascular disease, all-cause mortality, and functional outcomes across 17 countries.
-- National Institute on Aging (NIA): Go4Life program guidelines on strength, balance, and flexibility training for older adults, updated guidance current as of 2026.
-- Reid et al., *Archives of Internal Medicine* (2008): Randomized trial showing progressive resistance training reduced fall risk and improved functional mobility in community-dwelling older adults.
+- [Chodzko-Zajko et al. (2009), Med Sci Sports Exerc: ACSM Position Stand, Exercise and Physical Activity for Older Adults](https://pubmed.ncbi.nlm.nih.gov/19516148/): ACSM position stand on exercise for older adults
+- [Fiatarone et al. (1990), JAMA: High-Intensity Strength Training in Nonagenarians](https://jamanetwork.com/journals/jama/article-abstract/382128): Strength training study in frail nursing home residents aged 72-98
+- [Leong et al. (2015), The Lancet: Prognostic value of grip strength, PURE study](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(14)62000-6/abstract): Prospective cohort linking grip strength to all-cause and cardiovascular mortality
+- [National Institute on Aging, Exercise and Physical Activity](https://www.nia.nih.gov/health/exercise-and-physical-activity): NIA guidance on strength, balance, flexibility and endurance exercise for older adults
 
 ---
 

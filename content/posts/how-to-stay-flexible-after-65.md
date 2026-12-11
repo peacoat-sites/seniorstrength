@@ -3,7 +3,7 @@ title: "Flexibility After 65: Simple Exercises to Stay Mobile"
 date: 2026-07-31T21:02:46.464848+00:00
 googlebot_noindex: true
 lastmod: 2026-11-16T16:00:00Z
-draft: true
+draft: false
 description: "Discover practical stretches and exercises designed for older adults to maintain flexibility, improve mobility, and prevent stiffness after age 65."
 image: "/img/heroes/6815738.jpg"
 categories: ["Balance & Mobility"]
@@ -16,7 +16,7 @@ slug: "how-to-stay-flexible-after-65"
 affiliate_disclosure: true
 faqs:
   - q: "Is it too late to start flexibility training at 70 or 75?"
-    a: "No, and this is probably the question I get most often. The research is consistent: adults well into their 80s show meaningful flexibility improvements with regular training. The rate of improvement is slower than in younger adults, but the response is real."
+    a: "No, and this is one of the most common questions about aging and mobility. The research is consistent: adults well into their 80s show meaningful flexibility improvements with regular training. The rate of improvement is slower than in younger adults, but the response is real."
   - q: "How long before I notice a difference?"
     a: "Most people feel some improvement in two to three weeks with daily practice. Measurable increases in range of motion typically show up at four to six weeks. Structural changes in connective tissue take longer, often three to six months of consistent work."
   - q: "Should I stretch every day if I have arthritis?"
@@ -100,11 +100,8 @@ Chair yoga and pool stretching deserve a special mention for people with signifi
 
 ## Sources
 
-- [American Journal of Physical Medicine and Rehabilitation (2021)]: Meta-analysis on stretch duration and flexibility outcomes in adults over 60
-- [Journal of Aging and Physical Activity]: Study comparing flexibility decline rates in sedentary vs. active older adults
-- [Sports Medicine (2022)]: Review of tissue temperature effects on extensibility and stretch injury risk
-- [CDC Injury Center, 2026]: Current data on fall-related injury and mortality in adults over 65
-- [National Institute on Aging]: General guidance on flexibility and balance training recommendations for older adults
+- [CDC, Older Adult Falls Data](https://www.cdc.gov/falls/data-research/index.html): CDC data on fall-related injury and death in adults 65 and older
+- [National Institute on Aging, Exercise and Physical Activity](https://www.nia.nih.gov/health/exercise-and-physical-activity): NIA guidance on strength, balance, flexibility and endurance exercise for older adults
 
 ---
 
