@@ -1,5 +1,5 @@
 ---
-title: "Walking Exercises for Elderly: Improve Gait at 65+"
+title: "Walking Exercises for the Elderly: Improve Gait at 65+"
 date: 2026-07-17T20:55:51.886330+00:00
 googlebot_noindex: true
 lastmod: 2026-11-16T16:00:00Z

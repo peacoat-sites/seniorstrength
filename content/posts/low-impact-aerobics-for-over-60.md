@@ -1,5 +1,5 @@
 ---
-title: "Low Impact Aerobics for Over 60: Stay Active Without the Joint Pain"
+title: "Low Impact Aerobics for Adults Over 60: Stay Active Without the Joint Pain"
 date: 2026-11-22T21:53:53.418798+00:00
 draft: false
 description: "Discover gentle aerobic exercises designed for seniors over 60 that build strength and endurance while protecting your joints from injury."
