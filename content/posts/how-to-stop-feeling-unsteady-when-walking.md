@@ -7,7 +7,7 @@ draft: false
 description: "Feeling unsteady on your feet? Learn the common causes of walking instability and the proven steps to regain your balance and confidence."
 image: "/img/heroes/12995561.jpg"
 categories: ["Balance & Mobility"]
-tags: ["stop", "feeling", "unsteady", "when", "walking"]
+tags: ["balance training", "fall prevention"]
 author: "Robert Davis"
 author_slug: "robert-davis"
 author_title: "Senior Nutrition"

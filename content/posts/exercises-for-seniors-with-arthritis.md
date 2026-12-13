@@ -7,7 +7,7 @@ draft: true
 description: "Discover safe, effective exercises designed for seniors with arthritis. Reduce joint pain, improve mobility, and stay active with these simple movements."
 image: "/img/heroes/7938849.jpg"
 categories: ["Injury Prevention"]
-tags: ["exercises", "seniors", "with", "arthritis"]
+tags: ["arthritis", "joint pain", "low impact exercise"]
 author: "James Cooper"
 author_slug: "james-cooper"
 author_title: "Strength Training"

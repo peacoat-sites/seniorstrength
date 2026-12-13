@@ -7,7 +7,7 @@ draft: true
 description: "GLP-1 medications may reduce appetite, but older adults risk losing vital muscle mass and moving less. Learn what seniors should know before starting treatment."
 image: "/img/heroes/6922173.jpg"
 categories: ["trending"]
-tags: ["glp-1", "users", "over", "moving", "less"]
+tags: ["muscle loss", "weight loss", "nutrition"]
 author: "James Cooper"
 author_slug: "james-cooper"
 author_title: "Strength Training"

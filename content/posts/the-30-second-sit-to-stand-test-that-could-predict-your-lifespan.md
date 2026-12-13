@@ -6,7 +6,7 @@ draft: true
 description: "Learn how the 30-second sit-to-stand test predicts longevity and overall health. Discover what your performance reveals about your lifespan and fitness level."
 image: "/img/heroes/8124203.jpg"
 categories: ["trending"]
-tags: ["30-second", "sit-to-stand", "test", "that", "could"]
+tags: ["longevity", "mobility limitations"]
 author: "Helen Santos"
 author_slug: "helen-santos"
 author_title: "Group and Home Workouts"

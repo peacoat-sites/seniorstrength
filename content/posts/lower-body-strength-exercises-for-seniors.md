@@ -6,7 +6,7 @@ draft: false
 description: "Build leg strength, improve balance, and stay independent with these 10 safe lower body exercises designed specifically for older adults."
 image: "/img/heroes/7020825.jpg"
 categories: ["Strength Training"]
-tags: ["lower", "body", "strength", "exercises", "seniors"]
+tags: ["strength training", "balance training"]
 author: "Patricia Williams"
 author_slug: "patricia-williams"
 author_title: "Exercise Safety"

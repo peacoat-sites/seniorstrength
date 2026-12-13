@@ -7,7 +7,7 @@ draft: false
 description: "Learn how isometric exercises help seniors build muscle, improve balance, and stay strong with safe, joint-friendly workouts you can do at home."
 image: "/img/heroes/6973184.jpg"
 categories: ["Strength Training"]
-tags: ["isometric", "exercises", "seniors"]
+tags: ["strength training", "home workouts", "low impact exercise"]
 author: "Helen Santos"
 author_slug: "helen-santos"
 author_title: "Group and Home Workouts"

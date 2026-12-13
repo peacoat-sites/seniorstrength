@@ -7,7 +7,7 @@ draft: true
 description: "Discover how seniors can use smartwatch features to build strength safely after 60. Track workouts, monitor heart rate, and stay motivated with wearable technol"
 image: "/img/heroes/4426519.jpg"
 categories: ["trending"]
-tags: ["actually", "your", "smartwatch", "stronger", "after"]
+tags: ["wearables", "strength training"]
 author: "Linda Chen"
 author_slug: "linda-chen"
 author_title: "Balance and Mobility"

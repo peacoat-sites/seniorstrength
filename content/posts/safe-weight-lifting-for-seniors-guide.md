@@ -6,7 +6,7 @@ draft: false
 description: "Discover safe weight lifting tips for seniors. Learn proper techniques, recommended exercises, and expert advice to build strength, improve balance, and stay in"
 image: "/img/heroes/4720813.jpg"
 categories: ["Strength Training"]
-tags: ["safe", "weight", "lifting", "seniors", "guide"]
+tags: ["strength training", "injury prevention"]
 slug: "safe-weight-lifting-for-seniors-guide"
 affiliate_disclosure: true
 faqs:

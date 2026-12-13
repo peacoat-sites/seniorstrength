@@ -6,7 +6,7 @@ draft: true
 description: "Discover the essential strength training exercises seniors need to improve stability, prevent injuries, and perform their best on the pickleball court safely."
 image: "/img/heroes/17299526.jpg"
 categories: ["trending"]
-tags: ["strength", "training", "seniors", "need", "stay"]
+tags: ["pickleball", "strength training", "injury prevention"]
 author: "Robert Davis"
 author_slug: "robert-davis"
 author_title: "Senior Nutrition"

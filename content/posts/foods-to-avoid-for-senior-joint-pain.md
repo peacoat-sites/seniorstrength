@@ -5,7 +5,7 @@ draft: false
 description: "Learn which foods worsen joint pain in seniors and what to eat instead. Evidence-based dietary changes to reduce inflammation and stiffness."
 image: "/img/heroes/13072967.jpg"
 categories: ["Nutrition"]
-tags: ["foods", "avoid", "senior", "joint", "pain"]
+tags: ["joint pain", "arthritis", "nutrition"]
 author: "Helen Santos"
 author_slug: "helen-santos"
 author_title: "Group and Home Workouts"

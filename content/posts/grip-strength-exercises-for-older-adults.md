@@ -7,7 +7,7 @@ draft: false
 description: "Discover essential grip strength exercises for older adults to maintain independence, prevent falls, and improve daily function with proven techniques."
 image: "/img/heroes/32392155.jpg"
 categories: ["Strength Training"]
-tags: ["grip", "strength", "exercises", "older", "adults"]
+tags: ["strength training", "fall prevention"]
 author: "Patricia Williams"
 author_slug: "patricia-williams"
 author_title: "Exercise Safety"

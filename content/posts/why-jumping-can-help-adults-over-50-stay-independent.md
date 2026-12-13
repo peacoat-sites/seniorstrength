@@ -5,7 +5,7 @@ draft: false
 description: "Discover how jumping exercises strengthen bones and muscles in adults over 50, improving balance, preventing falls, and maintaining independence as you age."
 image: "/img/heroes/40082862.jpg"
 categories: ["trending"]
-tags: ["jumping", "help", "adults", "over", "stay"]
+tags: ["bone health", "fall prevention"]
 author: "Robert Davis"
 author_slug: "robert-davis"
 author_title: "Senior Nutrition"

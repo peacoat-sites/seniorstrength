@@ -6,7 +6,7 @@ draft: false
 description: "Discover safe and effective dumbbell exercises for seniors to do at home. Build strength, improve balance, and boost energy with these easy routines."
 image: "/img/heroes/6922140.jpg"
 categories: ["Strength Training"]
-tags: ["dumbbell", "exercises", "seniors", "home"]
+tags: ["strength training", "home workouts"]
 author: "Robert Davis"
 author_slug: "robert-davis"
 author_title: "Senior Nutrition"

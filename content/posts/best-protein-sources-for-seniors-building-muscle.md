@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best protein sources for seniors to build and maintain muscle mass. Learn which foods support strength, recovery, and healthy aging effectively."
 image: "/img/heroes/37803279.jpg"
 categories: ["Nutrition"]
-tags: ["best", "protein", "sources", "seniors", "building"]
+tags: ["protein intake", "muscle loss", "nutrition"]
 slug: "best-protein-sources-for-seniors-building-muscle"
 affiliate_disclosure: true
 faqs:

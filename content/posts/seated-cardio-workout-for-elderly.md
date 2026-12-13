@@ -6,7 +6,7 @@ draft: true
 description: "Discover gentle seated cardio exercises designed for elderly adults to boost heart health, improve mobility, and increase energy levels safely from the comfort "
 image: "/img/heroes/6539867.jpg"
 categories: ["Low-Impact Workouts"]
-tags: ["seated", "cardio", "workout", "elderly"]
+tags: ["chair exercises", "cardio"]
 slug: "seated-cardio-workout-for-elderly"
 affiliate_disclosure: true
 faqs:

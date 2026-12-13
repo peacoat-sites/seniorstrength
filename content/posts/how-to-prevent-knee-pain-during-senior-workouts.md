@@ -7,7 +7,7 @@ draft: true
 description: "Learn proven techniques to protect your knees during exercise as a senior. Discover warm-ups, form fixes, and modifications to stay active pain-free."
 image: "/img/heroes/12086689.jpg"
 categories: ["Injury Prevention"]
-tags: ["prevent", "knee", "pain", "during", "senior"]
+tags: ["knee health", "injury prevention"]
 author: "Patricia Williams"
 author_slug: "patricia-williams"
 author_title: "Exercise Safety"

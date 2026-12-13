@@ -6,7 +6,7 @@ draft: true
 description: "Discover the key benefits of exercise for older adults, from improved strength and balance to better heart health and mental wellbeing. Start moving for a healt"
 image: "/img/heroes/6787500.jpg"
 categories: ["General Fitness"]
-tags: ["benefits", "exercise", "older", "adults"]
+tags: ["exercise guidelines", "balance training", "cardio"]
 slug: "benefits-of-exercise-for-older-adults"
 affiliate_disclosure: true
 faqs:

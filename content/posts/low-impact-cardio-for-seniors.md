@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best low impact cardio exercises for seniors to boost heart health, improve mobility, and stay active safely. Start moving better today with these "
 image: "/img/heroes/7020830.jpg"
 categories: ["Low-Impact Workouts"]
-tags: ["impact", "cardio", "seniors"]
+tags: ["low impact exercise", "cardio"]
 slug: "low-impact-cardio-for-seniors"
 affiliate_disclosure: true
 faqs:

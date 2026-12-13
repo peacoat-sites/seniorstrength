@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best water aerobics exercises for seniors to boost strength, flexibility, and balance while protecting joints. Stay active and healthy in the pool "
 image: "/img/heroes/7222189.jpg"
 categories: ["Low-Impact Workouts"]
-tags: ["water", "aerobics", "exercises", "seniors"]
+tags: ["low impact exercise", "cardio", "flexibility"]
 slug: "water-aerobics-exercises-for-seniors"
 affiliate_disclosure: true
 faqs:

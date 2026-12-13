@@ -7,7 +7,7 @@ draft: true
 description: "Discover how frail seniors can safely build strength and independence through targeted resistance exercises. Evidence-based guidance for aging adults."
 image: "/img/heroes/14524649.jpg"
 categories: ["Strength Training"]
-tags: ["strength", "training", "frail", "elderly"]
+tags: ["strength training", "muscle loss"]
 author: "Patricia Williams"
 author_slug: "patricia-williams"
 author_title: "Exercise Safety"

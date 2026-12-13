@@ -7,7 +7,7 @@ draft: false
 description: "Essential hip mobility exercises designed for seniors to improve flexibility, reduce pain, and maintain independence with safe, effective routines."
 image: "/img/heroes/6815698.jpg"
 categories: ["Balance & Mobility"]
-tags: ["mobility", "exercises", "seniors"]
+tags: ["flexibility", "stretching", "joint pain"]
 author: "Linda Chen"
 author_slug: "linda-chen"
 author_title: "Balance and Mobility"

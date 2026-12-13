@@ -4,7 +4,7 @@ title: "Is a Strength-Training Routine Right for You? (Free 7-Question Quiz)"
 description: "Take this quick 7-question quiz to see how well a strength-training routine fits your goals, habits, and readiness as an older adult. Encouraging and easy."
 slug: "is-strength-training-right-for-you"
 date: 2026-05-27T10:00:00+00:00
-tags: ["strength training", "senior fitness", "healthy aging", "exercise quiz", "getting started"]
+tags: ["strength training", "exercise guidelines"]
 author: "Patricia Williams"
 author_slug: "patricia-williams"
 author_title: "Exercise Safety"

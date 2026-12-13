@@ -6,7 +6,7 @@ draft: false
 description: "Calculate your daily protein needs as a senior with our evidence-based tool. Get per-meal targets, leucine guidance, and food source tips tailored for adults over 60."
 image: "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 categories: ["Nutrition"]
-tags: ["protein", "nutrition", "seniors", "muscle", "calculator"]
+tags: ["protein intake", "nutrition", "muscle loss"]
 slug: "senior-protein-calculator"
 author: "James Cooper"
 author_slug: "james-cooper"

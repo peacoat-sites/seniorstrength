@@ -6,7 +6,7 @@ draft: true
 description: "Discover safe and effective exercise tips for seniors with diabetes. Learn how physical activity helps manage blood sugar, boost energy, and improve overall hea"
 image: "/img/heroes/8173545.jpg"
 categories: ["General Fitness"]
-tags: ["exercise", "seniors", "with", "diabetes"]
+tags: ["diabetes", "cardio"]
 slug: "exercise-for-seniors-with-diabetes"
 affiliate_disclosure: true
 faqs:

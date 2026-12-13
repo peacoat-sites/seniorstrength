@@ -7,7 +7,7 @@ draft: false
 description: "Discover what the updated ACSM resistance training guidelines mean for adults over 60. Learn how to safely build strength and maintain muscle mass as you age."
 image: "/img/heroes/36917065.jpg"
 categories: ["trending"]
-tags: ["what", "acsm", "resistance", "training", "guidelines"]
+tags: ["exercise guidelines", "strength training"]
 author: "Linda Chen"
 author_slug: "linda-chen"
 author_title: "Balance and Mobility"

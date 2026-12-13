@@ -7,7 +7,7 @@ draft: true
 description: "Protect yourself while staying active. Learn essential warm-up techniques, proper form, and recovery methods for exercising safely as you age."
 image: "/img/heroes/8638030.jpg"
 categories: ["Injury Prevention"]
-tags: ["avoid", "injury", "when", "exercising", "senior"]
+tags: ["injury prevention", "stretching"]
 author: "Robert Davis"
 author_slug: "robert-davis"
 author_title: "Senior Nutrition"

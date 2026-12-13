@@ -6,7 +6,7 @@ draft: true
 description: "Discover proven strategies to build muscle after 65. Learn safe exercises, nutrition tips, and recovery techniques to gain strength and improve your health at a"
 image: "/img/heroes/6922178.jpg"
 categories: ["Strength Training"]
-tags: ["build", "muscle", "after"]
+tags: ["strength training", "protein intake"]
 slug: "how-to-build-muscle-after-65"
 affiliate_disclosure: true
 faqs:

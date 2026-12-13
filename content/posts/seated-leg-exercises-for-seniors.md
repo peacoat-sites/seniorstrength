@@ -6,7 +6,7 @@ draft: false
 description: "Discover the best seated leg exercises for seniors to build strength, improve circulation, and boost mobility, all from the comfort of a chair. Safe and easy t"
 image: "/img/heroes/4971007.jpg"
 categories: ["Low-Impact Workouts"]
-tags: ["seated", "exercises", "seniors"]
+tags: ["chair exercises", "strength training"]
 slug: "seated-leg-exercises-for-seniors"
 affiliate_disclosure: true
 faqs:

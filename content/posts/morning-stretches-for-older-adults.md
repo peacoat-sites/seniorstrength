@@ -7,7 +7,7 @@ draft: false
 description: "Simple morning stretches designed for older adults to improve flexibility, reduce stiffness, and start your day with better mobility and comfort."
 image: "/img/heroes/6633818.jpg"
 categories: ["Balance & Mobility"]
-tags: ["morning", "stretches", "older", "adults"]
+tags: ["stretching", "flexibility"]
 author: "James Cooper"
 author_slug: "james-cooper"
 author_title: "Strength Training"

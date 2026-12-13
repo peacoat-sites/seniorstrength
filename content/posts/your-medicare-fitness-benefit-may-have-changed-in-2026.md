@@ -6,7 +6,7 @@ draft: true
 description: "Stay active and save money. Your Medicare fitness benefit may have changed in 2026. Learn what's new, what's covered, and how to keep your membership at no extr"
 image: "/img/heroes/6815669.jpg"
 categories: ["trending"]
-tags: ["your", "medicare", "fitness", "benefit", "have"]
+tags: ["exercise guidelines", "longevity"]
 author: "Helen Santos"
 author_slug: "helen-santos"
 author_title: "Group and Home Workouts"

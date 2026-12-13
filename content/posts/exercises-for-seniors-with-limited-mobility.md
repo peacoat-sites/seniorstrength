@@ -6,7 +6,7 @@ draft: false
 description: "Discover safe, effective exercises for seniors with limited mobility to boost strength, flexibility, and independence from a chair or bed."
 image: "/img/heroes/35113473.jpg"
 categories: ["Low-Impact Workouts"]
-tags: ["exercises", "seniors", "with", "limited", "mobility"]
+tags: ["mobility limitations", "chair exercises", "flexibility"]
 author: "Helen Santos"
 author_slug: "helen-santos"
 author_title: "Group and Home Workouts"

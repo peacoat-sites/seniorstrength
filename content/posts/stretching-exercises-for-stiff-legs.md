@@ -5,7 +5,7 @@ draft: false
 description: "Relieve leg stiffness with targeted stretches. Learn simple exercises to improve flexibility and reduce pain in your thighs, hamstrings, and calves."
 image: "/img/heroes/4775187.jpg"
 categories: ["Balance & Mobility"]
-tags: ["stretching", "exercises", "stiff", "legs"]
+tags: ["stretching", "flexibility"]
 author: "James Cooper"
 author_slug: "james-cooper"
 author_title: "Strength Training"

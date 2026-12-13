@@ -7,7 +7,7 @@ draft: false
 description: "Discover walking exercises designed to improve gait and balance in elderly adults. Safe, effective routines to enhance mobility and prevent falls."
 image: "/img/heroes/11299677.jpg"
 categories: ["Balance & Mobility"]
-tags: ["walking", "exercises", "improve", "gait", "elderly"]
+tags: ["walking", "balance training"]
 author: "Patricia Williams"
 author_slug: "patricia-williams"
 author_title: "Exercise Safety"

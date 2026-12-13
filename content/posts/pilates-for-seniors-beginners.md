@@ -7,7 +7,7 @@ draft: false
 description: "Discover gentle pilates exercises designed for seniors and beginners. Build core strength, improve flexibility, and enhance balance with low-impact movements."
 image: "/img/heroes/5992890.jpg"
 categories: ["Low-Impact Workouts"]
-tags: ["pilates", "seniors", "beginners"]
+tags: ["pilates", "low impact exercise", "balance training"]
 author: "Patricia Williams"
 author_slug: "patricia-williams"
 author_title: "Exercise Safety"

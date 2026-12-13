@@ -6,7 +6,7 @@ draft: true
 description: "Discover how much protein seniors need daily to build and maintain muscle, plus the best food sources and timing tips to maximize strength after 60."
 image: "/img/heroes/6815693.jpg"
 categories: ["Nutrition"]
-tags: ["much", "protein", "seniors", "need", "build"]
+tags: ["protein intake", "muscle loss"]
 author: "Robert Davis"
 author_slug: "robert-davis"
 author_title: "Senior Nutrition"

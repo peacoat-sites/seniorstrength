@@ -5,7 +5,7 @@ draft: false
 description: "Balance exercises for seniors at home work best with the right setup. Covers exercises ranked by where to begin, routine building and dual-task training."
 image: "/img/heroes/8899507.jpg"
 categories: ["Balance & Mobility"]
-tags: ["best", "balance", "exercises", "elderly", "home"]
+tags: ["balance training", "home workouts", "fall prevention"]
 slug: "best-balance-exercises-for-elderly-at-home"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Discover how regular walking helps seniors live longer and healthier lives. Research shows the benefits of consistent daily movement."
 image: "/img/heroes/8972253.jpg"
 categories: ["General Fitness"]
-tags: ["walking", "improves", "longevity", "seniors"]
+tags: ["walking", "longevity", "exercise guidelines"]
 author: "Helen Santos"
 author_slug: "helen-santos"
 author_title: "Group and Home Workouts"

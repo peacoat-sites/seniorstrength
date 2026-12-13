@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best low impact exercises for bad knees that reduce pain and build strength. Stay active safely with gentle workouts approved for knee health."
 image: "/img/heroes/6203707.jpg"
 categories: ["Low-Impact Workouts"]
-tags: ["best", "impact", "exercises", "knees"]
+tags: ["knee health", "low impact exercise", "joint pain"]
 slug: "best-low-impact-exercises-for-bad-knees"
 affiliate_disclosure: true
 faqs:

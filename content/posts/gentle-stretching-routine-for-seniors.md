@@ -6,7 +6,7 @@ draft: true
 description: "Discover a safe and easy gentle stretching routine for seniors to improve flexibility, reduce stiffness, boost mobility, and enhance overall health and well-bei"
 image: "/img/heroes/7500035.jpg"
 categories: ["Balance & Mobility"]
-tags: ["gentle", "stretching", "routine", "seniors"]
+tags: ["stretching", "flexibility", "mobility limitations"]
 slug: "gentle-stretching-routine-for-seniors"
 affiliate_disclosure: true
 faqs:

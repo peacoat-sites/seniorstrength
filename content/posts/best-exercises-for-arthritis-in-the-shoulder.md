@@ -5,7 +5,7 @@ draft: false
 description: "Learn effective shoulder arthritis exercises to reduce pain, improve mobility, and strengthen joints. Safe movements you can do at home."
 image: "/img/heroes/6539787.jpg"
 categories: ["pain"]
-tags: ["best", "exercises", "arthritis", "shoulder"]
+tags: ["arthritis", "joint pain", "strength training"]
 author: "Linda Chen"
 author_slug: "linda-chen"
 author_title: "Balance and Mobility"

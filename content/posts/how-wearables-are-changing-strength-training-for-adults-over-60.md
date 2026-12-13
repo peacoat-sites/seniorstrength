@@ -6,7 +6,7 @@ draft: true
 description: "Discover how wearables like smartwatches and fitness trackers are revolutionizing strength training for seniors over 60, improving safety, motivation, and resul"
 image: "/img/heroes/1080745.jpg"
 categories: ["trending"]
-tags: ["wearables", "changing", "strength", "training", "adults"]
+tags: ["wearables", "strength training"]
 author: "Linda Chen"
 author_slug: "linda-chen"
 author_title: "Balance and Mobility"

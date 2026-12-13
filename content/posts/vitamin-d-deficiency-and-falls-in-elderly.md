@@ -7,7 +7,7 @@ draft: true
 description: "Learn how vitamin D deficiency increases fall risk in seniors and what levels matter. Prevention strategies backed by research."
 image: "/img/heroes/33061604.jpg"
 categories: ["Nutrition"]
-tags: ["vitamin", "deficiency", "falls", "elderly"]
+tags: ["vitamin d", "fall prevention"]
 author: "Linda Chen"
 author_slug: "linda-chen"
 author_title: "Balance and Mobility"

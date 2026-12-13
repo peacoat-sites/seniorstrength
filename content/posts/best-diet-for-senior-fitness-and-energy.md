@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best diet for senior fitness and energy. Learn which foods fuel strength, boost vitality, and support healthy aging for adults over 60."
 image: "/img/heroes/8805797.jpg"
 categories: ["Nutrition"]
-tags: ["best", "diet", "senior", "fitness", "energy"]
+tags: ["nutrition", "longevity"]
 author: "James Cooper"
 author_slug: "james-cooper"
 author_title: "Strength Training"

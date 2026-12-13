@@ -6,7 +6,7 @@ draft: false
 description: "Build functional strength safely with the best bodyweight exercises for older adults. Improve balance, mobility, and independence with no equipment needed."
 image: "/img/heroes/4775197.jpg"
 categories: ["Strength Training"]
-tags: ["bodyweight", "strength", "exercises", "older", "adults"]
+tags: ["bodyweight exercises", "strength training", "balance training"]
 slug: "bodyweight-strength-exercises-for-older-adults"
 affiliate_disclosure: true
 faqs:

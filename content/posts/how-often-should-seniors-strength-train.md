@@ -6,7 +6,7 @@ draft: false
 description: "Discover how often seniors should strength train to build muscle, boost balance, and stay independent. Get expert-backed weekly workout recommendations for olde"
 image: "/img/heroes/4720570.jpg"
 categories: ["Strength Training"]
-tags: ["often", "should", "seniors", "strength", "train"]
+tags: ["strength training", "exercise guidelines"]
 slug: "how-often-should-seniors-strength-train"
 affiliate_disclosure: true
 faqs:

@@ -7,7 +7,7 @@ draft: false
 description: "Discover how many steps seniors should walk daily for better health, longevity, and mobility, plus tips to reach your goal safely and consistently."
 image: "/img/heroes/35776996.jpg"
 categories: ["Low-Impact Workouts"]
-tags: ["much", "should", "seniors", "walk", "each"]
+tags: ["walking", "longevity"]
 author: "Robert Davis"
 author_slug: "robert-davis"
 author_title: "Senior Nutrition"

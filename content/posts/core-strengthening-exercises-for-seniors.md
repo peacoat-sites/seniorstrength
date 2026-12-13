@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best core strengthening exercises for seniors to improve balance, posture, and stability. Safe, effective moves to help older adults stay active an"
 image: "/img/heroes/8032898.jpg"
 categories: ["Strength Training"]
-tags: ["core", "strengthening", "exercises", "seniors"]
+tags: ["strength training", "balance training"]
 slug: "core-strengthening-exercises-for-seniors"
 affiliate_disclosure: true
 faqs:

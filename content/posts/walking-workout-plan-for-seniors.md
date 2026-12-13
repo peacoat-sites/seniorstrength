@@ -7,7 +7,7 @@ draft: false
 description: "A progressive walking plan designed for older adults to improve fitness, mobility, and heart health. Includes routines for all fitness levels."
 image: "/img/heroes/10449525.jpg"
 categories: ["General Fitness"]
-tags: ["walking", "workout", "plan", "seniors"]
+tags: ["walking", "cardio"]
 author: "Robert Davis"
 author_slug: "robert-davis"
 author_title: "Senior Nutrition"

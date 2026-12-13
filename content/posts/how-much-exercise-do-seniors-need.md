@@ -7,7 +7,7 @@ draft: false
 description: "Discover how much exercise seniors actually need to stay healthy, strong, and independent. Evidence-based guidelines for safe, effective fitness."
 image: "/img/heroes/37506905.jpg"
 categories: ["Senior Safety"]
-tags: ["much", "exercise", "seniors", "need"]
+tags: ["exercise guidelines", "longevity"]
 author: "Robert Davis"
 author_slug: "robert-davis"
 author_title: "Senior Nutrition"

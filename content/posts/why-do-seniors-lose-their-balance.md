@@ -6,7 +6,7 @@ draft: true
 description: "Discover why seniors lose their balance, including inner ear changes, muscle weakness, and medication effects, plus tips to stay steady and safe."
 image: "/img/heroes/8940020.jpg"
 categories: ["Balance & Mobility"]
-tags: ["seniors", "lose", "their", "balance"]
+tags: ["balance training", "fall prevention"]
 author: "James Cooper"
 author_slug: "james-cooper"
 author_title: "Strength Training"

@@ -7,7 +7,7 @@ draft: true
 description: "New research reveals exercise can reverse aging in muscles at the molecular level. Discover how physical activity restores youth to aging muscles and improves h"
 image: "/img/heroes/4720761.jpg"
 categories: ["trending"]
-tags: ["science", "shows", "exercise", "reverses", "muscle"]
+tags: ["muscle loss", "strength training", "longevity"]
 author: "James Cooper"
 author_slug: "james-cooper"
 author_title: "Strength Training"

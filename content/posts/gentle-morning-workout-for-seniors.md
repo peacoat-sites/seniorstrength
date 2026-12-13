@@ -6,7 +6,7 @@ draft: true
 description: "Start your day right with these gentle morning exercises designed for seniors to boost flexibility, balance, and energy safely from home."
 image: "/img/heroes/8637979.jpg"
 categories: ["Low-Impact Workouts"]
-tags: ["gentle", "morning", "workout", "seniors"]
+tags: ["home workouts", "flexibility", "balance training"]
 author: "James Cooper"
 author_slug: "james-cooper"
 author_title: "Strength Training"

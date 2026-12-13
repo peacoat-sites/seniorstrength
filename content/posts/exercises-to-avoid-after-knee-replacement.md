@@ -6,7 +6,7 @@ draft: true
 description: "Protect your new joint by learning which exercises to avoid after knee replacement surgery and what safe alternatives can support your recovery."
 image: "/img/heroes/9644823.jpg"
 categories: ["Injury Prevention"]
-tags: ["exercises", "avoid", "after", "knee", "replacement"]
+tags: ["knee health", "injury recovery"]
 author: "Linda Chen"
 author_slug: "linda-chen"
 author_title: "Balance and Mobility"

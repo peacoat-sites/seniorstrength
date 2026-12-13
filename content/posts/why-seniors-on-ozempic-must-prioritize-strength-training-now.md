@@ -6,7 +6,7 @@ draft: true
 description: "Seniors taking Ozempic risk losing muscle mass fast. Learn why strength training is essential to protect your body, maintain mobility, and stay strong while los"
 image: "/img/heroes/6922169.jpg"
 categories: ["trending"]
-tags: ["seniors", "ozempic", "must", "prioritize", "strength"]
+tags: ["muscle loss", "strength training", "weight loss"]
 author: "Linda Chen"
 author_slug: "linda-chen"
 author_title: "Balance and Mobility"

@@ -6,7 +6,7 @@ draft: true
 description: "Discover how regular exercise helps adults over 60 combat inflammaging, reduce chronic inflammation, and protect long-term health with science-backed movement s"
 image: "/img/heroes/4720787.jpg"
 categories: ["trending"]
-tags: ["exercise", "fights", "inflammaging", "adults", "over"]
+tags: ["longevity", "exercise guidelines"]
 author: "James Cooper"
 author_slug: "james-cooper"
 author_title: "Strength Training"

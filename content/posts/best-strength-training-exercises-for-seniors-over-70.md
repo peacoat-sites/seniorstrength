@@ -7,7 +7,7 @@ draft: false
 description: "Build muscle, improve balance, and stay independent with these safe and effective strength training exercises designed specifically for adults over 70."
 image: "/img/heroes/6922175.jpg"
 categories: ["Strength Training"]
-tags: ["best", "strength", "training", "exercises", "seniors"]
+tags: ["strength training", "balance training"]
 author: "Linda Chen"
 author_slug: "linda-chen"
 author_title: "Balance and Mobility"

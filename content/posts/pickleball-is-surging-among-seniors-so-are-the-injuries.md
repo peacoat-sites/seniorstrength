@@ -7,7 +7,7 @@ draft: true
 description: "Pickleball is booming among older adults, but injuries are rising too. Learn why seniors love the sport and how to stay safe on the court."
 image: "/img/heroes/29821186.jpg"
 categories: ["trending"]
-tags: ["pickleball", "surging", "among", "seniors.", "injuries."]
+tags: ["pickleball", "injury prevention"]
 author: "Linda Chen"
 author_slug: "linda-chen"
 author_title: "Balance and Mobility"

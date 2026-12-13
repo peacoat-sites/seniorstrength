@@ -5,7 +5,7 @@ draft: false
 description: "Use our free fall risk self-assessment to measure your balance, strength, and mobility with three clinically-referenced tests. Get personalized risk feedback instantly."
 image: "https://images.pexels.com/photos/7551667/pexels-photo-7551667.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 categories: ["Balance & Safety"]
-tags: ["fall risk", "balance", "assessment", "seniors", "safety"]
+tags: ["fall prevention", "balance training", "home safety"]
 slug: "fall-risk-assessment"
 author: "Patricia Williams"
 author_slug: "patricia-williams"

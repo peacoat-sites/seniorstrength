@@ -6,7 +6,7 @@ draft: true
 description: "Discover safe and effective chair exercises for seniors to improve strength, flexibility, and balance. Stay active and healthy from the comfort of a chair."
 image: "/img/heroes/8899515.jpg"
 categories: ["Low-Impact Workouts"]
-tags: ["chair", "exercises", "seniors"]
+tags: ["chair exercises", "strength training", "flexibility"]
 slug: "chair-exercises-for-seniors"
 affiliate_disclosure: true
 faqs:

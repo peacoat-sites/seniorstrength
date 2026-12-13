@@ -7,7 +7,7 @@ draft: true
 description: "Learn which exercises build bone strength safely with osteoporosis. Discover low-impact movements and what to avoid to prevent fractures."
 image: "/img/heroes/36626659.jpg"
 categories: ["Injury Prevention"]
-tags: ["exercise", "safely", "with", "osteoporosis"]
+tags: ["osteoporosis", "bone health", "low impact exercise"]
 author: "Helen Santos"
 author_slug: "helen-santos"
 author_title: "Group and Home Workouts"

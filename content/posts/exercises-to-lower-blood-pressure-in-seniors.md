@@ -6,7 +6,7 @@ draft: true
 description: "Discover safe, effective exercises to lower blood pressure in seniors. Simple routines including walking, swimming, and stretching to support heart health."
 image: "/img/heroes/8899516.jpg"
 categories: ["General Fitness"]
-tags: ["exercises", "lower", "blood", "pressure", "seniors"]
+tags: ["blood pressure", "cardio", "walking"]
 author: "Patricia Williams"
 author_slug: "patricia-williams"
 author_title: "Exercise Safety"

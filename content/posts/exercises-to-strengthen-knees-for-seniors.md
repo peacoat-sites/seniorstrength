@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best exercises to strengthen knees for seniors. Improve mobility, reduce pain, and boost stability with these safe, easy-to-follow workout routines"
 image: "/img/heroes/5067741.jpg"
 categories: ["Joint Health"]
-tags: ["exercises", "strengthen", "knees", "seniors"]
+tags: ["knee health", "strength training", "balance training"]
 slug: "exercises-to-strengthen-knees-for-seniors"
 affiliate_disclosure: true
 faqs:

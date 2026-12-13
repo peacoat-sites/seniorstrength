@@ -5,7 +5,7 @@ draft: false
 description: "Discover gentle aerobic exercises designed for seniors over 60 that build strength and endurance while protecting your joints from injury."
 image: "/img/heroes/7020816.jpg"
 categories: ["Low-Impact Workouts"]
-tags: ["impact", "aerobics", "over"]
+tags: ["low impact exercise", "cardio", "joint pain"]
 author: "James Cooper"
 author_slug: "james-cooper"
 author_title: "Strength Training"

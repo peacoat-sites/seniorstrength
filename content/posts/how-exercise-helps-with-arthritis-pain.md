@@ -6,7 +6,7 @@ draft: true
 description: "Discover how regular exercise reduces arthritis pain, improves joint flexibility, and strengthens muscles to help you move better and live more comfortably."
 image: "/img/heroes/4164453.jpg"
 categories: ["General Fitness"]
-tags: ["exercise", "helps", "with", "arthritis", "pain"]
+tags: ["arthritis", "joint pain", "flexibility"]
 author: "Linda Chen"
 author_slug: "linda-chen"
 author_title: "Balance and Mobility"

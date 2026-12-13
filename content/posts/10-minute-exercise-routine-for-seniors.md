@@ -6,7 +6,7 @@ draft: true
 description: "Discover a simple 10 minute exercise routine for seniors to boost strength, balance, and flexibility safely at home with no equipment needed."
 image: "/img/heroes/33768798.jpg"
 categories: ["Low-Impact Workouts"]
-tags: ["minute", "exercise", "routine", "seniors"]
+tags: ["home workouts", "bodyweight exercises", "balance training"]
 author: "Linda Chen"
 author_slug: "linda-chen"
 author_title: "Balance and Mobility"

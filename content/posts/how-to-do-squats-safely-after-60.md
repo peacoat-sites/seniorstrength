@@ -7,7 +7,7 @@ draft: false
 description: "Learn proper squat form for adults over 60 to build strength and prevent injury. Expert tips for safe, effective lower body workouts."
 image: "/img/heroes/8899509.jpg"
 categories: ["Strength Training"]
-tags: ["squats", "safely", "after"]
+tags: ["strength training", "injury prevention"]
 author: "Linda Chen"
 author_slug: "linda-chen"
 author_title: "Balance and Mobility"

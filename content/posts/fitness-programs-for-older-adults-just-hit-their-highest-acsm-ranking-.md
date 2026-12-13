@@ -5,7 +5,7 @@ draft: false
 description: "Fitness Programs for Older Adults Just Hit Their Highest ACSM Ranking Ever. Discover evidence-based exercise strategies designed specifically for seniors to imp"
 image: "/img/heroes/6815698.jpg"
 categories: ["trending"]
-tags: ["fitness", "programs", "older", "adults", "just"]
+tags: ["exercise guidelines", "strength training", "cardio"]
 author: "Robert Davis"
 author_slug: "robert-davis"
 author_title: "Senior Nutrition"

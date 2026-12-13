@@ -7,7 +7,7 @@ draft: false
 description: "Learn the critical warning signs that mean it's time to stop exercising and rest. Protect your health with these senior fitness safety guidelines."
 image: "/img/heroes/5992882.jpg"
 categories: ["Injury Prevention"]
-tags: ["when", "stop", "exercising", "senior", "warning"]
+tags: ["exercise guidelines", "injury prevention"]
 author: "Robert Davis"
 author_slug: "robert-davis"
 author_title: "Senior Nutrition"

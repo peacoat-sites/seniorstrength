@@ -6,7 +6,7 @@ draft: true
 description: "Discover how calcium and vitamin D support bone health in seniors. Learn recommended daily intake, best food sources, supplement tips, and deficiency warning si"
 image: "/img/heroes/3850750.jpg"
 categories: ["Nutrition"]
-tags: ["calcium", "vitamin", "seniors", "guide"]
+tags: ["bone health", "vitamin d", "nutrition"]
 slug: "calcium-and-vitamin-d-for-seniors-guide"
 affiliate_disclosure: true
 faqs:

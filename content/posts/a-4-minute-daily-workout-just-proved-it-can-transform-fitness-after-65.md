@@ -6,7 +6,7 @@ draft: true
 description: "Discover how a simple 4-minute daily workout can dramatically improve strength, balance, and overall fitness for adults over 65, backed by compelling new resear"
 image: "/img/heroes/8172908.jpg"
 categories: ["trending"]
-tags: ["4-minute", "daily", "workout", "just", "proved"]
+tags: ["home workouts", "strength training", "balance training"]
 author: "Robert Davis"
 author_slug: "robert-davis"
 author_title: "Senior Nutrition"

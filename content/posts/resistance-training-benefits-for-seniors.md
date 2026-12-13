@@ -7,7 +7,7 @@ draft: true
 description: "Discover how resistance training helps seniors maintain muscle, bone density, and functional fitness. Safe exercises and expert guidance included."
 image: "/img/heroes/8846521.jpg"
 categories: ["Strength Training"]
-tags: ["resistance", "training", "benefits", "seniors"]
+tags: ["strength training", "bone health"]
 author: "Helen Santos"
 author_slug: "helen-santos"
 author_title: "Group and Home Workouts"

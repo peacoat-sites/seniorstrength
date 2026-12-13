@@ -7,7 +7,7 @@ draft: false
 description: "Discover how protein shakes help elderly adults maintain muscle mass and strength. Evidence-based nutrition for aging bodies and active lifestyles."
 image: "/img/heroes/6339725.jpg"
 categories: ["Nutrition"]
-tags: ["protein", "shakes", "elderly", "muscle", "building"]
+tags: ["protein intake", "muscle loss"]
 author: "James Cooper"
 author_slug: "james-cooper"
 author_title: "Strength Training"

@@ -6,7 +6,7 @@ draft: true
 description: "Learn proven strategies for better sleep as a senior. Discover 8 science-backed techniques to improve sleep quality, manage insomnia, and wake refreshed"
 image: "/img/heroes/8860200.jpg"
 categories: ["lifestyle"]
-tags: ["sleep", "better", "senior", "actually", "works"]
+tags: ["longevity", "wearables"]
 slug: "how-to-sleep-better-as-a-senior-what-actually-works"
 affiliate_disclosure: true
 faqs:

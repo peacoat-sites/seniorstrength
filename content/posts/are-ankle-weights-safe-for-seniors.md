@@ -7,7 +7,7 @@ draft: false
 description: "Learn whether ankle weights are safe for older adults 60+. Expert guidelines on proper use, risks, and effective alternatives for senior fitness."
 image: "/img/heroes/7020829.jpg"
 categories: ["Strength Training"]
-tags: ["ankle", "weights", "safe", "seniors"]
+tags: ["strength training", "exercise guidelines", "injury prevention"]
 author: "Helen Santos"
 author_slug: "helen-santos"
 author_title: "Group and Home Workouts"

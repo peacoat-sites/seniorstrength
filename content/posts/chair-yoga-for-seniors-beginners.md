@@ -6,7 +6,7 @@ draft: true
 description: "Discover gentle chair yoga poses perfect for seniors just starting out. Improve flexibility, balance, and strength safely from the comfort of a chair."
 image: "/img/heroes/6975769.jpg"
 categories: ["Low-Impact Workouts"]
-tags: ["chair", "yoga", "seniors", "beginners"]
+tags: ["chair exercises", "yoga", "flexibility"]
 author: "Robert Davis"
 author_slug: "robert-davis"
 author_title: "Senior Nutrition"

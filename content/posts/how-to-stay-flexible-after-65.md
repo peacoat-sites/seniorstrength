@@ -7,7 +7,7 @@ draft: false
 description: "Discover practical stretches and exercises designed for older adults to maintain flexibility, improve mobility, and prevent stiffness after age 65."
 image: "/img/heroes/6815738.jpg"
 categories: ["Balance & Mobility"]
-tags: ["stay", "flexible", "after"]
+tags: ["flexibility", "stretching"]
 author: "James Cooper"
 author_slug: "james-cooper"
 author_title: "Strength Training"

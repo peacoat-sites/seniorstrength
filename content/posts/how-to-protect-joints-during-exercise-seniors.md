@@ -6,7 +6,7 @@ draft: true
 description: "Discover how seniors can keep joints safe while staying active. Expert tips on low-impact moves, proper form, and gear that reduces pain and injury risk."
 image: "/img/heroes/7530436.jpg"
 categories: ["Injury Prevention"]
-tags: ["protect", "joints", "during", "exercise", "seniors"]
+tags: ["joint pain", "low impact exercise", "injury prevention"]
 author: "Helen Santos"
 author_slug: "helen-santos"
 author_title: "Group and Home Workouts"

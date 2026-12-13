@@ -7,7 +7,7 @@ draft: false
 description: "Discover effective kettlebell exercises designed for seniors to build strength, improve balance, and boost fitness at any age with proper form."
 image: "/img/heroes/8978325.jpg"
 categories: ["Strength Training"]
-tags: ["kettlebell", "exercises", "seniors"]
+tags: ["strength training", "balance training"]
 author: "Patricia Williams"
 author_slug: "patricia-williams"
 author_title: "Exercise Safety"

@@ -7,7 +7,7 @@ draft: false
 description: "Discover effective exercise routines designed specifically for seniors to reduce belly fat safely and build strength at any age."
 image: "/img/heroes/6815695.jpg"
 categories: ["General Fitness"]
-tags: ["exercise", "routine", "seniors", "lose", "belly"]
+tags: ["weight loss", "strength training"]
 author: "James Cooper"
 author_slug: "james-cooper"
 author_title: "Strength Training"

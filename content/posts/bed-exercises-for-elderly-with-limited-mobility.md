@@ -6,7 +6,7 @@ draft: true
 description: "Discover gentle bed exercises for elderly with limited mobility to boost strength, circulation, and flexibility from the comfort of home."
 image: "/img/heroes/8899520.jpg"
 categories: ["Low-Impact Workouts"]
-tags: ["exercises", "elderly", "with", "limited", "mobility"]
+tags: ["mobility limitations", "home workouts", "flexibility"]
 author: "Patricia Williams"
 author_slug: "patricia-williams"
 author_title: "Exercise Safety"

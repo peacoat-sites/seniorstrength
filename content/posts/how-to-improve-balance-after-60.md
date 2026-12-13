@@ -6,7 +6,7 @@ draft: true
 description: "Discover simple exercises and tips to improve balance after 60, reduce fall risk, and stay active, confident, and independent as you age gracefully."
 image: "/img/heroes/8637980.jpg"
 categories: ["Balance & Mobility"]
-tags: ["improve", "balance", "after"]
+tags: ["balance training", "fall prevention"]
 slug: "how-to-improve-balance-after-60"
 affiliate_disclosure: true
 author: "James Cooper"

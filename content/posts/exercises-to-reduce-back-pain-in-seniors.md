@@ -6,7 +6,7 @@ draft: true
 description: "Discover gentle exercises to reduce back pain in seniors. Improve mobility, strengthen muscles, and enjoy daily life with these safe, effective routines."
 image: "/img/heroes/7020823.jpg"
 categories: ["Joint Health"]
-tags: ["exercises", "reduce", "back", "pain", "seniors"]
+tags: ["flexibility", "strength training"]
 author: "Helen Santos"
 author_slug: "helen-santos"
 author_title: "Group and Home Workouts"

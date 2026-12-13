@@ -6,7 +6,7 @@ draft: true
 description: "Blood Flow Restriction Training: The Low-Weight Method Seniors Need. Build strength safely with lighter weights using proven BFR techniques designed for older a"
 image: "/img/heroes/6339605.jpg"
 categories: ["trending"]
-tags: ["blood", "flow", "restriction", "training:", "low-weight"]
+tags: ["strength training", "muscle loss"]
 author: "Patricia Williams"
 author_slug: "patricia-williams"
 author_title: "Exercise Safety"

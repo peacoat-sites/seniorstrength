@@ -6,7 +6,7 @@ draft: true
 description: "Discover safe and effective exercises to strengthen weak legs in seniors, improve balance, and boost independence with simple daily routines."
 image: "/img/heroes/7020965.jpg"
 categories: ["Strength Training"]
-tags: ["strengthen", "weak", "legs", "seniors"]
+tags: ["strength training", "fall prevention"]
 author: "Robert Davis"
 author_slug: "robert-davis"
 author_title: "Senior Nutrition"

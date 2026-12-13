@@ -7,7 +7,7 @@ draft: true
 description: "Stay fit and healthy during summer heat with expert tips for safe training after 60. Learn hydration, timing, and exercise modifications for older adults."
 image: "/img/heroes/8172722.jpg"
 categories: ["trending"]
-tags: ["keep", "training", "safely", "when", "summer"]
+tags: ["injury prevention", "exercise guidelines"]
 author: "Robert Davis"
 author_slug: "robert-davis"
 author_title: "Senior Nutrition"

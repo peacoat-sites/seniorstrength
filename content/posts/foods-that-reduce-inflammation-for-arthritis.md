@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best anti-inflammatory foods for arthritis relief. Learn how omega-3s, berries, and leafy greens can help reduce joint pain naturally."
 image: "/img/heroes/7890175.jpg"
 categories: ["Nutrition"]
-tags: ["foods", "that", "reduce", "inflammation", "arthritis"]
+tags: ["arthritis", "joint pain", "nutrition"]
 author: "Helen Santos"
 author_slug: "helen-santos"
 author_title: "Group and Home Workouts"

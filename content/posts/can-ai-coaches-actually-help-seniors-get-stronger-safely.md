@@ -7,7 +7,7 @@ draft: true
 description: "AI-powered coaching helps seniors build strength safely with personalized workouts, form correction, and injury prevention. Discover if AI coaches work for olde"
 image: "/img/heroes/6922178.jpg"
 categories: ["trending"]
-tags: ["coaches", "actually", "help", "seniors", "stronger"]
+tags: ["strength training", "injury prevention"]
 author: "Patricia Williams"
 author_slug: "patricia-williams"
 author_title: "Exercise Safety"

@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best upper body exercises for seniors to build strength, improve mobility, and boost independence. Safe, effective moves suitable for all fitness l"
 image: "/img/heroes/12086689.jpg"
 categories: ["Strength Training"]
-tags: ["upper", "body", "exercises", "seniors"]
+tags: ["strength training", "mobility limitations"]
 slug: "upper-body-exercises-for-seniors"
 affiliate_disclosure: true
 faqs:

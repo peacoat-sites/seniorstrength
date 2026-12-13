@@ -5,7 +5,7 @@ draft: false
 description: "Learn evidence-based strategies to accelerate healing after injury, from nutrition and sleep to movement and medical care."
 image: "/img/heroes/6111589.jpg"
 categories: ["Injury Prevention"]
-tags: ["recover", "from", "injury", "faster"]
+tags: ["injury recovery", "nutrition"]
 author: "Helen Santos"
 author_slug: "helen-santos"
 author_title: "Group and Home Workouts"

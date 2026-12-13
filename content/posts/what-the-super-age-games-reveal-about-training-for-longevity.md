@@ -5,7 +5,7 @@ draft: false
 description: "Discover what the Super Age Games teach us about training effectively for longevity and healthy aging. Expert insights on fitness strategies for living longer."
 image: "/img/heroes/33768812.jpg"
 categories: ["trending"]
-tags: ["what", "super", "games", "reveal", "about"]
+tags: ["longevity", "exercise guidelines"]
 author: "Linda Chen"
 author_slug: "linda-chen"
 author_title: "Balance and Mobility"

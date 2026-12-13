@@ -6,7 +6,7 @@ draft: true
 description: "Discover safe and effective ways to start exercising after 70. Build strength, improve balance, and boost energy with beginner-friendly fitness tips for seniors"
 image: "/img/heroes/6922123.jpg"
 categories: ["General Fitness"]
-tags: ["start", "exercising", "after"]
+tags: ["strength training", "balance training"]
 author: "Patricia Williams"
 author_slug: "patricia-williams"
 author_title: "Exercise Safety"

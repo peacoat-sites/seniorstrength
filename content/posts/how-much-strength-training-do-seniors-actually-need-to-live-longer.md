@@ -6,7 +6,7 @@ draft: true
 description: "Discover how much strength training seniors actually need to boost longevity, preserve muscle, and improve health with simple, science-backed weekly exercise gu"
 image: "/img/heroes/13219986.jpg"
 categories: ["trending"]
-tags: ["much", "strength", "training", "seniors", "actually"]
+tags: ["strength training", "exercise guidelines", "longevity"]
 author: "Patricia Williams"
 author_slug: "patricia-williams"
 author_title: "Exercise Safety"

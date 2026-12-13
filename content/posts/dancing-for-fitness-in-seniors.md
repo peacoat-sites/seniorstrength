@@ -7,7 +7,7 @@ draft: true
 description: "Discover how dancing keeps seniors fit and healthy. Learn the benefits, best styles, and how to get started safely at any age."
 image: "/img/heroes/7020819.jpg"
 categories: ["Low-Impact Workouts"]
-tags: ["dancing", "fitness", "seniors"]
+tags: ["cardio", "low impact exercise"]
 author: "Helen Santos"
 author_slug: "helen-santos"
 author_title: "Group and Home Workouts"

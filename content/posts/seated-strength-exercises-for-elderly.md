@@ -6,7 +6,7 @@ draft: true
 description: "Discover effective seated strength exercises for elderly adults to build muscle, improve balance, and boost independence safely from a chair."
 image: "/img/heroes/8436630.jpg"
 categories: ["Strength Training"]
-tags: ["seated", "strength", "exercises", "elderly"]
+tags: ["chair exercises", "strength training"]
 author: "Patricia Williams"
 author_slug: "patricia-williams"
 author_title: "Exercise Safety"

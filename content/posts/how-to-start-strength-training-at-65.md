@@ -7,7 +7,7 @@ draft: true
 description: "Starting strength training at 65 is safe and effective. Learn the beginner exercises, rest needs, and weekly plans that build real muscle after 60."
 image: "/img/heroes/4587363.jpg"
 categories: ["General Fitness"]
-tags: ["start", "strength", "training"]
+tags: ["strength training", "exercise guidelines"]
 author: "Patricia Williams"
 author_slug: "patricia-williams"
 author_title: "Exercise Safety"

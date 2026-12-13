@@ -7,7 +7,7 @@ draft: true
 description: "Discover evidence-based strategies to rebuild muscle mass and strength as you age, including exercise, nutrition, and lifestyle changes."
 image: "/img/heroes/4720793.jpg"
 categories: ["General Fitness"]
-tags: ["reverse", "muscle", "loss"]
+tags: ["muscle loss", "strength training"]
 author: "Patricia Williams"
 author_slug: "patricia-williams"
 author_title: "Exercise Safety"

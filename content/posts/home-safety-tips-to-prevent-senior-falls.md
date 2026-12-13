@@ -6,7 +6,7 @@ draft: true
 description: "Discover practical home safety tips to prevent senior falls, from grab bars and better lighting to removing tripping hazards and improving bathroom safety."
 image: "/img/heroes/6924154.jpg"
 categories: ["Injury Prevention"]
-tags: ["home", "safety", "tips", "prevent", "senior"]
+tags: ["home safety", "fall prevention"]
 author: "Linda Chen"
 author_slug: "linda-chen"
 author_title: "Balance and Mobility"

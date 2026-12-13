@@ -6,7 +6,7 @@ draft: true
 description: "Discover simple standing exercises for seniors that require no equipment. Improve balance, strength, and mobility safely at home with these easy, effective rout"
 image: "/img/heroes/6975786.jpg"
 categories: ["Low-Impact Workouts"]
-tags: ["standing", "exercises", "seniors", "equipment"]
+tags: ["bodyweight exercises", "home workouts"]
 slug: "standing-exercises-for-seniors-no-equipment"
 affiliate_disclosure: true
 faqs:
