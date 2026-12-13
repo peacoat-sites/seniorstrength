@@ -1,0 +1,116 @@
+{
+  "kicker": "Plan it with Claude",
+  "title": "Get a safe, personal exercise plan in two minutes",
+  "intro": "Pick a goal, add a few details, and open a ready-made prompt in Claude. You get a plan built around your body, your home and your schedule, written the way an experienced senior fitness coach would lay it out.",
+  "note": "This plan is a starting point: check it with your doctor or a physical therapist before you begin, and use official sources such as the CDC, the National Institute on Aging or the NHS for guidelines.",
+  "plans": [
+    {
+      "key": "balance",
+      "label": "Improve balance and prevent falls",
+      "fields": [
+        {
+          "k": "about",
+          "l": "Your age and health",
+          "ph": "72, mild arthritis, one near-fall last year"
+        },
+        {
+          "k": "issues",
+          "l": "What feels unsteady",
+          "ph": "turning, getting up from a chair, dizzy when standing, stairs"
+        },
+        {
+          "k": "home",
+          "l": "Your home setup",
+          "ph": "two-storey house, rugs, stairs, no grab bars"
+        },
+        {
+          "k": "time",
+          "l": "Time you can give",
+          "ph": "15 minutes, 4 days a week"
+        }
+      ],
+      "prompt": "Act as a senior fitness coach who specialises in balance and fall prevention and works alongside physical therapists. Build me a practical plan to improve my balance and lower my risk of falling.\n\nAbout me:\n- Age and health: {about}\n- What feels unsteady: {issues}\n- My home: {home}\n- Time available: {time}\n\nGive me:\n1. A short list of the balance, leg strength and walking exercises that fit my situation, starting with the easiest, with clear setup and safety steps for each (for example holding a counter or sitting nearby).\n2. A 6-week progression that fits my available time, with what to do each week and how to tell when I am ready to make an exercise harder.\n3. A room-by-room home safety checklist based on what I told you, covering lighting, floors, stairs, bathrooms and footwear.\n4. Warning signs that mean I should stop and call my doctor or seek urgent care, such as dizziness, chest pain, new weakness, or a fall.\n5. A list of questions to bring to my doctor or physical therapist, including whether I should have a balance assessment, a medication review or a vision check.\n\nFlag anything in my situation that needs a licensed professional (doctor, physical therapist, occupational therapist) before I start, and point me to official sources such as the CDC, the National Institute on Aging or the NHS for fall prevention guidance. Ask me up to 3 questions first if something important is missing. Do not invent figures, prices or rules; tell me where to check."
+    },
+    {
+      "key": "pain",
+      "label": "Exercise with joint or back pain",
+      "fields": [
+        {
+          "k": "where",
+          "l": "Where it hurts",
+          "ph": "knees, hands, shoulder, lower back"
+        },
+        {
+          "k": "dx",
+          "l": "Diagnosis, if you have one",
+          "ph": "osteoarthritis in both knees, rheumatoid arthritis, none yet"
+        },
+        {
+          "k": "triggers",
+          "l": "What makes it worse or better",
+          "ph": "worse in the morning and on stairs, better after walking"
+        },
+        {
+          "k": "setup",
+          "l": "Equipment and time",
+          "ph": "a chair, light dumbbells, 20 minutes a day"
+        }
+      ],
+      "prompt": "Act as a physical-therapy-informed senior exercise coach. Build me a gentle, practical exercise plan to stay active and manage stiffness and pain.\n\nAbout me:\n- Where it hurts: {where}\n- Diagnosis: {dx}\n- What makes it worse or better: {triggers}\n- Equipment and time: {setup}\n\nGive me:\n1. A weekly routine of low-impact mobility, stretching and strengthening exercises for the areas I named, with step-by-step instructions and how many repetitions to start with.\n2. A simple pain guide: how much discomfort is normal during and after exercise, and what means I should stop or back off.\n3. Exercises and movements I should avoid or modify for my condition, and why.\n4. How to adjust the plan on a flare-up day or a stiff morning, including a 5-minute minimum version.\n5. A list of questions to ask my doctor or physical therapist, and which symptoms (swelling, night pain, numbness, fever, sudden loss of strength) need medical attention before I continue.\n\nFlag anything that needs a licensed professional to assess first, and point me to official sources such as the Arthritis Foundation, the National Institute on Aging, the CDC or the NHS. Ask me up to 3 questions first if something important is missing. Do not invent figures, prices or rules; tell me where to check."
+    },
+    {
+      "key": "muscle",
+      "label": "Build muscle and strength after 60",
+      "fields": [
+        {
+          "k": "about",
+          "l": "Your age and health",
+          "ph": "67, high blood pressure, losing muscle in my legs"
+        },
+        {
+          "k": "now",
+          "l": "What you do now",
+          "ph": "walk 20 minutes a day, no weights"
+        },
+        {
+          "k": "gear",
+          "l": "Equipment and place",
+          "ph": "home, resistance bands, a pair of 5 lb dumbbells"
+        },
+        {
+          "k": "eat",
+          "l": "Eating habits and goal",
+          "ph": "light breakfast, little meat, want to climb stairs easily"
+        }
+      ],
+      "prompt": "Act as a certified strength coach who works with adults over 60. Build me a safe plan to build and keep muscle.\n\nAbout me:\n- Age and health: {about}\n- Current activity: {now}\n- Equipment and place: {gear}\n- Eating habits and goal: {eat}\n\nGive me:\n1. A weekly strength schedule that fits what I have, including how many days, how many rest days, and why I should not train the same muscles hard every day.\n2. A list of 6 to 8 exercises with step-by-step form cues, an easier and a harder version of each, and a safe starting number of sets and repetitions.\n3. A 8-week progression plan that tells me when and how to add resistance, with a simple log I can keep.\n4. A practical guide to protein and meals for muscle building: how to work out a sensible target from official guidance, easy ways to spread protein across the day, and who should check with a doctor or dietitian first (for example kidney disease).\n5. Warning signs to stop and seek medical advice, and a short list of questions for my doctor about starting strength training with my health conditions.\n\nFlag anything that needs a licensed professional (doctor, physical therapist, registered dietitian) and point me to official sources such as the National Institute on Aging, the CDC, or national dietary guidelines. Ask me up to 3 questions first if something important is missing. Do not invent figures, prices or rules; tell me where to check."
+    },
+    {
+      "key": "start",
+      "label": "Start exercising after 60",
+      "fields": [
+        {
+          "k": "about",
+          "l": "Your age and health",
+          "ph": "74, hip replacement 3 years ago, mild high blood pressure"
+        },
+        {
+          "k": "meds",
+          "l": "Conditions or medicines to plan around",
+          "ph": "blood pressure tablets, occasional dizziness"
+        },
+        {
+          "k": "likes",
+          "l": "What you enjoy or would try",
+          "ph": "walking, swimming, chair exercises, gardening"
+        },
+        {
+          "k": "week",
+          "l": "Your week",
+          "ph": "mornings free, 20 minutes a day, no gym membership"
+        }
+      ],
+      "prompt": "Act as a friendly senior fitness coach helping a complete beginner get started safely. Build me a realistic plan to start exercising and keep it up.\n\nAbout me:\n- Age and health: {about}\n- Conditions or medicines to plan around: {meds}\n- What I enjoy or would try: {likes}\n- My week: {week}\n\nGive me:\n1. A clear picture of what a good starter week looks like for me, mixing walking or other gentle cardio, strength, balance and stretching, in plain terms.\n2. A week-by-week plan for the first 8 weeks, with exact sessions, a simple warm-up and cool-down, and how to judge the right effort (for example the talk test).\n3. Three versions of each session: a normal day, a low-energy day and a 5-minute day, so I do not drop the habit.\n4. Safety rules for my situation, including what to check with my doctor before I start, symptoms that mean I should stop and get medical help, and how my medicines or blood pressure might affect exercise.\n5. Simple ways to stay motivated and track progress without gadgets, and signs that it is time to move up a level.\n\nFlag anything that needs a licensed professional (doctor, physical therapist) before I begin, and point me to official sources such as the CDC physical activity guidelines for older adults, the National Institute on Aging or the NHS. Ask me up to 3 questions first if something important is missing. Do not invent figures, prices or rules; tell me where to check."
+    }
+  ]
+}
