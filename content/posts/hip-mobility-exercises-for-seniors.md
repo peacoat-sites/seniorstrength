@@ -1,10 +1,10 @@
 ---
-title: "Hip Mobility Exercises for Seniors: 20 Minutes to Better Movement"
+title: "Hip Mobility Exercises for Seniors to Move More Easily"
 date: 2026-07-16T20:56:37.695252+00:00
 googlebot_noindex: true
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "Essential hip mobility exercises designed for seniors to improve flexibility, reduce pain, and maintain independence with safe, effective routines."
+description: "Seated 90/90 hip rotations are a safe way to train internal rotation in seniors. Get the steps, weekly frequency and a progression by fitness level."
 image: "/img/heroes/6815698.jpg"
 categories: ["Balance & Mobility"]
 tags: ["flexibility", "stretching", "joint pain"]
@@ -27,11 +27,9 @@ faqs:
     a: "That's usually femoroacetabular impingement (FAI) or just a tight anterior capsule. Reduce your range of motion until the pinch disappears, and avoid deep hip flexion (past 90 degrees). If the pinching is consistent across multiple exercises, get it evaluated before continuing. Pushing through that sensation is one of the fastest ways to create a real problem."
 ---
 
-Forty percent of adults over 65 who fall and fracture a hip never return to independent living. Not "some." Not "many." Forty percent, according to data from the American Academy of Orthopaedic Surgeons. Most of those falls were not random bad luck. They were the slow, grinding result of hip flexors that had gotten so tight they shortened a person's stride, combined with hip abductors too weak to catch a stumble. The frustrating part is that the underlying mobility loss is almost entirely preventable with the right work, started early enough.
+**The chair-based 90/90 hip rotation is the main internal rotation exercise for seniors, and it works best when the movement comes only from the hip joint.** Sit tall on a sturdy chair with feet flat, let one knee drop inward across the body, hold 5 seconds, and repeat 8-10 times per side. Keep the pelvis level, and reduce the range if it tips. With diagnosed hip osteoarthritis, the goal shifts toward comfort and functional range rather than maximum motion.
 
-What most articles on "hip mobility for seniors" get wrong is that they either give you a gentle chair yoga sequence that won't actually change your range of motion, or they hand you aggressive yoga poses designed for a 30-year-old with no degenerative changes. Both are useless for different reasons. What actually works sits in the middle: progressive, load-bearing or actively resisted movement that respects real joint anatomy, including the reality that most adults over 60 have some degree of hip osteoarthritis (the CDC estimates roughly 13.5% of adults 60 and older have symptomatic hip OA, and radiographic changes are far more common than that).
-
-Here's what actually moves the needle.
+The rest of the article explains why hips stiffen with age, covers four more exercises for hip flexor tightness and glute strength, and gives a weekly frequency recommendation. It also includes a progression table by starting condition and the most common mistakes to avoid.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Hip flexor tightness, not just weakness, is the leading biomechanical contributor to falls in adults over 60.</li><li style="margin:5px 0">20-30 minutes of targeted hip mobility work 3-4 days/week produces measurable range-of-motion gains within 6-8 weeks.</li><li style="margin:5px 0">Chair-based modifications make every exercise here accessible even with moderate arthritis or balance limitations.</li><li style="margin:5px 0">Active stretching (you move the muscle) outperforms passive stretching (someone holds you there) for older adults by a significant margin.</li><li style="margin:5px 0">Combining strengthening with mobility work protects joints better than flexibility work alone.</li></ul></div>
 
