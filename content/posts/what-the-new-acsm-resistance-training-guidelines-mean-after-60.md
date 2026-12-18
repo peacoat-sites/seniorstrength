@@ -8,10 +8,10 @@ description: "The ACSM's 2026 guidelines use Reps in Reserve instead of percent-
 image: "/img/heroes/36917065.jpg"
 categories: ["trending"]
 tags: ["exercise guidelines", "strength training"]
-author: "Linda Chen"
-author_slug: "linda-chen"
-author_title: "Balance and Mobility"
-author_bio: "Linda Chen is the byline used at Senior Strength for articles on balance, mobility and fall prevention. It is a pen name, not a physical therapist; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "what-the-new-acsm-resistance-training-guidelines-mean-after-60"
 affiliate_disclosure: true
 ---

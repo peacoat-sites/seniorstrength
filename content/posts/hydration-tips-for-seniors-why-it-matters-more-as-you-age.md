@@ -15,10 +15,10 @@ faqs:
    a: "This is a very common concern, and it’s completely understandable. A good strategy is to drink most of your fluids earlier in the day, morning through mid-afternoon, and then taper off in the two to three hours before bed. You don’t have to cut out evening fluids entirely, but shifting the bulk of your intake earlier helps reduce nighttime interruptions without sacrificing your hydration goals."
  - q: "Are sports drinks a good option for seniors?"
    a: "Sports drinks can be helpful in specific situations, such as after intense physical activity, during illness with vomiting or diarrhea, or on an extremely hot day when you’ve been sweating heavily. They contain electrolytes like sodium and potassium that help your body absorb and retain fluids. However, many sports drinks are high in sugar and calories, so they shouldn’t replace plain water for everyday hydration. Look for low-sugar electrolyte options or ask your doctor what’s appropriate for your health needs."
-author: "Helen Santos"
-author_slug: "helen-santos"
-author_title: "Group and Home Workouts"
-author_bio: "Helen Santos is the byline used at Senior Strength for articles on group and at-home workouts for adults over 60, including for people coming back after years away from exercise. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 You've just finished a quiet morning at home and realize you haven't had a single glass of water yet, and it's already noon. Sound familiar? Many older adults find themselves going hours without drinking, often without feeling noticeably thirsty. That's actually one of the most important things to understand about aging and hydration. These **hydration tips for seniors** can make a real difference in how you feel, think, and move every single day.

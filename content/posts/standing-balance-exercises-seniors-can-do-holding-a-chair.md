@@ -15,10 +15,10 @@ faqs:
    a: "Yes, absolutely, and it is actually a good sign. That shakiness means your stabilizing muscles are being challenged and recruited in new ways. It should lessen noticeably within two to three weeks as those muscles grow stronger. However, if you feel dizzy, lightheaded, or experience pain, stop immediately and consult your doctor before continuing."
  - q: "Can standing balance exercises reduce fall risk in seniors?"
    a: "Yes, and the evidence is strong. A major review published in the British Journal of Sports Medicine found that balance and functional exercises reduced fall rates in older adults by approximately 24 percent. The key is consistency, doing the exercises regularly over several weeks is what produces lasting improvement in both strength and coordination. Photo by Age Cymru on Unsplash"
-author: "James Cooper"
-author_slug: "james-cooper"
-author_title: "Strength Training"
-author_bio: "James Cooper is the byline used at Senior Strength for articles on strength training for older adults: exercise choice, progression and recovery. It is a pen name, not a certified personal trainer; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Have you ever reached for something on a high shelf and felt that wobble, that split-second panic where your hand shoots out for something solid? Millions of seniors live with this every single day. The good news: simple **standing balance exercises seniors** can do at home, using nothing but a sturdy chair, actually work. Better balance means more confidence, more independence, fewer falls.

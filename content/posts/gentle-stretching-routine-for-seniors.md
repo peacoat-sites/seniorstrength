@@ -20,10 +20,10 @@ faqs:
    a: "Daily stretching is generally safe and often beneficial, as long as you're not forcing range of motion or stretching through pain. Unlike strength training, which requires recovery days between sessions, flexibility work doesn't stress the body in the same way. That said, listen to your body. If something feels irritated, give it a day."
  - q: "What's the biggest mistake seniors make with stretching?"
    a: "Honestly? Holding their breath and going too fast. The second biggest is trying to recreate flexibility they had at 30 and pushing aggressively toward that old range. Where you are today is your starting point, not a failure. Aggressive stretching in older adults increases injury risk dramatically. Progress comes from working consistently at your current edge, not beyond it."
-author: "Helen Santos"
-author_slug: "helen-santos"
-author_title: "Group and Home Workouts"
-author_bio: "Helen Santos is the byline used at Senior Strength for articles on group and at-home workouts for adults over 60, including for people coming back after years away from exercise. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people think stretching is the *safe* part of fitness. The warm-up. The part where nothing bad happens. I used to think that too, until I watched a 68-year-old client nearly topple during a standing quad stretch she'd pulled from a magazine. She was healthy, active, and completely blindsided by how fast her balance went. That moment rewired everything I thought I knew about flexibility work for older adults.

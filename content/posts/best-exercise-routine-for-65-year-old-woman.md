@@ -19,10 +19,10 @@ faqs:
     a: "Strength gains typically begin to show up within 4-6 weeks for new lifters, though early improvements are largely neurological (your brain getting better at recruiting muscle fibers) before visible muscle changes occur. Balance improvements can come faster, sometimes within 3-4 weeks of consistent practice. Give any new routine a full 8-12 weeks before you evaluate whether it's working."
   - q: "Is walking enough on its own?"
     a: "For cardiovascular health, regular brisk walking is genuinely beneficial. But walking alone won't stop muscle loss, won't improve upper body strength, and isn't sufficient for bone density maintenance. It's a great complement to a complete program, not a substitute for one."
-author: "Helen Santos"
-author_slug: "helen-santos"
-author_title: "Group and Home Workouts"
-author_bio: "Helen Santos is the byline used at Senior Strength for articles on group and at-home workouts for adults over 60, including for people coming back after years away from exercise. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Three common mistakes undermine fitness for women over 65: doing too much too soon, following routines designed for 35-year-olds, and skipping strength training because cardio was presented as "safer." All three are mistakes. The last one is genuinely dangerous.

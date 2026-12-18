@@ -15,10 +15,10 @@ faqs:
     a: "An effective morning routine for seniors does not need to take more than 60 to 90 minutes. A practical breakdown might include 10 minutes for hydration and gentle in-bed stretching, 20 to 30 minutes for exercise, 20 minutes for a nourishing breakfast, and 10 to 15 minutes for a mental wellness practice. The key is choosing activities that feel enjoyable and sustainable for you personally. A routine you look forward to is one you will actually stick with, and consistency over time delivers the greatest health benefits."
   - q: "What should seniors avoid in the morning for better health?"
     a: "There are a few common morning habits that can undermine a senior’s health and energy. Try to avoid checking stressful news or social media immediately upon waking, as this can spike anxiety and set a negative tone for the day. Also avoid skipping breakfast, rushing out of bed too quickly without allowing your body to adjust, and consuming too much caffeine early, especially if you have high blood pressure or heart rhythm concerns. Starting your morning slowly, gently, and with kindness toward your body makes a tremendous difference in how you feel by midday and beyond."
-author: "James Cooper"
-author_slug: "james-cooper"
-author_title: "Strength Training"
-author_bio: "James Cooper is the byline used at Senior Strength for articles on strength training for older adults: exercise choice, progression and recovery. It is a pen name, not a certified personal trainer; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Do you wake up stiff, groggy, unsure how to start the day with any real energy? You're not alone. Millions of people over 65 struggle with sluggish mornings, and it bleeds into everything else, mood, mobility, the whole day tanks. The good news: a simple, consistent **morning routine for seniors** actually works. Small, deliberate habits practiced day after day can shift how you feel, how you move, how you think.

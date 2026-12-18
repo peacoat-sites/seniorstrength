@@ -9,10 +9,10 @@ categories: ["Balance & Mobility"]
 tags: ["balance training", "fall prevention"]
 slug: "how-to-improve-balance-after-60"
 affiliate_disclosure: true
-author: "James Cooper"
-author_slug: "james-cooper"
-author_title: "Strength Training"
-author_bio: "James Cooper is the byline used at Senior Strength for articles on strength training for older adults: exercise choice, progression and recovery. It is a pen name, not a certified personal trainer; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Three falls. That's what it took before Patricia finally agreed to come see me. She was 67, fiercely independent, and absolutely certain her two previous stumbles on the back porch steps were just bad luck. The third one sent her to the ER with a bruised hip and a badly shaken confidence. By the time she sat down across from me, she wasn't asking about strength or cardio anymore. She just wanted to feel safe in her own house again.

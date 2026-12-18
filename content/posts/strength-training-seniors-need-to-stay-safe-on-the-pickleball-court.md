@@ -7,10 +7,10 @@ description: "Discover the essential strength training exercises seniors need to
 image: "/img/heroes/17299526.jpg"
 categories: ["trending"]
 tags: ["pickleball", "strength training", "injury prevention"]
-author: "Robert Davis"
-author_slug: "robert-davis"
-author_title: "Senior Nutrition"
-author_bio: "Robert Davis is the byline used at Senior Strength for articles on protein, nutrition and eating habits that help older adults keep muscle. It is a pen name, not a dietitian; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "strength-training-seniors-need-to-stay-safe-on-the-pickleball-court"
 affiliate_disclosure: true
 lastmod: 2026-11-16T16:00:00Z

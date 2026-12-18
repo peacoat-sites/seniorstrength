@@ -8,10 +8,10 @@ description: "Discover essential grip strength exercises for older adults to mai
 image: "/img/heroes/32392155.jpg"
 categories: ["Strength Training"]
 tags: ["strength training", "fall prevention"]
-author: "Patricia Williams"
-author_slug: "patricia-williams"
-author_title: "Exercise Safety"
-author_bio: "Patricia Williams is the byline used at Senior Strength for articles on exercise safety for older adults and starting or progressing a program around common health conditions. It is a pen name, not a physician; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "grip-strength-exercises-for-older-adults"
 affiliate_disclosure: true
 faqs:

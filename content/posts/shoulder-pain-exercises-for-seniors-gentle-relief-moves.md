@@ -15,10 +15,10 @@ faqs:
     a: "When done correctly and gently, these exercises should produce mild, temporary discomfort at most, not sharp or increasing pain. If an exercise makes your pain noticeably worse during or after the session, stop doing it and consult your doctor or physical therapist. It may be that you need a modified version or a different approach entirely."
   - q: "Are these exercises safe for seniors with arthritis?"
     a: "Yes, gentle range-of-motion and stretching exercises are generally very beneficial for arthritis in the shoulder. Movement helps keep the joint lubricated and can reduce stiffness and pain over time. However, always check with your rheumatologist or doctor before starting a new exercise routine if you have been diagnosed with a specific type of arthritis. Your shoulders have carried you through decades of life, cooking, gardening, hugging loved ones, and so much more. They deserve your care and attention. By practicing these gentle shoulder pain exercises for seniors regularly, listening to yo"
-author: "Helen Santos"
-author_slug: "helen-santos"
-author_title: "Group and Home Workouts"
-author_bio: "Helen Santos is the byline used at Senior Strength for articles on group and at-home workouts for adults over 60, including for people coming back after years away from exercise. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 If you wake up reaching for your coffee cup and your shoulder screams in protest, you're in good company. Millions of seniors deal with this every single day. The encouraging part? The right **shoulder pain exercises for seniors** can make a real difference, often without pills or a trip to an expensive clinic. These gentle moves restore mobility, ease stiffness, and get you back to living your life.

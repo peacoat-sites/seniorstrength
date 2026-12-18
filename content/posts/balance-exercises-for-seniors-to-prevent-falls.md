@@ -20,10 +20,10 @@ faqs:
     a: "Absolutely yes, and absolutely yes. Many common medications affect balance, including blood pressure medications (which can cause dizziness when you stand), sedatives, sleep aids, antihistamines, and some antidepressants. Your trainer needs to know what you're taking. If you've noticed new dizziness or unsteadiness after starting a medication, that conversation belongs with your prescribing doctor first. A medication review by your physician or pharmacist is one of the most overlooked fall prevention strategies available."
   - q: "At what point should I work with a physical therapist rather than exercising on my own?"
     a: "If you've had two or more falls in the past year, if you have a neurological condition like Parkinson's disease or peripheral neuropathy, if you've had a hip or knee replacement, or if you feel genuinely unsafe getting up from a chair without support, please start with a physical therapist rather than going it alone. They can identify the specific deficits driving your fall risk and design a program that addresses your actual weak points. Self-guided programs like the one in this article are a solid starting point for many people, but they're not a substitute for professional assessment when y"
-author: "Robert Davis"
-author_slug: "robert-davis"
-author_title: "Senior Nutrition"
-author_bio: "Robert Davis is the byline used at Senior Strength for articles on protein, nutrition and eating habits that help older adults keep muscle. It is a pen name, not a dietitian; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Every 11 seconds, an older adult ends up in an emergency room because of a fall. Most of those falls don't have to happen. Not through luck or constant vigilance or abandoning everything you enjoy doing. Through actual training. Specific, consistent, well-chosen training that rewires how your body responds when your foot lands somewhere unexpected.

@@ -4,7 +4,8 @@ date: 2026-06-10
 slug: "senior-strength-workout-builder"
 categories: ["Strength Training"]
 description: "Build a personalized senior strength workout in seconds. Choose your age, fitness level, equipment, and any limitations, get a safe, structured plan instantly."
-author: "Patricia Williams"
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
 image: "https://images.pexels.com/photos/4720509/pexels-photo-4720509.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
 ---
 

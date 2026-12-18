@@ -20,10 +20,10 @@ faqs:
    a: "The research here is genuinely mixed. Some studies, including a 2019 trial in Spine, found short-term brace use helpful for postural awareness. But passive bracing can reduce the muscular activation you actually need to build. If you use one, treat it as a temporary cue, not a solution."
  - q: "Is walking enough to improve posture?"
    a: "Walking is valuable for many reasons, but it's not sufficient on its own to address posture. If you walk with a forward head position and rounded shoulders, you're just reinforcing that pattern over distance. Targeted strengthening of the muscles that create and hold upright alignment is a different stimulus than cardiovascular movement."
-author: "Linda Chen"
-author_slug: "linda-chen"
-author_title: "Balance and Mobility"
-author_bio: "Linda Chen is the byline used at Senior Strength for articles on balance, mobility and fall prevention. It is a pen name, not a physical therapist; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people assume bad posture in older adults is just gravity winning. I used to think that too. Then I spent a few months going deep on the actual biomechanics, reviewed a stack of research going back to a 2003 landmark study in the *Journal of Bone and Mineral Research* on spinal curvature and mortality risk, and started paying closer attention to what was actually happening with the clients I was seeing in their 60s, 70s, and 80s. What I found changed how I think about this almost completely.

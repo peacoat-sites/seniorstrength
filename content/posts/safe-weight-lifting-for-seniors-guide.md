@@ -20,10 +20,10 @@ faqs:
    a: "Noticeable strength gains typically appear within 4-6 weeks of consistent training, even before visible muscle changes. Meaningful changes in body composition and functional strength tend to show up at 12-16 weeks. Anyone promising faster results is selling something."
  - q: "Do I need a trainer, or can I start on my own?"
    a: "You can start on your own with a well-designed program, but two or three sessions with a certified trainer who has experience working with older adults is a genuinely good investment early on. Not because you need hand-holding, but because having someone watch your movement patterns and catch compensations before they become habits saves a lot of trouble later. Look for a CSCS (Certified Strength and Conditioning Specialist) or a trainer with an ACSM or NSCA credential."
-author: "Helen Santos"
-author_slug: "helen-santos"
-author_title: "Group and Home Workouts"
-author_bio: "Helen Santos is the byline used at Senior Strength for articles on group and at-home workouts for adults over 60, including for people coming back after years away from exercise. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most fitness content aimed at older adults spends three paragraphs warning you about your doctor before it says anything useful. Let's skip that part. You're an adult. You know your own body. What you might not know is how badly the standard "light weights, high reps" advice that gets recycled for seniors actually serves you, and in some cases, actively works against you.

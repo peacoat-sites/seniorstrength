@@ -20,10 +20,10 @@ faqs:
    a: "The research on K2 is genuinely interesting. It directs calcium toward bones and away from arterial walls, at least in theory, and a 2019 study in Nutrients found that vitamin K2 supplementation improved bone density markers in postmenopausal women. It's not standard advice yet, but if your doctor is open to it and you're taking higher doses of calcium, it's a reasonable conversation to have."
  - q: "How do I know if my current supplement dose is actually working?"
    a: "Ask your doctor to check your serum 25(OH)D level (target 40-60 ng/mL for most older adults) and schedule a DEXA scan if you haven't had one recently. A DEXA scan measures bone mineral density directly and gives you a T-score that tells you exactly where you stand. It's the actual measure that matters, not whether you remember to take your pills."
-author: "Linda Chen"
-author_slug: "linda-chen"
-author_title: "Balance and Mobility"
-author_bio: "Linda Chen is the byline used at Senior Strength for articles on balance, mobility and fall prevention. It is a pen name, not a physical therapist; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most seniors are taking calcium wrong. Not the wrong supplement necessarily, but the wrong dose at the wrong time in the wrong form, often without the one nutrient that determines whether any of it actually works.

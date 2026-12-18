@@ -20,10 +20,10 @@ faqs:
    a: "Moderate hyperglycemia (roughly 180 to 250 mg/dL) without ketones is generally not a contraindication to moderate exercise. In fact, light to moderate aerobic activity will usually bring it down. Above 250 mg/dL, especially with ketones present, exercise can paradoxically worsen hyperglycemia because the body is in a state of insulin deficiency and stress hormones will further raise glucose. Check for ketones if you have a way to do so, hold the workout, hydrate, and contact your provider if levels don't come down."
  - q: "How long before I see results in my blood glucose numbers?"
    a: "You'll often see acute effects, lower post-meal readings, better morning glucose, within the first week of consistent effort. Longer-term changes in A1C, which reflects average glucose over roughly three months, typically become measurable after eight to twelve weeks of consistent training. That's a short runway for a meaningful clinical outcome. The catch is the word 'consistent.' Two or three weeks of effort followed by two weeks off resets much of the benefit. The strongest predictor of improved glucose control from exercise isn't the type of exercise. It's adherence."
-author: "Robert Davis"
-author_slug: "robert-davis"
-author_title: "Senior Nutrition"
-author_bio: "Robert Davis is the byline used at Senior Strength for articles on protein, nutrition and eating habits that help older adults keep muscle. It is a pen name, not a dietitian; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people managing type 2 diabetes get told to "walk more and eat less sugar." That's not wrong, exactly. It's just incomplete enough to be nearly useless, and in some cases, actively dangerous. Exercise affects blood glucose in ways that aren't intuitive, and getting it wrong doesn't just mean a wasted workout. It can mean a hypoglycemic episode on the treadmill at 7 a.m. with nobody around. That's the gap most coverage fails to bridge.

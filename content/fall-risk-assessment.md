@@ -7,8 +7,8 @@ image: "https://images.pexels.com/photos/7551667/pexels-photo-7551667.jpeg?auto=
 categories: ["Balance & Safety"]
 tags: ["fall prevention", "balance training", "home safety"]
 slug: "fall-risk-assessment"
-author: "Patricia Williams"
-author_slug: "patricia-williams"
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
 affiliate_disclosure: false
 faqs:
   - q: "How accurate is the 30-second chair stand test?"

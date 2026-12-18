@@ -15,10 +15,10 @@ faqs:
    a: "Meditation is generally very safe and is considered a low-risk practice for most older adults. For those with dementia, simplified guided techniques or gentle body scans can still be beneficial and calming. If you have a serious medical condition, it is always wise to mention your interest in meditation to your doctor, though most will actively encourage it as a complementary wellness tool."
  - q: "What is the best type of meditation for seniors who are complete beginners?"
    a: "Guided meditation is widely considered the most beginner-friendly option for older adults. Having a calm voice lead you through the session removes guesswork and helps quiet a busy mind. Apps like Insight Timer offer free guided sessions specifically designed for older beginners, ranging from 5 to 15 minutes. Body scan meditations and breath-awareness sessions are also excellent starting points."
-author: "Helen Santos"
-author_slug: "helen-santos"
-author_title: "Group and Home Workouts"
-author_bio: "Helen Santos is the byline used at Senior Strength for articles on group and at-home workouts for adults over 60, including for people coming back after years away from exercise. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 ## When Your Mind Won't Quiet Down

@@ -14,10 +14,10 @@ faqs:
    a: "You should avoid high-impact activities like running, jumping, and sports that involve sudden pivoting movements for at least three to six months. Deep squats that bend the knee past 90 degrees are also generally discouraged early in recovery. Your surgeon will give you a personalized list of restrictions based on your specific procedure and progress."
  - q: "How long does it take to fully recover from knee replacement?"
    a: "Most seniors experience significant improvement within six to twelve weeks and can return to light daily activities. Full recovery, including the return of strength and complete range of motion, typically takes six months to a full year. Sticking consistently with your knee replacement recovery exercises is the single most important factor in how quickly and completely you recover. Your new knee is a gift, and these exercises are how you unwrap its full potential. Be patient with yourself, trust the process, and know that every gentle bend and careful step is moving you toward the active, comf"
-author: "James Cooper"
-author_slug: "james-cooper"
-author_title: "Strength Training"
-author_bio: "James Cooper is the byline used at Senior Strength for articles on strength training for older adults: exercise choice, progression and recovery. It is a pen name, not a certified personal trainer; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Waking up after knee replacement surgery convinced you'll never move freely again is probably the scariest part. The thing is, most people walk independently and feel genuinely stronger within weeks if they actually do the exercises. Recovery feels agonizingly slow at first, but movement (done right) is literally your best medicine.

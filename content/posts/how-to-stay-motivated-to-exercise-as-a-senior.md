@@ -15,10 +15,10 @@ faqs:
    a: "In most cases, daily movement is safe and encouraged, as long as you vary the intensity. Gentle activities like walking, stretching, or yoga can be done daily, while higher-intensity strength training typically needs a rest day between sessions. Always consult your healthcare provider to create a schedule appropriate for your specific health conditions. The goal is consistent, sustainable activity, not exhaustion."
  - q: "What if I’ve been sedentary for years? Where do I start?"
    a: "Starting from scratch is actually a wonderful position to be in, because even small amounts of new activity produce noticeable improvements quickly. Begin with just 5 to 10 minutes of walking each day and gradually build from there. A visit to your doctor for a check-up before beginning is always a smart first step. From there, consider working with a certified senior fitness trainer who can help you progress safely, confidently, and at your own pace."
-author: "Linda Chen"
-author_slug: "linda-chen"
-author_title: "Balance and Mobility"
-author_bio: "Linda Chen is the byline used at Senior Strength for articles on balance, mobility and fall prevention. It is a pen name, not a physical therapist; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You lace up your sneakers, feel fired up for a few days, and then life happens. Sound familiar? Finding lasting motivation to exercise is one of the most common health challenges for people aged 60 and beyond. The good news? With the right strategies, staying active can actually become something you look forward to, not something you dread.

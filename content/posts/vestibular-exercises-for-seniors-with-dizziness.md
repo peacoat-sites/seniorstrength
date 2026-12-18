@@ -15,10 +15,10 @@ faqs:
    a: "It is completely normal to feel mild dizziness during and shortly after vestibular exercises, especially in the first week or two. This temporary discomfort is actually a sign that your brain is being appropriately challenged and adapting. However, if your dizziness is severe, lasts for a long time after exercise, or is accompanied by vomiting or fainting, stop and consult your doctor before continuing."
  - q: "Are vestibular exercises safe for seniors with osteoporosis or arthritis?"
    a: "Most of the exercises described here are performed while seated or standing with support, making them low-impact and generally safe for seniors with osteoporosis or arthritis. However, everyone’s situation is unique. Share these exercises with your doctor or physical therapist before starting, and they can confirm which movements are appropriate for your specific health conditions and mobility level."
-author: "Linda Chen"
-author_slug: "linda-chen"
-author_title: "Balance and Mobility"
-author_bio: "Linda Chen is the byline used at Senior Strength for articles on balance, mobility and fall prevention. It is a pen name, not a physical therapist; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 ## When the Room Won't Stop Spinning

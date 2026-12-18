@@ -19,10 +19,10 @@ faqs:
    a: "Stop and sit down. Dizziness during balance exercises can mean several things: a blood pressure drop (especially if you stood up quickly), a vestibular issue, or simple exertion. If it happens once, note what you were doing and try a less challenging variation next time. If it happens repeatedly, see your doctor or an ENT before continuing."
  - q: "Can these exercises help if I already use a cane or walker?"
    a: "Yes, with modifications. Many of these can be done with one hand on your assistive device instead of a chair. Consult with a physical therapist about which exercises are appropriate given your specific situation, because the answer depends on why you're using the device in the first place."
-author: "Patricia Williams"
-author_slug: "patricia-williams"
-author_title: "Exercise Safety"
-author_bio: "Patricia Williams is the byline used at Senior Strength for articles on exercise safety for older adults and starting or progressing a program around common health conditions. It is a pen name, not a physician; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most balance guides for older adults list the same five exercises, tell you to hold a chair, and call it a day. That's not useless advice. It's just incomplete in ways that matter.

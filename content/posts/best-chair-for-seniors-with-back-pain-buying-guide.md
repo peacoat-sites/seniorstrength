@@ -15,10 +15,10 @@ faqs:
    a: "You can find solid options starting around $150 to $300 for ergonomic desk chairs. Quality lift chairs typically range from $600 to $2,000 depending on features. Zero gravity recliners fall between $300 and $1,500. While budget matters, think of a supportive chair as a health investment. A chair that eliminates daily pain is worth considerably more than its price tag in quality of life."
  - q: "Can a chair actually help reduce chronic back pain?"
    a: "Yes, absolutely. Research consistently shows that proper seating posture and lumbar support can significantly reduce both the frequency and severity of lower back pain. Many seniors experience noticeable improvement within just a few weeks of switching to a properly supportive chair. Of course, a chair works best as part of a broader approach that includes gentle movement, stretching, and guidance from your doctor or physical therapist."
-author: "Robert Davis"
-author_slug: "robert-davis"
-author_title: "Senior Nutrition"
-author_bio: "Robert Davis is the byline used at Senior Strength for articles on protein, nutrition and eating habits that help older adults keep muscle. It is a pen name, not a dietitian; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 If you're shifting uncomfortably after a few minutes of sitting, you're not alone. Millions of seniors deal with chronic back pain every day, and the wrong chair can amplify it dramatically. Finding the **best chair for seniors with back pain** can genuinely transform your daily comfort, posture, and even mood.

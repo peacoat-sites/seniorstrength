@@ -15,10 +15,10 @@ faqs:
     a: "Most seniors should begin with a light or extra-light resistance band. This allows you to master proper form and full range of motion before adding challenge. If you can complete 15 repetitions with ease and good form, it’s time to move up one level. A set that includes multiple resistance levels, like the TheraBand or Fit Simplify sets, is ideal because it grows with you as your strength improves over time."
   - q: "How long do resistance bands last before they need replacing?"
     a: "With proper care, a good quality resistance band typically lasts 1 to 2 years of regular use. Fabric bands tend to outlast latex bands. To extend their life, store them away from direct sunlight, avoid stretching them beyond three times their resting length, and wipe them clean after use. Always inspect your bands before each session. If you notice any small cuts, discoloration, or sticky spots on latex bands, replace them immediately to prevent snapping during exercise. Resistance bands are one of the most senior-friendly fitness tools ever designed. Whether you’re rebuilding strength after a"
-author: "James Cooper"
-author_slug: "james-cooper"
-author_title: "Strength Training"
-author_bio: "James Cooper is the byline used at Senior Strength for articles on strength training for older adults: exercise choice, progression and recovery. It is a pen name, not a certified personal trainer; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Your doctor says you need to build strength. Your joints say the gym is out of the question. Millions of seniors face this exact frustration every year, and it's a real one. The good news? **The best [resistance bands](https://www.amazon.com/s?k=resistance+bands+for+seniors&tag=contentportfo-20) for seniors** offer a safe, affordable, and genuinely effective way to build muscle, improve balance, and stay active from your living room.

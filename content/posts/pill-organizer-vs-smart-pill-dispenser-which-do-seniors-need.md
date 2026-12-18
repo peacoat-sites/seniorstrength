@@ -15,10 +15,10 @@ faqs:
     a: "In most cases, standard smart pill dispensers are not covered by traditional Medicare. However, some Medicare Advantage plans may cover medication management tools as part of supplemental benefits, it is worth calling your plan directly to ask. Additionally, some pharmacies and home health programs provide dispensers at reduced cost or through rental programs for qualifying patients."
   - q: "What if I have arthritis and struggle to open pill organizer lids?"
     a: "There are pill organizers specifically designed for people with arthritis or limited hand strength. Look for models that use a push-button or flip-top opening mechanism rather than a tight snap lid. Organizers with larger compartments and textured grips are also much easier to handle. If you visit a pharmacy in person, the pharmacist can often show you several options and let you try the lids before you buy."
-author: "Linda Chen"
-author_slug: "linda-chen"
-author_title: "Balance and Mobility"
-author_bio: "Linda Chen is the byline used at Senior Strength for articles on balance, mobility and fall prevention. It is a pen name, not a physical therapist; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You set your medications out on the kitchen counter, fully intending to take them after breakfast. Then the phone rings, a neighbor stops by, and suddenly it's dinnertime, and you have no idea whether you took your morning pills or not. Sound familiar? You're not alone. Millions of older adults struggle with managing multiple medications every day, and choosing the right pill organizer for seniors can make all the difference between staying on track and risking a missed or double dose.

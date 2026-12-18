@@ -7,10 +7,10 @@ description: "Discover simple exercises and wellness routines seniors can do at 
 image: "/img/heroes/6973184.jpg"
 categories: ["General Fitness"]
 tags: ["home workouts", "bodyweight exercises"]
-author: "Helen Santos"
-author_slug: "helen-santos"
-author_title: "Group and Home Workouts"
-author_bio: "Helen Santos is the byline used at Senior Strength for articles on group and at-home workouts for adults over 60, including for people coming back after years away from exercise. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "how-seniors-can-stay-fit-at-home"
 affiliate_disclosure: true
 faqs:

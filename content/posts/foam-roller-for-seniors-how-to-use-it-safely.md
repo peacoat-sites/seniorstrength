@@ -15,10 +15,10 @@ faqs:
    a: "For most seniors, 5 to 15 minutes per session is plenty. You do not need lengthy sessions to experience benefits, in fact, shorter and more frequent sessions tend to work better than occasional long ones. Start with just five minutes and build up gradually as your muscles become more accustomed to the practice."
  - q: "Can foam rolling help with balance problems in older adults?"
    a: "While foam rolling itself is not a balance exercise, it can support better balance indirectly. By releasing tension in the calves, hips, and ankles, foam rolling helps your muscles respond more freely during movement, which can contribute to better stability. For the best results, combine foam rolling with dedicated balance exercises recommended by your doctor or a certified fitness professional."
-author: "Patricia Williams"
-author_slug: "patricia-williams"
-author_title: "Exercise Safety"
-author_bio: "Patricia Williams is the byline used at Senior Strength for articles on exercise safety for older adults and starting or progressing a program around common health conditions. It is a pen name, not a physician; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-07
 ---
 Do your muscles feel stiff and achy after a morning walk, or does your back tighten up after sitting for too long? You're not alone. Millions of adults over 60 deal with everyday muscle tension that makes simple activities feel harder than they should. The good news: a **[foam roller for seniors](https://www.amazon.com/s?k=foam+roller+for+seniors&tag=contentportfo-20)** can offer a simple, affordable way to ease that tightness right at home, no gym membership required.

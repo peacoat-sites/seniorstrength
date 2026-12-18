@@ -15,10 +15,10 @@ faqs:
    a: "Excellent high-protein options that prep well include eggs, Greek yogurt, canned tuna or salmon, chicken breast, lentils, chickpeas, and cottage cheese. Seniors generally need about 1.0 to 1.2 grams of protein per kilogram of body weight per day to maintain muscle mass. Spreading protein intake across all meals, rather than eating it all at dinner, is the most effective strategy for muscle preservation as we age."
  - q: "Is meal prepping expensive to get started?"
    a: "Getting started with meal prep doesn’t require a large upfront investment. You likely already have most of what you need. A set of basic storage containers is the main purchase, and you can find quality options for under $20. Over time, meal prep almost always saves money by reducing food waste, limiting takeout meals, and encouraging smarter grocery shopping habits. Meal prep for seniors isn’t about perfection, it’s about making your week a little easier, your meals a little healthier, and your time in the kitchen a little more enjoyable. Start with just one or two prepped items this weekend"
-author: "Robert Davis"
-author_slug: "robert-davis"
-author_title: "Senior Nutrition"
-author_bio: "Robert Davis is the byline used at Senior Strength for articles on protein, nutrition and eating habits that help older adults keep muscle. It is a pen name, not a dietitian; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-07
 ---
 Cooking for one or two people can feel pointless. Giant portions. Ingredients rotting in the crisper drawer. A fridge full of food you're sick of by Wednesday. That's where meal prep changes things, a couple hours on Sunday means actual, healthy meals all week without the daily grind.

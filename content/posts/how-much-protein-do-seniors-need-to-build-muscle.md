@@ -7,10 +7,10 @@ description: "Discover how much protein seniors need daily to build and maintain
 image: "/img/heroes/6815693.jpg"
 categories: ["Nutrition"]
 tags: ["protein intake", "muscle loss"]
-author: "Robert Davis"
-author_slug: "robert-davis"
-author_title: "Senior Nutrition"
-author_bio: "Robert Davis is the byline used at Senior Strength for articles on protein, nutrition and eating habits that help older adults keep muscle. It is a pen name, not a dietitian; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "how-much-protein-do-seniors-need-to-build-muscle"
 affiliate_disclosure: true
 faqs:

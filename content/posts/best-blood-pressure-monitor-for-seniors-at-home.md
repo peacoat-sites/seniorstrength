@@ -15,10 +15,10 @@ faqs:
    a: "Cuff size is critically important and often overlooked. A cuff that’s too small will give falsely high readings, while one that’s too large may give falsely low readings. Measure the circumference of your upper arm midway between your shoulder and elbow. Most standard cuffs fit arms between 9 and 13 inches in circumference. Large cuffs typically fit 13 to 17 inches. Many brands now offer universal or “ComFit” style cuffs that cover a wider range automatically."
  - q: "Should seniors with atrial fibrillation use a special blood pressure monitor?"
    a: "Seniors with atrial fibrillation (AFib) should look specifically for monitors with irregular heartbeat detection. AFib causes irregular heart rhythms that can make standard blood pressure readings less reliable, and some monitors are better equipped to handle this. The Omron Platinum and Omron Silver both include this feature. Always let your doctor know you’re monitoring at home, and discuss which device is best suited to your specific cardiac history."
-author: "Linda Chen"
-author_slug: "linda-chen"
-author_title: "Balance and Mobility"
-author_bio: "Linda Chen is the byline used at Senior Strength for articles on balance, mobility and fall prevention. It is a pen name, not a physical therapist; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 <div class="value-module">

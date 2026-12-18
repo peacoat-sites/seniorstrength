@@ -8,10 +8,10 @@ description: "Learn which exercises are safe for high blood pressure, how to mon
 image: "/img/heroes/4426521.jpg"
 categories: ["General Fitness"]
 tags: ["blood pressure", "exercise guidelines"]
-author: "James Cooper"
-author_slug: "james-cooper"
-author_title: "Strength Training"
-author_bio: "James Cooper is the byline used at Senior Strength for articles on strength training for older adults: exercise choice, progression and recovery. It is a pen name, not a certified personal trainer; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "how-to-exercise-safely-with-high-blood-pressure"
 affiliate_disclosure: true
 faqs:

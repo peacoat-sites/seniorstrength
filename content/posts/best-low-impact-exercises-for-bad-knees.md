@@ -20,10 +20,10 @@ faqs:
    a: "After is better for most purposes. Cold muscles and connective tissue don't respond as well to static stretching, and stretching a painful joint before warming it up can sometimes increase discomfort. Do 5 minutes of gentle movement first (seated marching, gentle ankle circles, slow standing with light weight shift), then do your main workout, then follow with gentle static stretches for the hip flexors, hamstrings, and calves. These muscles all affect how force travels through the knee."
  - q: "Is swimming better than pool walking?"
    a: "Both are excellent, and the answer depends partly on your swimming ability and shoulder health. Pool walking and water aerobics keep you upright and load the hip and leg muscles in patterns similar to land-based movement, which may transfer better to daily function. Swimming laps is fantastic cardiovascular exercise with near-zero joint load, but the horizontal position and kicking mechanics mean the muscles that directly support the knee get less targeted training. If you can do both, vary them. If you're choosing one, pool walking probably offers slightly more functional carryover for daily"
-author: "Robert Davis"
-author_slug: "robert-davis"
-author_title: "Senior Nutrition"
-author_bio: "Robert Davis is the byline used at Senior Strength for articles on protein, nutrition and eating habits that help older adults keep muscle. It is a pen name, not a dietitian; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people with bad knees are told to rest. Stop walking so much. Skip the stairs. Take it easy. I spent years watching that advice backfire, and I'll be honest: it frustrated me every time. Because the research, and two decades of working with older adults, points in exactly the opposite direction. The right kind of movement is frequently one of the best things you can do for a painful knee. The wrong kind of rest is often what makes it worse.

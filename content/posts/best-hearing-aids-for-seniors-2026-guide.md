@@ -15,10 +15,10 @@ faqs:
    a: "Most hearing aids last between three and seven years with proper care. Rechargeable models tend to have a longer lifespan since they avoid the wear and tear of frequently replacing tiny batteries. Regular cleaning, avoiding moisture, and annual checkups with your audiologist will help maximize your hearing aid’s life."
  - q: "Can I wear hearing aids while exercising or swimming?"
    a: "Many modern hearing aids carry an IP rating indicating water and dust resistance, look for a rating of IP67 or higher for the best protection during sweaty workouts or light rain. However, most hearing aids are not designed for swimming or full submersion. If you’re very active, ask your audiologist specifically about sport-friendly or water-resistant models before purchasing. Hearing loss doesn’t have to mean missing out. Today’s hearing aids are powerful, discreet, and packed with features that can genuinely transform your daily life. Whether you choose a premium prescription device or an af"
-author: "Linda Chen"
-author_slug: "linda-chen"
-author_title: "Balance and Mobility"
-author_bio: "Linda Chen is the byline used at Senior Strength for articles on balance, mobility and fall prevention. It is a pen name, not a physical therapist; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 You're at a family dinner, laughing and talking, but you keep missing punchlines. You ask people to repeat themselves. You smile and nod even when you're not sure what was said. If this sounds familiar, you're not alone. Millions of seniors deal with hearing loss every day, and finding the **best [hearing aids](https://www.amazon.com/s?k=hearing+aids+for+seniors&tag=contentportfo-20) for seniors** can feel overwhelming with so many options on the market. The good news? Today's hearing aids are smaller, smarter, and more affordable than ever before.

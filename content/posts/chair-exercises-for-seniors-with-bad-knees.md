@@ -15,10 +15,10 @@ faqs:
     a: "Gentle, low-impact exercise like the movements described here is generally safe for most knee conditions, including osteoarthritis. In fact, physical therapists often recommend these exact types of exercises to reduce knee pain over time. That said, if you experience sharp pain, swelling, or your pain significantly worsens during or after exercise, stop and consult your healthcare provider. Some mild muscle soreness after a workout is normal, sharp joint pain is not."
   - q: "Can I do these exercises if I’ve had knee replacement surgery?"
     a: "Many people do chair exercises successfully after knee replacement surgery, but the timing and specific movements should be guided by your surgeon or physical therapist. They’ll have a tailored recovery plan for you. Once you’re cleared for independent exercise, chair-based routines are often a recommended part of ongoing rehabilitation and long-term knee health maintenance. Living with knee pain doesn’t mean giving up on an active, strong, and independent life. These chair exercises for seniors are designed with your comfort, safety, and real-world needs in mind. Every gentle rep you complete"
-author: "Helen Santos"
-author_slug: "helen-santos"
-author_title: "Group and Home Workouts"
-author_bio: "Helen Santos is the byline used at Senior Strength for articles on group and at-home workouts for adults over 60, including for people coming back after years away from exercise. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Picture this: you wake up in the morning, and before your feet even hit the floor, your knees are already reminding you they're there. That familiar ache can make the idea of exercise feel impossible, or even risky. But here's the good news: **chair exercises for seniors** are one of the safest, most effective ways to stay active, build strength, and improve your overall health, even when your knees aren't cooperating.

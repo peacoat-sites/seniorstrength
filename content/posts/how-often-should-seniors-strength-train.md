@@ -20,10 +20,10 @@ faqs:
    a: "One week off doesn't undo months of training. Come back at slightly reduced intensity (roughly 80% of where you left off feels right for most people) and build back over one to two weeks. Consistency across months and years matters far more than any individual week."
  - q: "How do I know if I'm training too often?"
    a: "Persistent joint soreness that doesn't resolve with a rest day, declining performance over multiple sessions (getting weaker rather than stronger), sleep disruption, and loss of motivation are all signs that frequency or volume might be too high. Any of these warrant pulling back and reassessing, ideally with a trainer or physical therapist who knows your history."
-author: "James Cooper"
-author_slug: "james-cooper"
-author_title: "Strength Training"
-author_bio: "James Cooper is the byline used at Senior Strength for articles on strength training for older adults: exercise choice, progression and recovery. It is a pen name, not a certified personal trainer; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people who ask this question are already doing it wrong. Not dangerously wrong, just inefficiently wrong in a way that either leaves results on the table or quietly sets them up for an overuse injury six months down the road. The honest answer to "how often should seniors strength train?" is more nuanced than almost every generic fitness article will tell you, because the right frequency depends on training history, recovery, and health conditions.

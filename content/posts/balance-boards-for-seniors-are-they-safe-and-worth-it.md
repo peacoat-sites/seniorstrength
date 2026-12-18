@@ -15,10 +15,10 @@ faqs:
    a: "Many seniors report feeling noticeably steadier after just 3 to 4 weeks of consistent daily practice. Research on balance training generally shows meaningful improvements in stability and fall-related confidence within 6 to 8 weeks. The key word is consistency, even short sessions of 5 minutes a day add up quickly over time."
  - q: "Is a balance board better than just doing balance exercises on the floor?"
    a: "Both approaches are valuable and they work very well together. Floor-based balance exercises like single-leg stands and heel-to-toe walking are excellent and require no equipment at all. A balance board adds an extra layer of challenge by introducing an unstable surface, which more aggressively trains the small stabilizing muscles and your proprioceptive system. Think of the board as a helpful addition to your routine, not a replacement for other exercises."
-author: "Linda Chen"
-author_slug: "linda-chen"
-author_title: "Balance and Mobility"
-author_bio: "Linda Chen is the byline used at Senior Strength for articles on balance, mobility and fall prevention. It is a pen name, not a physical therapist; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 You reach for something on the top shelf, and for just a moment, your feet feel unsure beneath you. Or maybe you've caught yourself grabbing the counter more often than you used to. Balance issues are one of the most common concerns for adults over 60, and many seniors are now turning to a **[balance board for seniors](https://www.amazon.com/s?k=balance+board+for+seniors&tag=contentportfo-20)** as a simple, at-home tool to rebuild stability and confidence.

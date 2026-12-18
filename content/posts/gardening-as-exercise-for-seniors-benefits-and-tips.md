@@ -15,10 +15,10 @@ faqs:
    a: "Gardening can burn between 150 and 400 calories per hour depending on the intensity of the task and your individual body weight. Lighter tasks like planting seeds or gentle weeding fall at the lower end, while digging, shoveling, and raking are at the higher end. Over a week, regular gardening sessions add up significantly. Three 45-minute sessions per week could burn anywhere from 400 to 1,000 calories, comparable to several brisk walks."
  - q: "What if I only have a small space or live in an apartment?"
    a: "Small spaces are no barrier to the benefits of gardening exercise for seniors. Container gardening on a balcony, patio, or even a sunny windowsill provides meaningful physical activity and all the mental health benefits of caring for plants. Community gardens are another excellent option, many offer individual plots for a small annual fee. You get the social benefits of gardening alongside others, access to more growing space, and often shared knowledge and tools as well."
-author: "Linda Chen"
-author_slug: "linda-chen"
-author_title: "Balance and Mobility"
-author_bio: "Linda Chen is the byline used at Senior Strength for articles on balance, mobility and fall prevention. It is a pen name, not a physical therapist; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-07
 ---
 Plenty of seniors skip the gym because it feels cold and boring. Repetitive machines? Intimidating crowds? There's a better option hiding in your backyard: gardening actually works as real exercise, and chances are you'll enjoy it.

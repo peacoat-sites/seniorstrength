@@ -8,10 +8,10 @@ description: "New research reveals exercise can reverse aging in muscles at the 
 image: "/img/heroes/4720761.jpg"
 categories: ["trending"]
 tags: ["muscle loss", "strength training", "longevity"]
-author: "James Cooper"
-author_slug: "james-cooper"
-author_title: "Strength Training"
-author_bio: "James Cooper is the byline used at Senior Strength for articles on strength training for older adults: exercise choice, progression and recovery. It is a pen name, not a certified personal trainer; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "new-science-shows-exercise-reverses-muscle-aging-at-the-molecular-leve"
 affiliate_disclosure: true
 ---

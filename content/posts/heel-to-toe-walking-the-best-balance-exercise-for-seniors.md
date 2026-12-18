@@ -14,10 +14,10 @@ faqs:
     a: "Many seniors report feeling more confident and steady within just two to four weeks of consistent practice. Balance improvements happen gradually but steadily when you train regularly. Remember that progress is not always dramatic, often the first signs are smaller and just as meaningful, like feeling less anxious on stairs or recovering more quickly from a small stumble. Celebrate every improvement, no matter how modest."
   - q: "Can I do heel-to-toe walking if I use a cane or walker?"
     a: "If you currently use a mobility aid, it is best to consult your doctor or physical therapist before attempting tandem walking independently. They can assess your current balance level and may work with you on modified versions in a supervised setting. In some cases, a therapist may guide you through partial heel-to-toe steps while you use one hand on a support rail, allowing you to gain the benefits safely and progressively."
-author: "James Cooper"
-author_slug: "james-cooper"
-author_title: "Strength Training"
-author_bio: "James Cooper is the byline used at Senior Strength for articles on strength training for older adults: exercise choice, progression and recovery. It is a pen name, not a certified personal trainer; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Have you ever felt a sudden wobble while walking across the room, or grabbed a countertop just to steady yourself? Millions of seniors deal with balance challenges every single day. The good news: a simple, no-equipment exercise called **heel-to-toe walking** can make a real difference, and you can start practicing it today.

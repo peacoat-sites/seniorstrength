@@ -19,10 +19,10 @@ faqs:
    a: "Generally yes, but the timeline and specific restrictions depend entirely on the type of replacement (total versus reverse total shoulder) and your surgeon's protocol. Most people with reverse total shoulder replacements have permanent restrictions on certain movements. Get cleared specifically by your surgical team before adding any resistance training."
  - q: "How long before I notice real strength improvements?"
    a: "Neural adaptations happen within 3-4 weeks: you'll feel more coordinated and capable even before muscle size changes. Meaningful strength gains are usually noticeable by 8-12 weeks with consistent training. The research on older adults is actually encouraging here; the relative strength gains from a good program are comparable to what younger adults achieve, even if the absolute numbers differ."
-author: "James Cooper"
-author_slug: "james-cooper"
-author_title: "Strength Training"
-author_bio: "James Cooper is the byline used at Senior Strength for articles on strength training for older adults: exercise choice, progression and recovery. It is a pen name, not a certified personal trainer; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most upper body exercise advice for older adults is, bluntly, watered-down nonsense. "Try some arm circles!" Cool. That'll really help you lift a carry-on into the overhead bin or push yourself up off the floor after a fall. The exercises that actually build functional strength get skipped because trainers are either overcautious or they're defaulting to the same dusty chair routine they've used since 1987.

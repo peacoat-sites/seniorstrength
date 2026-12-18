@@ -6,10 +6,10 @@ description: "Relieve tight hips with targeted stretches. These 5 exercises impr
 image: ""
 categories: ["Balance & Mobility"]
 tags: ["stretching", "flexibility", "mobility limitations", "joint pain"]
-author: "Patricia Williams"
-author_slug: "patricia-williams"
-author_title: "Exercise Safety"
-author_bio: "Patricia Williams is the byline used at Senior Strength for articles on exercise safety for older adults and starting or progressing a program around common health conditions. It is a pen name, not a physician; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "stretching-exercises-for-stiff-hips"
 affiliate_disclosure: true
 faqs:

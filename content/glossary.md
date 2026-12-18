@@ -3,8 +3,8 @@ title: "Senior Fitness Glossary: 39 Terms Explained in Plain English"
 date: 2026-07-15
 slug: "glossary"
 description: "Every senior fitness term you keep running into, defined in plain English. 39 definitions, alphabetical, written for beginners."
-author: "James Cooper"
-author_slug: "james-cooper"
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
 lastmod: 2026-07-16
 ---
 

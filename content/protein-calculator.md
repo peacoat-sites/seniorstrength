@@ -8,8 +8,8 @@ image: "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=
 categories: ["Nutrition"]
 tags: ["protein intake", "nutrition", "muscle loss"]
 slug: "senior-protein-calculator"
-author: "James Cooper"
-author_slug: "james-cooper"
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
 affiliate_disclosure: false
 faqs:
   - q: "How much protein do seniors need per day?"

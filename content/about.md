@@ -11,15 +11,9 @@ layout: "about-page"
 
 Senior Strength covers strength, balance and mobility training for adults over 60, along with the nutrition that helps keep muscle with age.
 
-## Who writes here
+## Who writes here
 
-Articles are published under pen names, each covering one part of the site:
-
-- **[Patricia Williams](/patricia-williams/)**: exercise safety for older adults and starting or progressing a program around common health conditions
-- **[Helen Santos](/helen-santos/)**: group and at-home workouts for adults over 60, including for people coming back after years away from exercise
-- **[James Cooper](/james-cooper/)**: strength training for older adults: exercise choice, progression and recovery
-- **[Linda Chen](/linda-chen/)**: balance, mobility and fall prevention
-- **[Robert Davis](/robert-davis/)**: protein, nutrition and eating habits that help older adults keep muscle
+Every article is published under one byline, the Senior Strength Today Editorial Team. The site does not use individual author personas or author photos. [See all articles and how the team works](/editorial-team/).
 
 ## How we work
 

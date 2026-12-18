@@ -15,10 +15,10 @@ faqs:
    a: "Yes, absolutely. Macular degeneration often reduces contrast sensitivity as well as central acuity. Built-in LED lighting increases contrast significantly, making text and images much easier to distinguish. Most low vision specialists strongly recommend illuminated magnifiers over non-lit models for AMD patients."
  - q: "Can a magnifying glass slow or stop macular degeneration progression?"
    a: "No, a magnifying glass is a low vision aid, not a medical treatment. It helps you see better with the vision you have but does not affect the progression of AMD itself. For information about treatments that may slow progression, speak with your ophthalmologist about options like AREDS2 supplements or anti-VEGF injections if you have wet AMD."
-author: "Patricia Williams"
-author_slug: "patricia-williams"
-author_title: "Exercise Safety"
-author_bio: "Patricia Williams is the byline used at Senior Strength for articles on exercise safety for older adults and starting or progressing a program around common health conditions. It is a pen name, not a physician; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 If you've ever found yourself holding a restaurant menu at arm's length, squinting at the tiny print on a prescription bottle, or struggling to read your favorite novel, you're not alone. Millions of seniors living with macular degeneration face these daily frustrations. Finding the **best magnifying glasses seniors** can use comfortably and confidently can make an enormous difference in independence and quality of life.

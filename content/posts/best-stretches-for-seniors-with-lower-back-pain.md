@@ -14,10 +14,10 @@ faqs:
    a: "Most people begin to notice some improvement in flexibility and a reduction in discomfort within two to four weeks of consistent daily stretching. Significant pain relief and improved mobility often become more noticeable after six to eight weeks. Consistency is the most important factor, even short daily sessions add up over time."
  - q: "What stretches should seniors avoid if they have lower back pain?"
    a: "Seniors with lower back pain should generally avoid deep forward bends with straight legs, high-impact jumping movements, and any twist that causes sharp pain. Sit-ups and double leg raises can also place too much stress on the lumbar spine. Always choose gentle, controlled stretches and stop immediately if any movement causes sharp or shooting pain. Photo by The Good Funeral Guide on Unsplash"
-author: "Robert Davis"
-author_slug: "robert-davis"
-author_title: "Senior Nutrition"
-author_bio: "Robert Davis is the byline used at Senior Strength for articles on protein, nutrition and eating habits that help older adults keep muscle. It is a pen name, not a dietitian; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 If you're waking up with a stiff lower back, you're in good company. Millions of seniors deal with this every single day, and it's frustrating enough that getting dressed or walking to the kitchen starts to feel like work. The encouraging part: stretches that actually work exist, and they're simple, gentle, and don't require a gym.

@@ -15,10 +15,10 @@ faqs:
     a: "Getting more than 2,000-2,500 mg of calcium per day, especially from supplements, has been linked in some studies to a slightly increased risk of kidney stones and possibly cardiovascular issues. This is why food-first is always the preferred approach, with supplements only filling genuine gaps. Stick to the recommended 1,200 mg total per day for adults over 60, and never take more than 500 mg of supplemental calcium at one time for best absorption."
   - q: "Is walking enough exercise to protect bone density after 60?"
     a: "Walking is genuinely beneficial for bone health because it’s a weight-bearing activity that stresses your leg bones, hips, and spine in a healthy way. However, research suggests that walking alone may not be sufficient to meaningfully increase bone density in older adults who already have some bone loss. For the best results, pair your daily walks with resistance training at least twice a week. Even light resistance work, using bands, light weights, or your own body weight, makes a significant difference when done consistently."
-author: "Helen Santos"
-author_slug: "helen-santos"
-author_title: "Group and Home Workouts"
-author_bio: "Helen Santos is the byline used at Senior Strength for articles on group and at-home workouts for adults over 60, including for people coming back after years away from exercise. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 If you've recently had a bone density scan and heard words like "osteopenia" or "low bone mass," you're not alone. Millions of adults over 60 live with the very real fear of fractures, falls, and losing their independence. The good news? There are proven, practical ways to **prevent osteoporosis naturally after 60**, and it's never too late to start protecting your bones.

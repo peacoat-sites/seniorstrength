@@ -8,10 +8,10 @@ description: "Discover how many steps seniors should walk daily for better healt
 image: "/img/heroes/35776996.jpg"
 categories: ["Low-Impact Workouts"]
 tags: ["walking", "longevity"]
-author: "Robert Davis"
-author_slug: "robert-davis"
-author_title: "Senior Nutrition"
-author_bio: "Robert Davis is the byline used at Senior Strength for articles on protein, nutrition and eating habits that help older adults keep muscle. It is a pen name, not a dietitian; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "how-much-should-seniors-walk-each-day"
 affiliate_disclosure: true
 ---

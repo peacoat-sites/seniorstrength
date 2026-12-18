@@ -15,10 +15,10 @@ faqs:
    a: "Mild discomfort during the first few minutes of walking that eases as you warm up is usually normal. However, sharp, worsening, or persistent pain is a signal to stop and speak with your doctor or a physical therapist. Lower-impact surfaces like grass or rubberized tracks can also reduce joint stress significantly."
  - q: "Do I need to walk all my steps at once?"
    a: "Not at all! Research consistently shows that multiple shorter walks throughout the day provide the same health benefits as one long walk. Three 15-minute walks, two 20-minute walks, any combination works. What matters most is the total movement, not how it’s arranged."
-author: "Robert Davis"
-author_slug: "robert-davis"
-author_title: "Senior Nutrition"
-author_bio: "Robert Davis is the byline used at Senior Strength for articles on protein, nutrition and eating habits that help older adults keep muscle. It is a pen name, not a dietitian; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You lace up your shoes, step outside, and wonder: _am I doing enough?_ Maybe your doctor mentioned getting more steps in, or you caught something on the news about 10,000 steps. But the idea of walking that much can feel overwhelming, especially if your knees ache, your energy tanks by afternoon, or you haven't been active in years. A walking workout for seniors doesn't have to be extreme. It just needs to be smart, steady, and built around _your_ body.

@@ -15,10 +15,10 @@ faqs:
    a: "Plant foods provide ALA omega-3s, which offer anti-inflammatory benefits, but they do not supply EPA and DHA directly. Your body converts only a small percentage of ALA into these more active forms. If you are vegetarian or vegan and dealing with joint pain, algae-based omega-3 supplements are an excellent solution. They provide EPA and DHA straight from the source, marine algae, without any fish involved."
  - q: "Are omega-3 supplements as effective as eating whole foods for joint pain?"
    a: "Whole foods are generally preferred because they come packaged with other beneficial nutrients like vitamins, minerals, and antioxidants that work together with omega-3s. However, high-quality supplements can be a very effective alternative when diet alone is not enough. Look for supplements with at least 1,000 mg of combined EPA and DHA per serving. Choose brands that are third-party tested for purity, and always check with your physician if you take any medications before starting a new supplement."
-author: "Linda Chen"
-author_slug: "linda-chen"
-author_title: "Balance and Mobility"
-author_bio: "Linda Chen is the byline used at Senior Strength for articles on balance, mobility and fall prevention. It is a pen name, not a physical therapist; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 ## When Every Step Hurts: Understanding Joint Pain in Seniors

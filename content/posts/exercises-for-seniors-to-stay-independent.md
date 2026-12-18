@@ -20,10 +20,10 @@ faqs:
    a: "Yes, absolutely. In fact, a fall is often a signal that balance training is overdue, not that it's too late. Post-fall exercise programs supervised by physical therapists have strong evidence behind them. Many hospitals and rehab centers also offer fall prevention programs specifically for people who've already experienced a fall."
  - q: "How long before I notice improvements?"
    a: "Most people notice meaningful changes in 4 to 8 weeks with consistent effort. Balance often improves faster than strength. The first thing many people report isn't something dramatic: it's that they reached for the railing and then didn't bother, because they didn't need it."
-author: "Helen Santos"
-author_slug: "helen-santos"
-author_title: "Group and Home Workouts"
-author_bio: "Helen Santos is the byline used at Senior Strength for articles on group and at-home workouts for adults over 60, including for people coming back after years away from exercise. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people don't realize they're losing independence long before a fall happens. It happens quietly: gripping a railing tighter than you used to, skipping stairs when you can take the elevator, hesitating before standing up from a low chair. If any of that sounds familiar, you're not alone, and you're not too late.

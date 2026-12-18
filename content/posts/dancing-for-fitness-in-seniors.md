@@ -8,10 +8,10 @@ description: "Discover how dancing keeps seniors fit and healthy. Learn the bene
 image: "/img/heroes/7020819.jpg"
 categories: ["Low-Impact Workouts"]
 tags: ["cardio", "low impact exercise"]
-author: "Helen Santos"
-author_slug: "helen-santos"
-author_title: "Group and Home Workouts"
-author_bio: "Helen Santos is the byline used at Senior Strength for articles on group and at-home workouts for adults over 60, including for people coming back after years away from exercise. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "dancing-for-fitness-in-seniors"
 affiliate_disclosure: true
 faqs:

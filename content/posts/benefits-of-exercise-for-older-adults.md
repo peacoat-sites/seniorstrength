@@ -20,10 +20,10 @@ faqs:
    a: "The research here is fairly consistent: regular moderate exercise improves both sleep quality and sleep duration in older adults. A 2019 meta-analysis in Advances in Preventive Medicine found significant improvements in both measures. It may take a few weeks to notice the effect, and exercising too close to bedtime can backfire for some people."
  - q: "What if I've never really exercised before?"
    a: "You're not starting from zero, you're starting from where you are, which is a completely reasonable place to begin. Adults who were sedentary for decades still respond to exercise. In some ways, the gains in the first few months for previously sedentary older adults are steeper than for people who've been consistently active, because there's more low-hanging fruit."
-author: "Helen Santos"
-author_slug: "helen-santos"
-author_title: "Group and Home Workouts"
-author_bio: "Helen Santos is the byline used at Senior Strength for articles on group and at-home workouts for adults over 60, including for people coming back after years away from exercise. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Three years ago, a woman named Carol walked into the community center where I run a fitness class for adults 60 and up. She was 71, recently widowed, and had spent most of the previous decade avoiding anything strenuous because her doctor had once, offhandedly, told her to "take it easy." She'd taken that advice and run with it. In the wrong direction.

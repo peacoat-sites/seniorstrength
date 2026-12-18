@@ -20,10 +20,10 @@ faqs:
    a: "Both have important roles. Cardiovascular fitness supports heart health, endurance, and recovery. Resistance training builds muscle mass and protects bone density. The American College of Sports Medicine recommends adults over 65 get 150 minutes of moderate-intensity aerobic activity per week alongside two or more strength training sessions. If that feels overwhelming right now, start with strength training, since it addresses the most acute functional concerns, and add cardio gradually. Doing cardio on different days than heavy strength training reduces interference with muscle building."
  - q: "What if I've never exercised and I'm starting from zero at 70 or 75?"
    a: "Starting from zero actually has some advantages: you have a lot of room to improve, and your body will respond to even modest training stimuli with noticeable gains. What changes is the starting point, not the destination. Work with a trainer who has specific experience with older adults, start at a lower intensity than you think you need, and be patient with the early weeks. The fundamentals of progressive overload and adequate protein still apply completely."
-author: "Helen Santos"
-author_slug: "helen-santos"
-author_title: "Group and Home Workouts"
-author_bio: "Helen Santos is the byline used at Senior Strength for articles on group and at-home workouts for adults over 60, including for people coming back after years away from exercise. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're at the gym, or maybe just standing in your living room with a pair of light dumbbells, and someone's told you that building muscle after 65 is basically impossible. That your body is too far gone. I've heard that from so many clients when they first walk through my door. And I'll be direct: it's wrong. Provably, scientifically wrong. What *is* true is that muscle building after 65 looks different, requires smarter strategy, and punishes the mistakes that younger people can get away with. Get those things right, and your body will respond in ways that genuinely surprise you.

@@ -2,9 +2,9 @@
 title: "Senior Fall Deaths by State: How Your State Compares"
 slug: "senior-fall-deaths-by-state"
 date: 2026-12-01
-author: "Linda Chen"
-author_slug: "linda-chen"
-author_title: "Balance and Mobility"
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
 description: "Fall death rates for adults 65 and older in every state, how they have changed since 2018, and how many older adults fall and get hurt or skip exercise, from CDC data."
 categories: ["Balance & Mobility"]
 featured_depth: true

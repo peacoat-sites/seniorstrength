@@ -20,10 +20,10 @@ faqs:
    a: "Yes, and you might be surprised how quickly the body responds when given consistent stimulus after a long rest. Starting from a deconditioned baseline actually means you have more room for rapid early progress. The key is starting conservatively, perhaps at half the volume suggested here, and adding more over two to three weeks as you confirm your body is tolerating the training well. Delayed onset muscle soreness, the achiness that arrives 24 to 48 hours after a new workout, is normal and expected in the first two to three weeks. Sharp pain, joint swelling, or persistent discomfort lasting mo"
  - q: "Should I be doing cardio instead?"
    a: "Cardiovascular exercise and strength training serve different purposes and both are valuable. Cardio supports heart health, metabolic function, and endurance. Strength training protects muscle mass, bone density, and functional independence. For older adults, the research increasingly points to strength training as the priority that most people are missing, while many already walk or do some form of aerobic activity. The current guidelines from the Centers for Disease Control and Prevention recommend that older adults get 150 minutes of moderate-intensity cardio per week AND two or more streng"
-author: "James Cooper"
-author_slug: "james-cooper"
-author_title: "Strength Training"
-author_bio: "James Cooper is the byline used at Senior Strength for articles on strength training for older adults: exercise choice, progression and recovery. It is a pen name, not a certified personal trainer; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Maybe you sat down in a chair recently and noticed it took more effort than it used to. Or you caught yourself gripping the railing on the stairs in a way you never thought twice about before. These moments can feel alarming, but here's something I want you to hear right away: they are incredibly common, and they are not a sign that decline is inevitable. Muscle loss, known clinically as sarcopenia, begins in our 40s and accelerates after 60, but research consistently shows that strength training can reverse meaningful amounts of that loss at virtually any age. The remarkable part is that you don't need a gym membership, a rack of dumbbells, or any equipment at all to start building real strength. Your own bodyweight, used correctly, is a genuinely powerful tool.

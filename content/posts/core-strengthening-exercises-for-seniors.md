@@ -19,10 +19,10 @@ faqs:
    a: "Not really, especially at the start. The foundational work (breathing, bracing, dead bugs, bird dogs, seated marching) requires nothing. A resistance band helps for the anti-rotation press and costs almost nothing. A yoga mat makes floor work more comfortable. That's about it."
  - q: "Should I work with a trainer or can I do this on my own?"
    a: "Either can work, but having at least two or three sessions with a trainer or physical therapist who can watch your form early on is genuinely valuable. Form errors in core work are often invisible to the person doing the exercise. You might think your lower back is flat during a dead bug when it's actually arching significantly. A qualified set of eyes catches things that a mirror can't."
-author: "James Cooper"
-author_slug: "james-cooper"
-author_title: "Strength Training"
-author_bio: "James Cooper is the byline used at Senior Strength for articles on strength training for older adults: exercise choice, progression and recovery. It is a pen name, not a certified personal trainer; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most advice about core training for older adults is wrong. Not dangerous, exactly, just wrong in a way that wastes time and sometimes makes things worse. The standard recommendation you'll hear at most gyms goes something like this: "Do some planks, maybe a few crunches, try a bird dog." And sure, those exercises exist on a spectrum somewhere between fine and useful. But they're almost never taught in the right order, for the right reasons, and they skip over the foundational work that actually makes a difference when you're 65, 72, or 84.

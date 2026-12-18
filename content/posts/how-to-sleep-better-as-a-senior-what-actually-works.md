@@ -16,10 +16,10 @@ faqs:
    a: "Melatonin is generally safe for short-term use in older adults, typically at doses of 0.5-5 mg taken 30-60 minutes before bed. However, it works best when combined with good sleep habits rather than as a standalone solution. Always check with your doctor before starting melatonin, especially if you take other medications, as interactions are possible."
  - q: "How long does it take to improve sleep as a senior?"
    a: "Most people see improvements within 2-3 weeks of consistent sleep habit changes, though full benefits typically appear after 6-8 weeks. Your brain needs time to establish new patterns and associations with better sleep. Be patient and consistent, the changes you make now build better sleep for months and years ahead."
-author: "Robert Davis"
-author_slug: "robert-davis"
-author_title: "Senior Nutrition"
-author_bio: "Robert Davis is the byline used at Senior Strength for articles on protein, nutrition and eating habits that help older adults keep muscle. It is a pen name, not a dietitian; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-07
 ---
 ## The Sleep Struggle: Why Nights Get Tougher After 60

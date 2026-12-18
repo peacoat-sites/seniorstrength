@@ -15,10 +15,10 @@ faqs:
    a: "A senior-specific multivitamin can be a convenient safety net, but it is not a substitute for a healthy diet. Look for formulas designed for adults over 50 or 70, which typically contain higher amounts of B12, vitamin D, and calcium and lower amounts of iron (since iron deficiency is less common in older adults). They work best when used to complement, not replace, nutritious meals."
  - q: "How do I know if I actually have a vitamin deficiency?"
    a: "The most reliable way is through a blood test ordered by your doctor. Common tests check for vitamin D, B12, folate, and iron levels. Many deficiencies develop slowly and quietly, with only subtle symptoms like fatigue, weakness, or mood changes. Do not wait for obvious symptoms, ask your doctor to run a basic nutritional panel at your next visit so you have a clear starting point."
-author: "Helen Santos"
-author_slug: "helen-santos"
-author_title: "Group and Home Workouts"
-author_bio: "Helen Santos is the byline used at Senior Strength for articles on group and at-home workouts for adults over 60, including for people coming back after years away from exercise. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-07
 ---
 Do you wake up more tired than you used to? Notice your bones aching in ways they didn't before? Wonder if your diet is actually holding up the way it did a decade ago?

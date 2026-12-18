@@ -15,10 +15,10 @@ faqs:
     a: "This is one of the most common concerns women have, and the short answer is no. Women naturally have much lower levels of testosterone than men, which makes it physiologically very difficult to build large, bulky muscles. What strength training will do is give your body a leaner, firmer, more toned appearance, along with all the functional health benefits that come with it."
   - q: "What if I have arthritis or joint pain, can I still strength train?"
     a: "In many cases, yes, and strength training may actually help relieve arthritis symptoms by strengthening the muscles that support and protect your joints. However, it’s essential to work with your doctor or a physical therapist to identify which exercises are appropriate for your specific condition. Low-impact options like seated exercises, resistance bands, and water aerobics are often excellent choices for those with joint concerns."
-author: "Robert Davis"
-author_slug: "robert-davis"
-author_title: "Senior Nutrition"
-author_bio: "Robert Davis is the byline used at Senior Strength for articles on protein, nutrition and eating habits that help older adults keep muscle. It is a pen name, not a dietitian; how articles are researched and checked is explained in our editorial standards."
+author: "Senior Strength Today Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 You've noticed it too, haven't you? Climbing stairs feels harder than it used to. Carrying groceries from the car wears you out. Getting up from a low chair takes a little more effort each year. If any of this sounds familiar, you're not alone. And there's something you can do about it. **Strength training for women over 65** is one of the most powerful tools available to help you feel stronger, move more freely, and live more independently. It's never too late to start.
