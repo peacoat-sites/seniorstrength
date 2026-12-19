@@ -1,5 +1,5 @@
 ---
-title: "Strength Training At Home: Dumbbell Workouts For Seniors"
+title: "Strength Training at Home: Dumbbell Workouts for Seniors"
 date: 2026-07-01T21:30:08.938339+00:00
 googlebot_noindex: true
 draft: false

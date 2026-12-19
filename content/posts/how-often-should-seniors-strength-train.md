@@ -1,5 +1,5 @@
 ---
-title: "How Often Should Seniors Strength Train for Best Results"
+title: "How Often Should Seniors Strength Train for Best Results?"
 date: 2026-06-09T21:49:56.169737+00:00
 googlebot_noindex: true
 draft: false

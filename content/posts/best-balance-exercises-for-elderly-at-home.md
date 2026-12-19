@@ -1,5 +1,5 @@
 ---
-title: "Stay Steady: 5 Balance Exercises Seniors Can Do At Home"
+title: "Stay Steady: 5 Balance Exercises Seniors Can Do at Home"
 date: 2026-06-12T21:43:13.113987+00:00
 draft: false
 description: "Balance exercises for seniors at home work best with the right setup. Covers exercises ranked by where to begin, routine building and dual-task training."
