@@ -29,7 +29,7 @@ No, it isn't too late. Muscle, balance, and aerobic fitness all respond to train
 
 That's the short answer. The rest of this article covers what to do first, what the major health bodies actually recommend, and where popular advice leads people astray.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Adults 65+ are advised to get 150 minutes of moderate activity weekly, plus 2 or more strength days.</li><li style="margin:5px 0">Muscle strength improves at any age, including in people in their 80s and 90s.</li><li style="margin:5px 0">Add balance work 3 or more days a week; it helps lower fall risk.</li><li style="margin:5px 0">Start below your ability and add about 10% or less per week.</li><li style="margin:5px 0">Chest pain, dizziness, or new breathlessness during exercise means stop and call your doctor.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Adults 65+ are advised to get 150 minutes of moderate activity weekly, plus 2 or more strength days.</li><li>Muscle strength improves at any age, including in people in their 80s and 90s.</li><li>Add balance work 3 or more days a week; it helps lower fall risk.</li><li>Start below your ability and add about 10% or less per week.</li><li>Chest pain, dizziness, or new breathlessness during exercise means stop and call your doctor.</li></ul></div>
 
 ## What the guidelines actually ask for
 
