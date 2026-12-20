@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover how to safely build a walking workout for seniors and reach 10,000 steps a day. Get a week-by-week plan, safety tips, and expert advice designed for"
 image: "/img/heroes/35028579.jpg"
-categories: ["General Fitness"]
+categories: ["Strength Training"]
 slug: "walking-workout-for-seniors-how-to-get-10000-steps-safely"
 affiliate_disclosure: true
 faqs:

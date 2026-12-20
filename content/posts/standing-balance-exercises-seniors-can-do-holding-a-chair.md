@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best standing balance exercises seniors can do safely at home using a chair. Improve stability, build confidence, and reduce fall risk with thes"
 image: "/img/heroes/12085616.jpg"
-categories: ["Balance & Mobility"]
+categories: ["Fall Prevention"]
 slug: "standing-balance-exercises-seniors-can-do-holding-a-chair"
 affiliate_disclosure: true
 faqs:

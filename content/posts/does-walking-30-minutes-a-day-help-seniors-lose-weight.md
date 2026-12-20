@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover how walking to lose weight seniors style, just 30 minutes a day, can help you shed pounds, boost energy, and improve your health after 60. Expert"
 image: "/img/heroes/19971195.jpg"
-categories: ["lifestyle"]
+categories: ["Strength Training"]
 slug: "does-walking-30-minutes-a-day-help-seniors-lose-weight"
 affiliate_disclosure: true
 faqs:

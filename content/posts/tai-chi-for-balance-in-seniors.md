@@ -6,7 +6,7 @@ lastmod: 2026-11-16T16:00:00Z
 draft: true
 description: "Discover how tai chi improves balance and reduces fall risk in seniors. Evidence-based techniques for older adults to build strength and stability."
 image: "/img/heroes/36082361.jpg"
-categories: ["Balance & Mobility"]
+categories: ["Fall Prevention"]
 tags: ["balance training", "fall prevention"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

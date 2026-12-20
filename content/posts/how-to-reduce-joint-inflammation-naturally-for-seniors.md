@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover proven, natural ways to reduce joint inflammation seniors face daily. Learn about anti-inflammatory foods, gentle exercise, supplements, and healthy"
 image: "/img/heroes/37786191.jpg"
-categories: ["pain"]
+categories: ["Pain Relief"]
 slug: "how-to-reduce-joint-inflammation-naturally-for-seniors"
 affiliate_disclosure: true
 faqs:

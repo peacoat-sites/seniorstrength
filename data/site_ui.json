@@ -1,0 +1,67 @@
+{
+ "name": "Senior Strength Today",
+ "brand": [
+  "Senior Strength",
+  "Today"
+ ],
+ "fonts_href": "https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,300..800;1,400&family=Libre+Baskerville:wght@700&display=swap",
+ "tokens": {
+  "--dw-paper-2": "#f4f3ef",
+  "--dw-tint": "#f6f2e7",
+  "--dw-ink": "#1a2744",
+  "--dw-red": "#8a6414",
+  "--dw-red-2": "#6f500f",
+  "--dw-grey": "#4f5866",
+  "--dw-faint": "#e4e2da",
+  "--dw-line": "#cdc9bd",
+  "--dw-sans": "\"Atkinson Hyperlegible Next\",system-ui,-apple-system,\"Segoe UI\",sans-serif"
+ },
+ "extra_css": "body{font-size:18px}\n.dw-prose{font-size:19.5px;line-height:1.7}\n.dw-h1,.h-title,.dw-prose h2,.hub-sec h2,.hub-tool h2,.h-s>h2,.h-finding h2{font-family:\"Libre Baskerville\",Georgia,serif;letter-spacing:-.01em;font-weight:700}\n.dw-nav>a,.nav-tools-btn{font-size:16px}\n@media (max-width:760px){.dw-prose{font-size:18.5px}}\n.h-slip3 div{display:grid!important;grid-template-columns:1fr 4.5rem 4.5rem;gap:.5rem}\n.h-slip3 dd{text-align:right}\n.h-slip3 .hd dt,.h-slip3 .hd dd{font-weight:600;color:var(--dw-grey);font-size:.82rem}",
+ "nav": [
+  {
+   "label": "Build strength",
+   "url": "/categories/strength-training/"
+  },
+  {
+   "label": "Prevent falls",
+   "url": "/categories/fall-prevention/"
+  },
+  {
+   "label": "Gentle workouts",
+   "url": "/categories/low-impact-workouts/"
+  },
+  {
+   "label": "Ease pain",
+   "url": "/categories/pain-relief/"
+  },
+  {
+   "label": "Eat for strength",
+   "url": "/categories/nutrition/"
+  }
+ ],
+ "foot_note": "General educational information, not medical advice. Check with your doctor or a physical therapist before starting a new exercise program, especially after a fall, surgery or a new diagnosis.",
+ "tool_rules": [
+  {
+   "re": "\\bfall|balance|steady|dizz",
+   "url": "/fall-risk-assessment/"
+  },
+  {
+   "re": "protein|nutrition|\\bdiet|\\beat|food|meal|supplement",
+   "url": "/senior-protein-calculator/"
+  },
+  {
+   "re": "workout|routine|program|exercises? (for|at)",
+   "url": "/senior-strength-workout-builder/"
+  },
+  {
+   "re": "strength|squat|grip|muscle|weight|resistance|benchmark",
+   "url": "/strength-standards-by-age/"
+  }
+ ],
+ "tool_by_category": {
+  "Strength Training": "/strength-standards-by-age/",
+  "Fall Prevention": "/fall-risk-assessment/",
+  "Low-Impact Workouts": "/senior-strength-workout-builder/",
+  "Nutrition": "/senior-protein-calculator/"
+ }
+}

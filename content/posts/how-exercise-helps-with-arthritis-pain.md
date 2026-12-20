@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover how regular exercise reduces arthritis pain, improves joint flexibility, and strengthens muscles to help you move better and live more comfortably."
 image: "/img/heroes/4164453.jpg"
-categories: ["General Fitness"]
+categories: ["Strength Training"]
 tags: ["arthritis", "joint pain", "flexibility"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

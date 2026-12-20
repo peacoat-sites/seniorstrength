@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best foot pain relief exercises for seniors: 5 gentle, easy moves to reduce heel pain, improve flexibility, and walk more comfortably every day"
 image: "/img/heroes/8637982.jpg"
-categories: ["pain"]
+categories: ["Pain Relief"]
 slug: "foot-pain-relief-exercises-for-seniors"
 affiliate_disclosure: true
 faqs:

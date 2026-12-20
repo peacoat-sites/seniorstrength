@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best low impact exercises for seniors with arthritis. This guide covers safe, doctor-recommended activities like water aerobics, tai chi, yoga,"
 image: "/img/heroes/36730753.jpg"
-categories: ["General Fitness"]
+categories: ["Strength Training"]
 slug: "best-low-impact-exercises-for-seniors-with-arthritis"
 affiliate_disclosure: true
 faqs:

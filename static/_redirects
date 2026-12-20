@@ -339,12 +339,8 @@
 /categories/balance--mobility/page/2 / 301
 /categories/exercise/page/2/ / 301
 /categories/exercise/page/2 / 301
-/categories/gear/ / 301
-/categories/gear / 301
 /categories/general-fitness/page/2/ / 301
 /categories/general-fitness/page/2 / 301
-/categories/joint-health/ / 301
-/categories/joint-health / 301
 /categories/low-impact-workouts/page/2/ / 301
 /categories/low-impact-workouts/page/2 / 301
 /categories/strength-training/page/3/ / 301
@@ -689,3 +685,21 @@
 # auto 2026-12-20: old URLs still requested (GA4 404 report)
 /how-wearables-are-changing-strength-training-for-adults-over-60/ /is-it-too-late-to-get-fit-at-60/ 301
 /how-wearables-are-changing-strength-training-for-adults-over-60 /is-it-too-late-to-get-fit-at-60/ 301
+/categories/general-fitness/ /categories/strength-training/ 301
+/categories/general-fitness /categories/strength-training/ 301
+/categories/lifestyle/ /categories/strength-training/ 301
+/categories/lifestyle /categories/strength-training/ 301
+/categories/gear/ /categories/strength-training/ 301
+/categories/gear /categories/strength-training/ 301
+/categories/balance--mobility/ /categories/fall-prevention/ 301
+/categories/balance--mobility /categories/fall-prevention/ 301
+/categories/balance--safety/ /categories/fall-prevention/ 301
+/categories/balance--safety /categories/fall-prevention/ 301
+/categories/senior-safety/ /categories/fall-prevention/ 301
+/categories/senior-safety /categories/fall-prevention/ 301
+/categories/injury-prevention/ /categories/fall-prevention/ 301
+/categories/injury-prevention /categories/fall-prevention/ 301
+/categories/pain/ /categories/pain-relief/ 301
+/categories/pain /categories/pain-relief/ 301
+/categories/joint-health/ /categories/pain-relief/ 301
+/categories/joint-health /categories/pain-relief/ 301

@@ -6,7 +6,7 @@ lastmod: 2026-11-16T16:00:00Z
 draft: true
 description: "Protect yourself while staying active. Learn essential warm-up techniques, proper form, and recovery methods for exercising safely as you age."
 image: "/img/heroes/8638030.jpg"
-categories: ["Injury Prevention"]
+categories: ["Fall Prevention"]
 tags: ["injury prevention", "stretching"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

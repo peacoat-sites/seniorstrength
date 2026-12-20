@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover safe and effective ways to start exercising after 70. Build strength, improve balance, and boost energy with beginner-friendly fitness tips for seniors"
 image: "/img/heroes/6922123.jpg"
-categories: ["General Fitness"]
+categories: ["Strength Training"]
 tags: ["strength training", "balance training"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

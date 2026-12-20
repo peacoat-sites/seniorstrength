@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best blood pressure monitor for seniors with our top picks, expert buying tips, and simple guidance on how to use them accurately at home."
 image: "/img/heroes/7446755.jpg"
-categories: ["gear"]
+categories: ["Strength Training"]
 slug: "best-blood-pressure-monitor-for-seniors-at-home"
 affiliate_disclosure: true
 faqs:

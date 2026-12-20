@@ -4,7 +4,7 @@ date: 2026-12-05T02:27:50.958018+00:00
 draft: false
 description: "Discover gentle exercises designed to reduce hand arthritis pain, improve mobility, and strengthen your fingers. Try these at home today."
 image: "/img/heroes/6193614.jpg"
-categories: ["pain"]
+categories: ["Pain Relief"]
 tags: ["arthritis", "joint pain", "flexibility"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

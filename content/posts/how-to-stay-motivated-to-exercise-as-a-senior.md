@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Struggling to stay active? Discover proven strategies to boost motivation to exercise for seniors, build lasting habits, and enjoy fitness after 60, startin"
 image: "/img/heroes/5992886.jpg"
-categories: ["lifestyle"]
+categories: ["Strength Training"]
 slug: "how-to-stay-motivated-to-exercise-as-a-senior"
 affiliate_disclosure: true
 faqs:

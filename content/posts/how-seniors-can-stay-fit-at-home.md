@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover simple exercises and wellness routines seniors can do at home to build strength, improve balance, and stay active and healthy every day."
 image: "/img/heroes/6973184.jpg"
-categories: ["General Fitness"]
+categories: ["Strength Training"]
 tags: ["home workouts", "bodyweight exercises"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover how meditation for seniors beginners can reduce stress, improve sleep, and sharpen memory. This friendly, step-by-step guide makes it easy to start"
 image: "/img/heroes/8940506.jpg"
-categories: ["lifestyle"]
+categories: ["Strength Training"]
 slug: "meditation-for-seniors-how-to-start-and-why-it-helps"
 affiliate_disclosure: true
 faqs:

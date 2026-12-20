@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best magnifying glasses seniors with macular degeneration can use to read, pursue hobbies, and stay independent. Expert tips, top features, and"
 image: "/img/heroes/29946023.jpg"
-categories: ["gear"]
+categories: ["Strength Training"]
 slug: "best-magnifying-glasses-for-seniors-with-macular-degeneration"
 affiliate_disclosure: true
 faqs:

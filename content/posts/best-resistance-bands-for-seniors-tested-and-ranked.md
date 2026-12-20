@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best resistance bands for seniors: tested, ranked, and expert-approved. Find the right resistance level, top product picks, and safe beginner t"
 image: "/img/heroes/4920439.jpg"
-categories: ["gear"]
+categories: ["Strength Training"]
 slug: "best-resistance-bands-for-seniors-tested-and-ranked"
 affiliate_disclosure: true
 faqs:

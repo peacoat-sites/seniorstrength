@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Learn how to track fitness progress seniors can use every day with simple, low-tech methods and easy-to-understand markers that keep you motivated and moving"
 image: "/img/heroes/8032913.jpg"
-categories: ["lifestyle"]
+categories: ["Strength Training"]
 slug: "how-to-track-fitness-progress-as-a-senior-simple-methods"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Protect your bones and prevent fractures by learning which exercises to avoid with osteoporosis, plus safe alternatives to stay active and strong."
 image: "/img/heroes/20552877.jpg"
-categories: ["Injury Prevention"]
+categories: ["Fall Prevention"]
 tags: ["osteoporosis", "bone health", "injury prevention"]
 slug: "exercises-to-avoid-with-osteoporosis"
 affiliate_disclosure: true

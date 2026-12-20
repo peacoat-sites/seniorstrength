@@ -11,6 +11,16 @@
     "desc": "Answer a short assessment to gauge your fall risk and next steps."
   },
   {
+    "label": "Workout Builder",
+    "url": "/senior-strength-workout-builder/",
+    "icon": "🏋️",
+    "match": [
+      "workout",
+      "routine"
+    ],
+    "desc": "Build a safe strength routine for your age, level, equipment and limitations."
+  },
+  {
     "label": "Protein Calculator",
     "url": "/senior-protein-calculator/",
     "icon": "🥚",

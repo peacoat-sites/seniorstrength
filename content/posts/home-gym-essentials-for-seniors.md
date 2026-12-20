@@ -4,7 +4,7 @@ date: 2026-11-16T16:00:05.857979+00:00
 draft: false
 description: "Discover the 10 essential pieces of equipment every senior needs for a safe, effective home gym setup. Budget-friendly options starting at $30."
 image: "/img/heroes/5067744.jpg"
-categories: ["General Fitness"]
+categories: ["Strength Training"]
 tags: ["home workouts", "strength training"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

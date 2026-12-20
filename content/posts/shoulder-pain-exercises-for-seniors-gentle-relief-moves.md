@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best shoulder pain exercises for seniors with these gentle, safe moves designed to ease stiffness, restore mobility, and help you feel your best"
 image: "/img/heroes/11674390.jpg"
-categories: ["pain"]
+categories: ["Pain Relief"]
 slug: "shoulder-pain-exercises-for-seniors-gentle-relief-moves"
 affiliate_disclosure: true
 faqs:

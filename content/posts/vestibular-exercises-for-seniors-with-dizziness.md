@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best vestibular exercises for seniors with dizziness. Learn 5 gentle, effective movements that improve balance, reduce vertigo, and help you fee"
 image: "/img/heroes/8939923.jpg"
-categories: ["Balance & Mobility"]
+categories: ["Fall Prevention"]
 slug: "vestibular-exercises-for-seniors-with-dizziness"
 affiliate_disclosure: true
 faqs:

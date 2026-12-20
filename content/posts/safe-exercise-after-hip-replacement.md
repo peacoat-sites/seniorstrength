@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover gentle exercises to rebuild strength and mobility after hip replacement surgery, with expert tips to stay safe and speed up your recovery."
 image: "/img/heroes/10875061.jpg"
-categories: ["Injury Prevention"]
+categories: ["Fall Prevention"]
 tags: ["hip replacement", "injury recovery"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

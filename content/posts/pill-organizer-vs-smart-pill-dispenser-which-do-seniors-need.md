@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Trying to choose the best pill organizer for seniors? Compare traditional pill organizers vs. smart pill dispensers to find the right medication management t"
 image: "/img/heroes/4058362.jpg"
-categories: ["gear"]
+categories: ["Strength Training"]
 slug: "pill-organizer-vs-smart-pill-dispenser-which-do-seniors-need"
 affiliate_disclosure: true
 faqs:

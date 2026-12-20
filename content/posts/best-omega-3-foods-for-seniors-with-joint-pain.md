@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best omega-3 foods for seniors with joint pain. Learn which fish, seeds, and nuts fight inflammation naturally and help you move more comfortabl"
 image: "/img/heroes/20505438.jpg"
-categories: ["nutrition"]
+categories: ["Nutrition"]
 slug: "best-omega-3-foods-for-seniors-with-joint-pain"
 affiliate_disclosure: true
 faqs:

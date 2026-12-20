@@ -4,7 +4,7 @@ date: 2026-11-24T04:43:36.597384+00:00
 draft: false
 description: "Learn effective shoulder arthritis exercises to reduce pain, improve mobility, and strengthen joints. Safe movements you can do at home."
 image: "/img/heroes/6539787.jpg"
-categories: ["pain"]
+categories: ["Pain Relief"]
 tags: ["arthritis", "joint pain", "strength training"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

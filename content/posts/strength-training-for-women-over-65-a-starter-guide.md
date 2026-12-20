@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: false
 description: "Discover the benefits of strength training for women over 65 with this beginner-friendly guide. Learn safe exercises, weekly schedules, and expert tips to bu"
 image: "/img/heroes/6539801.jpg"
-categories: ["General Fitness"]
+categories: ["Strength Training"]
 slug: "strength-training-for-women-over-65-a-starter-guide"
 affiliate_disclosure: true
 faqs:

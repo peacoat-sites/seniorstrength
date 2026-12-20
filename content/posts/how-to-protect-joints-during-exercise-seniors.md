@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover how seniors can keep joints safe while staying active. Expert tips on low-impact moves, proper form, and gear that reduces pain and injury risk."
 image: "/img/heroes/7530436.jpg"
-categories: ["Injury Prevention"]
+categories: ["Fall Prevention"]
 tags: ["joint pain", "low impact exercise", "injury prevention"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

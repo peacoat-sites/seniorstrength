@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best morning routine for seniors over 65: including gentle exercise, nourishing breakfast ideas, mental wellness tips, and simple habits that b"
 image: "/img/heroes/7530851.jpg"
-categories: ["lifestyle"]
+categories: ["Strength Training"]
 slug: "best-morning-routines-for-seniors-over-65"
 affiliate_disclosure: true
 faqs:

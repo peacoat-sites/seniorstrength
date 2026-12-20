@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best social activities seniors physical health depends on. From walking groups to dance classes and pickleball, stay active, connected, and happ"
 image: "/img/heroes/7854072.jpg"
-categories: ["lifestyle"]
+categories: ["Strength Training"]
 slug: "social-activities-that-keep-seniors-physically-active"
 affiliate_disclosure: true
 faqs:

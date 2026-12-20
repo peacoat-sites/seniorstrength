@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover how gardening exercise for seniors builds strength, improves balance, and boosts mental health. Get expert safety tips and practical advice to turn"
 image: "/img/heroes/7658794.jpg"
-categories: ["lifestyle"]
+categories: ["Strength Training"]
 slug: "gardening-as-exercise-for-seniors-benefits-and-tips"
 affiliate_disclosure: true
 faqs:

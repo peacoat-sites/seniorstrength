@@ -6,7 +6,7 @@ lastmod: 2026-11-16T16:00:00Z
 draft: false
 description: "Discover practical stretches and exercises designed for older adults to maintain flexibility, improve mobility, and prevent stiffness after age 65."
 image: "/img/heroes/6815738.jpg"
-categories: ["Balance & Mobility"]
+categories: ["Fall Prevention"]
 tags: ["flexibility", "stretching"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

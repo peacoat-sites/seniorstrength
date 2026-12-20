@@ -6,7 +6,7 @@ lastmod: 2026-11-16T16:00:00Z
 draft: true
 description: "Discover the surprising health benefits of pickleball for seniors, plus beginner tips to start playing safely, build fitness, and make new friends at any age"
 image: "/img/heroes/34618470.jpg"
-categories: ["General Fitness"]
+categories: ["Strength Training"]
 slug: "pickleball-for-seniors-health-benefits-and-beginner-tips"
 affiliate_disclosure: true
 faqs:

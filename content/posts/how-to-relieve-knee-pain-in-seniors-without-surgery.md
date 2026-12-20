@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover safe, effective ways to relieve knee pain in seniors without surgery, including gentle exercises, nutrition tips, home remedies, and medical treatm"
 image: "/img/heroes/7298669.jpg"
-categories: ["pain"]
+categories: ["Pain Relief"]
 slug: "how-to-relieve-knee-pain-in-seniors-without-surgery"
 affiliate_disclosure: true
 faqs:

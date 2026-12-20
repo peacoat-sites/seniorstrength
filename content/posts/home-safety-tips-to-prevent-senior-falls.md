@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover practical home safety tips to prevent senior falls, from grab bars and better lighting to removing tripping hazards and improving bathroom safety."
 image: "/img/heroes/6924154.jpg"
-categories: ["Injury Prevention"]
+categories: ["Fall Prevention"]
 tags: ["home safety", "fall prevention"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

@@ -6,7 +6,7 @@ lastmod: 2026-11-16T16:00:00Z
 draft: true
 description: "Discover evidence-based strategies to rebuild muscle mass and strength as you age, including exercise, nutrition, and lifestyle changes."
 image: "/img/heroes/4720793.jpg"
-categories: ["General Fitness"]
+categories: ["Strength Training"]
 tags: ["muscle loss", "strength training"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

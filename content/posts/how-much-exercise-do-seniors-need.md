@@ -6,7 +6,7 @@ lastmod: 2026-11-16T16:00:00Z
 draft: false
 description: "Discover how much exercise seniors actually need to stay healthy, strong, and independent. Evidence-based guidelines for safe, effective fitness."
 image: "/img/heroes/37506905.jpg"
-categories: ["Senior Safety"]
+categories: ["Fall Prevention"]
 tags: ["exercise guidelines", "longevity"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"
@@ -27,7 +27,7 @@ faqs:
     a: "For light-to-moderate walking if you have no known heart conditions, it's generally considered safe to start without formal clearance. For structured strength training, or if you have cardiovascular disease, recent surgery, or uncontrolled blood pressure, a physician check-in first is genuinely worth the extra step, not just legal boilerplate."
 ---
 
-Most people assume the answer involves five days a week of sweating it out, or they've heard "30 minutes a day" so many times it's become background noise. The actual research on exercise volume for [adults over](/how-exercise-fights-inflammaging-in-adults-over-60/) 60 reveals that much popular advice either undershoots what's possible or overshoots what's safe for someone just getting started.
+Most people assume the answer involves five days a week of sweating it out, or they've heard "30 minutes a day" so many times it's become background noise. The actual research on exercise volume for adults over 60 reveals that much popular advice either undershoots what's possible or overshoots what's safe for someone just getting started.
 
 Here is what the research says, starting with the short version.
 
@@ -37,7 +37,7 @@ The short version is this: yes, there are official guidelines, and they're a rea
 
 ## What the Guidelines Actually Say (And What They Leave Out)
 
-The current physical activity guidelines from the U.S. Department of Health and Human Services, which as of 2026 remain the standard most clinicians reference, call for 150 to 300 minutes of moderate-intensity aerobic activity per week, or 75 to 150 minutes of vigorous activity. They also specify muscle-strengthening activities on two or more days per week. For adults with balance concerns, they add multicomponent physical activity that includes [balance training](/balance-exercises-for-seniors-to-prevent-falls/).
+The current physical activity guidelines from the U.S. Department of Health and Human Services, which as of 2026 remain the standard most clinicians reference, call for 150 to 300 minutes of moderate-intensity aerobic activity per week, or 75 to 150 minutes of vigorous activity. They also specify muscle-strengthening activities on two or more days per week. For adults with balance concerns, they add multicomponent physical activity that includes balance training.
 
 That's the official answer. Here's what it leaves out.
 

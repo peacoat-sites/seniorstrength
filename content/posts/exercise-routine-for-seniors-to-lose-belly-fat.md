@@ -6,7 +6,7 @@ lastmod: 2026-11-16T16:00:00Z
 draft: false
 description: "Discover effective exercise routines designed specifically for seniors to reduce belly fat safely and build strength at any age."
 image: "/img/heroes/6815695.jpg"
-categories: ["General Fitness"]
+categories: ["Strength Training"]
 tags: ["weight loss", "strength training"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

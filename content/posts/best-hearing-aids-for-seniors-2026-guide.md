@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best hearing aids for seniors in 2026. Compare top-rated devices, OTC vs. prescription options, costs, and expert tips to help you hear better a"
 image: "/img/heroes/7545364.jpg"
-categories: ["gear"]
+categories: ["Strength Training"]
 slug: "best-hearing-aids-for-seniors-guide"
 affiliate_disclosure: true
 faqs:

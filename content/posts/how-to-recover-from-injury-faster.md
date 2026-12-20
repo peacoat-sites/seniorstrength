@@ -4,7 +4,7 @@ date: 2026-12-08T06:47:51.906170+00:00
 draft: false
 description: "Learn evidence-based strategies to accelerate healing after injury, from nutrition and sleep to movement and medical care."
 image: "/img/heroes/6111589.jpg"
-categories: ["Injury Prevention"]
+categories: ["Fall Prevention"]
 tags: ["injury recovery", "nutrition"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

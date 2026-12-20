@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: false
 description: "Discover the best leg strength exercises for seniors with this beginner-friendly guide. Safe, simple moves to build stability, prevent falls, and stay indepe"
 image: "/img/heroes/7530582.jpg"
-categories: ["General Fitness"]
+categories: ["Strength Training"]
 slug: "how-to-build-leg-strength-after-70-beginner-guide"
 affiliate_disclosure: true
 faqs:

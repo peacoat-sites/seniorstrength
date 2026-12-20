@@ -6,7 +6,7 @@ lastmod: 2026-11-16T16:00:00Z
 draft: true
 description: "Learn which exercises build bone strength safely with osteoporosis. Discover low-impact movements and what to avoid to prevent fractures."
 image: "/img/heroes/36626659.jpg"
-categories: ["Injury Prevention"]
+categories: ["Fall Prevention"]
 tags: ["osteoporosis", "bone health", "low impact exercise"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

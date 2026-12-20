@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover how meal prep for seniors can simplify your week, reduce food waste, and keep you eating healthy. Practical tips, recipe ideas, and safety advice fo"
 image: "/img/heroes/1640767.jpg"
-categories: ["nutrition"]
+categories: ["Nutrition"]
 slug: "senior-meal-prep-healthy-meals-for-one-or-two-people"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best walking shoes for seniors with wide feet in our 2026 guide. Expert tips, top brand picks, and podiatrist advice to keep you walking comfort"
 image: "/img/heroes/5496981.jpg"
-categories: ["gear"]
+categories: ["Strength Training"]
 slug: "best-walking-shoes-for-seniors-with-wide-feet-guide"
 affiliate_disclosure: true
 faqs:

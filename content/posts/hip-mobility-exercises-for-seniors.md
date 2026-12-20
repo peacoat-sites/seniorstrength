@@ -6,7 +6,7 @@ lastmod: 2026-12-14T16:00:00Z
 draft: false
 description: "Seated 90/90 hip rotations are a safe way to train internal rotation in seniors. Get the steps, weekly frequency and a progression by fitness level."
 image: "/img/heroes/6815698.jpg"
-categories: ["Balance & Mobility"]
+categories: ["Fall Prevention"]
 tags: ["flexibility", "stretching", "joint pain"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

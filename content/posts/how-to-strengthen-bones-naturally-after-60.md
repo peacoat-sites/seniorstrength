@@ -6,7 +6,7 @@ lastmod: 2026-11-16T16:00:00Z
 draft: true
 description: "Build bone strength naturally after 60 with exercise, nutrition, and lifestyle changes. Prevent osteoporosis and fractures without medications."
 image: "/img/heroes/8846592.jpg"
-categories: ["Injury Prevention"]
+categories: ["Fall Prevention"]
 tags: ["bone health", "osteoporosis", "nutrition"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

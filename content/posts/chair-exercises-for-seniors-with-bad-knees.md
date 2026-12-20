@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best chair exercises for seniors with bad knees. Build strength, reduce stiffness, and stay active safely with this easy, practical seated worko"
 image: "/img/heroes/6974989.jpg"
-categories: ["General Fitness"]
+categories: ["Strength Training"]
 slug: "chair-exercises-for-seniors-with-bad-knees"
 affiliate_disclosure: true
 faqs:

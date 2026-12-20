@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Learn the safest step-by-step method to get up from the floor after 60, protecting your joints and preventing falls with simple techniques."
 image: "/img/heroes/8436545.jpg"
-categories: ["Balance & Mobility"]
+categories: ["Fall Prevention"]
 tags: ["fall prevention", "injury prevention"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

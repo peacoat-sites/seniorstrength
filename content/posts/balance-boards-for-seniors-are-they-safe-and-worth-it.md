@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover whether a balance board for seniors is safe and effective. Learn the benefits, how to get started safely, and the best options for improving stabili"
 image: "/img/heroes/8791158.jpg"
-categories: ["Balance & Mobility"]
+categories: ["Fall Prevention"]
 slug: "balance-boards-for-seniors-are-they-safe-and-worth-it"
 affiliate_disclosure: true
 faqs:

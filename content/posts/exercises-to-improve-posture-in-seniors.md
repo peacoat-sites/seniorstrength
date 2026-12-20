@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best exercises to improve posture in seniors. Strengthen muscles, reduce back pain, and stand taller with these safe, easy routines for older adult"
 image: "/img/heroes/6787204.jpg"
-categories: ["Balance & Mobility"]
+categories: ["Fall Prevention"]
 tags: ["strength training", "flexibility"]
 slug: "exercises-to-improve-posture-in-seniors"
 affiliate_disclosure: true

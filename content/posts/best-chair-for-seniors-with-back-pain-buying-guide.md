@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best chair for seniors with back pain in this complete buying guide. Learn key features, top chair types, expert tips, and FAQs to find your per"
 image: "/img/heroes/19053240.jpg"
-categories: ["gear"]
+categories: ["Strength Training"]
 slug: "best-chair-for-seniors-with-back-pain-buying-guide"
 affiliate_disclosure: true
 faqs:

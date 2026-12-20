@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best neck pain stretches for seniors with this easy daily routine. Relieve stiffness, improve flexibility, and feel better in just minutes a day"
 image: "/img/heroes/8795578.jpg"
-categories: ["pain"]
+categories: ["Pain Relief"]
 slug: "neck-pain-stretches-for-seniors-do-these-daily"
 affiliate_disclosure: true
 faqs:

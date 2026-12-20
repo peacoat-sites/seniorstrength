@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Learn proven strategies to reduce fall risk in elderly parents: from balance exercises and home safety tips to medication reviews and the right footwear. Pr"
 image: "/img/heroes/5698217.jpg"
-categories: ["Balance & Mobility"]
+categories: ["Fall Prevention"]
 slug: "how-to-reduce-fall-risk-in-elderly-parents"
 affiliate_disclosure: true
 faqs:

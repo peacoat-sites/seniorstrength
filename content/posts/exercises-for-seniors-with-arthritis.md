@@ -6,7 +6,7 @@ lastmod: 2026-11-16T16:00:00Z
 draft: true
 description: "Discover safe, effective exercises designed for seniors with arthritis. Reduce joint pain, improve mobility, and stay active with these simple movements."
 image: "/img/heroes/7938849.jpg"
-categories: ["Injury Prevention"]
+categories: ["Fall Prevention"]
 tags: ["arthritis", "joint pain", "low impact exercise"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

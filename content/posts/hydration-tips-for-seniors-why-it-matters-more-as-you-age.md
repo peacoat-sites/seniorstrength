@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover essential hydration tips for seniors, including how much water to drink daily, warning signs of dehydration, and easy strategies to stay hydrated as"
 image: "/img/heroes/8417423.jpg"
-categories: ["nutrition"]
+categories: ["Nutrition"]
 slug: "hydration-tips-for-seniors-why-it-matters-more-as-you-age"
 affiliate_disclosure: true
 faqs:

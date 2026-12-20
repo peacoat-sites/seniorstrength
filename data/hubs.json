@@ -1,0 +1,346 @@
+{
+ "fall-prevention": {
+  "h1": "Prevent falls at home",
+  "intro": "You want to stay steady on your feet and lower your chance of a fall. Start with the quick check below, then use the list to decide which habit or exercise to work on first.",
+  "tool_heading": "How steady are you on your feet?",
+  "list_heading": "Steps to stay steady and upright",
+  "ordered": false,
+  "items": [
+   {
+    "name": "Set up a safe practice space",
+    "text": "Remove throw rugs before any balance work, and keep a sturdy chair or counter within reach. Anything that slides, like a rolling office chair, does not count as support.",
+    "url": "/best-balance-exercises-for-elderly-at-home/"
+   },
+   {
+    "name": "Heel-to-toe walking",
+    "text": "Walk a straight line with the heel of each foot placed directly in front of the toes of the other. Rest your fingertips lightly on a wall at first, and move away from it as you feel steadier.",
+    "url": "/heel-to-toe-walking-the-best-balance-exercise-for-seniors/"
+   },
+   {
+    "name": "Ankle and hip steadiness",
+    "text": "Stiff ankles and weak hip stabilizers often show up as a general wobbly feeling when walking. If the unsteadiness began around the time of a new medication, mention it to your doctor.",
+    "url": "/how-to-stop-feeling-unsteady-when-walking/"
+   },
+   {
+    "name": "Hip mobility",
+    "text": "Tight hip flexors and weak glutes can change how you step and stand. Chair-based hip rotations and gentle strengthening are a low-risk way to start.",
+    "url": "/hip-mobility-exercises-for-seniors/"
+   },
+   {
+    "name": "Walking drills for your stride",
+    "text": "Walking more at a shuffle just reinforces the shuffle. Practicing a heel-first landing and lifting your knees a little higher helps your toes clear uneven ground.",
+    "url": "/walking-exercises-to-improve-gait-in-elderly/"
+   },
+   {
+    "name": "Leg and hip strength",
+    "text": "Strong legs are what catch you when you stumble, so resistance work belongs in a fall-prevention plan. Check with your doctor first if you have osteoporosis, recent surgery, uncontrolled high blood pressure, or heart disease.",
+    "url": "/is-it-safe-to-lift-weights-after-70/"
+   },
+   {
+    "name": "Stretching for stiff hips",
+    "text": "Gentle, slow holds after a short warm-up can ease stiffness that shortens your stride. Stretching supports strength and balance work but does not replace it.",
+    "url": "/stretching-exercises-for-stiff-hips/"
+   },
+   {
+    "name": "A weekly mix that covers the basics",
+    "text": "A well-rounded week includes aerobic activity, strength work, balance practice, and mobility. If your week is only walking, the other three are the gaps to fill.",
+    "url": "/how-much-exercise-do-seniors-need/"
+   },
+   {
+    "name": "Knowing when to stop",
+    "text": "Chest pain, sudden severe shortness of breath, or a fast loss of balance during exercise means stop and call 911. Sharp joint pain or dizziness that lingers also means stopping and talking to your doctor.",
+    "url": "/when-to-stop-exercising-senior-warning-signs/"
+   }
+  ],
+  "meta": "Check your fall risk, then pick the balance, strength and mobility steps that help you stay steady and independent at home."
+ },
+ "low-impact-workouts": {
+  "h1": "Find a gentle workout",
+  "intro": "You want a way to stay active that protects your joints and keeps you steady on your feet. Use the builder below to narrow your options, then compare the formats and pick one to try this week.",
+  "tool_heading": "Which low-impact workout fits you?",
+  "list_heading": "Workouts that go easy on joints",
+  "ordered": false,
+  "items": [
+   {
+    "name": "Chair-based exercises",
+    "text": "Chair stands, seated leg presses with a band and seated torso rotations build leg strength, core stability and mobility. Start from a chair, then add reps, resistance or a slower lowering phase once an exercise feels easy.",
+    "url": "/exercises-for-seniors-with-limited-mobility/"
+   },
+   {
+    "name": "Seated leg work",
+    "text": "Leg extensions, heel raises and knee lifts strengthen the thighs, calves and hips without standing. Lowering each rep slowly is where much of the strength-building happens.",
+    "url": "/seated-leg-exercises-for-seniors/"
+   },
+   {
+    "name": "Brisk walking",
+    "text": "Walking is the most accessible option, but pace matters more than total steps. A strolling pace does not count as brisk, so aim for breathing that is elevated while you can still talk. Set your goal by your current fitness, and follow your care team's guidance after surgery.",
+    "url": "/how-much-should-seniors-walk-each-day/"
+   },
+   {
+    "name": "Water aerobics",
+    "text": "Chest-deep water takes much of your body weight off sore joints, and moving faster makes the water push back harder. It suits arthritis and recovery from joint surgery, but it gives almost no bone-loading stimulus.",
+    "url": "/water-aerobics-exercises-for-seniors/"
+   },
+   {
+    "name": "Cycling and dance classes",
+    "text": "A recumbent bike gives heart-healthy work with minimal balance demand, which helps if your back or hips limit you. Dance-based classes add coordination and tend to be fun enough that people keep showing up.",
+    "url": "/low-impact-aerobics-for-over-60/"
+   },
+   {
+    "name": "Beginner mat Pilates",
+    "text": "Gentle floor work such as pelvic tilts and leg slides builds core control and stability. Skip neck-heavy moves like the Hundred until an instructor has checked your neck strength and comfort.",
+    "url": "/pilates-for-seniors-beginners/"
+   },
+   {
+    "name": "Gentle yoga for bone health",
+    "text": "Standing poses and balance poses near a wall or chair build leg strength and steadiness. If you have osteoporosis or low bone density, avoid loaded forward bends and deep twists, and check with your doctor first.",
+    "url": "/yoga-for-osteoporosis/"
+   }
+  ],
+  "compare": {
+   "caption": "Low-impact workout options compared",
+   "columns": [
+    "Option",
+    "Best for",
+    "Balance demand",
+    "Main caution"
+   ],
+   "rows": [
+    [
+     "Chair exercises",
+     "Limited mobility, starting out",
+     "Low, seated",
+     "Needs real effort and gradual progression"
+    ],
+    [
+     "Seated leg work",
+     "Stronger legs for standing up",
+     "Low, seated",
+     "Add resistance gradually, not all at once"
+    ],
+    [
+     "Brisk walking",
+     "Everyday fitness, easy start",
+     "Moderate",
+     "A slow stroll does not count as brisk"
+    ],
+    [
+     "Water aerobics",
+     "Arthritis, joint replacement recovery",
+     "Low, supported",
+     "Almost no bone-loading stimulus"
+    ],
+    [
+     "Recumbent bike",
+     "Back issues, limited hip mobility",
+     "Minimal",
+     "Little bone loading"
+    ],
+    [
+     "Dance-based class",
+     "Enjoyment, coordination",
+     "Moderate",
+     "Constant direction changes challenge balance"
+    ],
+    [
+     "Mat Pilates",
+     "Core control and stability",
+     "Floor-based, varies by move",
+     "Neck-heavy moves need screening first"
+    ],
+    [
+     "Gentle yoga",
+     "Posture, leg strength, balance",
+     "Use a wall or chair",
+     "Avoid deep folds and twists with osteoporosis"
+    ]
+   ]
+  },
+  "meta": "Find a low-impact workout that suits your joints and balance. Compare chair exercises, walking, water aerobics, cycling, Pilates and gentle yoga."
+ },
+ "nutrition": {
+  "h1": "Eat to keep your muscle",
+  "intro": "You are trying to eat enough of the right foods to protect your muscle and keep your joints calmer. This page helps you work out a daily protein target and decide what to eat, drink and limit.",
+  "tool_heading": "How much protein do you need each day?",
+  "list_heading": "What to focus on at the table",
+  "ordered": false,
+  "items": [
+   {
+    "name": "A daily protein target",
+    "text": "The standard 0.8 grams per kilogram of body weight is set to prevent deficiency, not to build muscle. Older adults doing strength training are often advised 1.2 to 1.6 grams per kilogram daily. Check with your doctor first if you have kidney disease or another medical condition.",
+    "url": "/best-protein-sources-for-seniors-building-muscle/"
+   },
+   {
+    "name": "Protein spread across meals",
+    "text": "Spreading protein over three to four meals, with at least 25 to 40 grams each time, works better for muscle than loading it into one or two meals. The body can only use so much at once.",
+    "url": "/best-protein-sources-for-seniors-building-muscle/"
+   },
+   {
+    "name": "Leucine-rich foods",
+    "text": "Leucine is the amino acid that switches on muscle building, and roughly 2 to 3 grams per meal is the aim. Eggs, cottage cheese, chicken, salmon and lean beef are good sources.",
+    "url": "/best-protein-sources-for-seniors-building-muscle/"
+   },
+   {
+    "name": "Plant-based protein",
+    "text": "Most plant proteins are lower in leucine than animal sources, but soy is the exception. Tofu, tempeh and edamame are good choices, and beans or lentils work better paired with a leucine-rich food.",
+    "url": "/best-protein-sources-for-seniors-building-muscle/"
+   },
+   {
+    "name": "A protein shake after strength work",
+    "text": "A shake is a practical option if your appetite is small or cooking is a chore. It works best within two hours of resistance exercise, because the shake supplies the building material and the exercise does the building.",
+    "url": "/protein-shakes-for-elderly-muscle-building/"
+   },
+   {
+    "name": "The right type of powder",
+    "text": "Whey reaches the leucine threshold easily at a standard 25-gram serving. Pea protein needs a larger serving to match it, and collagen is not a muscle-building protein.",
+    "url": "/protein-shakes-for-elderly-muscle-building/"
+   },
+   {
+    "name": "Foods that can aggravate sore joints",
+    "text": "Sugary drinks, refined carbohydrates, ultra-processed foods, heavy use of seed oils and alcohol are the main ones to cut back on. Diet does not replace medical treatment, so talk with your doctor before making big changes.",
+    "url": "/foods-to-avoid-for-senior-joint-pain/"
+   }
+  ],
+  "meta": "Work out your daily protein target, choose muscle-friendly foods and shakes, and learn which foods can aggravate joint pain after 60."
+ },
+ "pain-relief": {
+  "h1": "Ease joint pain with movement",
+  "intro": "You are looking for gentle ways to calm pain and stiffness in a specific part of the body. Use this page to pick the area that matches your pain and see where to start.",
+  "list_heading": "Pain relief moves by body area",
+  "ordered": false,
+  "items": [
+   {
+    "name": "Hand arthritis exercises",
+    "text": "Slow finger bends, thumb sweeps and wrist circles, done most days, tend to help arthritic hands more than rest does. Stop short of sharp pain, and go easier if soreness lingers more than about 2 hours afterward.",
+    "url": "/best-exercises-for-arthritis-in-hands/"
+   },
+   {
+    "name": "Shoulder arthritis exercises",
+    "text": "Pendulum swings and wall walks keep the joint moving, and rotator cuff strengthening helps take load off worn cartilage. If pain climbs above 4 out of 10 during a move, reduce the range or resistance.",
+    "url": "/best-exercises-for-arthritis-in-the-shoulder/"
+   },
+   {
+    "name": "Lower back stretches",
+    "text": "Knee-to-chest, cat-cow, pelvic tilts and a seated forward bend from a chair are gentle options for a stiff back. Move slowly, treat sharp pain as a reason to stop, and talk to your doctor first if you have a diagnosed back condition.",
+    "url": "/best-stretches-for-seniors-with-lower-back-pain/"
+   },
+   {
+    "name": "Knee replacement recovery exercises",
+    "text": "Ankle pumps, quad sets and heel slides are early moves for swelling, circulation and bending motion. Get clearance from your surgeon or physical therapist before you start.",
+    "url": "/knee-replacement-recovery-exercises-for-seniors/"
+   },
+   {
+    "name": "Night knee pain relief",
+    "text": "A pillow between the knees for side sleepers, or under the knees for back sleepers, often eases night pain. A hot, red, swollen knee with fever needs same-day medical care.",
+    "url": "/why-do-my-knees-hurt-at-night/"
+   },
+   {
+    "name": "Warming up stiff joints",
+    "text": "A warm towel or warm water for several minutes before moving makes stiff joints move more easily. Start with the gentlest motion on days when a joint feels hot or swollen.",
+    "url": null
+   },
+   {
+    "name": "Knowing when to back off",
+    "text": "Mild discomfort during exercise is usually acceptable, but sharp pain means stop. New sudden swelling, numbness or pain after a fall is a reason to see a doctor or physical therapist instead of exercising through it.",
+    "url": "/when-to-stop-exercising-senior-warning-signs/"
+   }
+  ],
+  "compare": {
+   "caption": "Where to start for common pain areas",
+   "columns": [
+    "Pain area",
+    "Start with",
+    "Best for",
+    "Main caution"
+   ],
+   "rows": [
+    [
+     "Hands",
+     "Finger bends, thumb sweeps, wrist circles",
+     "Stiffness and daily grip tasks",
+     "Skip resistance during a hot, swollen flare"
+    ],
+    [
+     "Shoulder",
+     "Pendulum swings, wall walks",
+     "Stiffness and reaching",
+     "Ease off if pain climbs above 4 out of 10"
+    ],
+    [
+     "Lower back",
+     "Knee-to-chest, pelvic tilt, seated forward bend",
+     "Morning stiffness",
+     "Sharp pain means stop"
+    ],
+    [
+     "Knee after replacement",
+     "Ankle pumps, quad sets, heel slides",
+     "Swelling and bending motion",
+     "Get surgeon or therapist clearance first"
+    ],
+    [
+     "Knee at night",
+     "Pillow placement, gentle daytime strengthening",
+     "Sleep disrupted by aching",
+     "Hot, red, swollen knee needs prompt care"
+    ]
+   ]
+  },
+  "meta": "Find gentle exercises and relief tips for hand, shoulder, back and knee pain, plus clear signs for when to slow down or check with your doctor."
+ },
+ "strength-training": {
+  "h1": "Build strength safely",
+  "intro": "You want to get stronger without getting hurt, and this page helps you decide where to start and what to use. Check how you compare for your age below, then pick the approach that suits your space and comfort level.",
+  "tool_heading": "How strong are you for your age?",
+  "list_heading": "Ways to build strength",
+  "ordered": false,
+  "items": [
+   {
+    "name": "Chair squats",
+    "text": "Sitting down onto a sturdy chair and standing back up is the safest way to start squatting. Take 3 seconds to lower yourself, because the slow descent is where much of the strength gain happens.",
+    "url": "/how-to-do-squats-safely-after-60/"
+   },
+   {
+    "name": "Bodyweight moves",
+    "text": "You need no equipment to begin. Sit-to-stands, countertop push-ups and a standing hip hinge cover the main movement patterns of daily life.",
+    "url": "/bodyweight-strength-exercises-for-older-adults/"
+   },
+   {
+    "name": "Resistance bands",
+    "text": "Band tension builds gradually as you stretch it, so there is no sudden jolt on your joints. Start with a lighter band than you think you need and focus on form first.",
+    "url": "/resistance-band-exercises-for-seniors-with-pictures/"
+   },
+   {
+    "name": "Dumbbells at home",
+    "text": "Dumbbells make each arm and leg work on its own, so a weaker side cannot hide behind the stronger one. A few core lifts done consistently beat a long list of exercises.",
+    "url": "/dumbbell-exercises-for-seniors-at-home/"
+   },
+   {
+    "name": "Kettlebell basics",
+    "text": "The goblet squat, deadlift, halo and farmer's carry train several muscle groups at once. Match the bell to your starting strength, and check with a physician or physical therapist first if you have an injury or health condition.",
+    "url": "/kettlebell-exercises-for-seniors/"
+   },
+   {
+    "name": "Isometric holds",
+    "text": "Holds such as a wall sit build strength without moving your joints, which can suit days when they are irritated. Work at a comfortable effort and keep breathing through the hold.",
+    "url": "/isometric-exercises-for-seniors/"
+   },
+   {
+    "name": "Grip strength",
+    "text": "Hand strength affects carrying, opening jars and catching yourself on a railing. Farmer's carries are a simple way to train it, and a hand dynamometer gives you a baseline to track.",
+    "url": "/grip-strength-exercises-for-older-adults/"
+   },
+   {
+    "name": "Ankle weights",
+    "text": "Cuffs suit seated or lying leg exercises, but they can change how you walk and raise fall risk. Skip them for walking, stairs and any balance work.",
+    "url": "/are-ankle-weights-safe-for-seniors/"
+   },
+   {
+    "name": "How often to train",
+    "text": "Two days a week is the minimum most guidelines support for maintaining and building muscle. Space the sessions out so your muscles can recover, and add a third day once you are consistent.",
+    "url": "/how-often-should-seniors-strength-train/"
+   }
+  ],
+  "meta": "Check your strength for your age, then choose a safe way to build it: chair squats, bands, dumbbells, kettlebells, grip work and how often to train."
+ }
+}

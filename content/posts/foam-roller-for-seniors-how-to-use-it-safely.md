@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover how to use a foam roller for seniors safely and effectively. Learn the best techniques, top benefits, what to avoid, and beginner-friendly moves to"
 image: "/img/heroes/27086488.jpg"
-categories: ["gear"]
+categories: ["Strength Training"]
 slug: "foam-roller-for-seniors-how-to-use-it-safely"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best vitamins and supplements for seniors over 70, including vitamin D, B12, omega-3s, magnesium, and more. Medically accurate, senior-friendly"
 image: "/img/heroes/3850691.jpg"
-categories: ["nutrition"]
+categories: ["Nutrition"]
 slug: "best-vitamins-and-supplements-for-seniors-over-70"
 affiliate_disclosure: true
 faqs:

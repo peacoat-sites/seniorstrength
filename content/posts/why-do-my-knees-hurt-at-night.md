@@ -4,7 +4,7 @@ date: 2026-12-15T15:02:48.430203+00:00
 draft: false
 description: "Discover why knee pain worsens at night and what you can do about it. Learn common causes and practical solutions for better sleep."
 image: ""
-categories: ["pain"]
+categories: ["Pain Relief"]
 tags: ["knee health", "joint pain"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

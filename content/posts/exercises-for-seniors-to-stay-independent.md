@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Stay strong and mobile as you age with these simple exercises for seniors designed to improve balance, flexibility, and strength to help you maintain independen"
 image: "/img/heroes/8417516.jpg"
-categories: ["General Fitness"]
+categories: ["Strength Training"]
 tags: ["balance training", "flexibility", "strength training"]
 slug: "exercises-for-seniors-to-stay-independent"
 affiliate_disclosure: true

@@ -6,7 +6,7 @@ lastmod: 2026-12-14T16:00:00Z
 draft: false
 description: "Stop exercising and call 911 for chest, jaw, or left arm pain, severe breathlessness, confusion, or balance loss. Sharp pain or dizziness means stop too."
 image: "/img/heroes/5992882.jpg"
-categories: ["Injury Prevention"]
+categories: ["Fall Prevention"]
 tags: ["exercise guidelines", "injury prevention"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

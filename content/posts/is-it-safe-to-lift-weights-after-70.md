@@ -6,7 +6,7 @@ lastmod: 2026-11-16T16:00:00Z
 draft: false
 description: "Learn how adults over 70 can safely lift weights to build strength, maintain muscle, and improve health with proper form and progression."
 image: "/img/heroes/6285190.jpg"
-categories: ["Senior Safety"]
+categories: ["Fall Prevention"]
 tags: ["strength training", "injury prevention"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

@@ -4,7 +4,7 @@ date: 2026-06-05T21:27:34.009509+00:00
 draft: false
 description: "Stay fit and healthy with the best exercise routine for 65 year old women. Discover safe, effective workouts to boost strength, balance, and energy levels today"
 image: "/img/heroes/6815661.jpg"
-categories: ["General Fitness"]
+categories: ["Strength Training"]
 tags: ["exercise guidelines", "strength training", "balance training"]
 slug: "best-exercise-routine-for-65-year-old-woman"
 affiliate_disclosure: true

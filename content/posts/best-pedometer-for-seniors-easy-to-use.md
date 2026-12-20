@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best pedometer for seniors with this friendly, expert guide. Compare easy-to-use step counters, wristbands, and smart options to find the perfec"
 image: "/img/heroes/8972253.jpg"
-categories: ["gear"]
+categories: ["Strength Training"]
 slug: "best-pedometer-for-seniors-easy-to-use"
 affiliate_disclosure: true
 faqs:

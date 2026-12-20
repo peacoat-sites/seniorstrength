@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the best balance exercises for seniors to prevent falls, improve stability, and boost confidence. Simple, safe routines to help older adults stay activ"
 image: "/img/heroes/6815698.jpg"
-categories: ["Balance & Mobility"]
+categories: ["Fall Prevention"]
 tags: ["balance training", "fall prevention"]
 slug: "balance-exercises-for-seniors-to-prevent-falls"
 affiliate_disclosure: true

@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Confused about healthy weight seniors BMI after 65? Learn why BMI works differently for older adults, what a healthy weight really means, and practical tips"
 image: "/img/heroes/8088852.jpg"
-categories: ["lifestyle"]
+categories: ["Strength Training"]
 slug: "healthy-weight-for-seniors-what-bmi-means-after-65"
 affiliate_disclosure: true
 faqs:

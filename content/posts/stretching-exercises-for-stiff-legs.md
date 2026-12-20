@@ -4,7 +4,7 @@ date: 2026-12-10T08:51:16.546935+00:00
 draft: false
 description: "Relieve leg stiffness with targeted stretches. Learn simple exercises to improve flexibility and reduce pain in your thighs, hamstrings, and calves."
 image: "/img/heroes/4775187.jpg"
-categories: ["Balance & Mobility"]
+categories: ["Fall Prevention"]
 tags: ["stretching", "flexibility"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

@@ -4,7 +4,7 @@ date: 2026-05-20T09:32:16.339597+00:00
 draft: false
 description: "Discover the best knee replacement recovery exercises for seniors, from gentle week-one movements to strength-building routines that restore mobility, reduc"
 image: "/img/heroes/8464567.jpg"
-categories: ["pain"]
+categories: ["Pain Relief"]
 slug: "knee-replacement-recovery-exercises-for-seniors"
 affiliate_disclosure: true
 faqs:

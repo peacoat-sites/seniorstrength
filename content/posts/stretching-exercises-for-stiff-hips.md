@@ -4,7 +4,7 @@ date: 2026-12-17T01:33:19.896081+00:00
 draft: false
 description: "Relieve tight hips with targeted stretches. These 5 exercises improve flexibility, reduce pain, and restore your range of motion quickly."
 image: ""
-categories: ["Balance & Mobility"]
+categories: ["Fall Prevention"]
 tags: ["stretching", "flexibility", "mobility limitations", "joint pain"]
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"

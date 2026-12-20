@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover proven, natural ways to prevent osteoporosis after 60. Learn which foods, exercises, supplements, and lifestyle habits protect your bone density and"
 image: "/img/heroes/4971629.jpg"
-categories: ["pain"]
+categories: ["Pain Relief"]
 slug: "how-to-prevent-osteoporosis-naturally-after-60"
 affiliate_disclosure: true
 faqs:
