@@ -68,8 +68,8 @@ Gentle back extension helps too. Lying face down and lifting the chest a few inc
 3. **Set up near support.** A sturdy chair, a wall, and a yoga block cost little and prevent most mishaps.
 4. **Warm up for five minutes.** Walk in place, roll shoulders, circle ankles. Cold joints and stiff hips make wobbles likelier.
 5. **Move with a long spine.** Think "chest up, crown of head reaching." If you can't keep your back flat, you've gone too deep. Back off.
-6. **Hold standing poses 20 to 30 seconds**, breathing normally. Don't hold your breath.
-7. **Finish lying down or seated**, with nothing that folds you forward.
+6. **Hold standing poses 20 to 30 seconds:** Breathing normally. Don't hold your breath.
+7. **Finish lying down or seated:** With nothing that folds you forward.
 {{< /ib >}}
 
 What goes wrong at each step? Skipping step 1 is the most common error. Skipping step 2 is the most costly: a teacher who doesn't know your diagnosis may cue a deep fold as encouragement.

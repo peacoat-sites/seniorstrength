@@ -21,7 +21,6 @@ enableEmoji = true
   merch_until = "2026-12-15"
   hide_amazon = false
   amazon_tag = "contentportfo-20"
-  beams_url = "https://playgama.ai/play/tjefnosq46dadt"
   youtube_channel = "UCkkpo2zsGXyjOPH7HUC2V7A"
   page_bg = "#eff6ff"
   nav_style = "dark"

@@ -37,9 +37,9 @@ These fats work by cutting back on inflammatory chemicals called prostaglandins 
 
 There are three main types of omega-3s:
 
-* **EPA (eicosapentaenoic acid)**, found mainly in fatty fish, directly linked to less joint inflammation
-* **DHA (docosahexaenoic acid)**, also in fatty fish, keeps joints lubricated and supports cell health
-* **ALA (alpha-linolenic acid)**, found in plant foods like flaxseed and walnuts, your body converts some of it to EPA and DHA
+* **EPA (eicosapentaenoic acid):** Found mainly in fatty fish, directly linked to less joint inflammation
+* **DHA (docosahexaenoic acid):** Also in fatty fish, keeps joints lubricated and supports cell health
+* **ALA (alpha-linolenic acid):** Found in plant foods like flaxseed and walnuts, your body converts some of it to EPA and DHA
 
 For seniors dealing with arthritis or chronic joint pain, EPA and DHA do the heavy lifting. But plant-based sources matter too, especially if fish isn't appealing to you.
 
@@ -61,13 +61,13 @@ Fatty fish is the gold standard for omega-3s. You get high amounts of EPA and DH
 
 Eat fatty fish two to three times a week. Here are the actual best options:
 
-* **Salmon**, one of the richest sources, about 1,500-2,000 mg of omega-3s per 3-ounce serving. Wild-caught Atlantic or Pacific salmon works best.
-* **Sardines**, cheap, come in a can, and loaded with omega-3s. Plus they're high in calcium for your bones.
-* **Mackerel**, often overlooked, but it delivers over 4,000 mg of omega-3s per serving. Grill it with lemon and herbs.
-* **Herring**, a Nordic favorite with incredibly high EPA and DHA. Smoked herring on whole grain crackers is a solid five-minute snack.
-* **Trout**, milder flavor that most seniors actually enjoy. Rainbow trout is easy to find and cook.
-* **Tuna**, convenient and affordable. Buy light canned tuna a couple times a week. It's lower in mercury than albacore.
-* **Anchovies**, small but powerful. Throw them on salads, pasta, or sauces for a salty anti-inflammatory kick.
+* **Salmon:** One of the richest sources, about 1,500-2,000 mg of omega-3s per 3-ounce serving. Wild-caught Atlantic or Pacific salmon works best.
+* **Sardines:** Cheap, come in a can, and loaded with omega-3s. Plus they're high in calcium for your bones.
+* **Mackerel:** Often overlooked, but it delivers over 4,000 mg of omega-3s per serving. Grill it with lemon and herbs.
+* **Herring:** A Nordic favorite with incredibly high EPA and DHA. Smoked herring on whole grain crackers is a solid five-minute snack.
+* **Trout:** Milder flavor that most seniors actually enjoy. Rainbow trout is easy to find and cook.
+* **Tuna:** Convenient and affordable. Buy light canned tuna a couple times a week. It's lower in mercury than albacore.
+* **Anchovies:** Small but powerful. Throw them on salads, pasta, or sauces for a salty anti-inflammatory kick.
 
 Mercury worried you? Stick to smaller fish like sardines, herring, and anchovies. They're lower on the food chain, so less mercury accumulates in their bodies.
 
@@ -79,12 +79,12 @@ You don't need fish at every meal to boost your omega-3s. Several plant-based fo
 
 These are easy to add to meals you probably already make:
 
-* **Flaxseeds and flaxseed oil**, one tablespoon of ground flaxseed has about 1,600 mg of ALA. Sprinkle it on oatmeal, yogurt, or blend it into smoothies.
+* **Flaxseeds and flaxseed oil:** One tablespoon of ground flaxseed has about 1,600 mg of ALA. Sprinkle it on oatmeal, yogurt, or blend it into smoothies.
 * **[Chia seeds](https://www.amazon.com/s?k=chia+seeds&tag=contentportfo-20)**, two tablespoons pack around 5,000 mg of ALA. Make a chia pudding the night before and grab it for breakfast.
-* **Walnuts**, a small handful (about one ounce) gives you roughly 2,500 mg of ALA. They also contain antioxidants that fight damage in your joints.
-* **Hemp seeds**, a good mix of omega-3 and omega-6 fatty acids. Toss them on salads or stir them into soups.
-* **Edamame**, young soybeans make a tasty snack with decent ALA and plenty of protein to support the [muscles around your joints](/best-protein-sources-for-seniors-building-muscle/).
-* **Algae oil**, made from marine algae, this is the plant-based source of actual EPA and DHA. Great for vegetarians and vegans.
+* **Walnuts:** A small handful (about one ounce) gives you roughly 2,500 mg of ALA. They also contain antioxidants that fight damage in your joints.
+* **Hemp seeds:** A good mix of omega-3 and omega-6 fatty acids. Toss them on salads or stir them into soups.
+* **Edamame:** Young soybeans make a tasty snack with decent ALA and plenty of protein to support the [muscles around your joints](/best-protein-sources-for-seniors-building-muscle/).
+* **Algae oil:** Made from marine algae, this is the plant-based source of actual EPA and DHA. Great for vegetarians and vegans.
 
 Here's the honest part: ALA from plants has to convert to EPA and DHA in your body, and that conversion isn't very efficient. Still, plant-based omega-3s deliver real anti-inflammatory benefits and belong in any senior's diet.
 

@@ -19,10 +19,10 @@ Our workout builder tailors every session to **your** profile, no generic plans,
 
 Here's what the builder accounts for:
 
-- **Age range and fitness level**, Beginners get modification tips for every exercise. Active seniors get more volume.
-- **Available equipment**, Every exercise is filtered to what you actually own. No equipment? You'll get a solid bodyweight-only session.
-- **Physical limitations**, Knee or hip issues, shoulder problems, balance concerns, or very limited mobility: the builder automatically excludes exercises that aren't safe for you.
-- **Session length**, From 15-minute quick sessions to full 45-minute workouts, the builder fills the time with the right mix of lower body, upper body, core, balance, and flexibility work.
+- **Age range and fitness level:** Beginners get modification tips for every exercise. Active seniors get more volume.
+- **Available equipment:** Every exercise is filtered to what you actually own. No equipment? You'll get a solid bodyweight-only session.
+- **Physical limitations:** Knee or hip issues, shoulder problems, balance concerns, or very limited mobility: the builder automatically excludes exercises that aren't safe for you.
+- **Session length:** From 15-minute quick sessions to full 45-minute workouts, the builder fills the time with the right mix of lower body, upper body, core, balance, and flexibility work.
 
 {< workout-builder >}
 
@@ -36,11 +36,11 @@ The good news: **strength training reverses this.** Even beginning a resistance 
 
 The builder structures every session around five categories because each serves a different function:
 
-1. **Lower Body**, Squats, step-ups, and leg presses preserve the quad and glute strength needed to rise from chairs, climb stairs, and prevent falls.
-2. **Upper Body**, Rows, curls, and presses maintain the strength for lifting groceries, reaching overhead, and pushing yourself up from low surfaces.
-3. **Core**, Bracing, pelvic tilts, and bird dogs build the stability that protects your spine and keeps you upright.
-4. **Balance**, Single-leg stands and weight shifts directly train the neural pathways that prevent falls, the most important safety work you can do.
-5. **Flexibility**, Stretches counteract the tightening that comes with age and inactivity, keeping joints mobile and reducing injury risk.
+1. **Lower Body:** Squats, step-ups, and leg presses preserve the quad and glute strength needed to rise from chairs, climb stairs, and prevent falls.
+2. **Upper Body:** Rows, curls, and presses maintain the strength for lifting groceries, reaching overhead, and pushing yourself up from low surfaces.
+3. **Core:** Bracing, pelvic tilts, and bird dogs build the stability that protects your spine and keeps you upright.
+4. **Balance:** Single-leg stands and weight shifts directly train the neural pathways that prevent falls, the most important safety work you can do.
+5. **Flexibility:** Stretches counteract the tightening that comes with age and inactivity, keeping joints mobile and reducing injury risk.
 
 ## Getting Started: What to Expect
 

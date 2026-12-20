@@ -37,12 +37,12 @@ Dehydration isn't just about feeling a little tired or getting a headache. For s
 
 Even a small drop in hydration can trigger or worsen:
 
- * **Urinary tract infections (UTIs)**, one of the most common causes of hospitalization in older adults
- * **Constipation**, dehydration slows digestion and makes bowel movements painful and infrequent
- * **Confusion and cognitive decline**, even mild dehydration can cause brain fog, difficulty concentrating, and memory lapses
- * **Dizziness and falls**, low fluid levels can cause drops in blood pressure, leading to dangerous falls
- * **Kidney stones and kidney stress**, your kidneys need adequate water to filter waste properly
- * **Fatigue and muscle weakness**, dehydrated muscles tire faster and are more prone to cramps
+ * **Urinary tract infections (UTIs):** One of the most common causes of hospitalization in older adults
+ * **Constipation:** Dehydration slows digestion and makes bowel movements painful and infrequent
+ * **Confusion and cognitive decline:** Even mild dehydration can cause brain fog, difficulty concentrating, and memory lapses
+ * **Dizziness and falls:** Low fluid levels can cause drops in blood pressure, leading to dangerous falls
+ * **Kidney stones and kidney stress:** Your kidneys need adequate water to filter waste properly
+ * **Fatigue and muscle weakness:** Dehydrated muscles tire faster and are more prone to cramps
 
 The good news? Most of these risks drop significantly when you make consistent hydration a daily priority.
 

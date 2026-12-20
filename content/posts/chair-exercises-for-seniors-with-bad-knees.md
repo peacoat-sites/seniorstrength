@@ -41,11 +41,11 @@ Not all chairs are created equal for exercise. Before you begin, make sure your 
 
 Here's what to look for:
 
-  * **Firm, flat seat**, avoid soft recliners or cushioned chairs that sink
-  * **No wheels**, office chairs can slide unexpectedly
-  * **Correct height**, your feet should rest flat on the floor with your knees at about a 90-degree angle
-  * **Sturdy armrests**, helpful for balance during some movements
-  * **Placed on a non-slip surface**, put it on carpet or use a [non-slip mat](https://www.amazon.com/s?k=non-slip+mat+for+floor&tag=contentportfo-20) on hard floors
+  * **Firm, flat seat:** Avoid soft recliners or cushioned chairs that sink
+  * **No wheels:** Office chairs can slide unexpectedly
+  * **Correct height:** Your feet should rest flat on the floor with your knees at about a 90-degree angle
+  * **Sturdy armrests:** Helpful for balance during some movements
+  * **Placed on a non-slip surface:** Put it on carpet or use a [non-slip mat](https://www.amazon.com/s?k=non-slip+mat+for+floor&tag=contentportfo-20) on hard floors
 
 A solid dining room chair or a straight-backed kitchen chair usually works perfectly.
 
@@ -55,10 +55,10 @@ Even though you're seated, a brief warm-up helps prepare your muscles and joints
 
 Spend about 3-5 minutes doing these gentle warm-up movements before your workout:
 
-  * **Seated march**, lift one knee up slowly, lower it, then alternate sides for 30 seconds
-  * **Ankle circles**, lift one foot slightly and rotate the ankle in slow circles, 5 times in each direction
-  * **Shoulder rolls**, roll both shoulders forward slowly, then backward, 5 times each
-  * **Deep breathing**, take 3 slow, deep breaths to relax your body and focus your mind
+  * **Seated march:** Lift one knee up slowly, lower it, then alternate sides for 30 seconds
+  * **Ankle circles:** Lift one foot slightly and rotate the ankle in slow circles, 5 times in each direction
+  * **Shoulder rolls:** Roll both shoulders forward slowly, then backward, 5 times each
+  * **Deep breathing:** Take 3 slow, deep breaths to relax your body and focus your mind
 
 These simple moves tell your body, "It's time to move," without shocking stiff joints into action.
 
@@ -96,10 +96,10 @@ Stretching after your exercises is just as important as the workout itself. It h
 
 Try these simple stretches, holding each one for 20-30 seconds:
 
-  * **Seated hamstring stretch**, extend one leg straight, flex your foot, and gently lean forward from your hips until you feel a stretch in the back of your thigh
-  * **Seated quad stretch**, sit toward the edge of your chair, extend one leg behind you with your foot flat on the floor, and hold gently
-  * **Seated figure-four stretch**, cross one ankle over the opposite knee and gently press down on the raised knee for a hip stretch
-  * **Neck and shoulder rolls**, slowly roll your head from side to side and roll your shoulders to release any tension from sitting upright
+  * **Seated hamstring stretch:** Extend one leg straight, flex your foot, and gently lean forward from your hips until you feel a stretch in the back of your thigh
+  * **Seated quad stretch:** Sit toward the edge of your chair, extend one leg behind you with your foot flat on the floor, and hold gently
+  * **Seated figure-four stretch:** Cross one ankle over the opposite knee and gently press down on the raised knee for a hip stretch
+  * **Neck and shoulder rolls:** Slowly roll your head from side to side and roll your shoulders to release any tension from sitting upright
 
 Always stretch to the point of gentle tension, never pain. If something hurts, ease off immediately.
 

@@ -60,11 +60,11 @@ It might feel counterintuitive to move when your joints hurt, but regular, gentl
 
 The key word is *gentle*. High-impact activities can make things worse, but these low-impact options work well for seniors:
 
-* **Walking**, even 20 to 30 minutes a day makes a meaningful difference
-* **Swimming or water aerobics**, the buoyancy takes pressure off joints while building strength
-* **Tai chi**, research shows it significantly reduces pain and stiffness in arthritis patients
-* **Chair yoga**, improves flexibility and circulation without straining inflamed joints
-* **Stretching**, gentle morning stretches can dramatically reduce that early-morning stiffness
+* **Walking:** Even 20 to 30 minutes a day makes a meaningful difference
+* **Swimming or water aerobics:** The buoyancy takes pressure off joints while building strength
+* **Tai chi:** Research shows it significantly reduces pain and stiffness in arthritis patients
+* **Chair yoga:** Improves flexibility and circulation without straining inflamed joints
+* **Stretching:** Gentle morning stretches can dramatically reduce that early-morning stiffness
 
 Aim for at least 150 minutes of moderate movement per week, as recommended by the Centers for Disease Control and Prevention (CDC) for older adults. Even breaking this into 10-minute sessions throughout the day counts. Every minute matters.
 
@@ -78,11 +78,11 @@ Several natural supplements have solid research backing them for reducing joint 
 
 These are the most well-researched options:
 
-* **Fish oil (omega-3s)**, one of the most studied supplements for reducing joint inflammation, particularly helpful for rheumatoid arthritis
-* **Glucosamine and chondroitin**, may help slow cartilage breakdown and reduce pain in osteoarthritis
-* **Boswellia (Indian frankincense)**, may reduce knee pain and swelling
-* **Vitamin D**, many seniors are deficient, and low vitamin D levels are linked to increased joint pain and inflammation
-* **Magnesium**, plays a role in reducing inflammatory markers and supporting muscle relaxation around joints
+* **Fish oil (omega-3s):** One of the most studied supplements for reducing joint inflammation, particularly helpful for rheumatoid arthritis
+* **Glucosamine and chondroitin:** May help slow cartilage breakdown and reduce pain in osteoarthritis
+* **Boswellia (Indian frankincense):** May reduce knee pain and swelling
+* **Vitamin D:** Many seniors are deficient, and low vitamin D levels are linked to increased joint pain and inflammation
+* **Magnesium:** Plays a role in reducing inflammatory markers and supporting muscle relaxation around joints
 
 Always speak with your physician or pharmacist before starting any supplement. Some can interact with blood thinners or other medications commonly prescribed to seniors. Your safety always comes first.
 

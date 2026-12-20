@@ -79,12 +79,12 @@ When used consistently, a balance board for seniors can deliver a surprisingly w
 
 Here are some of the most well-documented benefits:
 
-* **Reduced fall risk**, stronger ankles and improved reaction time mean your body catches itself more effectively
-* **Better core strength**, standing on an unstable surface quietly activates your abdominal and back muscles
-* **Improved ankle stability**, great for seniors with weak ankles or a history of sprains
-* **Sharper proprioception**, your nervous system gets a workout, helping your body "re-learn" balance
-* **Increased confidence**, as you feel steadier, everyday activities like walking on uneven ground become less intimidating
-* **Low-impact exercise**, it's gentle on joints while still providing a real workout for stabilizing muscles
+* **Reduced fall risk:** Stronger ankles and improved reaction time mean your body catches itself more effectively
+* **Better core strength:** Standing on an unstable surface quietly activates your abdominal and back muscles
+* **Improved ankle stability:** Great for seniors with weak ankles or a history of sprains
+* **Sharper proprioception:** Your nervous system gets a workout, helping your body "re-learn" balance
+* **Increased confidence:** As you feel steadier, everyday activities like walking on uneven ground become less intimidating
+* **Low-impact exercise:** It's gentle on joints while still providing a real workout for stabilizing muscles
 
 Research published in geriatric rehabilitation journals consistently shows that balance training, including the use of unstable surfaces, meaningfully reduces fall rates in older adults. Falls are the leading cause of injury among seniors, so any safe tool that helps prevent them is worth considering.
 
@@ -106,11 +106,11 @@ Starting the right way makes all the difference between a helpful new habit and 
 
 Not all balance boards are created equal when it comes to senior fitness. When shopping, look for:
 
-* **Non-slip surface**, essential for safety; look for textured tops or [grip tape](https://www.amazon.com/s?k=grip+tape&tag=contentportfo-20)
-* **Low tilt angle**, beginner boards should tilt no more than 15 degrees
-* **Wide platform**, a larger standing area gives you more room to adjust your stance
-* **Weight capacity**, check that the board comfortably supports your weight
-* **Adjustable resistance**, some inflatable cushions can be deflated slightly for less challenge
+* **Non-slip surface:** Essential for safety; look for textured tops or [grip tape](https://www.amazon.com/s?k=grip+tape&tag=contentportfo-20)
+* **Low tilt angle:** Beginner boards should tilt no more than 15 degrees
+* **Wide platform:** A larger standing area gives you more room to adjust your stance
+* **Weight capacity:** Check that the board comfortably supports your weight
+* **Adjustable resistance:** Some inflatable cushions can be deflated slightly for less challenge
 
 Popular and well-reviewed options for seniors include inflatable balance discs (often called wobble cushions), the Yes4All wooden wobble board, and the Revolution 101 Balance Board, which offers adjustable difficulty levels suitable for beginners.
 
@@ -120,10 +120,10 @@ A balance board works best as part of a broader balance training routine. The mo
 
 Try pairing your balance board sessions with these gentle exercises:
 
-* **Single-leg stands**, hold for 10 to 30 seconds while gripping a counter
-* **Heel-to-toe walking**, walk along a straight line like a tightrope
-* **Sit-to-stand practice**, rising from a chair without using your hands builds leg and core strength
-* **Tai chi or yoga**, both have excellent research behind them for fall prevention in seniors
+* **Single-leg stands:** Hold for 10 to 30 seconds while gripping a counter
+* **Heel-to-toe walking:** Walk along a straight line like a tightrope
+* **Sit-to-stand practice:** Rising from a chair without using your hands builds leg and core strength
+* **Tai chi or yoga:** Both have excellent research behind them for fall prevention in seniors
 
 Combining these exercises with regular balance board use gives your nervous system and muscles a well-rounded challenge and accelerates your progress.
 
