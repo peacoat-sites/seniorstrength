@@ -679,3 +679,10 @@
 /tags/year / 301
 /tags/your/ / 301
 /tags/your / 301
+# auto 2026-12-20: old URLs still requested (GA4 404 report)
+/hip-replacement-exercises-for-seniors-weeks-1-12/ /knee-replacement-recovery-exercises-for-seniors/ 301
+/hip-replacement-exercises-for-seniors-weeks-1-12 /knee-replacement-recovery-exercises-for-seniors/ 301
+/how-to-improve-balance-after-60/ /best-balance-exercises-for-elderly-at-home/ 301
+/how-to-improve-balance-after-60 /best-balance-exercises-for-elderly-at-home/ 301
+/walking-workout-for-seniors-how-to-get-10000-steps-safely/ /how-walking-improves-longevity-in-seniors/ 301
+/walking-workout-for-seniors-how-to-get-10000-steps-safely /how-walking-improves-longevity-in-seniors/ 301
