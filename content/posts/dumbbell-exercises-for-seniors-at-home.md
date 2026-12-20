@@ -86,7 +86,7 @@ For example, someone following a generic "senior strength" YouTube program doing
 
 ## What You Need to Know About Safety (Without the Scare Tactics)
 
-I'll be honest: safety conversations in senior fitness tend to veer into condescension. So let me just give you the actual non-negotiables.
+Safety conversations in senior fitness tend to veer into condescension. The actual non-negotiables are below.
 
 Control matters more than load. A weight you can lift but can't lower slowly is too heavy. The lowering phase (eccentric) is where a lot of the strength-building stimulus comes from, and where a lot of injuries happen when people rush it.
 

@@ -66,7 +66,7 @@ The decline is real, consistent, and does not have to be your trajectory.
 
 ## The Exercises That Actually Work
 
-Here's where I want to push back on some common advice. The standard recommendation you'll find in most senior fitness guides is "squeeze a stress ball." I'll be direct: stress balls are nearly useless for building meaningful grip strength in most adults. They don't provide sufficient resistance, you can't progressively overload them, and the research supporting their use for strength (not rehabilitation from injury) is thin. They have a place in early post-surgery rehab. They don't belong in a strength program.
+Here is some pushback on common advice. The standard recommendation in most senior fitness guides is "squeeze a stress ball." Stress balls are nearly useless for building meaningful grip strength in most adults. They don't provide sufficient resistance, they can't be progressively overloaded, and the research supporting their use for strength (not rehabilitation from injury) is thin. They have a place in early post-surgery rehab. They don't belong in a strength program.
 
 What does work, based on the evidence, breaks into a few categories:
 

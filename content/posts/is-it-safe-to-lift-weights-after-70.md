@@ -47,7 +47,7 @@ What genuinely changes after 70 is recovery time. You need 48 to 72 hours betwee
 
 ## The Real Risks (and Which Ones Actually Apply to You)
 
-Let me be honest: there are situations where jumping straight into a weight room without guidance is genuinely risky. Uncontrolled hypertension is the big one. Heavy resistance training temporarily spikes blood pressure significantly, and if yours is running 160/100 at rest, you need that addressed before you start loading a barbell. Same goes for recent cardiac events, unhealed fractures, or severe osteoporosis with vertebral compression fractures already present.
+There are situations where jumping straight into a weight room without guidance is genuinely risky. Uncontrolled hypertension is the big one. Heavy resistance training temporarily spikes blood pressure significantly, and if resting blood pressure is running 160/100, that needs to be addressed before loading a barbell. The same goes for recent cardiac events, unhealed fractures, or severe osteoporosis with vertebral compression fractures already present.
 
 But here's where I'd push back on most generic medical advice: "talk to your doctor" often gets translated into "don't do it" in the exam room, because many physicians simply haven't been trained in exercise prescription for older adults. A 2017 survey published in *BMC Medical Education* found that only 17% of medical schools required a dedicated course in exercise medicine. Your cardiologist might be brilliant and still have no idea how to structure a resistance training program for someone with a pacemaker.
 

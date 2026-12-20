@@ -66,7 +66,7 @@ One detail worth knowing: soreness in the first two to three weeks often shows u
 
 ## Terrain, Surface, and Timing
 
-I'll be honest, this section gets almost no attention in mainstream fitness writing, and it should get a lot more.
+This section gets almost no attention in mainstream fitness writing, and it should get a lot more.
 
 Walking on grass or packed dirt is meaningfully different from walking on concrete. The impact forces on concrete are harder on joints over time, and for older adults with osteoarthritis or any history of stress fractures, surface matters. A [treadmill](https://www.amazon.com/s?k=treadmill+for+seniors&tag=contentportfo-20) at a 1% incline is widely considered the closest match to outdoor flat-ground walking in terms of energy expenditure, and it removes the curb-hopping and uneven pavement variables that contribute to falls.
 

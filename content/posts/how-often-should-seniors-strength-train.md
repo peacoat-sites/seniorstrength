@@ -58,7 +58,7 @@ For someone just starting out or returning to training after a significant break
 
 For someone who's been training consistently for a few months and is handling recovery well, a shift to three days per week makes sense. At this point, some people do better with full-body sessions three times a week. Others, particularly those who want to focus more specifically on [lower body strength](/lower-body-strength-exercises-for-seniors/) (which matters enormously for fall prevention and functional independence), do well with a simple two-day lower body, one-day upper body split, or some variation on that.
 
-Here's what I think gets skipped in most of these discussions: balance training and mobility work don't count as "rest" in the way people assume, but they also don't count as strength training. You can do balance work or gentle mobility sessions on your off days without compromising recovery from strength work. In fact, a 20-minute balance and stretching session on a Wednesday between your Monday and Friday strength days probably improves your outcomes overall. The research on this in older adults is genuinely encouraging, particularly around fall risk reduction.
+Balance training and mobility work don't count as "rest" in the way people assume, but they also don't count as strength training. This point gets skipped in most of these discussions. You can do balance work or gentle mobility sessions on your off days without compromising recovery from strength work. In fact, a 20-minute balance and stretching session on a Wednesday between your Monday and Friday strength days probably improves your outcomes overall. The research on this in older adults is genuinely encouraging, particularly around fall risk reduction.
 
 One thing I'd push back on: the idea that "light days" of strength training, meaning very low load, high rep work, are truly restorative. The evidence that very light strength training speeds recovery or reduces soreness is limited. If you need a light day, a walk and some hip mobility work will serve you better than a half-effort session with [two-pound dumbbells](https://www.amazon.com/s?k=2+pound+dumbbells&tag=contentportfo-20).
 
@@ -78,7 +78,7 @@ Medications matter here more than most fitness content acknowledges. Beta-blocke
 
 Chronic conditions change the calculus too. Osteoporosis doesn't mean you shouldn't strength train; in fact, it's one of the strongest arguments for it. But it changes which exercises are appropriate and may affect how quickly you should progress loading. Type 2 diabetes affects recovery and hydration in ways worth understanding. Rheumatoid arthritis means some days the answer to "should I train today?" is no, and that's a valid answer.
 
-I'll be honest: the fitness industry is bad at acknowledging this stuff. There's a commercial incentive to tell everyone they can and should do more, and that's not always the right message.
+The fitness industry is bad at acknowledging this stuff. There's a commercial incentive to tell everyone they can and should do more, and that's not always the right message.
 
 Most older adults will do best starting at two days per week of full-body strength training, progressing to three days as their body adapts, with at least 48 hours between sessions. More than that is only warranted for those with significant training history and solid recovery. What matters more than hitting a specific number is consistency, appropriate load progression, and actually listening to what your body is telling you between sessions.
 

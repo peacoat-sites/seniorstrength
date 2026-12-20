@@ -104,7 +104,7 @@ Total across this day: roughly 140 to 160 grams, which comfortably supports acti
 
 ## Should You Use Protein Supplements?
 
-I want to be honest here. There's a lot of money being made on supplements marketed specifically to older adults, and some of it is well-spent while some of it isn't.
+A lot of money is being made on supplements marketed specifically to older adults, and some of it is well-spent while some of it isn't.
 
 Whey protein is genuinely effective. It's fast-digesting, high in leucine, and has decades of research behind it. If you're struggling to hit your protein targets through food alone, a quality whey isolate or concentrate can fill the gap without excess calories. It's not magic, just convenient food in powder form.
 

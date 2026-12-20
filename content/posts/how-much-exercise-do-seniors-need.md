@@ -85,7 +85,7 @@ The caveat: form matters enormously, and this is where self-guided YouTube progr
 
 ## How Health Conditions Change the Math
 
-There's a real scenario that plays out constantly: an older adult gets cleared by their cardiologist, starts an exercise program, and hits a wall because nobody explained that their beta-blocker medication suppresses heart rate in ways that make the traditional "target heart rate zone" calculations meaningless. Heart rate-based intensity monitoring genuinely does not work for people on beta-blockers. Rate of perceived exertion, the simple 0-10 scale of how hard you feel like you're working, is more reliable in that situation.
+Consider a hypothetical scenario: an older adult gets cleared by their cardiologist, starts an exercise program, and hits a wall because nobody explained that their beta-blocker medication suppresses heart rate in ways that make the traditional "target heart rate zone" calculations meaningless. Heart rate-based intensity monitoring genuinely does not work for people on beta-blockers. Rate of perceived exertion, the simple 0-10 scale of how hard you feel like you're working, is more reliable in that situation.
 
 For osteoporosis specifically: high-impact activities like jogging and stair climbing are actually beneficial for bone density in people who don't already have significant fracture risk. Counterintuitive, but the mechanical loading stimulates bone formation. The concern is falls during exercise, not impact per se. For someone with a T-score below -2.5 (severe osteoporosis), any new exercise program should be cleared by a physician before starting, particularly anything involving forward spinal flexion like sit-ups or certain yoga poses, which can increase vertebral fracture risk.
 

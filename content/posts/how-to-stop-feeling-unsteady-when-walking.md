@@ -53,7 +53,7 @@ The hip stabilizers matter for a different reason. The gluteus medius, the muscl
 
 ## What Actually Works: A Practical Starting Point
 
-I'll be direct here: the three interventions with the strongest evidence base are progressive balance training, ankle and hip strengthening, and gait retraining. Physical therapy is the gold standard for putting all three together, and if you've never had a formal balance assessment, I'd genuinely encourage it before going the DIY route.
+The three interventions with the strongest evidence base are progressive balance training, ankle and hip strengthening, and gait retraining. Physical therapy is the gold standard for putting all three together, and anyone who has never had a formal balance assessment is encouraged to get one before going the DIY route.
 
 That said, I understand not everyone has easy access to PT, and copays add up fast. So let me give you a real starting point.
 
@@ -69,7 +69,7 @@ Side-lying hip abduction with a light resistance band. The [Theraband Yellow](ht
 
 Calf raises off a step, holding the railing. These train the ankle plantarflexors and improve your push-off, which is what propels you forward instead of shuffling.
 
-I want to be honest that this list won't fix everything for everyone. If you have peripheral neuropathy, significant vestibular problems, or a neurological condition, these exercises are still worth doing, but you need eyes on your form and a plan tailored to your specific situation.
+This list won't fix everything for everyone. If you have peripheral neuropathy, significant vestibular problems, or a neurological condition, these exercises are still worth doing, but you need eyes on your form and a plan tailored to your specific situation.
 
 ## The Equipment Question
 

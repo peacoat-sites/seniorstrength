@@ -96,7 +96,7 @@ Not every starting point is the same. The table below sequences the approach bas
 | Active walker or exerciser, limited by rotation deficit | 90/90 rotations, hip circles, pigeon pose modification | Add lateral step-downs, lateral band walks | Add loaded split squat, single-leg RDL | 12-20° rotational range improvement |
 | Hip OA, pain with weight-bearing | Supine piriformis stretch, seated abduction, partial bridge | Standing flexor stretch (gentle), supported hip circles | Aquatic or stationary bike work, banded bridge (low load) | More pain reduction than ROM; 5-10° realistic |
 
-One thing I want to be honest about: if you have diagnosed hip OA, the goals shift. You're optimizing for pain management and functional range, not maximum degrees of motion. That's not failure. For example, someone with bilateral hip OA might go from barely managing a flight of stairs to hiking 2.5 miles on flat terrain after 10 weeks of the OA-modified program above. She didn't achieve the ROM of a 40-year-old. She achieved the function she needed for her life.
+If you have diagnosed hip OA, the goals shift. You're optimizing for pain management and functional range, not maximum degrees of motion. That's not failure. For example, someone with bilateral hip OA might go from barely managing a flight of stairs to hiking 2.5 miles on flat terrain after 10 weeks of the OA-modified program above. She didn't achieve the ROM of a 40-year-old. She achieved the function she needed for her life.
 
 ## The Most Common Mistakes
 

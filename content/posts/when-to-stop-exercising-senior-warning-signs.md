@@ -45,7 +45,7 @@ One more thing in this category: if you feel faint or actually faint during exer
 
 ## The Signals That Mean Slow Down and Pay Attention
 
-This is where the judgment calls live, and I'll be honest: the research here is genuinely more mixed. These warning signs don't automatically mean danger, but they mean you stop the current activity and assess.
+This is where the judgment calls live, and the research here is genuinely more mixed. These warning signs don't automatically mean danger, but they mean you stop the current activity and assess.
 
 **Dizziness or lightheadedness.** This one is common and commonly dismissed. Some dizziness when you stand up quickly is postural hypotension and is fairly benign, especially if it resolves within 15 to 20 seconds. But dizziness that hits you mid-exercise, while you're already moving? That's different. If dizziness occurs during exercise, stop completely and sit down for a full two minutes. If it clears quickly and doesn't return, you might continue at a lighter intensity. If it lingers, stop for the day.
 
