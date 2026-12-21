@@ -703,3 +703,10 @@
 /categories/pain /categories/pain-relief/ 301
 /categories/joint-health/ /categories/pain-relief/ 301
 /categories/joint-health /categories/pain-relief/ 301
+# auto 2026-12-21: old URLs still requested (GA4 404 report)
+/best-diet-for-senior-fitness-and-energy/ /is-it-too-late-to-get-fit-at-60/ 301
+/best-diet-for-senior-fitness-and-energy /is-it-too-late-to-get-fit-at-60/ 301
+/chair-yoga-for-seniors-beginners/ /yoga-for-osteoporosis/ 301
+/chair-yoga-for-seniors-beginners /yoga-for-osteoporosis/ 301
+/how-to-start-exercising-after-70/ /is-it-too-late-to-get-fit-at-60/ 301
+/how-to-start-exercising-after-70 /is-it-too-late-to-get-fit-at-60/ 301
