@@ -1,7 +1,6 @@
 ---
 title: "Hip Mobility Exercises for Seniors to Move More Easily"
 date: 2026-07-16T20:56:37.695252+00:00
-googlebot_noindex: true
 lastmod: 2026-12-14T16:00:00Z
 draft: false
 description: "Seated 90/90 hip rotations are a safe way to train internal rotation in seniors. Get the steps, weekly frequency and a progression by fitness level."

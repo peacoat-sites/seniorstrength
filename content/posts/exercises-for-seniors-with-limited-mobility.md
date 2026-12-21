@@ -1,7 +1,6 @@
 ---
 title: "Exercises for Seniors With Limited Mobility, Done From a Chair"
 date: 2026-06-20T21:17:41.874419+00:00
-googlebot_noindex: true
 draft: false
 description: "Chair-based exercises build strength and balance for seniors with limited mobility. Learn chair stands, supported standing moves and how to progress safely."
 image: "/img/heroes/35113473.jpg"

@@ -1,7 +1,6 @@
 ---
 title: "Kettlebell Exercises for Seniors and How to Start Safely"
 date: 2026-08-09T20:30:16.600143+00:00
-googlebot_noindex: true
 lastmod: 2026-12-14T16:00:00Z
 draft: false
 description: "Kettlebell exercises suit many seniors when weight and progression fit your strength. Learn four core moves, starting weights, and a simple weekly schedule."

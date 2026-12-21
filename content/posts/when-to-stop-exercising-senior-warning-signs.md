@@ -1,7 +1,6 @@
 ---
 title: "Warning Signs to Stop Exercising During a Workout for Seniors"
 date: 2026-08-12T20:41:30.526884+00:00
-googlebot_noindex: true
 lastmod: 2026-12-14T16:00:00Z
 draft: false
 description: "Stop exercising and call 911 for chest, jaw, or left arm pain, severe breathlessness, confusion, or balance loss. Sharp pain or dizziness means stop too."

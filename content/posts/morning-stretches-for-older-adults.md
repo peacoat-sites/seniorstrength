@@ -1,7 +1,6 @@
 ---
 title: "Safe Morning Stretches for Seniors Using a Chair"
 date: 2026-07-13T20:57:03.161259+00:00
-googlebot_noindex: true
 lastmod: 2026-12-14T16:00:00Z
 draft: false
 description: "Morning stretches for seniors work best slow and chair-supported, about 10 to 12 minutes. Get step-by-step moves, safety cautions and level options."

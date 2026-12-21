@@ -1,7 +1,6 @@
 ---
 title: "ACSM Resistance Training Guidelines for Older Adults Explained"
 date: 2026-07-20T21:11:11.738071+00:00
-googlebot_noindex: true
 lastmod: 2026-12-14T16:00:00Z
 draft: false
 description: "The ACSM's 2026 guidelines use Reps in Reserve instead of percent-of-max lifting, and confirm bodyweight and band workouts build strength and function."
