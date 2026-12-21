@@ -66,7 +66,7 @@ The standard conversation about fitness for older adults still leans heavily on 
 
 The inclusion of working memory and social capacity as competition categories is worth noting. These aren't add-ons. Cognitive decline and social isolation are both strongly linked to accelerated physical decline in older adults. Building fitness programs that include social components, group classes, training partners, community events, isn't just more enjoyable. It addresses a real biomarker.
 
-The Super Age Games are almost certainly not a one-time event. The inaugural competition drew 960 athletes and landed in Bloomberg and NPR within two weeks. The framework it introduced, fitness measured by longevity biomarkers rather than performance aesthetics, is a genuinely useful lens for anyone over 60 thinking about how to train. Grip strength, balance, power, and cardiovascular fitness aren't separate concerns to juggle. They're a single picture of how well the body is aging, and all of them respond to the right kind of work.
+The Super Age Games are almost certainly not a one-time event. The inaugural competition drew 960 athletes and landed in Bloomberg and NPR within two weeks. The framework it introduced, fitness measured by longevity biomarkers rather than performance aesthetics, is a useful lens for anyone over 60 thinking about how to train. Grip strength, balance, power, and cardiovascular fitness aren't separate concerns to juggle. They're a single picture of how well the body is aging, and all of them respond to the right kind of work.
 
 ## Sources
 

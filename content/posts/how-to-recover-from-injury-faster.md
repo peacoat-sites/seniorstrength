@@ -114,7 +114,7 @@ Think in steps. Go up one only when the current one feels easy for a couple of s
 3. Normal strength work at about half your usual load, with slow, controlled reps.
 4. Gradual return to usual weight and impact, adding no more than a small bump per week.
 
-What goes wrong: skipping step 2, rushing step 3, or ignoring a nagging "tweak" that's actually a sign of compensation. If you're limping or favoring a side, your body is rewiring movement around the injury, and that habit can outlast the injury. A physical therapist is genuinely worth the visit here. In the US, you can often see one without a physician referral, though insurance rules vary by state and plan, so call the number on the back of your card and ask.
+What goes wrong: skipping step 2, rushing step 3, or ignoring a nagging "tweak" that's actually a sign of compensation. If you're limping or favoring a side, your body is rewiring movement around the injury, and that habit can outlast the injury. A physical therapist is worth the visit here. In the US, you can often see one without a physician referral, though insurance rules vary by state and plan, so call the number on the back of your card and ask.
 
 Also look at why it happened. If a fall caused it, the [Fall-Proof Checklist](/fall-prevention-checklist/) walks through the home fixes that matter most.
 

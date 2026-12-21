@@ -38,7 +38,7 @@ Steps are a useful proxy, but they don't capture intensity. Ten minutes of flat 
 
 If you use a [fitness tracker](https://www.amazon.com/s?k=fitness+tracker+for+seniors&tag=contentportfo-20), check cadence alongside total steps. Someone with 9,000 daily steps walked entirely at under 70 steps per minute (a slow amble) could see cardiovascular gains by increasing pace for just 20 minutes of the walk, without raising total step count.
 
-Step counters also miss swimming, cycling, and strength training entirely. If you're doing two days of resistance training per week, which I'd argue is more important for fall prevention than walking mileage, those sessions don't show up in your daily step total at all.
+Step counters also miss swimming, cycling, and strength training entirely. If you're doing two days of resistance training per week, which is arguably more important for fall prevention than walking mileage, those sessions don't show up in your daily step total at all.
 
 ## The Real Goal by Fitness Level
 
@@ -91,7 +91,7 @@ Walking does improve balance to some degree, primarily by strengthening the ankl
 
 #### Is it better to walk all at once or break it into smaller chunks?
 
-For cardiovascular benefit, research suggests that accumulating steps in bouts of at least 10 minutes is preferable to scattered movement throughout the day, though even short walks are better than sitting. If your joints make longer sessions uncomfortable, three 10-minute walks is a genuinely solid alternative to one 30-minute walk.
+For cardiovascular benefit, research suggests that accumulating steps in bouts of at least 10 minutes is preferable to scattered movement throughout the day, though even short walks are better than sitting. If your joints make longer sessions uncomfortable, three 10-minute walks is a solid alternative to one 30-minute walk.
 
 #### Should I use a cane or walking poles?
 
@@ -103,7 +103,7 @@ The "talk test" is the easiest field method: you should be able to carry on a co
 
 #### What if my knees or hips hurt too much to walk that far?
 
-Pain is a signal, not something to push through. A physical therapist can assess whether your pain is mechanical (and potentially addressable through gait changes or strengthening work) or a sign of something that needs medical attention. Water walking in a pool produces similar cardiovascular benefits with a fraction of the joint impact, and as of July 2026, many community recreation centers offer senior aquatic programs for under $40 a month. It's a genuinely underused option.
+Pain is a signal, not something to push through. A physical therapist can assess whether your pain is mechanical (and potentially addressable through gait changes or strengthening work) or a sign of something that needs medical attention. Water walking in a pool produces similar cardiovascular benefits with a fraction of the joint impact, and as of July 2026, many community recreation centers offer senior aquatic programs for under $40 a month. It's an underused option.
 
 *Photo: [Roman Biernacki](https://www.pexels.com/@szafran) via Pexels*
 

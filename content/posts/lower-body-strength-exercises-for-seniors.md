@@ -27,13 +27,13 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Most people assume the biggest threat to independence as you age is heart disease or memory loss. I'd argue it's actually losing the ability to get up off the floor.
+Most people assume the biggest threat to independence as you age is heart disease or memory loss. A strong case can be made that it is actually losing the ability to get up off the floor.
 
-That might sound dramatic, but hear me out. Lower body strength is the single most direct predictor of whether an older adult will live independently at 75, 80, or 85. Not cognitive scores. Not cardiovascular fitness (though that matters too). The muscles in your hips, thighs, and calves are what allow you to stand from a chair without using your arms, catch yourself when you stumble, climb stairs without gripping the railing like it owes you money. When those go, everything else follows faster than most people expect.
+That might sound dramatic, but the evidence supports it. Lower body strength is the single most direct predictor of whether an older adult will live independently at 75, 80, or 85. Not cognitive scores. Not cardiovascular fitness (though that matters too). The muscles in your hips, thighs, and calves are what allow you to stand from a chair without using your arms, catch yourself when you stumble, climb stairs without gripping the railing like it owes you money. When those go, everything else follows faster than most people expect.
 
-Standard advice on this topic often ranges from mildly unhelpful to genuinely dangerous. "Do chair exercises." "Walk more." "Take a water aerobics class." Fine, but that's not a strength program. That's maintenance at best, and for someone who's already lost meaningful muscle mass, it's barely keeping pace with the decline.
+Standard advice on this topic often ranges from mildly unhelpful to dangerous. "Do chair exercises." "Walk more." "Take a water aerobics class." Fine, but that's not a strength program. That's maintenance at best, and for someone who's already lost meaningful muscle mass, it's barely keeping pace with the decline.
 
-What I want to do here is give you the real picture: which exercises actually build lower body strength in older adults, how to do them safely, and what the research actually says versus what gets repeated because it sounds reassuring.
+This article gives the real picture: which exercises actually build lower body strength in older adults, how to do them safely, and what the research actually says versus what gets repeated because it sounds reassuring.
 
 ## Why Lower Body Strength Declines Faster Than You Think
 
@@ -50,11 +50,11 @@ What this means practically: by the time your balance feels "a little shaky," yo
 
 ## The Exercises That Actually Move the Needle
 
-Let me be specific here, because generic lists don't help anyone.
+Specifics matter here, because generic lists don't help anyone.
 
 **Sit-to-Stand (Chair Squats)**
 
-This is the single most functional exercise on the list. Not because it's easy (done correctly, it's genuinely hard), but because it directly trains the exact movement pattern that determines whether you can get up from a chair, a toilet, or the floor without help.
+This is the single most functional exercise on the list. Not because it's easy (done correctly, it's hard), but because it directly trains the exact movement pattern that determines whether you can get up from a chair, a toilet, or the floor without help.
 
 The technique matters enormously. Most people cheat by rocking forward aggressively and using momentum. That feels like a workout but it's mostly hip flexors doing the work, not the quadriceps and glutes you're trying to build.
 
@@ -90,7 +90,7 @@ A medium resistance loop band (something like a TheraBand CLX or any basic fabri
 
 ## How to Structure This Into a Real Program
 
-Two days a week is enough to start, with at least 48 hours between sessions. I know some fitness content pushes daily training, but for adults over 60, recovery time is where adaptation actually happens.
+Two days a week is enough to start, with at least 48 hours between sessions. Some fitness content pushes daily training, but for adults over 60, recovery time is where adaptation actually happens.
 
 A reasonable starter session (30-35 minutes including warmup):
 - 5-minute warmup walk or marching in place
@@ -106,7 +106,7 @@ Trying to progress too fast after feeling good for two weeks is common and probl
 
 ## What to Actually Worry About (And What's Overblown)
 
-The research here is genuinely mixed on how much joint pain should modify exercise versus stop it. My clinical experience: mild to moderate osteoarthritis in the knee is not a contraindication for chair squats or step-ups. In fact, the *Osteoarthritis and Cartilage* journal has published multiple trials showing that strengthening the quadriceps reduces pain and improves function in knee OA. The cartilage doesn't regenerate, but the muscle support around the joint changes the load distribution dramatically.
+The research here is mixed on how much joint pain should modify exercise versus stop it. Clinically, mild to moderate osteoarthritis in the knee is not a contraindication for chair squats or step-ups. In fact, the *Osteoarthritis and Cartilage* journal has published multiple trials showing that strengthening the quadriceps reduces pain and improves function in knee OA. The cartilage doesn't regenerate, but the muscle support around the joint changes the load distribution dramatically.
 
 Sharp, pinching, or locking pain is different. That warrants a physical therapy evaluation before continuing.
 

@@ -33,7 +33,7 @@ That's the short version. The details matter, because "exercise your hands" mean
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Aim for gentle hand movement most days; a short session of 5 to 10 minutes counts.</li><li>Mild discomfort during exercise is acceptable; pain that lingers more than about 2 hours afterward means do less.</li><li>Skip strengthening and stretching during a hot, swollen joint flare; keep to very easy motion instead.</li><li>Warmth first (a warm towel or water for several minutes) makes stiff joints move more easily.</li><li>Ask your doctor or a hand therapist before starting if you've had hand surgery, a recent injury, or unstable joints.</li></ul></div>
 
 
-I'm not a clinician, and nothing here replaces advice from your doctor, a physical therapist, or an occupational therapist who specializes in hands (often a certified hand therapist). Think of this as a map of what's generally recommended so you can have a better conversation with them.
+This article is not written by a clinician, and nothing here replaces advice from your doctor, a physical therapist, or an occupational therapist who specializes in hands (often a certified hand therapist). Think of this as a map of what's generally recommended so you can have a better conversation with them.
 
 ## Why movement beats rest
 

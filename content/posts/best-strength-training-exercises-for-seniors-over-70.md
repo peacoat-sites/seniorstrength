@@ -35,11 +35,11 @@ Research published in the Journal of Strength and Conditioning Research has cons
 
 ## Why Most "Senior Exercise" Programs Sell You Short
 
-Here's where I'm going to say something that might surprise you: most content aimed at older adults dramatically underestimates what you're capable of. Pink dumbbells, seated arm circles, five-pound lateral raises. I don't want to be dismissive, because movement is always better than no movement. But if we're talking about building the strength that protects you from falls, keeps you out of assisted living, and lets you carry on the life you actually want to live, that programming isn't going to get you there.
+Here's something that might surprise you: most content aimed at older adults dramatically underestimates what you're capable of. Pink dumbbells, seated arm circles, five-pound lateral raises. None of this is meant to be dismissive, because movement is always better than no movement. But when the goal is building the strength that protects against falls, keeps you out of assisted living, and lets you carry on the life you actually want to live, that programming isn't going to get you there.
 
-The research backs me up on this. A 2019 meta-analysis in Sports Medicine reviewed 49 studies on resistance training in adults over 60 and found that higher-intensity programs (meaning loads at 70 to 85 percent of a one-rep max) produced significantly greater gains in functional strength than low-intensity programs. The older adults in those studies didn't get hurt at higher rates, either. Proper form and progressive overload matter far more than keeping the weight light "just to be safe."
+The research supports this. A 2019 meta-analysis in Sports Medicine reviewed 49 studies on resistance training in adults over 60 and found that higher-intensity programs (meaning loads at 70 to 85 percent of a one-rep max) produced significantly greater gains in functional strength than low-intensity programs. The older adults in those studies didn't get hurt at higher rates, either. Proper form and progressive overload matter far more than keeping the weight light "just to be safe."
 
-That said, I'm not suggesting you walk into a gym tomorrow and max out a leg press. There's a smart way to build up to challenging loads, and that's what the rest of this article is about.
+That said, walking into a gym tomorrow and maxing out a leg press is not the goal. There's a smart way to build up to challenging loads, and that's what the rest of this article is about.
 
 ## The Exercises That Actually Matter
 
@@ -47,7 +47,7 @@ It's tempting to think older adults need a completely different exercise library
 
 **Goblet Squat**
 
-If you can only do one lower-body exercise, make it this one. Hold a single [dumbbell](https://www.amazon.com/s?k=adjustable+dumbbells&tag=contentportfo-20) or [kettlebell](https://www.amazon.com/s?k=kettlebell+weight&tag=contentportfo-20) at your chest, feet shoulder-width apart, and squat down until your thighs are roughly parallel to the floor (or as low as your knees and hips comfortably allow). The weight at your chest acts as a counterbalance, which actually makes it easier to maintain an upright torso than a bodyweight squat. For someone just starting out, a 10 to 15-pound dumbbell is a reasonable starting point. The goal over time is to work up to a weight that makes the last two or three reps of a set genuinely challenging.
+If you can only do one lower-body exercise, make it this one. Hold a single [dumbbell](https://www.amazon.com/s?k=adjustable+dumbbells&tag=contentportfo-20) or [kettlebell](https://www.amazon.com/s?k=kettlebell+weight&tag=contentportfo-20) at your chest, feet shoulder-width apart, and squat down until your thighs are roughly parallel to the floor (or as low as your knees and hips comfortably allow). The weight at your chest acts as a counterbalance, which actually makes it easier to maintain an upright torso than a bodyweight squat. For someone just starting out, a 10 to 15-pound dumbbell is a reasonable starting point. The goal over time is to work up to a weight that makes the last two or three reps of a set challenging.
 
 This exercise builds quad strength, glute strength, and hip mobility simultaneously. All three are directly correlated with fall prevention.
 
@@ -55,13 +55,13 @@ This exercise builds quad strength, glute strength, and hip mobility simultaneou
 
 Many people over 70 have significant weakness in the muscles that pull the shoulders back, which contributes to a rounded-forward posture and puts constant strain on the lower back and neck. A seated cable row at the gym, or a resistance band row at home anchored to a door, addresses this directly. Pull the handles or band toward your lower ribcage, keep your shoulders down, and squeeze your shoulder blades together at the end of the movement.
 
-Bands are inexpensive and genuinely useful here. A set of [TheraBand resistance bands](https://www.amazon.com/s?k=theraband+resistance+bands&tag=contentportfo-20) runs about $25 to $35 on Amazon and gives you enough variety to progress over months.
+Bands are inexpensive and useful here. A set of [TheraBand resistance bands](https://www.amazon.com/s?k=theraband+resistance+bands&tag=contentportfo-20) runs about $25 to $35 on Amazon and gives you enough variety to progress over months.
 
 **Step-Up**
 
 Underused, underrated. Find a stable step, a sturdy box, or even the bottom stair in your house. Step one foot up, drive through that heel to stand fully on the step, then lower back down slowly. That slow lowering phase (called the eccentric) is where a lot of the strength benefit happens, and it's also what trains your legs to control your body when you're going down stairs, curbs, or uneven terrain.
 
-Start with just your bodyweight. Add dumbbells when stepping up with bodyweight feels genuinely easy for three sets of 10.
+Start with just your bodyweight. Add dumbbells when stepping up with bodyweight feels easy for three sets of 10.
 
 **Hip Hinge / Romanian Deadlift**
 

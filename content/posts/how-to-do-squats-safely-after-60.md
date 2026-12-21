@@ -29,9 +29,9 @@ faqs:
 
 Nearly half of all fall-related deaths in the United States involve adults over 65, and the CDC reports that falls are the leading cause of both fatal and nonfatal injuries in that age group. A significant portion of those falls are directly linked to weak quadriceps and poor lower-body stability. In other words, the muscle group that squats train most directly is the exact muscle group standing between older adults and a trip to the ER.
 
-A common question from older adults is whether squats are bad for the knees at their age. I want to answer that clearly: no. The research doesn't support that fear. A 2021 review published in the *British Journal of Sports Medicine* found that progressive resistance training, including squat-pattern movements, actually reduces knee pain in older adults with osteoarthritis rather than worsening it. What does cause problems is doing squats wrong, or jumping to a depth and load your body isn't ready for. That's a very different thing from squats themselves being dangerous.
+A common question from older adults is whether squats are bad for the knees at their age. The answer is no. The research doesn't support that fear. A 2021 review published in the *British Journal of Sports Medicine* found that progressive resistance training, including squat-pattern movements, actually reduces knee pain in older adults with osteoarthritis rather than worsening it. What does cause problems is doing squats wrong, or jumping to a depth and load your body isn't ready for. That's a very different thing from squats themselves being dangerous.
 
-This article covers what actually works, because there's a lot of bad advice floating around online, and some of it is genuinely risky.
+This article covers what actually works, because there's a lot of bad advice floating around online, and some of it is risky.
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Squat-pattern training reduces fall risk by strengthening quads and glutes, the primary fall-prevention muscles.</li><li>Chair squats and wall squats are the safest entry points for most adults over 60 with no prior training.</li><li>Depth doesn't matter early on; going only 20-30 degrees of knee bend is enough to build strength safely.</li><li>Knee pain during squats is usually a form problem (heels rising, knees caving), not a reason to stop entirely.</li><li>Most older adults see measurable strength gains within 6-8 weeks of consistent twice-weekly squat training.</li></ul></div>
 
@@ -45,9 +45,9 @@ What actually hurts knees in older adults isn't the squat pattern. It's usually 
 
 ## The Squat Progression That Actually Makes Sense
 
-Don't start with a barbell. Don't even start with dumbbells. I mean it.
+Don't start with a barbell. Don't even start with dumbbells. This is not an exaggeration.
 
-The smartest starting point for most adults over 60 is what I call the chair squat, and it removes almost all the fear and wobble from the movement. You sit down onto a sturdy chair, then stand back up. That's it. You're already doing a squat. The chair gives you a target depth (which prevents you from going too low before your ankles, hips, and knees are ready) and a safety net if your legs give out.
+The smartest starting point for most adults over 60 is the chair squat, and it removes almost all the fear and wobble from the movement. You sit down onto a sturdy chair, then stand back up. That's it. You're already doing a squat. The chair gives you a target depth (which prevents you from going too low before your ankles, hips, and knees are ready) and a safety net if your legs give out.
 
 Here's how to do it correctly, step by step:
 
@@ -94,7 +94,7 @@ One more: rushing. A 3-second lowering phase isn't slow, it's correct. Dropping 
 
 ## When to Actually Be Cautious
 
-The research here is nuanced, and I won't pretend otherwise. If you've had a total knee replacement in the past 12 months, get clearance from your surgeon before adding any loaded squat variation, even a goblet squat. Most surgeons clear patients for bodyweight squats around the 3 to 6 month mark, but that varies by prosthetic type and individual healing.
+The research here is nuanced, and it is worth being upfront about that. If you've had a total knee replacement in the past 12 months, get clearance from your surgeon before adding any loaded squat variation, even a goblet squat. Most surgeons clear patients for bodyweight squats around the 3 to 6 month mark, but that varies by prosthetic type and individual healing.
 
 If you have spinal stenosis, some squat positions can temporarily narrow the spinal canal and cause radiating leg pain. Not everyone with stenosis experiences this, but if you feel tingling or numbness during or after squatting, that's your signal to work with a physical therapist directly. It doesn't mean squats are off the table forever; it means you need a modified approach.
 

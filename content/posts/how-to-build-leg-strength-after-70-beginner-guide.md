@@ -76,7 +76,7 @@ Walk in a straight line, placing the heel of one foot directly in front of the t
 
 One of the most common mistakes beginners make is doing too much too soon. Your muscles, tendons, and joints need time to adapt, and that adaptation is actually what makes you stronger.
 
-Stick with the same exercises for at least two full weeks before making them harder. This is the **two-week rule**, and it works. Once an exercise feels genuinely easy, that's your cue to progress. You can make things more challenging by:
+Stick with the same exercises for at least two full weeks before making them harder. This is the **two-week rule**, and it works. Once an exercise feels easy, that's your cue to progress. You can make things more challenging by:
 
   * Adding more repetitions (work up to 15 per set)
   * Adding a second set of each exercise

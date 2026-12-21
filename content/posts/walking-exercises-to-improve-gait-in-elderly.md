@@ -26,13 +26,13 @@ The research supports gait training. A 2023 study published in the *Journal of A
 
 ## Why Gait Changes With Age (and Why That Matters for What You Practice)
 
-Normal aging affects gait in predictable ways. Step length shortens. Cadence drops. Double-support time (the fraction of your stride when both feet are on the ground simultaneously) increases because the nervous system is hedging against a fall it senses coming. Hip extension decreases because hip flexors tighten and glutes weaken. Toe clearance shrinks, sometimes to just a few millimeters. Any one of these changes is manageable. Combined, they compound into a shuffling, forward-leaning walk that the clinical world calls "senile gait," though I find that label unhelpfully discouraging.
+Normal aging affects gait in predictable ways. Step length shortens. Cadence drops. Double-support time (the fraction of your stride when both feet are on the ground simultaneously) increases because the nervous system is hedging against a fall it senses coming. Hip extension decreases because hip flexors tighten and glutes weaken. Toe clearance shrinks, sometimes to just a few millimeters. Any one of these changes is manageable. Combined, they compound into a shuffling, forward-leaning walk that the clinical world calls "senile gait," though that label is unhelpfully discouraging.
 
-The good news is that most of these changes are partially reversible with the right training. Not all of them. The research here is genuinely mixed on how much you can recover versus how much you can compensate and manage. What the evidence does support fairly consistently is that walking-specific drills that target heel strike, hip extension, and single-leg stance time produce measurable improvements in gait speed and stability.
+The good news is that most of these changes are partially reversible with the right training. Not all of them. The research here is mixed on how much you can recover versus how much you can compensate and manage. What the evidence does support fairly consistently is that walking-specific drills that target heel strike, hip extension, and single-leg stance time produce measurable improvements in gait speed and stability.
 
 ## The Drills That Actually Move the Needle
 
-Here's where I want to be specific, because vague advice like "walk more" doesn't cut it. Walking more at a shuffling gait just reinforces the shuffling gait. You need to walk differently, deliberately.
+Specificity matters here, because vague advice like "walk more" doesn't cut it. Walking more at a shuffling gait just reinforces the shuffling gait. The goal is to walk differently, deliberately.
 
 **Heel-Strike Walking.** Start here. Walk at a pace slightly slower than comfortable, and consciously strike the ground with your heel first, rolling through to the ball of the foot. Exaggerate it initially. Think "heel, toe, heel, toe" with every step. The reason this matters is that a flat-foot or toe-first landing pattern reduces shock absorption and shifts the body's center of mass forward, making recovery from a stumble almost impossible. Two minutes of deliberate heel-strike walking before a regular walk, every session, should make a difference you'll notice in about three weeks.
 
@@ -63,7 +63,7 @@ These figures represent gains observed across structured programs; individual re
 
 Treadmills look like a logical choice for gait work: controlled surface, consistent speed, easy to monitor. The catch is that treadmill walking removes the ground-clearance challenge almost entirely. The belt moves under you, so the penalty for not picking your feet up properly is reduced. Overground walking, especially on surfaces with slight variation, is harder neurologically, and that difficulty is exactly what drives adaptation. Favor outdoor or varied-surface walking for gait practice. Keep this in mind if you're considering treadmill-only practice: it's better than nothing, but overground is better.
 
-As of July 2026, there's increasing clinical interest in dual-task gait training (walking while performing a cognitive task, like counting backward from 100 by 3s), and the early results are promising. The research isn't deep enough yet for me to call it essential, but I'm watching it. If you've got the basics solid, adding a mental task to your walks is a reasonable next experiment.
+As of July 2026, there's increasing clinical interest in dual-task gait training (walking while performing a cognitive task, like counting backward from 100 by 3s), and the early results are promising. The research isn't deep enough yet to call it essential, but it is worth watching. If the basics are solid, adding a mental task to walks is a reasonable next experiment.
 
 ## Sources
 

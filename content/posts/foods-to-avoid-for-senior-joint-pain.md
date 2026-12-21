@@ -43,8 +43,6 @@ The practical fix isn't perfection. It's substitution. Swap white rice for brown
 
 ## Seed Oils, Processed Fats, and the Omega-6 Overload
 
-This one is a little more complicated, so stay with me for a moment.
-
 Your body needs both omega-6 and omega-3 fatty acids. The problem is the ratio. Most adults in Western countries consume far more omega-6 than omega-3, and high omega-6 intake drives the production of pro-inflammatory compounds called eicosanoids. Corn oil, soybean oil, sunflower oil, cottonseed oil, and safflower oil are extremely high in omega-6. They're also in almost every packaged snack food, fast food, and commercial salad dressing.
 
 The solution isn't to avoid fat. It's to shift your sources. Olive oil (especially extra virgin), [avocado oil](https://www.amazon.com/s?k=avocado+oil+cooking&tag=contentportfo-20), and small amounts of butter or ghee are far better for joint health than a "low-fat" packaged product swimming in soybean oil. Adding fatty fish (salmon, sardines, mackerel) a couple of times a week supplies omega-3s that counterbalance the omega-6 load.
@@ -70,7 +68,7 @@ The sodium issue alone matters for joint health. High sodium intake is linked to
 
 ## Alcohol
 
-There's no gentle way to say this: alcohol is genuinely bad for joint pain, and the "a glass of red wine is fine" messaging has been oversold to older adults specifically. Here's what alcohol does that matters for joints:
+Alcohol is bad for joint pain, and the "a glass of red wine is fine" messaging has been oversold to older adults specifically. Here's what alcohol does that matters for joints:
 
 It disrupts sleep architecture, reducing the deep, restorative sleep stages where tissue repair happens. It impairs gut barrier function, which increases systemic inflammation via a mechanism sometimes called "leaky gut." It interferes with the metabolism of certain medications commonly used for arthritis, including methotrexate. And it increases uric acid levels, which directly worsens gout, one of the most prevalent and underdiagnosed joint conditions in adults over 60.
 

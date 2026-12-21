@@ -56,7 +56,7 @@ That's it. No balance board, no foam mat, no Bosu ball. Those can come later if 
 
 ## The Exercises, Ranked by Where to Begin
 
-I'm going to rank these by difficulty and what they train, starting with the ones that give you the most return for the least risk.
+These are ranked by difficulty and by what they train, starting with the ones that give the most return for the least risk.
 
 **Heel-to-Toe Walking (Tandem Walk)**
 
@@ -114,7 +114,7 @@ One more thing: practice near a counter or wall, but every few sessions, try mov
 
 ## What You Shouldn't Ignore: Dual-Task Training
 
-Almost no one mentions this, and it's genuinely important.
+Almost no one mentions this, and it's important.
 
 Falls in real life don't happen when you're focused exclusively on walking. They happen when you're walking and talking, or carrying something, or looking for your keys. The brain divides its attention, the body gets less processing power, and gaps open up.
 
@@ -126,7 +126,7 @@ It feels awkward and slightly ridiculous, and it will feel harder than the exerc
 
 ## A Note on When to Get Professional Eyes On This
 
-If you've already had a fall, if you have a diagnosed vestibular disorder like BPPV or Meniere's disease, if you have peripheral neuropathy, or if your balance got noticeably worse in a short period, these exercises are still likely helpful. But working with a physical therapist first is genuinely worth it. They can identify which part of the balance system is actually driving the problem, which makes everything more targeted and faster. A few PT sessions to get your bearings can save months of guessing.
+If you've already had a fall, if you have a diagnosed vestibular disorder like BPPV or Meniere's disease, if you have peripheral neuropathy, or if your balance got noticeably worse in a short period, these exercises are still likely helpful. But working with a physical therapist first is worth it. They can identify which part of the balance system is actually driving the problem, which makes everything more targeted and faster. A few PT sessions to get your bearings can save months of guessing.
 
 ---
 

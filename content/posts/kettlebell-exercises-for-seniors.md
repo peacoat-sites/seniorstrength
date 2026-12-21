@@ -24,7 +24,7 @@ faqs:
   - q: "Can I do kettlebell training if I have knee arthritis?"
     a: "Often yes, but it depends on severity and which movements. Goblet squats with limited depth and deadlifts are usually well-tolerated. Deep squatting and lunges may need modification. Work with a physical therapist to identify your specific range limitations before loading the joint significantly."
   - q: "How much does it cost to get started at home?"
-    a: "A single cast-iron kettlebell from a reputable brand runs roughly $30-$75 depending on weight, as of August 2026. That's genuinely all you need for six months of training. You do not need a set, a rack, or a subscription service. Buy one appropriate bell, learn the fundamentals, and upgrade when you've outgrown it."
+    a: "A single cast-iron kettlebell from a reputable brand runs roughly $30-$75 depending on weight, as of August 2026. That's all you need for six months of training. You do not need a set, a rack, or a subscription service. Buy one appropriate bell, learn the fundamentals, and upgrade when you've outgrown it."
 ---
 
 **Kettlebell exercises can work well for seniors, provided the weight and progression match each person's starting strength.** The goblet squat, deadlift, halo, and farmer's carry are the core moves, with starting bells ranging from about 5 to 18 lb depending on age, sex, and strength base. Two to three sessions a week of 20 to 30 minutes is a typical starting schedule. Anyone with an injury or health condition should check with a physician or physical therapist first.
@@ -59,7 +59,7 @@ You want a weight that's challenging by rep 8 or 10, not by rep 3. As a rough gu
 | Either, post-injury or neurological concern | 5 lb / work with PT first | Varies significantly |
 {{< /ib >}}
 
-These are starting points, not prescriptions. If 12 lb feels genuinely easy on goblet squats from day one, go to 15. If 15 lb makes your form collapse, drop back. Your form is the data.
+These are starting points, not prescriptions. If 12 lb feels easy on goblet squats from day one, go to 15. If 15 lb makes your form collapse, drop back. Your form is the data.
 
 For brands: [Rogue Fitness kettlebells](https://www.amazon.com/s?k=rogue+fitness+kettlebells&tag=contentportfo-20) are the gold standard (cast iron, smooth handle, accurate weight markings), running roughly $2.25-$2.50 per pound as of August 2026. [Rep Fitness](https://www.amazon.com/s?k=rep+fitness+kettlebells&tag=contentportfo-20) and [Yes4All](https://www.amazon.com/s?k=yes4all+kettlebells&tag=contentportfo-20) are solid budget options at $1.50-$1.80 per pound. Avoid the powder-coated plastic-handle versions you'll find at big-box stores. The handles are often too wide for smaller hands and chip within months.
 
@@ -71,7 +71,7 @@ Skip the complex stuff for now. Four movements cover the vast majority of what k
 
 Scenario: A 71-year-old client who hadn't been able to squat past parallel in years, partly from hip tightness and partly from fear of falling backward. We started with a 10 lb goblet squat, hands gripping the horns of the bell. Within three weeks, she hit full depth consistently. By week six, she moved to 15 lb and reported she could get up from low chairs without pushing off the armrests for the first time in several years.
 
-**The Deadlift** teaches you to pick things up correctly. Stand with the kettlebell between your feet, hinge at your hips (not your waist), grip the handle, and drive your hips forward to stand. Lower back stays neutral the entire time. This is, genuinely, the most functional movement in the list. It maps directly to lifting bags, grandchildren, and laundry baskets.
+**The Deadlift** teaches you to pick things up correctly. Stand with the kettlebell between your feet, hinge at your hips (not your waist), grip the handle, and drive your hips forward to stand. Lower back stays neutral the entire time. This is the most functional movement in the list. It maps directly to lifting bags, grandchildren, and laundry baskets.
 
 **The Halo** builds rotational mobility in the shoulders and thoracic spine. Hold the bell by the horns at chest height, circle it slowly around your head in one direction, then reverse. Start light because the leverage is deceptive. An 8 lb bell feels like 15 when it's circling around your head. Let the bell tip slightly as it passes behind your head. Trying to keep it perfectly level causes shoulder strain.
 
@@ -105,7 +105,7 @@ Scenario: A 68-year-old retired teacher started this exact schedule in January, 
 
 ## What to Skip, At Least for Now
 
-The Turkish Get-Up is wonderful and I do recommend it eventually. But it demands a lot of spatial awareness and body control. Learn it after you've built a solid base with the four movements above, ideally with someone watching your form at least once. Same for the kettlebell swing: powerful exercise, high reward, but the hip hinge mechanics need to be solid first or you'll load your lower back instead of your posterior chain.
+The Turkish Get-Up is a wonderful exercise and worth adding eventually. But it demands a lot of spatial awareness and body control. Learn it after building a solid base with the four movements above, ideally with someone watching form at least once. Same for the kettlebell swing: powerful exercise, high reward, but the hip hinge mechanics need to be solid first or the lower back gets loaded instead of the posterior chain.
 
 Overhead presses with a kettlebell are also worth setting aside initially if you have any history of shoulder impingement or rotator cuff issues. The rotational demand of the bell is more than most people expect.
 

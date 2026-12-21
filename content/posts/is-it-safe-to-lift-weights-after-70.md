@@ -20,7 +20,7 @@ faqs:
   - q: "Will lifting weights make my arthritis worse?"
     a: "For most types of arthritis, including osteoarthritis, the evidence runs the other direction. Strengthening the muscles around affected joints reduces stress on cartilage and often decreases pain over time. Rheumatoid arthritis requires more timing awareness (train on low-inflammation days), but is not a contraindication."
   - q: "How heavy should I actually be lifting?"
-    a: "Heavy enough that the last 2 to 3 reps of a set of 10 to 12 feel genuinely challenging, but not so heavy that your form breaks down or you're holding your breath. Most beginners over 70 should use 40 to 60% of their theoretical one-rep max, which in practical terms means a weight you could lift 15 times but stop at 12."
+    a: "Heavy enough that the last 2 to 3 reps of a set of 10 to 12 feel challenging, but not so heavy that your form breaks down or you're holding your breath. Most beginners over 70 should use 40 to 60% of their theoretical one-rep max, which in practical terms means a weight you could lift 15 times but stop at 12."
   - q: "Is it safe to lift weights if I have osteoporosis?"
     a: "With modifications, yes. Resistance training actually increases bone mineral density over time, making it one of the best interventions for osteoporosis. Avoid heavy spinal loading and flexion-based exercises, work with a physical therapist initially, and focus on hip, leg, and upper back strength."
   - q: "How long before I notice a difference?"
@@ -31,7 +31,7 @@ Seventy percent of adults over 65 who fall and fracture a hip will never fully r
 
 The fear around [weight lifting](/safe-weight-lifting-for-seniors-guide/) after 70 is doing real harm. Not the lifting. The fear.
 
-You might be wondering whether your body is simply too old for that kind of stress. Whether your joints can handle it. Whether you're going to hurt yourself more than help yourself. Those are completely reasonable things to wonder, and I want to walk through all of it honestly, because the answer isn't a flat "yes, go lift heavy." It's more nuanced than that, and more encouraging.
+You might be wondering whether your body is simply too old for that kind of stress. Whether your joints can handle it. Whether you're going to hurt yourself more than help yourself. Those are completely reasonable things to wonder, and this article walks through all of it honestly, because the answer isn't a flat "yes, go lift heavy." It's more nuanced than that, and more encouraging.
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Adults over 70 can safely lift weights; research shows strength gains of 25–30% are achievable in 12 weeks.</li><li>Muscle loss (sarcopenia) accelerates after 70, making resistance training more important, not less.</li><li>Start with 2 sessions per week, 8–12 reps per set, using a weight you can control through full range of motion.</li><li>Medical clearance matters most if you have osteoporosis, recent surgery, uncontrolled hypertension, or heart disease.</li><li>Balance and fall risk improve measurably with consistent resistance training, often within 6–8 weeks.</li></ul></div>
 
@@ -41,19 +41,19 @@ A common assumption is that older adults need gentler, lower-intensity work beca
 
 More recently, a 2019 meta-analysis in *Sports Medicine* reviewed 49 randomized controlled trials on resistance training in adults over 60 and found consistent, meaningful improvements in muscle mass, strength, and functional performance regardless of baseline fitness. The researchers noted that training age (how long you've been lifting) matters far less past 60 than people assume. Your muscles respond to progressive overload at 72 the same basic way they do at 42, just a bit more slowly.
 
-What genuinely changes after 70 is recovery time. You need 48 to 72 hours between sessions working the same muscle groups, compared to 24 to 48 hours for younger adults. A common problem is lifting Monday, Wednesday, and Friday with no recovery time between sessions working the same muscles, which leads to feeling worse each week and mistakenly concluding that lifting isn't suitable.
+What changes after 70 is recovery time. You need 48 to 72 hours between sessions working the same muscle groups, compared to 24 to 48 hours for younger adults. A common problem is lifting Monday, Wednesday, and Friday with no recovery time between sessions working the same muscles, which leads to feeling worse each week and mistakenly concluding that lifting isn't suitable.
 
 <div class="stat-chart"><div class="sc-title">Strength gain % in adults 70+ by training duration</div><div class="sc-row"><span class="sc-label">4 weeks</span><span class="sc-track"><span class="sc-bar" style="width:34%"></span></span><span class="sc-val">12%</span></div><div class="sc-row"><span class="sc-label">8 weeks</span><span class="sc-track"><span class="sc-bar" style="width:63%"></span></span><span class="sc-val">22%</span></div><div class="sc-row"><span class="sc-label">12 weeks</span><span class="sc-track"><span class="sc-bar" style="width:80%"></span></span><span class="sc-val">28%</span></div><div class="sc-row"><span class="sc-label">20 weeks</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">35%</span></div><div class="sc-src">Source: Sports Medicine meta-analysis, 2019</div></div>
 
 ## The Real Risks (and Which Ones Actually Apply to You)
 
-There are situations where jumping straight into a weight room without guidance is genuinely risky. Uncontrolled hypertension is the big one. Heavy resistance training temporarily spikes blood pressure significantly, and if resting blood pressure is running 160/100, that needs to be addressed before loading a barbell. The same goes for recent cardiac events, unhealed fractures, or severe osteoporosis with vertebral compression fractures already present.
+There are situations where jumping straight into a weight room without guidance is risky. Uncontrolled hypertension is the big one. Heavy resistance training temporarily spikes blood pressure significantly, and if resting blood pressure is running 160/100, that needs to be addressed before loading a barbell. The same goes for recent cardiac events, unhealed fractures, or severe osteoporosis with vertebral compression fractures already present.
 
-But here's where I'd push back on most generic medical advice: "talk to your doctor" often gets translated into "don't do it" in the exam room, because many physicians simply haven't been trained in exercise prescription for older adults. A 2017 survey published in *BMC Medical Education* found that only 17% of medical schools required a dedicated course in exercise medicine. Your cardiologist might be brilliant and still have no idea how to structure a resistance training program for someone with a pacemaker.
+But here's where most generic medical advice falls short: "talk to your doctor" often gets translated into "don't do it" in the exam room, because many physicians simply haven't been trained in exercise prescription for older adults. A 2017 survey published in *BMC Medical Education* found that only 17% of medical schools required a dedicated course in exercise medicine. Your cardiologist might be brilliant and still have no idea how to structure a resistance training program for someone with a pacemaker.
 
 The more useful questions to ask your doctor aren't "can I lift weights?" They're: "Are there specific movements I should avoid? Do I need a cardiac stress test before starting? What blood pressure range should I stay within during exercise?" That gives you workable information.
 
-The conditions that genuinely warrant modified (not eliminated) training include:
+The conditions that warrant modified (not eliminated) training include:
 
 - Osteoporosis: avoid spinal flexion under load (no good-mornings, careful with sit-ups), focus on hip and leg strength, use machines over free weights initially
 - Rheumatoid arthritis: train on low-inflammation days, prioritize range of motion, shorter sets are fine

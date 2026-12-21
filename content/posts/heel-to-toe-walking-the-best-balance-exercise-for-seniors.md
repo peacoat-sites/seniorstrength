@@ -34,7 +34,7 @@ Balance naturally declines as we age. Changes in inner ear function, muscle stre
 
 Falls are the leading cause of injury among adults over 65, according to the Centers for Disease Control and Prevention. Even one fall can lead to a broken bone, reduced independence, or a fear of moving freely, which can make balance even worse over time.
 
-The encouraging truth is that balance is trainable. Just like strength or flexibility, your balance can genuinely improve with consistent, targeted practice.
+The encouraging truth is that balance is trainable. Just like strength or flexibility, your balance can improve with consistent, targeted practice.
 
 You'll gain:
 
@@ -102,7 +102,7 @@ Progression matters. Your balance system adapts quickly, so gentle increases in 
   * **Outdoor surfaces:** Once you feel confident indoors, try heel-to-toe walking on grass or a slightly uneven surface.
   * **Dual task:** Count backward from 100 by threes while walking. This simulates real-world distractions.
 
-Always make sure your environment is safe before adding any challenge. Never push to the point where you feel genuinely unsafe. A little wobble is normal, but a real loss of control is a sign to back off.
+Always make sure your environment is safe before adding any challenge. Never push to the point where you feel unsafe. A little wobble is normal, but a real loss of control is a sign to back off.
 
 ## Combining Heel-to-Toe Walking With Other Balance Exercises
 

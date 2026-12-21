@@ -14,7 +14,7 @@ slug: "low-impact-aerobics-for-over-60"
 affiliate_disclosure: true
 faqs:
   - q: "Is low-impact aerobics enough to improve cardiovascular fitness?"
-    a: "Yes, provided the intensity is genuinely moderate and the duration meets the 150-minute weekly recommendation. 'Low-impact' describes foot contact, not effort. Brisk walking elevates heart rate meaningfully and produces real cardiovascular adaptation over time."
+    a: "Yes, provided the intensity is moderate and the duration meets the 150-minute weekly recommendation. 'Low-impact' describes foot contact, not effort. Brisk walking elevates heart rate meaningfully and produces real cardiovascular adaptation over time."
   - q: "Can I count water aerobics toward my weekly exercise minutes?"
     a: "Absolutely. Aquatic aerobic exercise counts as moderate-intensity activity under CDC and ACSM guidelines. The main limitation is that it doesn't load bones the way walking does, so if bone health is a concern, it shouldn't be your only form of exercise."
   - q: "How do I know if I'm going hard enough?"
@@ -35,7 +35,7 @@ That matters because "low-impact" often gets misread as "easy" or "not quite rea
 
 ## What "Moderate Intensity" Actually Means for You
 
-The classic intensity test is called the Talk Test, and it's one of the most practical tools the American College of Sports Medicine (ACSM) endorses. At moderate intensity, you can answer a question in a short sentence but you'd struggle to deliver a monologue. If you can recite a paragraph of poetry without pausing, you're probably not working hard enough. If you genuinely can't get three words out, back off.
+The classic intensity test is called the Talk Test, and it's one of the most practical tools the American College of Sports Medicine (ACSM) endorses. At moderate intensity, you can answer a question in a short sentence but you'd struggle to deliver a monologue. If you can recite a paragraph of poetry without pausing, you're probably not working hard enough. If you can't get three words out, back off.
 
 A [heart rate monitor](https://www.amazon.com/s?k=heart+rate+monitor+for+seniors&tag=contentportfo-20) adds precision. The commonly used formula for estimated maximum heart rate is 220 minus your age, though the ACSM notes this carries real individual variation. For a 68-year-old, that gives an estimated max around 152 beats per minute, and moderate intensity sits roughly between 64% and 76% of that, so somewhere in the 97-115 bpm range. Those aren't hard rules, they're a starting framework. If you're on beta-blockers or other cardiac medications, heart rate targets lose most of their meaning and you'll want guidance from your physician before using them.
 
@@ -43,11 +43,11 @@ A [heart rate monitor](https://www.amazon.com/s?k=heart+rate+monitor+for+seniors
 
 **Walking** remains what the National Institute on Aging (NIA) calls the most accessible form of physical activity for older adults, and there's nothing reductive about that. A brisk 30-minute walk, done five days a week, satisfies the CDC recommendation on its own. The key word is brisk. A slow stroll through the grocery store doesn't count, however many steps it generates. You need pace that elevates your breathing.
 
-**Water aerobics and pool walking** are worth highlighting separately because they're often treated as "beginner" activities or recovery-only options. That framing is wrong. Water provides resistance in all directions, which means your muscles work harder than land-based movement at the same speed. The buoyancy reduces joint compression dramatically, making aquatic exercise genuinely suitable for people with significant osteoarthritis or recent joint replacement. The Arthritis Foundation explicitly recommends aquatic exercise programs, and many hospital systems and YMCAs run structured water aerobics classes specifically designed for older adults.
+**Water aerobics and pool walking** are worth highlighting separately because they're often treated as "beginner" activities or recovery-only options. That framing is wrong. Water provides resistance in all directions, which means your muscles work harder than land-based movement at the same speed. The buoyancy reduces joint compression dramatically, making aquatic exercise suitable for people with significant osteoarthritis or recent joint replacement. The Arthritis Foundation explicitly recommends aquatic exercise programs, and many hospital systems and YMCAs run structured water aerobics classes specifically designed for older adults.
 
 **Stationary and recumbent cycling** give you cardiovascular work without any balance demands. Recumbent bikes in particular are valuable if you have lower back issues or limited hip mobility, since the reclined seat takes compression off the lumbar spine. A recumbent bike also removes the fall risk that upright cycling carries for anyone with balance concerns.
 
-**Dance-based classes** including Zumba Gold, ballroom dance, and line dancing have something the other formats lack: they're genuinely fun for a large number of people, which matters enormously for adherence. They also train reactive balance passively, since you're constantly shifting weight and changing direction. The NIA notes that dance-style activities improve both aerobic fitness and coordination simultaneously.
+**Dance-based classes** including Zumba Gold, ballroom dance, and line dancing have something the other formats lack: they're fun for a large number of people, which matters enormously for adherence. They also train reactive balance passively, since you're constantly shifting weight and changing direction. The NIA notes that dance-style activities improve both aerobic fitness and coordination simultaneously.
 
 The format that tends to get overhyped for this population is **elliptical training.** It's not harmful, but it demands more balance than most people assume, particularly during the transition from moving forward to stepping off the machine. For anyone with balance concerns, a stationary bike is a safer choice with similar cardiovascular benefit.
 

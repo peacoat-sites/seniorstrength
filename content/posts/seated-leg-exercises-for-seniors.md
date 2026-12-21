@@ -17,7 +17,7 @@ faqs:
  - q: "Do I need any equipment to get started?"
    a: "No. Every exercise in this guide can be done with just a sturdy chair to begin with. Resistance bands (available for under $15 at most sporting goods stores) and light ankle weights are useful additions once you've built a foundation, but they're not required at the start. The chair itself is the only tool you need on day one."
  - q: "What if I feel out of breath during these exercises?"
-   a: "Mild breathlessness during exercise is normal, but you should be able to carry on a conversation. If you're gasping, stop and rest. If you experience chest discomfort, dizziness, unusual shortness of breath, or heart palpitations during exercise, stop immediately and seek medical attention. Before beginning any new exercise program, particularly if you have a heart condition, high blood pressure, or other chronic health issues, get clearance from your physician. This isn't just cautious advice for the sake of it. It genuinely matters."
+   a: "Mild breathlessness during exercise is normal, but you should be able to carry on a conversation. If you're gasping, stop and rest. If you experience chest discomfort, dizziness, unusual shortness of breath, or heart palpitations during exercise, stop immediately and seek medical attention. Before beginning any new exercise program, particularly if you have a heart condition, high blood pressure, or other chronic health issues, get clearance from your physician. This isn't just cautious advice for the sake of it. It matters."
  - q: "Can I do these exercises every day?"
    a: "Muscles need recovery time to grow stronger. Doing strength exercises every single day doesn't give your tissue time to repair and rebuild. Three times per week is the research-supported sweet spot for older adults. On the days between, gentle movement like walking, stretching, or seated range-of-motion exercises is great. But the specific strengthening sessions should have rest days built in."
 author: "Senior Strength Today Editorial Team"
@@ -95,7 +95,7 @@ After two to three weeks of basic movements, a looped [resistance band](https://
 
 **Seated Glute Squeeze with Marching**
 
-1. Sit tall and squeeze your glutes firmly. Hold for five seconds. Release. Repeat 10 times. (This sounds almost too simple, but glute activation is genuinely underworked in most people who sit a lot.)
+1. Sit tall and squeeze your glutes firmly. Hold for five seconds. Release. Repeat 10 times. (This sounds almost too simple, but glute activation is underworked in most people who sit a lot.)
 2. Then move into seated marching: lift your right knee, lower it, lift your left knee, lower it. Keep a steady rhythm for 30 seconds to one minute.
 
 **A Note on Sets and Frequency**
@@ -127,7 +127,7 @@ Joint discomfort and muscle fatigue are different things. A mild burning sensati
 
 ## Pairing Seated Exercises with Balance Work
 
-I want to address something you're probably already thinking: "If I'm exercising seated, am I actually improving my balance?" It's a great question, and honestly, directly, not much. Balance training requires challenging your balance, which by definition means you need to be upright.
+A question many readers are probably already thinking is: "If I'm exercising seated, am I actually improving my balance?" It's a great question, and the direct answer is: not much. Balance training requires challenging your balance, which by definition means you need to be upright.
 
 But here's the connection. Stronger quadriceps, hamstrings, and hip flexors directly support your ability to recover from a stumble. Studies on fall prevention consistently show that lower-body strength is one of the most modifiable risk factors for falls. Building that strength in a chair creates the foundation.
 

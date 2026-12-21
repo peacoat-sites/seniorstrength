@@ -38,7 +38,7 @@ Adults in their mid-70s can go from shuffling 10 minutes around the block to wal
 
 The "10,000 steps a day" target is everywhere. Pedometers, fitness apps, doctor's offices, all of them repeat it. The problem is that number came from a 1960s Japanese marketing campaign for a pedometer called the Manpo-kei, which translates roughly to "10,000 steps meter." It wasn't based on clinical research. It was a slogan.
 
-The actual research tells a more nuanced story. A landmark study published in JAMA Internal Medicine tracked nearly 17,000 older women and found that mortality benefits leveled off around 7,500 steps per day, with no additional benefit from more steps. For adults starting from a low baseline, even 4,000 to 5,000 steps per day produced significant health improvements. That means if you're currently walking 2,000 steps a day and you double it to 4,000, you're doing something genuinely meaningful. You don't need to triple it.
+The actual research tells a more nuanced story. A landmark study published in JAMA Internal Medicine tracked nearly 17,000 older women and found that mortality benefits leveled off around 7,500 steps per day, with no additional benefit from more steps. For adults starting from a low baseline, even 4,000 to 5,000 steps per day produced significant health improvements. That means if you're currently walking 2,000 steps a day and you double it to 4,000, you're doing something meaningful. You don't need to triple it.
 
  Many older adults are told to shoot for 10,000 steps, overdo it in week one, get sore, lose motivation, and fall back to zero. The right starting point is always where someone actually is, not where they think they should be.
 
@@ -59,7 +59,7 @@ The "somewhat breathless but can still talk" standard is called the talk test, a
 
 One thing nobody tells you: in weeks one and two, you will probably feel like you're doing nothing. That's intentional. The early weeks are about building the connective tissue, tendons and ligaments, not just cardiovascular fitness. Those tissues adapt more slowly than your muscles and heart. If you jump to 40-minute walks in week one because it "feels too easy," you'll pay for it around day 10, usually in the ankles or knees.
 
-After week 8, you're not starting over, you're expanding. At that point you can add gentle inclines, add a few minutes of interval walking (1 minute brisk, 2 minutes easy, repeat), or start layering in the strength work I'll describe below.
+After week 8, you're not starting over, you're expanding. At that point you can add gentle inclines, add a few minutes of interval walking (1 minute brisk, 2 minutes easy, repeat), or start layering in the strength work described below.
 
 ## The Surface Question Nobody Asks
 

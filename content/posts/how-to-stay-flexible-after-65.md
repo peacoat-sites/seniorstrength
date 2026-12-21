@@ -22,7 +22,7 @@ faqs:
   - q: "Should I stretch every day if I have arthritis?"
     a: "Generally yes, with modifications. Gentle range-of-motion work on arthritic joints can actually reduce stiffness and pain over time. Avoid stretching during a flare when joints are hot and acutely inflamed. Talk to your rheumatologist or physical therapist about what's appropriate for your specific joints."
   - q: "Is yoga safe for someone over 65 with osteoporosis?"
-    a: "The research here is mixed and genuinely depends on severity. Mild osteopenia is rarely a contraindication for gentle yoga. Significant osteoporosis (particularly of the spine) requires avoiding deep forward folds, aggressive spinal twists, and anything that loads the spine with flexion under force. Chair yoga is often the safest option. Get clearance from your doctor first."
+    a: "The research here is mixed and depends on severity. Mild osteopenia is rarely a contraindication for gentle yoga. Significant osteoporosis (particularly of the spine) requires avoiding deep forward folds, aggressive spinal twists, and anything that loads the spine with flexion under force. Chair yoga is often the safest option. Get clearance from your doctor first."
   - q: "What's the difference between flexibility and mobility, and does it matter?"
     a: "Practically speaking, flexibility is passive range of motion (how far a joint can move with external help), and mobility is active control through that range. For daily function, mobility matters more. Stretching builds flexibility; combining stretching with controlled strengthening builds mobility. Both matter, and most older adults need to work on both."
 ---

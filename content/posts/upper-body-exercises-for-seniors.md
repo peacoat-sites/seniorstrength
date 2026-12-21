@@ -39,7 +39,7 @@ Walk into any gym. You'll see rows of people doing chest presses and shoulder ra
 
 This imbalance matters because most of us are already anterior-dominant from decades of sitting, driving, and looking at screens. The muscles across your chest and the front of your shoulders get chronically shortened and overworked; the muscles of your upper back and rear shoulders get long and weak. Then someone hands you a pair of [dumbbells](https://www.amazon.com/s?k=adjustable+dumbbells&tag=contentportfo-20) and says "do some presses" and you've just made an existing imbalance worse.
 
-Here's my strong preference: for every pushing exercise in your program, do at least one, ideally two, pulling exercises. If you do chest press, do seated rows and face pulls. If you do an overhead press, add a band pull-apart. This ratio shift alone changes outcomes noticeably over a few months.
+A strong general guideline is to pair every pushing exercise in a program with at least one, ideally two, pulling exercises. A chest press, for example, pairs well with seated rows and face pulls. An overhead press pairs well with a band pull-apart. This ratio shift alone changes outcomes noticeably over a few months.
 
 The best pulling exercises for this population, ranked by how easy they are to learn and how much payoff they deliver:
 
@@ -47,13 +47,13 @@ The best pulling exercises for this population, ranked by how easy they are to l
 
 **Single-arm dumbbell row** is slightly more demanding because it requires core stabilization on one side. Rest one hand and same-side knee on a bench, hold a dumbbell in the opposite hand, and row it to your hip. If "bench" sounds intimidating, a sturdy kitchen table works fine. Start light, maybe 8-10 pounds, and focus on the movement quality.
 
-**Lat pulldown machine** at a gym is genuinely one of the better pieces of equipment for this population because the weight is adjustable in small increments and the movement is guided. It's not glamorous, but it works.
+**Lat pulldown machine** at a gym is one of the better pieces of equipment for this population because the weight is adjustable in small increments and the movement is guided. It's not glamorous, but it works.
 
 ## Pushing Strength: What's Worth Your Time
 
 Overhead pressing is often flagged as risky for older shoulders, and there's some truth there. If you have a history of shoulder impingement or a rotator cuff tear, strict overhead pressing can irritate things. But "can be problematic for some people" got turned into "avoid all pressing," which is overcorrection.
 
-A **wall push-up** is genuinely underrated, not as a beginner exercise you graduate from, but as a staple. Stand arm's length from a wall, place your hands slightly wider than shoulder-width, and lower your chest toward the wall with your body in a straight line. No sagging hips, no flared elbows. When this gets easy, move your hands to a counter, then to a chair back, then to the floor. It's a progressive exercise that tracks exactly where you are.
+A **wall push-up** is underrated, not as a beginner exercise to graduate from, but as a staple. Stand arm's length from a wall, place your hands slightly wider than shoulder-width, and lower your chest toward the wall with your body in a straight line. No sagging hips, no flared elbows. When this gets easy, move your hands to a counter, then to a chair back, then to the floor. It's a progressive exercise that tracks exactly where you are.
 
 The **chest press with dumbbells on a bench or floor** is a better choice than a barbell for most older adults because each arm moves independently. This matters because bilateral strength deficits (one arm meaningfully stronger than the other) are common, and a barbell lets the stronger side compensate. Dumbbells don't. Lie on the floor if a bench feels unstable, and start lighter than you think you need to.
 
@@ -93,7 +93,7 @@ Day 3: grip work + farmer's carries + one pulling exercise
 
 Rest at least one day between sessions. Start every session with 5 minutes of shoulder circles, thoracic rotations, and gentle band work to warm the joint. Cold shoulders and heavy loads are a bad combination.
 
-Progressive overload still applies after 60. You don't maintain strength by doing the same thing forever with the same weight. When 12 reps feels genuinely easy, add a small increment, maybe 2.5 pounds or one resistance band level, and build from there. The adaptation curve is slower than it was at 35, but it exists.
+Progressive overload still applies after 60. You don't maintain strength by doing the same thing forever with the same weight. When 12 reps feels easy, add a small increment, maybe 2.5 pounds or one resistance band level, and build from there. The adaptation curve is slower than it was at 35, but it exists.
 
 ---
 

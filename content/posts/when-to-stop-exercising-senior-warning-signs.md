@@ -35,7 +35,7 @@ The rest of the article explains how to sort urgent signs from slow-down signs, 
 
 ## The Warning Signs That Mean Stop Right Now
 
-Let me be direct about this category, because the research here is unambiguous and the stakes are too high for nuance.
+The research on this category is unambiguous, and the stakes are too high for nuance.
 
 Stop exercising immediately and call 911 if you experience chest pain or pressure, pain radiating to your jaw, neck, or left arm, sudden severe shortness of breath that doesn't ease when you slow down, a feeling that something is "very wrong" (that gut signal is clinically documented and worth taking seriously), sudden confusion or slurred speech, or loss of balance that comes on fast and without warning.
 
@@ -45,7 +45,7 @@ One more thing in this category: if you feel faint or actually faint during exer
 
 ## The Signals That Mean Slow Down and Pay Attention
 
-This is where the judgment calls live, and the research here is genuinely more mixed. These warning signs don't automatically mean danger, but they mean you stop the current activity and assess.
+This is where the judgment calls live, and the research here is more mixed. These warning signs don't automatically mean danger, but they mean you stop the current activity and assess.
 
 **Dizziness or lightheadedness.** This one is common and commonly dismissed. Some dizziness when you stand up quickly is postural hypotension and is fairly benign, especially if it resolves within 15 to 20 seconds. But dizziness that hits you mid-exercise, while you're already moving? That's different. If dizziness occurs during exercise, stop completely and sit down for a full two minutes. If it clears quickly and doesn't return, you might continue at a lighter intensity. If it lingers, stop for the day.
 
@@ -57,11 +57,11 @@ This is where the judgment calls live, and the research here is genuinely more m
 
 ## What "Unusual Fatigue" Actually Looks Like
 
-This one gets overlooked because fatigue sounds like something you're supposed to expect from working out. And you are, to a point. The fatigue I'm talking about is disproportionate: you're doing your normal Tuesday walk, maybe 20 minutes at a pace you've handled for months, and you feel like you're moving through concrete. Your legs are heavier than they should be. You need to rest partway through in a way that's unusual for you.
+This one gets overlooked because fatigue sounds like something you're supposed to expect from working out. And you are, to a point. The fatigue in question here is disproportionate: you're doing your normal Tuesday walk, maybe 20 minutes at a pace you've handled for months, and you feel like you're moving through concrete. Your legs are heavier than they should be. You need to rest partway through in a way that's unusual for you.
 
 Unusual fatigue often appears as a pre-event symptom in older adults, especially in the days leading up to a cardiac or vascular event. It often shows up 24 to 48 hours before more obvious symptoms. The research from the Framingham Heart Study, one of the longest-running cardiovascular studies in history, identified unexplained fatigue as an early warning indicator worth taking seriously.
 
-This doesn't mean every tired day is a cardiac warning. You might be under-sleeping, fighting a mild illness, or simply overdoing it. But if the fatigue is accompanied by anything else (slightly more breathlessness than normal, a vague feeling of unwellness), I'd call your doctor that day, not next week.
+This doesn't mean every tired day is a cardiac warning. You might be under-sleeping, fighting a mild illness, or simply overdoing it. But if the fatigue is accompanied by anything else (slightly more breathlessness than normal, a vague feeling of unwellness), it is best to call a doctor that day, not next week.
 
 Here's a comparison of fatigue types that can help you sort out what you're feeling:
 

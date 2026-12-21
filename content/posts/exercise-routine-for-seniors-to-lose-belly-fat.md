@@ -18,7 +18,7 @@ faqs:
   - q: "How long before I see belly fat results with this kind of routine?"
     a: "Most people see measurable waist reduction (at least half an inch) within 8-10 weeks of consistent resistance training plus walking. Visible changes in belly fat often take 12-16 weeks, since visceral fat loss happens before subcutaneous fat changes become obvious."
   - q: "Can I really lose belly fat without doing cardio?"
-    a: "Yes, though 'no cardio at all' isn't quite what I'd recommend. The post-meal walks count as low-intensity cardio and are genuinely effective. What doesn't work well for this goal is long, steady-state cardio as your only tool, because it doesn't build muscle and can elevate cortisol over time."
+    a: "Yes, though 'no cardio at all' isn't quite the recommendation. The post-meal walks count as low-intensity cardio and are effective. What doesn't work well for this goal is long, steady-state cardio as the only tool, because it doesn't build muscle and can elevate cortisol over time."
   - q: "Are sit-ups and crunches helping or hurting?"
     a: "Mostly neither. They build core endurance in the muscles directly under your skin, but they don't reduce the fat on top of them, and they put real compressive load on the lumbar spine. For anyone with disc issues or osteoporosis, they can be actively harmful. Dead bugs, bird dogs, and pallof presses are safer and more effective alternatives."
   - q: "Is it safe to start resistance training at 70 or older with no prior experience?"
@@ -43,7 +43,7 @@ Sleep deprivation also dumps cortisol into your system. So does skipping meals, 
 
 ## The Actual Routine (What Works)
 
-Three components. That's it. [Resistance training](/what-the-new-acsm-resistance-training-guidelines-mean-after-60/), low-intensity walking (especially after meals), and one or two short higher-intensity intervals per week if you're able. Here's how I'd structure a week for someone starting from a relatively sedentary baseline, with no major joint problems:
+Three components. That's it. [Resistance training](/what-the-new-acsm-resistance-training-guidelines-mean-after-60/), low-intensity walking (especially after meals), and one or two short higher-intensity intervals per week if you're able. Here's a sample weekly structure for someone starting from a relatively sedentary baseline, with no major joint problems:
 
 **Days 1, 3, and 5: Resistance training, 30-40 minutes**
 

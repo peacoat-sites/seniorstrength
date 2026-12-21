@@ -13,13 +13,13 @@ faqs:
  - q: "Is it safe to lift heavy weights after 70?"
    a: "For most healthy adults, yes, with appropriate progression and attention to form. A 2017 study in Medicine and Science in Sports and Exercise found that high-intensity resistance training in adults aged 74-84 was safe and produced significant strength gains. 'Heavy' should be defined relative to your current capacity, not some absolute number on the bar."
  - q: "How do I know if I'm lifting enough weight to actually see results?"
-   a: "The last two to three reps of your working sets should feel genuinely hard. If you finish a set of 12 reps and feel like you could easily do 8 more, the weight is too light to drive meaningful adaptation. Aim to leave roughly 2-3 reps 'in the tank' at the end of each set, not 10."
+   a: "The last two to three reps of your working sets should feel hard. If you finish a set of 12 reps and feel like you could easily do 8 more, the weight is too light to drive meaningful adaptation. Aim to leave roughly 2-3 reps 'in the tank' at the end of each set, not 10."
  - q: "What exercises should seniors avoid?"
    a: "Fewer than most lists suggest. Exercises to approach carefully rather than avoid outright include behind-the-neck lat pulldowns (hard on the shoulder for most people), heavy loaded spinal flexion if you have osteoporosis, and any movement where you can't yet control the weight through the full range of motion. The exercise is rarely the problem. The load and the form are."
  - q: "How long before I notice real strength improvements?"
    a: "Noticeable strength gains typically appear within 4-6 weeks of consistent training, even before visible muscle changes. Meaningful changes in body composition and functional strength tend to show up at 12-16 weeks. Anyone promising faster results is selling something."
  - q: "Do I need a trainer, or can I start on my own?"
-   a: "You can start on your own with a well-designed program, but two or three sessions with a certified trainer who has experience working with older adults is a genuinely good investment early on. Not because you need hand-holding, but because having someone watch your movement patterns and catch compensations before they become habits saves a lot of trouble later. Look for a CSCS (Certified Strength and Conditioning Specialist) or a trainer with an ACSM or NSCA credential."
+   a: "You can start on your own with a well-designed program, but two or three sessions with a certified trainer who has experience working with older adults is a good investment early on. Not because you need hand-holding, but because having someone watch your movement patterns and catch compensations before they become habits saves a lot of trouble later. Look for a CSCS (Certified Strength and Conditioning Specialist) or a trainer with an ACSM or NSCA credential."
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -38,7 +38,7 @@ The logic sounds reasonable: older joints are more vulnerable, muscles recover m
 
 Sarcopenia, the age-related loss of muscle mass, accelerates after 60 and really picks up after 70. You lose roughly 1-2% of muscle mass per year if you're sedentary, and the losses in strength run even steeper than that. The only reliable intervention that actually reverses this trend is progressive resistance training: lifting weights that challenge you, and gradually increasing that challenge over time.
 
-"Challenging" does not mean reckless. There's a meaningful difference between lifting at 70-75% of your one-rep maximum (the weight you could only lift once), which is a standard and appropriate training intensity for most healthy adults, and loading up a barbell with no regard for form. The goal is to work hard enough that the last two or three reps of a set feel genuinely difficult. Not painful. Not grinding. Difficult.
+"Challenging" does not mean reckless. There's a meaningful difference between lifting at 70-75% of your one-rep maximum (the weight you could only lift once), which is a standard and appropriate training intensity for most healthy adults, and loading up a barbell with no regard for form. The goal is to work hard enough that the last two or three reps of a set feel difficult. Not painful. Not grinding. Difficult.
 
 If you've been doing the same 5-pound dumbbell routine for six months and it feels easy, that's not a sign it's working. That's a sign it stopped working.
 
@@ -52,7 +52,7 @@ If you've been doing the same 5-pound dumbbell routine for six months and it fee
 | Upper-Body Pull | Row or lat pulldown | 2, then 3 after 2 weeks | 10-12 | Add weight after 2-3 weeks if easy by rep 8 |
 | Core | Non-crunch variation | 2, then 3 after 2 weeks | 10-12 | Add weight after 2-3 weeks if easy by rep 8 |
 
-The first two months of a new strength program serve a purpose most beginners don't expect: they're almost entirely about teaching your nervous system to recruit muscle fibers efficiently. You'll likely get stronger before you add any appreciable muscle, because your brain is learning to use what you already have. This is genuinely good news for people who think they're "too old to build muscle," because initial strength gains happen fast and don't require perfect conditions.
+The first two months of a new strength program serve a purpose most beginners don't expect: they're almost entirely about teaching your nervous system to recruit muscle fibers efficiently. You'll likely get stronger before you add any appreciable muscle, because your brain is learning to use what you already have. This is good news for people who think they're "too old to build muscle," because initial strength gains happen fast and don't require perfect conditions.
 
 A reasonable starting structure, two to three days per week on non-consecutive days, looks like this:
 
@@ -80,11 +80,11 @@ You don't need to memorize biomechanics textbooks. You need these four cues. Get
 
 The common wisdom is that machines are "safer for beginners" and free weights are for advanced lifters. The truth is messier.
 
-Machines are genuinely great for lat pulldowns, cable rows, leg press if you have knee issues that make squatting painful, and chest press if shoulder instability is a concern. They constrain your movement pattern, which can be protective when you're learning or managing an existing issue.
+Machines are great for lat pulldowns, cable rows, leg press if you have knee issues that make squatting painful, and chest press if shoulder instability is a concern. They constrain your movement pattern, which can be protective when you're learning or managing an existing issue.
 
 Free weights, specifically dumbbells, are better for most things. They require coordination and balance, which means they train the stabilizing muscles you actually use in real life. A dumbbell press is harder to execute than a machine press, but it also trains your rotator cuff and serratus anterior in ways the machine can't touch.
 
-The barbell is where I'd urge genuine caution for most people starting out after 60, not because it's inherently dangerous, but because the learning curve is steeper, the margin for error is smaller, and dumbbells get you to the same place with less technical overhead. If you eventually want to barbell squat or deadlift, hire someone qualified to teach you first. One session with a good trainer watching your form is worth more than a year of YouTube videos.
+The barbell is where caution is warranted for most people starting out after 60, not because it's inherently dangerous, but because the learning curve is steeper, the margin for error is smaller, and dumbbells get you to the same place with less technical overhead. Anyone who eventually wants to barbell squat or deadlift should hire someone qualified to teach them first. One session with a good trainer watching your form is worth more than a year of YouTube videos.
 
 ## How to Handle Pain vs. Discomfort
 
@@ -98,7 +98,7 @@ Joint pain that persists after you finish lifting and into the next day is worth
 
 A useful clinical distinction: if you can rate pain as a 3 or below on a 10-point scale during exercise, and it doesn't get worse as you continue and isn't there the next morning, it's generally within an acceptable range for someone managing a chronic condition like mild osteoarthritis. This is sometimes called the "traffic light" system and it's used in physical therapy settings. Above a 4, stop.
 
-If you're managing osteoporosis specifically, there are additional considerations around spinal flexion under load. A session or two with a physical therapist who specializes in this area is genuinely worth the cost before you start.
+If you're managing osteoporosis specifically, there are additional considerations around spinal flexion under load. A session or two with a physical therapist who specializes in this area is worth the cost before you start.
 
 ## What Doesn't Need a Section of Its Own
 

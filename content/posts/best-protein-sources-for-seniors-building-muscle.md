@@ -18,7 +18,7 @@ faqs:
  - q: "How important is protein timing around workouts?"
    a: "It matters, but it's not the emergency it's sometimes made out to be. The old idea of a 30-minute 'anabolic window' has been largely revised. What research supports is getting a solid protein-rich meal within about two hours before or after training. Post-workout, aiming for 30 to 40 grams of protein that includes leucine is a reasonable target. Total daily intake distributed evenly across meals is probably more important overall than hitting an exact minute on the clock."
  - q: "What if I have a poor appetite and can't eat this much protein?"
-   a: "This is genuinely common in older adults and worth taking seriously, not brushing off. If appetite is a persistent issue, talk to your doctor because it can be a sign of something worth investigating. Practically speaking, liquid protein sources like Greek yogurt smoothies, protein shakes, and milk-based soups are often easier to get down than solid food. Eating smaller, more frequent meals can help. Adding calorie-dense, protein-rich foods like eggs, nut butter, and cheese to meals you already enjoy is more sustainable than trying to force down extra meals."
+   a: "This is common in older adults and worth taking seriously, not brushing off. If appetite is a persistent issue, talk to your doctor because it can be a sign of something worth investigating. Practically speaking, liquid protein sources like Greek yogurt smoothies, protein shakes, and milk-based soups are often easier to get down than solid food. Eating smaller, more frequent meals can help. Adding calorie-dense, protein-rich foods like eggs, nut butter, and cheese to meals already enjoyed is more sustainable than trying to force down extra meals."
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -29,7 +29,7 @@ You're at the gym, third set of seated leg presses done, and the trainer hands y
 
 ## Why Older Adults Need More Protein Than You've Been Told
 
-The standard Recommended Dietary Allowance for protein is 0.8 grams per kilogram of body weight per day. That number surprises almost everyone. It was set to prevent deficiency, not to optimize muscle building. For a 70-year-old trying to get stronger, it's genuinely inadequate.
+The standard Recommended Dietary Allowance for protein is 0.8 grams per kilogram of body weight per day. That number surprises almost everyone. It was set to prevent deficiency, not to optimize muscle building. For a 70-year-old trying to get stronger, it's inadequate.
 
 Many people in their late 60s eat what they believe is "plenty of protein" because they've hit the RDA, with chicken salads for lunch and Greek yogurt as a snack. Yet muscle loss can still occur. Why? After about age 60, your body becomes less efficient at converting dietary protein into muscle tissue. Researchers call this anabolic resistance. Your muscles simply don't respond to protein signals the way they did at 40.
 
@@ -106,9 +106,9 @@ Total across this day: roughly 140 to 160 grams, which comfortably supports acti
 
 A lot of money is being made on supplements marketed specifically to older adults, and some of it is well-spent while some of it isn't.
 
-Whey protein is genuinely effective. It's fast-digesting, high in leucine, and has decades of research behind it. If you're struggling to hit your protein targets through food alone, a quality whey isolate or concentrate can fill the gap without excess calories. It's not magic, just convenient food in powder form.
+Whey protein is effective. It's fast-digesting, high in leucine, and has decades of research behind it. If you're struggling to hit your protein targets through food alone, a quality whey isolate or concentrate can fill the gap without excess calories. It's not magic, just convenient food in powder form.
 
-Collagen protein is where I pump the brakes. It's everywhere right now, marketed heavily to the 60-plus crowd for joints and skin. Collagen is a real and useful protein for connective tissue support, but it's not a complete protein and it's very low in leucine. Use it for joint health under medical guidance if that's your goal. Don't count it toward your muscle-building protein targets.
+Collagen protein is where caution is warranted. It's everywhere right now, marketed heavily to the 60-plus crowd for joints and skin. Collagen is a real and useful protein for connective tissue support, but it's not a complete protein and it's very low in leucine. Use it for joint health under medical guidance if that's the goal. Don't count it toward muscle-building protein targets.
 
 [Creatine monohydrate](https://www.amazon.com/s?k=creatine+monohydrate+powder&tag=contentportfo-20) is one of the most underused supplements in older adults and one of the most researched. A standard dose of 3 to 5 grams per day has been shown in multiple studies to improve strength gains and muscle mass in older adults when combined with resistance training. It's inexpensive, safe for most healthy people, and works synergistically with high-protein eating. Talk to your doctor before starting, particularly if you have kidney concerns.
 

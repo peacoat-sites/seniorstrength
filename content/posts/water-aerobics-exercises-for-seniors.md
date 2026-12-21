@@ -12,7 +12,7 @@ faqs:
  - q: "Can I do water aerobics if I can't swim?"
    a: "Yes. The vast majority of water aerobics exercises take place in standing depth water, typically chest to shoulder depth where your feet are firmly on the pool floor the entire time. Swimming ability is not required. That said, comfort in the water matters. If being in a pool at all creates anxiety, consider a few sessions with a swim instructor focused purely on water comfort before joining a fitness class."
  - q: "How does water aerobics compare to land-based exercise for building bone density?"
-   a: "This is where I want to be honest with you rather than just cheerful about water exercise. Because water significantly reduces weight-bearing load, it doesn't provide the same bone-building stimulus as walking, hiking, or resistance training on land. If osteoporosis or bone density is a concern for you, water aerobics should ideally complement weight-bearing activity rather than completely replace it. Talk with your doctor about the right balance for your specific situation."
+   a: "Water exercise has a limitation worth stating plainly. Because water significantly reduces weight-bearing load, it doesn't provide the same bone-building stimulus as walking, hiking, or resistance training on land. If osteoporosis or bone density is a concern, water aerobics should ideally complement weight-bearing activity rather than completely replace it. Talk with your doctor about the right balance for your specific situation."
  - q: "How long before I notice results?"
    a: "Most people notice improvements in how they feel during daily activities within four to six weeks of consistent training, three sessions per week. Sleep often improves within the first two weeks. Measurable strength and balance improvements typically show up in physical testing around the 8 to 12 week mark. Results vary based on starting fitness level, consistency, and individual health factors. Patience and consistency matter more than intensity at the start."
  - q: "Is it safe if I have a pacemaker or heart condition?"
@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Picture this: your doctor tells you to "stay active" after a knee replacement, a flare-up of arthritis, or a fall that shook your confidence more than it hurt your body. You want to exercise. You know you need to. But every option you can think of either hurts your joints, scares you with its fall risk, or feels like it was designed for someone thirty years younger. Then somebody mentions the pool. Maybe you dismiss it. Water aerobics sounds like gentle bobbing around with [foam noodles](https://www.amazon.com/s?k=foam+pool+noodles&tag=contentportfo-20), not a real workout. That doubt is common, and it is easy to test. Book a single easy session, move at a pace that feels comfortable, then pick up the speed of your arm and leg movements and notice how much harder the water makes you work.
 
-Here's what most people don't expect: water aerobics is genuinely one of the most effective training environments that exists for adults over 60. Not because it's easy. Because it's smart. The water doesn't just reduce impact on sore joints. It actively provides resistance in every direction, improves proprioception, and creates a forgiving environment where a stumble doesn't end in a fracture. Let's get into what actually works, how to do it safely, and why you might finally find yourself looking forward to exercise again.
+Here's what most people don't expect: water aerobics is one of the most effective training environments that exists for adults over 60. Not because it's easy. Because it's smart. The water doesn't just reduce impact on sore joints. It actively provides resistance in every direction, improves proprioception, and creates a forgiving environment where a stumble doesn't end in a fracture. What follows covers what actually works, how to do it safely, and why you might finally find yourself looking forward to exercise again.
 
 ## Why Water Is a Different Kind of Training Environment
 
@@ -41,7 +41,7 @@ Then there's buoyancy's effect on balance training. One of the biggest barriers 
 
 ## The Core Exercises Worth Your Time
 
-Not all pool exercises are created equal. Here are the movements I consistently recommend, because they target the things that matter most for functional independence: leg strength, balance, core stability, and cardiovascular endurance.
+Not all pool exercises are created equal. Here are the movements most often recommended, because they target the things that matter most for functional independence: leg strength, balance, core stability, and cardiovascular endurance.
 
 **Water Walking and High Knees**
 Don't underestimate this one. Walking forward and backward in chest-deep water forces your core to stabilize with each step and builds hip flexor strength that translates directly to stair climbing and getting up from chairs. High knees, lifting each knee to hip height while walking, add hip mobility and challenge your balance in a controlled way. Aim for 5 to 10 minutes as part of your warm-up or use it as active recovery between harder sets.
@@ -91,7 +91,7 @@ Solo training in the pool is absolutely viable if you know what you're doing. Th
 
 You don't need much. A well-fitting swimsuit that stays put during movement is essential because adjusting your suit mid-exercise breaks concentration and can affect balance. [Water shoes](https://www.amazon.com/s?k=water+shoes+for+pool&tag=contentportfo-20) are worth the modest investment: they provide grip on pool floors, protect your feet, and can help with proprioception cues for people who've lost some foot sensation.
 
-Foam noodles are provided by most pools and are genuinely useful for support and resistance. [Aquatic dumbbells](https://www.amazon.com/s?k=aquatic+dumbbells+pool&tag=contentportfo-20), those foam-covered versions that resist when you push them underwater, are a nice addition if you're ready for more upper body challenge. They're inexpensive and available at most sporting goods stores.
+Foam noodles are provided by most pools and are useful for support and resistance. [Aquatic dumbbells](https://www.amazon.com/s?k=aquatic+dumbbells+pool&tag=contentportfo-20), those foam-covered versions that resist when you push them underwater, are a nice addition if you're ready for more upper body challenge. They're inexpensive and available at most sporting goods stores.
 
 What you can skip, at least at the start: expensive hydrotherapy belts for deep water running unless your physical therapist has specifically directed you toward deep water work. For most beginners, standing-depth work delivers more than enough benefit without the added complexity.
 

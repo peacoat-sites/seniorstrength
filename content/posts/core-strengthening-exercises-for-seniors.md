@@ -18,7 +18,7 @@ faqs:
  - q: "Do I need any equipment?"
    a: "Not really, especially at the start. The foundational work (breathing, bracing, dead bugs, bird dogs, seated marching) requires nothing. A resistance band helps for the anti-rotation press and costs almost nothing. A yoga mat makes floor work more comfortable. That's about it."
  - q: "Should I work with a trainer or can I do this on my own?"
-   a: "Either can work, but having at least two or three sessions with a trainer or physical therapist who can watch your form early on is genuinely valuable. Form errors in core work are often invisible to the person doing the exercise. You might think your lower back is flat during a dead bug when it's actually arching significantly. A qualified set of eyes catches things that a mirror can't."
+   a: "Either can work, but having at least two or three sessions with a trainer or physical therapist who can watch your form early on is valuable. Form errors in core work are often invisible to the person doing the exercise. You might think your lower back is flat during a dead bug when it's actually arching significantly. A qualified set of eyes catches things that a mirror can't."
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -41,7 +41,7 @@ Then there's the fall problem. The CDC reports that one in four Americans over 6
 
 ## The Foundation: Breathing and Bracing
 
-Breathing doesn't sound like an exercise. Bear with me.
+Breathing doesn't sound like an exercise, but it is the foundation of core work.
 
 A huge percentage of older adults have a dysfunctional breathing pattern where the chest rises before the belly expands. This basically means the diaphragm isn't descending properly and the deep core system never gets the pressure signal it needs to activate. Before you do a single plank, spend two weeks just relearning how to breathe into your belly, into your sides, and then feel the gentle outward pressure around your whole midsection as you exhale slowly.
 
@@ -97,7 +97,7 @@ Three days a week of dedicated core work is plenty for most people, with at leas
 
 Progress slowly. The research on older adult motor learning, including a useful review from *Physical Therapy* journal in 2020, suggests that neurological adaptation in this population is absolutely possible but tends to happen over a longer timeline than in younger adults. Expect to spend 4 to 6 weeks on foundational movements before the patterns become automatic.
 
-If you've had a recent back surgery, a compression fracture, significant osteoporosis, or any history of spinal instability, please work with a physical therapist before starting any of this. Some of these exercises genuinely require modification in those situations, and the right starting point looks very different.
+If you've had a recent back surgery, a compression fracture, significant osteoporosis, or any history of spinal instability, please work with a physical therapist before starting any of this. Some of these exercises require modification in those situations, and the right starting point looks very different.
 
 ---
 

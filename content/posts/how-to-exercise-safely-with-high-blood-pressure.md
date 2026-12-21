@@ -18,7 +18,7 @@ faqs:
   - q: "What blood pressure reading means I should skip my workout?"
     a: "Resting blood pressure of 180/110 mmHg or above is a hard stop. Don't exercise, and contact your doctor that day. At 160-179/100-109, stick to easy walking only and get your medication reviewed."
   - q: "Is walking enough to actually lower blood pressure?"
-    a: "Yes, genuinely. Brisk walking 30 minutes a day, five days a week consistently produces systolic reductions of 4-9 mmHg in most people with hypertension. It's one of the best-studied interventions we have, and the compliance rate is better than almost any other modality."
+    a: "Yes. Brisk walking 30 minutes a day, five days a week consistently produces systolic reductions of 4-9 mmHg in most people with hypertension. It's one of the best-studied interventions available, and the compliance rate is better than almost any other modality."
   - q: "Can I lift weights if I have high blood pressure?"
     a: "Yes, with modifications. Use moderate loads (aim for 12-20 reps rather than low-rep heavy sets), exhale on the exertion phase, and don't hold your breath. Avoid maximal-effort lifting and extended isometric holds. Done correctly, resistance training produces modest but real BP reductions."
   - q: "Should I check my blood pressure before every workout?"
@@ -47,13 +47,13 @@ So the goal isn't avoiding blood pressure increases during exercise. It's contro
 
 ## The Hierarchy of Exercise Types
 
-Not all exercise is created equal here, so let me rank them plainly.
+Not all exercise is created equal here, so a plain ranking follows.
 
 **Best: Moderate aerobic activity.** Walking, cycling, swimming, water aerobics, dancing. These produce the sustained BP-lowering adaptations shown in the research, and the temporary spikes are manageable. Aim for 150 minutes per week at moderate intensity. If you're using a [heart rate monitor](https://www.amazon.com/s?k=heart+rate+monitor+watch&tag=contentportfo-20), that's roughly 50-70% of your max HR, or a rate of perceived exertion (RPE) of 5-6 out of 10 (the "I can still hold a conversation" test).
 
 **Good, with modifications: Resistance training.** Strength training done correctly, meaning moderate loads, controlled breathing, and no breath-holding, doesn't significantly elevate resting BP and can improve metabolic factors that help manage hypertension long-term. The key is lighter loads (think 12-20 reps per set rather than 4-6) and exhaling on the exertion phase. A 2016 meta-analysis in the *Journal of Human Hypertension* found that dynamic resistance training reduced resting systolic BP by about 1.8 mmHg and diastolic by 3.2 mmHg. Modest, but real.
 
-**Avoid or modify: Isometric exercises.** This is the one most trainers don't flag clearly enough. Static holds, wall sits, planks held for extended periods, any exercise where you're contracting muscle without movement, produce disproportionate BP spikes compared to dynamic exercise. Counterintuitive, right? A plank feels easier than a squat. But the sustained muscular contraction compresses blood vessels and drives pressure up. I'm not saying never do a plank. I'm saying if you're going to hold one, keep it under 20 seconds per set and monitor how you feel.
+**Avoid or modify: Isometric exercises.** This is the one most trainers don't flag clearly enough. Static holds, wall sits, planks held for extended periods, any exercise where you're contracting muscle without movement, produce disproportionate BP spikes compared to dynamic exercise. Counterintuitive, right? A plank feels easier than a squat. But the sustained muscular contraction compresses blood vessels and drives pressure up. This does not mean planks are off limits. It means that anyone holding one should keep it under 20 seconds per set and monitor how they feel.
 
 **Avoid: Very heavy maximal lifting.** One-rep maxes, competitive powerlifting-style training, and anything where the Valsalva maneuver is the default breathing pattern. This one's pretty straightforward.
 

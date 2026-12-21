@@ -21,7 +21,7 @@ faqs:
  - q: "Can these exercises really improve balance, or is balance just something you lose with age?"
    a: "Balance absolutely improves with training at any age. It's a skill with a physical component (strength, ankle mobility, proprioception) and a neurological component (how quickly your brain processes position signals). Both respond to practice. The neurological side especially benefits from consistent repetition of balance challenges. You won't restore the balance of a 30-year-old, but you can make meaningful, measurable improvements."
  - q: "My doctor said to 'stay active' but didn't give me specifics. Where do I start?"
-   a: "A physical therapist evaluation is genuinely the best starting point if you have significant mobility limitations, a history of falls, or multiple chronic conditions. One to three sessions to establish a baseline and get a personalized program is money well spent. If that's not accessible, chair stands, seated leg exercises, and supported standing balance work done at low intensity five days a week is a safe and reasonable place to begin."
+   a: "A physical therapist evaluation is the best starting point if you have significant mobility limitations, a history of falls, or multiple chronic conditions. One to three sessions to establish a baseline and get a personalized program is money well spent. If that's not accessible, chair stands, seated leg exercises, and supported standing balance work done at low intensity five days a week is a safe and reasonable place to begin."
  - q: "What's the difference between a resistance band and a resistance tube, and which is better for seniors?"
    a: "Resistance bands are flat loops or strips; tubes have handles. For seated and floor-based work, flat bands are generally easier to manage and less likely to snap back painfully if grip slips. TheraBand is the most widely used brand in clinical settings, and their color-coded resistance system (yellow is lightest, progressing through red, green, blue) makes it easy to track progress. Start with yellow or red regardless of how strong you feel."
 lastmod: 2026-12-14T16:00:00Z
@@ -83,7 +83,7 @@ Start with ten reps. When you can do three sets of fifteen without the wall feel
 
 **Counter-supported single-leg stand**
 
-Both hands lightly on the counter. Shift weight slowly onto one foot and lift the other foot just an inch off the ground. Hold for ten seconds. Switch sides. This is the foundation of balance training. It sounds almost laughably easy. Try it with your eyes closed for two seconds and tell me how it goes.
+Both hands lightly on the counter. Shift weight slowly onto one foot and lift the other foot just an inch off the ground. Hold for ten seconds. Switch sides. This is the foundation of balance training. It sounds almost laughably easy. Try it with eyes closed for two seconds and notice how it goes.
 
 People with inner ear issues (very common in adults over 65) may find this disproportionately hard on certain days. That's not a failure. It's information. If balance feels dramatically worse than usual, it's worth mentioning to a doctor.
 
@@ -105,7 +105,7 @@ Here is a simple rule: if pain during exercise is a 3 or less on a 1-10 scale an
 
 ## Breathing and Effort: The Overlooked Variable
 
-Many people who have been sedentary for years develop the habit of holding their breath during any physical effort. It's very common. And it spikes blood pressure in a way that's genuinely problematic for anyone with cardiovascular concerns. A quick check: if you can't talk or count out loud during a set, you are probably holding your breath.
+Many people who have been sedentary for years develop the habit of holding their breath during any physical effort. It's very common. And it spikes blood pressure in a way that's problematic for anyone with cardiovascular concerns. A quick check: if you can't talk or count out loud during a set, you are probably holding your breath.
 
 The fix is simple but requires attention: exhale on the effort. When you push up from the chair, breathe out. When you do the hard part of a heel raise, breathe out. In through the nose on the easy part, out through the mouth on the hard part. It takes about two weeks of conscious practice before it starts to feel natural.
 

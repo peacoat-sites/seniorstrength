@@ -55,7 +55,7 @@ The hip stabilizers matter for a different reason. The gluteus medius, the muscl
 
 The three interventions with the strongest evidence base are progressive balance training, ankle and hip strengthening, and gait retraining. Physical therapy is the gold standard for putting all three together, and anyone who has never had a formal balance assessment is encouraged to get one before going the DIY route.
 
-That said, I understand not everyone has easy access to PT, and copays add up fast. So let me give you a real starting point.
+That said, not everyone has easy access to PT, and copays add up fast. Here is a real starting point.
 
 **The exercises worth doing daily:**
 
@@ -75,7 +75,7 @@ This list won't fix everything for everyone. If you have peripheral neuropathy, 
 
 Many people wonder whether they should get a cane, a walking pole, or some kind of balance aid. The honest answer is that it depends on your strength, your balance, and where you walk. A physical therapist or physician can match the aid to your situation, and it is worth asking for that assessment before you buy anything.
 
-A cane used correctly can reduce the load on a weak hip and genuinely improve stability. A cane used as a crutch, leaned on heavily with a shortened stride, can actually accelerate weakness by offloading the muscles you need to strengthen.
+A cane used correctly can reduce the load on a weak hip and improve stability. A cane used as a crutch, leaned on heavily with a shortened stride, can actually accelerate weakness by offloading the muscles you need to strengthen.
 
 [Nordic walking poles](https://www.amazon.com/s?k=nordic+walking+poles+adjustable&tag=contentportfo-20) (two poles, used like cross-country ski poles) are interesting because the research on them is more promising than most people expect. A 2022 study in *Gait & Posture* found that Nordic walking significantly improved walking speed and reduced postural sway in adults over 65, with effect sizes comparable to some supervised exercise programs. They also engage the upper body and core in ways a standard cane doesn't. Leki makes a solid adjustable set for around $70-$90 that holds up well.
 

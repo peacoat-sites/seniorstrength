@@ -45,7 +45,7 @@ The biomechanics explain why. Ankle weights add distal load, which is the worst 
 
 ## Where Ankle Weights Actually Help (and Where They Don't)
 
-The situations where I'd confidently recommend ankle weights for older adults are narrower than most YouTube videos suggest, but they're real.
+The situations where ankle weights are a confident recommendation for older adults are narrower than most YouTube videos suggest, but they're real.
 
 **Seated or supine leg exercises.** Seated knee extensions, lying straight-leg raises, clamshells done on your side with the cuff on: these are excellent applications. You're not fighting gravity in a standing position, your base of support is stable, and you're loading the target muscles directly. A 2023 study in Geriatrics & Gerontology International found that eight weeks of seated ankle-weight exercises (1-2 lbs, three times weekly) produced measurable hip flexor and quadriceps strength gains in adults aged 68-79. The average improvement in sit-to-stand speed was 12%, which is clinically meaningful for fall prevention.
 
@@ -75,7 +75,7 @@ One thing product pages rarely mention: the velcro on cheap cuffs can wear out f
 
 ## Medical Conditions That Change the Calculus
 
-Osteoporosis and ankle weights make for an uncomfortable combination. Not because cuffs directly stress bone, but because they increase fall risk in standing exercises, and falls with osteoporosis mean a different injury profile entirely. If you have a T-score below -2.5, I'd strongly encourage getting clearance from your doctor before adding any distal loading in a standing position.
+Osteoporosis and ankle weights make for an uncomfortable combination. Not because cuffs directly stress bone, but because they increase fall risk in standing exercises, and falls with osteoporosis mean a different injury profile entirely. With a T-score below -2.5, getting clearance from a doctor is strongly encouraged before adding any distal loading in a standing position.
 
 Hip replacement history is the other major flag. The specific movement restrictions after total hip arthroplasty vary by surgical approach (anterior vs. posterior), but most surgeons maintain restrictions for 6-12 weeks, and some activities carry ongoing caution. Adding external resistance at the ankle during the healing period changes the torque through that hip joint. Your surgical team should weigh in, full stop.
 
@@ -85,7 +85,7 @@ Peripheral neuropathy deserves mention too. If your proprioception is already co
 
 If you're cleared to try ankle weights, here's what actually works:
 
-Start with 0.5-1 lb and spend at least two weeks there before considering an increase. I know that feels too light. It is too light, eventually. But you're not just building muscle; you're teaching your neuromuscular system to fire correctly under new conditions, and that takes a few weeks regardless of your strength level.
+Start with 0.5-1 lb and spend at least two weeks there before considering an increase. That often feels too light. It is too light, eventually. But you're not just building muscle; you're teaching your neuromuscular system to fire correctly under new conditions, and that takes a few weeks regardless of your strength level.
 
 Do your ankle-weight exercises at the beginning of your session, not the end. Tired muscles make sloppy form, and sloppy form is where injuries live.
 

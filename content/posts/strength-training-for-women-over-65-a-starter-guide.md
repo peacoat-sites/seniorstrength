@@ -98,7 +98,7 @@ Safety is the top priority when strength training at any age, but especially as 
 * **Stay hydrated:** Drink water before, during, and after exercise. Older adults are more susceptible to dehydration during physical activity.
 * **Wear [supportive shoes](https://www.amazon.com/s?k=supportive+shoes+women&tag=contentportfo-20):** Good footwear with a firm sole and ankle support helps prevent falls during standing exercises.
 
-Progress in strength training is rarely dramatic week to week. Over months, the changes are genuinely transformative. Trust the process and be patient with yourself.
+Progress in strength training is rarely dramatic week to week. Over months, the changes are transformative. Trust the process and be patient with yourself.
 
 ## Your Stronger Chapter Starts Now
 

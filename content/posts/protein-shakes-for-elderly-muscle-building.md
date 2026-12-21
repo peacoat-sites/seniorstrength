@@ -31,7 +31,7 @@ After 65, your body loses muscle roughly three times faster than it did in your 
 
 That's not a scare tactic. That's the actual rate. A landmark paper published in the *Journal of Cachexia, Sarcopenia and Muscle* put the average muscle loss in adults over 60 at around 1 to 2 percent per year, but for many people who are sedentary or undereating protein, the rate climbs considerably higher. And here's the part that catches most people off guard: the muscle you lose in your 60s and 70s directly affects your balance, your bone density, and your ability to recover from illness. This isn't about vanity. It's about staying independent.
 
-You might be wondering whether protein shakes can actually do anything meaningful about this, or whether they're just expensive flavored powder sold to people who are worried. That's a fair question, and I want to give you a real answer, not a sales pitch.
+You might be wondering whether protein shakes can actually do anything meaningful about this, or whether they're just expensive flavored powder sold to people who are worried. That's a fair question, and it deserves a real answer, not a sales pitch.
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Adults over 60 need roughly 1.2–1.6g of protein per kg of bodyweight daily, significantly more than standard guidelines suggest.</li><li>Timing matters: consuming 25–40g of protein within 2 hours post-exercise meaningfully improves muscle protein synthesis in older adults.</li><li>Whey protein outperforms plant-based options for muscle building in older adults due to its leucine content and digestibility.</li><li>Most seniors are undereating protein by 30–40%, making supplementation genuinely useful, not just a marketing gimmick.</li><li>Kidney concerns from high protein intake are largely overstated for people without pre-existing kidney disease, per current nephrology research.</li></ul></div>
 
@@ -41,15 +41,15 @@ The official Recommended Dietary Allowance of 0.8 grams of protein per kilogram 
 
 The research has shifted decisively on this. A 2017 study in the *American Journal of Clinical Nutrition* (Bauer et al.) and subsequent work from the PROT-AGE Study Group recommend 1.2 to 1.6 grams per kilogram per day for healthy older adults, and up to 2.0 grams per kilogram for those dealing with illness or recovering from surgery. For a 160-pound (73 kg) person, that's roughly 88 to 117 grams of protein daily, sometimes more.
 
-Most older adults aren't close to hitting those numbers. A National Health and Nutrition Examination Survey analysis found that approximately 46% of adults over 70 consume less than the already-conservative 0.8g/kg recommendation. When you factor in reduced appetite (which is genuinely common with aging), difficulties chewing, and the simple fact that cooking a full protein-rich meal three times a day takes energy, you start to understand why supplementation isn't just a convenience. It fills a real gap.
+Most older adults aren't close to hitting those numbers. A National Health and Nutrition Examination Survey analysis found that approximately 46% of adults over 70 consume less than the already-conservative 0.8g/kg recommendation. When reduced appetite (which is common with aging), difficulties chewing, and the simple fact that cooking a full protein-rich meal three times a day takes energy are factored in, it becomes clear why supplementation isn't just a convenience. It fills a real gap.
 
 There's also a biological wrinkle called "anabolic resistance." Older muscle tissue doesn't respond to protein as efficiently as younger muscle does. You need more protein to trigger the same muscle-building response. This is well documented, and it's the main reason a 65-year-old can't simply follow the same nutrition plan as a 35-year-old at the gym.
 
 ## What the Shakes Actually Do (and Don't Do)
 
-I want to be clear about something: protein shakes don't build muscle by themselves. Without resistance exercise, you can drink protein all day and you'll mostly just be creating expensive urine. The combination of resistance training and adequate protein intake is what drives muscle protein synthesis in older adults. The shake is the building material. Exercise is the construction crew.
+It is worth being clear about something: protein shakes don't build muscle by themselves. Without resistance exercise, you can drink protein all day and you'll mostly just be creating expensive urine. The combination of resistance training and adequate protein intake is what drives muscle protein synthesis in older adults. The shake is the building material. Exercise is the construction crew.
 
-That said, shakes are genuinely useful tools for a few specific reasons.
+That said, shakes are useful tools for a few specific reasons.
 
 Older adults often experience early satiety, meaning feeling full faster. A 30-gram protein shake takes about two minutes to drink, while getting the same protein from food might require eating 5 ounces of chicken breast. For those with a smaller appetite, meeting protein targets through solid food alone can be difficult, making protein shakes a practical option.
 
@@ -84,7 +84,7 @@ A practical starting point is to calculate a simple daily target based on your b
 
 A few practical specifics worth knowing:
 
-Mixing whey into hot liquids (like oatmeal or soup) can cause it to clump badly. Cold water or milk works far better. And if you're mixing with milk rather than water, add roughly 8 grams of protein to your serving count from the milk itself, which genuinely matters if you're being precise.
+Mixing whey into hot liquids (like oatmeal or soup) can cause it to clump badly. Cold water or milk works far better. And if you're mixing with milk rather than water, add roughly 8 grams of protein to your serving count from the milk itself, which matters if you're being precise.
 
 Some people over 65 experience GI discomfort from whey concentrate, particularly if they have any lactose sensitivity. The fix is usually switching to whey isolate (most of the lactose is removed during processing) or a high-quality pea-rice blend. Orgain Organic Protein is a decent plant-based option around $1.30 per serving; for whey, Momentous Essential Whey Protein and Thorne Whey Protein are both third-party tested, which matters if you're taking other medications and want to be careful about what's in your supplements.
 

@@ -22,7 +22,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 If you're waking up with a stiff lower back, you're in good company. Millions of seniors deal with this every single day, and it's frustrating enough that getting dressed or walking to the kitchen starts to feel like work. The encouraging part: stretches that actually work exist, and they're simple, gentle, and don't require a gym.
 
-You don't need special equipment or even much time. Fifteen minutes a day, done consistently, can genuinely reduce pain and get you back to doing what you care about.
+You don't need special equipment or even much time. Fifteen minutes a day, done consistently, can reduce pain and get you back to doing what you care about.
 
 ## Why Lower Back Pain Is So Common in Seniors
 
@@ -133,7 +133,7 @@ Add these to your routine:
 
 Small daily choices compound. A little effort in each area creates real cumulative effects on your comfort and quality of life.
 
-You've already taken the hardest step by learning about stretching and back care. With patience, consistency, and a positive mindset, relief is genuinely within reach. Your most comfortable days are still coming.
+You've already taken the hardest step by learning about stretching and back care. With patience, consistency, and a positive mindset, relief is within reach. Your most comfortable days are still coming.
 
 ---
 
