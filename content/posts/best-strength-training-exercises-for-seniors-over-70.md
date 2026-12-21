@@ -1,9 +1,9 @@
 ---
 title: "7 Best Strength Exercises for Seniors Over 70"
 date: 2026-07-08T21:09:40.947236+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-21T16:00:00Z
 draft: false
-description: "Build muscle, improve balance, and stay independent with these safe and effective strength training exercises designed specifically for adults over 70."
+description: "The best exercises for seniors over 70: goblet squat, row, step-up, hip hinge, push-up and farmer's carry, done 2 to 3 days a week."
 image: "/img/heroes/6922175.jpg"
 categories: ["Strength Training"]
 tags: ["strength training", "balance training"]
@@ -24,6 +24,8 @@ faqs:
     a: "Pain during exercise (not muscle fatigue, but actual joint pain) is a signal to stop and reassess, not push through. Often the fix is a modification in range of motion, grip, or stance rather than eliminating the exercise entirely. A physical therapist is the right person to help you figure out whether pain is structural, inflammatory, or a movement pattern issue."
   - q: "Can I do this at home without a gym membership?"
     a: "Absolutely. A set of adjustable dumbbells (the Bowflex SelectTech 552s run around $350 to $400 and go from 5 to 52 pounds), a resistance band set, and a sturdy chair are enough to run a solid program indefinitely. A gym gives you more variety and access to machines that can be helpful for people with certain limitations, but it's not a requirement."
+  - q: "Are these exercises also the best for men over 70?"
+    a: "Yes. The program is not split by sex, because the same movements (squat, row, step-up, hinge, push-up, carry) build real-world strength in older adults generally. Starting weights should match current ability and increase gradually, and anyone with joint problems or a recent injury should get guidance from a physical therapist."
 ---
 
 Most people 70 or older start strength training carrying one of two things: fear or frustration. Sometimes both. Fear that lifting anything heavier than a grocery bag will hurt them. Frustration that everything they've tried either felt pointless or left them sore in the wrong ways. You might be wondering right now whether strength training is even safe for you at this stage, or whether it's already too late to make real gains. That second thought deserves an answer first, because it's the one that does the most damage.
@@ -31,6 +33,25 @@ Most people 70 or older start strength training carrying one of two things: fear
 It's not too late. Not even close.
 
 Research published in the Journal of Strength and Conditioning Research has consistently shown that adults in their 70s and 80s can increase muscle strength by 25 to 30 percent over 12 weeks of progressive resistance training.
+
+## What are the best exercises for seniors over 70?
+
+The best exercises for seniors over 70 are the basic strength movements: squatting, pulling, stepping, hinging, pushing, and carrying. Done two to three days a week with good form, they build the strength that protects against falls and supports independence.
+
+Here is each movement and an easy way to start:
+
+| Movement | Exercise | Typical starting point |
+|---|---|---|
+| Squat | Goblet squat | 10 lbs, 2 sets of 8 |
+| Pull | Seated or resistance band row | Light band, 2 sets of 10 |
+| Step | Step-up | Bodyweight, 2 sets of 8 per leg |
+| Hinge | Romanian deadlift | 10 to 15 lbs, 2 sets of 8 |
+| Push | Wall or floor push-up | Wall, 2 sets of 8 |
+| Carry | Farmer's carry | 10 lbs in each hand, 30 feet |
+
+Leave at least one full rest day between sessions. Once the last few reps stop feeling hard, add a small amount of weight or an extra set. Adding balance work, such as slow single-leg movements or heel-to-toe walking, makes the program more complete.
+
+These starting points are ranges, not rules. With arthritis, osteoporosis, a joint replacement, or a recent injury, a physical therapist can help set safe loads, at least at first.
 
 ## Why Most "Senior Exercise" Programs Sell You Short
 
