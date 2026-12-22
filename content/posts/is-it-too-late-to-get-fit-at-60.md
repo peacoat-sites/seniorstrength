@@ -3,7 +3,8 @@ title: "Getting Fit at 60: It's Never Too Late to Start"
 date: 2026-12-18T23:34:53.732353+00:00
 draft: false
 description: "Discover how to safely build strength and fitness at 60. Learn realistic goals, effective workouts, and what to expect when starting an exercise routine."
-image: ""
+image: "/img/heroes/6815694.jpg"
+image_alt: "Older adults stretching in a modern gym studio during fitness class together"
 categories: ["Strength Training"]
 tags: ["strength training", "exercise guidelines", "home workouts"]
 author: "Senior Strength Today Editorial Team"

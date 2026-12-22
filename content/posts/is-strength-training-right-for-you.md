@@ -10,6 +10,8 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-07
+image: "/img/heroes/8899548.jpg"
+image_alt: "Older man in blue shirt lifting dumbbells indoors for strength training exercise"
 ---
 Strength training is one of the most powerful things you can do for your body as you get older. It helps you stay steady on your feet, carry groceries without strain, get up from a chair with ease, and keep doing the things you love for years to come. And the best part? It's never too late to start.
 

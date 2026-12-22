@@ -3,7 +3,8 @@ title: "Why Knees Hurt at Night: Common Causes and Relief"
 date: 2026-12-15T15:02:48.430203+00:00
 draft: false
 description: "Discover why knee pain worsens at night and what you can do about it. Learn common causes and practical solutions for better sleep."
-image: ""
+image: "/img/heroes/7298669.jpg"
+image_alt: "Runner holding legs outdoors after exercise, showing muscle fatigue or injury"
 categories: ["Pain Relief"]
 tags: ["knee health", "joint pain"]
 author: "Senior Strength Today Editorial Team"

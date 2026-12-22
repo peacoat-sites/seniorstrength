@@ -3,7 +3,8 @@ title: "Stretching Exercises for Stiff Hips: 5 Moves That Work"
 date: 2026-12-17T01:33:19.896081+00:00
 draft: false
 description: "Relieve tight hips with targeted stretches. These 5 exercises improve flexibility, reduce pain, and restore your range of motion quickly."
-image: ""
+image: "/img/heroes/7500035.jpg"
+image_alt: "Mature woman performing seated forward bend stretch on yoga mat in bright studio"
 categories: ["Fall Prevention"]
 tags: ["stretching", "flexibility", "mobility limitations", "joint pain"]
 author: "Senior Strength Today Editorial Team"
