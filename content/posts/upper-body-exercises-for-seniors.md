@@ -53,6 +53,8 @@ The best pulling exercises for this population, ranked by how easy they are to l
 
 Overhead pressing is often flagged as risky for older shoulders, and there's some truth there. If you have a history of shoulder impingement or a rotator cuff tear, strict overhead pressing can irritate things. But "can be problematic for some people" got turned into "avoid all pressing," which is overcorrection.
 
+![An older woman holding a push up position on a mat](/img/heroes/z2-upper-body-exercises-for-seniors.jpg)
+
 A **wall push-up** is underrated, not as a beginner exercise to graduate from, but as a staple. Stand arm's length from a wall, place your hands slightly wider than shoulder-width, and lower your chest toward the wall with your body in a straight line. No sagging hips, no flared elbows. When this gets easy, move your hands to a counter, then to a chair back, then to the floor. It's a progressive exercise that tracks exactly where you are.
 
 The **chest press with dumbbells on a bench or floor** is a better choice than a barbell for most older adults because each arm moves independently. This matters because bilateral strength deficits (one arm meaningfully stronger than the other) are common, and a barbell lets the stronger side compensate. Dumbbells don't. Lie on the floor if a bench feels unstable, and start lighter than you think you need to.

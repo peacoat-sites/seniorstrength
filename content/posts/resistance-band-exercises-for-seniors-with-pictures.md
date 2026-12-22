@@ -48,6 +48,8 @@ Seated options like the row, leg press, and chest press can be done from a sturd
 
 [Resistance bands](https://www.amazon.com/s?k=resistance+bands+for+seniors&tag=contentportfo-20) work by creating tension your muscles have to push or pull against. Unlike dumbbells or barbells, the resistance increases gradually as you stretch the band, meaning there's no sudden jolt of weight that can strain a joint.
 
+![An older man stretching a resistance band across his shoulders](/img/heroes/z2-resistance-band-exercises-for-seniors-with-pictures.jpg)
+
 This makes them ideal for older adults dealing with arthritis, osteoporosis, or recovering from an injury. Regular resistance training improves balance, reduces fall risk, and helps manage blood sugar and blood pressure.
 
 Here's what makes resistance bands stand out for seniors:

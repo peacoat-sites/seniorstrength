@@ -58,6 +58,8 @@ That's it. No balance board, no foam mat, no Bosu ball. Those can come later if 
 
 These are ranked by difficulty and by what they train, starting with the ones that give the most return for the least risk.
 
+![An older woman standing on one leg beside a sturdy chair, one hand resting on its back](/img/heroes/z2-best-balance-exercises-for-elderly-at-home.jpg)
+
 **Heel-to-Toe Walking (Tandem Walk)**
 
 Walk a straight line, placing your heel directly in front of the toes of the back foot, like you're walking a tightrope. Ten steps forward, turn carefully, ten steps back. Do two or three passes.

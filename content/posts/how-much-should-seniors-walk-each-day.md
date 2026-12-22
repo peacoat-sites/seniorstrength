@@ -36,6 +36,8 @@ For someone recovering from knee replacement surgery, hitting 8,000 steps in wee
 
 Steps are a useful proxy, but they don't capture intensity. Ten minutes of flat sidewalk strolling is not the same as ten minutes walking uphill, and your body knows the difference even if your step counter doesn't. Research from the University of Massachusetts Amherst, using cadence tracking, found that walking at 100 steps per minute or faster corresponds to moderate intensity for most adults. That's a pace where you can still talk but you're working a little.
 
+![An older couple walking side by side on a park path with trees](/img/heroes/z2-how-much-should-seniors-walk-each-day.jpg)
+
 If you use a [fitness tracker](https://www.amazon.com/s?k=fitness+tracker+for+seniors&tag=contentportfo-20), check cadence alongside total steps. Someone with 9,000 daily steps walked entirely at under 70 steps per minute (a slow amble) could see cardiovascular gains by increasing pace for just 20 minutes of the walk, without raising total step count.
 
 Step counters also miss swimming, cycling, and strength training entirely. If you're doing two days of resistance training per week, which is arguably more important for fall prevention than walking mileage, those sessions don't show up in your daily step total at all.

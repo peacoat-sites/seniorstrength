@@ -32,6 +32,8 @@ This simple movement challenges your balance system in a gentle but highly effec
 
 Balance naturally declines as we age. Changes in inner ear function, muscle strength, vision, and joint flexibility all contribute to less stability on our feet.
 
+![Blue and orange sneakers walking along a line](/img/heroes/z2-heel-to-toe-walking-the-best-balance-exercise-for-seniors.jpg)
+
 Falls are the leading cause of injury among adults over 65, according to the Centers for Disease Control and Prevention. Even one fall can lead to a broken bone, reduced independence, or a fear of moving freely, which can make balance even worse over time.
 
 The encouraging truth is that balance is trainable. Just like strength or flexibility, your balance can improve with consistent, targeted practice.

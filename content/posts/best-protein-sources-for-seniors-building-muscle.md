@@ -68,6 +68,8 @@ Not all protein is created equal. What you're looking for is high leucine conten
 
 This table is designed for quick reference when you're planning meals. All values are approximate and can vary by brand, preparation, and cut.
 
+![A plate with salmon, eggs, beans and yogurt beside a dumbbell](/img/heroes/z2-best-protein-sources-for-seniors-building-muscle.jpg)
+
 | Food | Serving Size | Protein (g) | Leucine (g) | Notes |
 |---|---|---|---|---
 | Whole eggs | 2 large | 12 | ~1.1 | High bioavailability; cook thoroughly |

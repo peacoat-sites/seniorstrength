@@ -47,6 +47,8 @@ A huge percentage of older adults have a dysfunctional breathing pattern where t
 
 The technique you're working toward is called an "abdominal brace." Not a suck-in. A brace, like you're about to absorb a light punch. Think about gently tensing every muscle around your midsection simultaneously, about 30 to 40 percent of your maximum effort. That's the baseline activation you want to learn before everything else.
 
+![An older man lying on his back on an exercise mat](/img/heroes/z2-core-strengthening-exercises-for-seniors.jpg)
+
 Here's the practice: lie on your back, knees bent, feet flat. Breathe in through your nose. On the exhale, brace gently and hold for 5 seconds while continuing to breathe normally. That combination, bracing while still breathing, is where a lot of people struggle at first. It takes a few sessions before it feels natural, and that's okay. Once you can do it lying down, practice it seated, then standing.
 
 This isn't just warmup fluff. A 2018 paper in the *Journal of Strength and Conditioning Research* found that proper bracing technique significantly improves force transfer and spinal stability during loaded movements. If you're skipping this step and jumping straight to planks, you're missing the part that actually makes the planks do something useful.

@@ -43,6 +43,8 @@ Then there's buoyancy's effect on balance training. One of the biggest barriers 
 
 Not all pool exercises are created equal. Here are the movements most often recommended, because they target the things that matter most for functional independence: leg strength, balance, core stability, and cardiovascular endurance.
 
+![Older women in a swimming pool lifting foam dumbbells overhead](/img/heroes/z2-water-aerobics-exercises-for-seniors.jpg)
+
 **Water Walking and High Knees**
 Don't underestimate this one. Walking forward and backward in chest-deep water forces your core to stabilize with each step and builds hip flexor strength that translates directly to stair climbing and getting up from chairs. High knees, lifting each knee to hip height while walking, add hip mobility and challenge your balance in a controlled way. Aim for 5 to 10 minutes as part of your warm-up or use it as active recovery between harder sets.
 

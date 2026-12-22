@@ -54,6 +54,8 @@ Some women who've done water aerobics for years find they still can't get up fro
 
 You don't need to work out every day. In fact, for most women in this age group, that's counterproductive. Recovery takes longer at 65 than at 40, and overtraining becomes a real problem even at lower intensities.
 
+![An older woman holding a light dumbbell in each hand in front of a calendar with check marks](/img/heroes/z2-best-exercise-routine-for-65-year-old-woman.jpg)
+
 A recommended starting point is four days per week: two strength days, one dedicated balance and mobility day, and one longer cardio session. The other three days are rest, light walking, or gentle stretching, whatever feels good.
 
 **Strength days (two per week, with at least one rest day between them)**

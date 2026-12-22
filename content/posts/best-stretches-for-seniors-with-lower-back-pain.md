@@ -34,6 +34,8 @@ A common misconception is that rest alone solves the problem. Movement is. Gentl
 
 Photo by [Ahmet Kurt](https://unsplash.com/@ahmetkurt?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
 
+![An older man seated on a chair with a hand on his lower back](/img/heroes/z2-best-stretches-for-seniors-with-lower-back-pain.jpg)
+
 Talk to your doctor first, especially if you've got a diagnosed back condition. It takes five minutes and it's worth it.
 
 Keep these guidelines in mind:
