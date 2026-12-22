@@ -3,8 +3,8 @@ title: "Best Exercises for Knee Arthritis: Move Without Pain"
 date: 2026-12-22T02:07:04.699429+00:00
 draft: false
 description: "Discover gentle, effective exercises that reduce knee arthritis pain and improve mobility. Strengthen muscles while protecting your joints."
-image: "/img/heroes/6203707.jpg"
-image_alt: ""
+image: "/img/heroes/z-best-exercises-for-arthritis-in-knees.jpg"
+image_alt: "An older woman seated on a chair, exercising one knee"
 categories: ["Pain Relief"]
 tags: ["knee health", "arthritis", "low impact exercise", "joint pain"]
 author: "Senior Strength Today Editorial Team"
