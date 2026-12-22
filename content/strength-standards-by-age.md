@@ -8,7 +8,7 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 ---
 
-Most people over 60 have no idea whether their strength is normal, declining, or genuinely strong for their age, because nobody ever gives them a number to measure against. The 30-second chair stand test fixes that. It's the single most useful at-home strength check I know of: it takes half a minute, needs only a sturdy chair, and it predicts something that actually matters, your risk of falling.
+Most people over 60 have no idea whether their strength is normal, declining, or genuinely strong for their age, because nobody ever gives them a number to measure against. The 30-second chair stand test fixes that. It is one of the most useful strength checks to do at home: it takes half a minute, needs only a sturdy chair, and it predicts something that actually matters, your risk of falling.
 
 Here's how to do it, then how you stack up.
 
