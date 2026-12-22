@@ -117,9 +117,3 @@ That last one is the whole point, really. Not a milestone workout or a weight on
 ---
 
 *This article is for general informational purposes only and does not constitute medical or fitness advice. Consult your physician or a licensed physical therapist before starting a new exercise program, especially if you have existing health conditions.*
-
----
-
-## Sources
-
-- [SHVETS production](https://www.pexels.com/@shvets-production)

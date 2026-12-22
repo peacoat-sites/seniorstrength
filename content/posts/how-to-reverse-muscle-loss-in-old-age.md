@@ -37,7 +37,7 @@ His story is worth sharing not to promise the same result, because muscle loss i
 
 ## What's Actually Happening in Your Muscles
 
-Here's something most people don't realize: you're not just [losing muscle](/glp-1-users-over-60-are-moving-less-and-losing-muscle/) cells as you age. What's actually happening is more specific and, frankly, more fixable than that framing suggests.
+Here's something most people don't realize: you're not just [losing muscle](/best-protein-sources-for-seniors-building-muscle/) cells as you age. What's actually happening is more specific and, frankly, more fixable than that framing suggests.
 
 After roughly age 60, the body becomes progressively less efficient at something called muscle protein synthesis, the process by which dietary protein gets converted into new muscle tissue. A 2019 study in the *Journal of Physiology* measured this directly and found that older adults needed roughly 40% more protein per meal to stimulate the same anabolic response as younger adults. That's a significant gap, and most standard nutrition advice doesn't account for it. Your doctor might tell you to "eat more protein," but "more" is doing a lot of work in that sentence.
 

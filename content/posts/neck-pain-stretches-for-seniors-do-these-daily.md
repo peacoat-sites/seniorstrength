@@ -130,12 +130,3 @@ Neck pain doesn't have to be your normal just because you're getting older. Ten 
 Start with one or two if doing all five feels overwhelming. Go at your own speed. Listen to what your body tells you. Every small win counts. Your neck will feel the difference.
 
 Photo by [Jimmy Liu](https://unsplash.com/@jimmy__liu?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-
----
-
-## Sources
-
-- [Vitaly Gariev](https://unsplash.com/@silverkblack?utm_source=seniorstrength&utm_medium=referral)
-- [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-- [Annie Spratt](https://unsplash.com/@anniespratt?utm_source=seniorstrength&utm_medium=referral)
-- [Jimmy Liu](https://unsplash.com/@jimmy__liu?utm_source=seniorstrength&utm_medium=referral)

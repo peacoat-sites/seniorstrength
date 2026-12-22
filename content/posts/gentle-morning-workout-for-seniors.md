@@ -69,7 +69,7 @@ I'm going to give you a 20-to-25-minute routine. No floor work unless I flag it 
 
 ## The Chair Is a Tool, Not a Crutch
 
-There's a persistent idea, and I've heard it from clients and read it in fitness forums, that using a [chair for balance support](/chair-exercises-for-seniors/) means you're cheating or taking the easy way out. I want to push back on this directly.
+There's a persistent idea, and I've heard it from clients and read it in fitness forums, that using a [chair for balance support](/senior-strength-workout-builder/) means you're cheating or taking the easy way out. I want to push back on this directly.
 
 Using a chair correctly during balance training actually teaches your nervous system more effectively than wobbling through an unsupported movement with poor form. The goal is to gradually reduce reliance on the support as stability improves, from full grip, to fingertip contact, to hovering the hand nearby, to free-standing. That progression can take weeks or months, depending on where someone starts. Both timelines are fine.
 
@@ -124,5 +124,3 @@ Overly complex balance challenges marketed as beginner-friendly. Standing on a f
 ---
 
 *This article is for general informational purposes only and does not constitute medical or fitness advice. Consult your physician or a licensed physical therapist before starting a new exercise program, especially if you have existing health conditions.*
-
----

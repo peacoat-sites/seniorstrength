@@ -52,10 +52,10 @@ Research on meditation has exploded over the past two decades, and the findings 
 Here's what the science consistently shows:
 
 * **Reduced anxiety and stress.** Regular meditation lowers cortisol, the body's primary stress hormone, helping you feel calmer throughout the day.
-* **[Better sleep quality](/how-to-sleep-better-as-a-senior-what-actually-works/).** Studies published in JAMA Internal Medicine found that mindfulness meditation significantly improved sleep in older adults with moderate sleep disturbances.
+* **[Better sleep quality](/).** Studies published in JAMA Internal Medicine found that mindfulness meditation significantly improved sleep in older adults with moderate sleep disturbances.
 * **Lower blood pressure.** The American Heart Association recognizes meditation as a practice that can contribute to healthier blood pressure levels.
 * **Sharper memory and focus.** Meditation has been linked to increased gray matter density in brain regions associated with attention, learning, and memory.
-* **Reduced feelings of loneliness.** Loving-kindness meditation in particular has been shown to increase feelings of [social connection and compassion](/social-activities-that-keep-seniors-physically-active/).
+* **Reduced feelings of loneliness.** Loving-kindness meditation in particular has been shown to increase feelings of [social connection and compassion](/).
 * **Less chronic pain perception.** Mindfulness-based programs help many people change their relationship to pain, reducing how much it interferes with daily life.
 
 These aren't small benefits. For older adults managing multiple health concerns, meditation can be a powerful, side-effect-free complement to standard medical care.
@@ -113,12 +113,3 @@ Your mind has been working hard for 60, 70, or 80 years. It deserves a few quiet
 Start tomorrow morning. Set a five-minute timer. Sit in your favorite chair. Breathe. That's truly all it takes.
 
 Photo by [sk](https://unsplash.com/@rollelflex_graphy726?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-
----
-
-## Sources
-
-- [Matteo Vistocco](https://unsplash.com/@mrsunflower94?utm_source=seniorstrength&utm_medium=referral)
-- [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-- [Age Cymru](https://unsplash.com/@agecymru?utm_source=seniorstrength&utm_medium=referral)
-- [sk](https://unsplash.com/@rollelflex_graphy726?utm_source=seniorstrength&utm_medium=referral)

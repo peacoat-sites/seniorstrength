@@ -15,7 +15,7 @@ faqs:
   - q: "How accurate is the 30-second chair stand test?"
     a: "The 30-second chair stand test is a validated functional fitness assessment widely used in clinical and research settings. It reliably measures lower-body strength and endurance in older adults. While it is not a diagnostic tool, it provides a meaningful benchmark that has been correlated with fall risk in multiple studies."
   - q: "What is a good TUG time for a 70-year-old?"
-    a: "For adults around 70, a Timed Up and Go (TUG) score under 10 seconds is associated with low fall risk and good functional mobility. A time between 10 and 13.5 seconds suggests moderate risk, while anything above 13.5 seconds warrants discussion with a healthcare provider."
+    a: "For adults around 70, a Timed Up and Go (TUG) time under 12 seconds is below the CDC's fall-risk cutoff. The CDC's STEADI program treats 12 seconds or more as a sign of fall risk, so a time at or above that is worth discussing with a healthcare provider."
   - q: "Can I improve my single-leg balance at home?"
     a: "Yes. Single-leg balance improves with consistent practice. Start by standing near a wall or counter for safety. Hold for as long as comfortable, rest, and repeat. Progress by closing your eyes or standing on a folded towel. Most people see noticeable improvement within 4 to 6 weeks of daily practice."
 ---
@@ -28,7 +28,7 @@ The three tests in this assessment are drawn from clinically referenced tools us
 
 **The 30-Second Chair Stand Test** measures lower-body muscular strength and endurance, two factors strongly linked to fall prevention. Weak leg muscles make it harder to recover from a trip or shift in balance.
 
-**The Timed Up and Go (TUG)** captures the full cycle of standing, walking, turning, and sitting, exactly the kind of multi-step movement where fall risk is highest. A time above 13.5 seconds has been identified by the CDC as a red flag for community-dwelling older adults.
+**The Timed Up and Go (TUG)** captures the full cycle of standing, walking, turning, and sitting, exactly the kind of multi-step movement where fall risk is highest. The CDC's STEADI program counts a time of 12 seconds or more as a sign of fall risk.
 
 **Single-Leg Balance** measures the stability of your postural control system. If you struggle to hold the position for even a few seconds, your body is working much harder than it should to stay upright during everyday activities.
 
@@ -42,7 +42,7 @@ If your scores are **above average** across the board, that is excellent news, y
 
 If one or more scores fall in the **average or below-average range**, that is not a cause for alarm, it is a starting point. Many adults see meaningful improvements in chair stand counts and TUG times within 8 to 12 weeks of consistent exercise.
 
-If your TUG time is above 13.5 seconds, or your single-leg balance is very limited, please share these results with your primary care physician or ask for a referral to a physical therapist. A licensed PT can identify the specific weaknesses driving your scores and design a targeted program to address them.
+If your TUG time is 12 seconds or more, or your single-leg balance is very limited, please share these results with your primary care physician or ask for a referral to a physical therapist. A licensed PT can identify the specific weaknesses driving your scores and design a targeted program to address them.
 
 ### Reassess Over Time
 

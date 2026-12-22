@@ -21,7 +21,7 @@ author_title: "Editorial team"
 author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-07
 ---
-You've been [walking every morning](/does-walking-30-minutes-a-day-help-seniors-lose-weight/), doing your stretching routine, and skipping the second helping at dinner. But when someone asks, "How's your fitness going?" you pause. Honestly? You're not quite sure. This is the most common frustration I hear from active older adults. They're putting in the work but can't answer the simplest question about whether it's actually paying off. The missing piece isn't motivation or discipline, it's knowing how to **track fitness progress seniors** typically ignore. And that's where everything changes.
+You've been [walking every morning](/how-walking-improves-longevity-in-seniors/), doing your stretching routine, and skipping the second helping at dinner. But when someone asks, "How's your fitness going?" you pause. Honestly? You're not quite sure. This is the most common frustration I hear from active older adults. They're putting in the work but can't answer the simplest question about whether it's actually paying off. The missing piece isn't motivation or discipline, it's knowing how to **track fitness progress seniors** typically ignore. And that's where everything changes.
 
 The good news is you don't need spreadsheets or complicated apps. The best methods are simple, encourages you without nagging, and fit naturally into your life.
 

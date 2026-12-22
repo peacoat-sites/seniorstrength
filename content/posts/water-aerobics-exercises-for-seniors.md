@@ -102,7 +102,3 @@ For those who've spent years avoiding exercise because of pain, fear, or frustra
 *Photo: [cottonbro studio](https://www.pexels.com/@cottonbro) via Pexels*
 
 *This article is for general informational purposes only and does not constitute medical or fitness advice. Consult your physician or a licensed physical therapist before starting a new exercise program, especially if you have existing health conditions.*
-
-## Sources
-
-- [cottonbro studio](https://www.pexels.com/@cottonbro)

@@ -126,5 +126,3 @@ The overrated intervention? Grip rails and [grab bars](https://www.amazon.com/s?
 ---
 
 *This article is for general informational purposes only and does not constitute medical or fitness advice. Consult your physician or a licensed physical therapist before starting a new exercise program, especially if you have existing health conditions.*
-
----

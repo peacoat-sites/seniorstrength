@@ -124,8 +124,6 @@ So after 4-6 weeks of the starter routine, you should be adding resistance bands
 
 ---
 
----
-
 Start with 20 minutes, three times this week. Use a kitchen chair if that's what you have. Don't wait until you have the right shoes, the right space, or the right motivation. The consistency you build in the next six weeks matters more than any single thing about how you start. Your muscles are ready to respond. Give them a reason to.
 
 *Photo: [Yan Krukau](https://www.pexels.com/@yankrukov) via Pexels*

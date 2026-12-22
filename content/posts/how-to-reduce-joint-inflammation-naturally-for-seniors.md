@@ -109,10 +109,3 @@ Start small. Choose one change this week. Maybe it's adding salmon to dinner twi
 You've got this, and we're cheering you on every step of the way.
 
 Photo by [CDC](https://unsplash.com/@cdc?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-
-## Sources
-
-- [Age Cymru](https://unsplash.com/@agecymru?utm_source=seniorstrength&utm_medium=referral)
-- [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-- [Vitaly Gariev](https://unsplash.com/@silverkblack?utm_source=seniorstrength&utm_medium=referral)
-- [CDC](https://unsplash.com/@cdc?utm_source=seniorstrength&utm_medium=referral)

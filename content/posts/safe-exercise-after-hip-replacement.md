@@ -106,8 +106,6 @@ Red flags that warrant a call to your surgeon, not a wait-and-see approach: sudd
 
 ---
 
----
-
 The longer I do this work, the more convinced I am that hip replacement patients are set up to do well in surgery and too often left to figure out the rest on their own. The surgery restores the joint. Everything that follows determines what you actually do with it. That part is on us, together.
 
 *Photo: [Mathias Reding](https://www.pexels.com/@matreding) via Pexels*

@@ -25,8 +25,8 @@ We use cookies and similar tracking technologies. A cookie is a small file store
 
 | Cookie Name | Provider | Purpose | Duration |
 |---|---|---|---|
-| _ga | Google Analytics | Analytics,  distinguishes users | 2 years |
-| _gid | Google Analytics | Analytics,  distinguishes users | 24 hours |
+| _ga | Google Analytics | Analytics, distinguishes users | 2 years |
+| _gid | Google Analytics | Analytics, distinguishes users | 24 hours |
 | IDE | Google DoubleClick | Ad targeting and measurement | 1 year |
 | NID | Google | Ad personalization | 6 months |
 
@@ -42,7 +42,7 @@ We use Google Analytics to understand site traffic and improve our content. IP a
 
 ## 4. Google AdSense and DoubleClick
 
-We use Google AdSense to display advertisements. Google and its partners use cookies,  including the DoubleClick (IDE) cookie,  to serve ads based on your visits to this Site and other sites (interest-based advertising).
+We use Google AdSense to display advertisements. Google and its partners use cookies, including the DoubleClick (IDE) cookie, to serve ads based on your visits to this Site and other sites (interest-based advertising).
 
 To opt out of personalized advertising:
 - Visit [Google Ad Settings](https://www.google.com/settings/ads)

@@ -16,7 +16,7 @@ affiliate_disclosure: true
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-If you've picked up a paddle in the last couple of years, you're in good company. [Pickleball participation has exploded](/pickleball-is-surging-among-seniors-so-are-the-injuries/) across the country, and for adults over 60, the appeal makes complete sense: it's social, it's genuinely fun, and it gets you moving in ways that sitting at home absolutely doesn't. But if you've been hearing more about injuries lately, or maybe felt a tweak in your ankle after a hard lateral step, you're not imagining it. Orthopedic clinics are flagging a real and rising trend this summer, and it's worth understanding what's actually going on before you assume the solution is simply playing less.
+If you've picked up a paddle in the last couple of years, you're in good company. [Pickleball participation has exploded](/senior-fall-deaths-by-state/) across the country, and for adults over 60, the appeal makes complete sense: it's social, it's genuinely fun, and it gets you moving in ways that sitting at home absolutely doesn't. But if you've been hearing more about injuries lately, or maybe felt a tweak in your ankle after a hard lateral step, you're not imagining it. Orthopedic clinics are flagging a real and rising trend this summer, and it's worth understanding what's actually going on before you assume the solution is simply playing less.
 
 The better answer is building the body that pickleball demands.
 
@@ -80,5 +80,3 @@ Pickleball is genuinely good for you. The social engagement, the cardiovascular 
 ---
 
 *This article is for general informational purposes only and does not constitute medical or fitness advice. Consult your physician or a licensed physical therapist before starting a new exercise program, especially if you have existing health conditions.*
-
----

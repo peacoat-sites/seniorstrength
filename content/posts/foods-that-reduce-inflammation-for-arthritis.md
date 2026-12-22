@@ -51,7 +51,7 @@ For people with rheumatoid arthritis specifically, a 2020 review published in *F
 
 Here's the practical upshot: you don't need to memorize biochemistry. You need to know which foods are working for you and which ones are quietly making things worse.
 
-**Start with a two-week [food and symptom journal](/best-diet-for-senior-fitness-and-energy/)** before changing anything, tracking what you eat alongside your pain levels and stiffness can reveal patterns that even your rheumatologist might not see. [Check out our symptom tracking guide here.]
+**Start with a two-week [food and symptom journal](/)** before changing anything, tracking what you eat alongside your pain levels and stiffness can reveal patterns that even your rheumatologist might not see. [Check out our symptom tracking guide here.]
 
 ---
 
@@ -122,14 +122,6 @@ The pattern you're looking at here is: fatty fish at least twice a week, olive o
 
 ## What About Supplements?
 
-## Sources
-
-- [MART PRODUCTION](https://www.pexels.com/@mart-production)
-
-- Fish oil can have mild blood-thinning effects, and high-dose curcumin can interact with certain medications including blood thinners and diabetes drugs. I tell anyone on multiple medications to run new supplements by their pharmacist before starting. It's a five-minute conversation that can prevent real problems. That
-- on diet and systemic inflammation is genuinely compelling
-- team found that "diets high in refined starches
-
 Short answer: food first, supplements second, and always tell your doctor what you're taking.
 
 Longer answer: fish oil supplements are genuinely useful if you can't eat fatty fish regularly. Look for a product that provides at least 1,000 mg combined EPA and DHA per serving. Nordic Naturals and Carlson are two brands that consistently perform well on third-party purity testing. Prices run from about $25 to $45 for a month's supply depending on dose.
@@ -142,9 +134,15 @@ That's not bureaucratic caution. That's practical advice worth taking.
 
 ---
 
----
-
 The changes that stick aren't the dramatic ones. They're the tin of sardines you actually start buying, the olive oil that replaces the canola, the handful of walnuts you eat in the afternoon instead of crackers. Boring, specific, real. That's what moves the needle over months and years, and that's worth more than any wellness trend that comes and goes.
+
+## Sources
+
+- Fish oil can have mild blood-thinning effects, and high-dose curcumin can interact with certain medications including blood thinners and diabetes drugs. I tell anyone on multiple medications to run new supplements by their pharmacist before starting. It's a five-minute conversation that can prevent real problems. That
+- on diet and systemic inflammation is genuinely compelling
+- team found that "diets high in refined starches
+
+---
 
 *Photo: [MART PRODUCTION](https://www.pexels.com/@mart-production) via Pexels*
 

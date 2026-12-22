@@ -41,7 +41,7 @@ A total knee replacement (TKR) involves removing damaged cartilage and bone, the
 
 The American Academy of Orthopaedic Surgeons has tracked implant survivorship data for decades. Current figures (as of 2026) show roughly 90% of TKR implants still functioning well at 15 years, and better than 80% at 20 years. Those numbers assume reasonable activity choices. Push the joint hard in the wrong directions repeatedly, and you accelerate wear on that polyethylene, loosen the cement fixation, or stress the surrounding soft tissue before it's healed.
 
-Your physical therapist gives you a [protocol timed to tissue healing](/safe-exercise-after-hip-replacement/). There's a reason the phases exist. The problem is that once people feel good, around weeks six to ten for most, they start improvising.
+Your physical therapist gives you a [protocol timed to tissue healing](/hip-mobility-exercises-for-seniors/). There's a reason the phases exist. The problem is that once people feel good, around weeks six to ten for most, they start improvising.
 
 ---
 

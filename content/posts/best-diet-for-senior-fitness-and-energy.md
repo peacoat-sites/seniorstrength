@@ -112,9 +112,3 @@ You don't need a perfect diet. You need a better one, applied consistently. Star
 ---
 
 *This article is for general informational purposes only and does not constitute medical or fitness advice. Consult your physician or a licensed physical therapist before starting a new exercise program, especially if you have existing health conditions.*
-
----
-
-## Sources
-
-- [Mike Jones](https://www.pexels.com/@mike-jones)

@@ -149,8 +149,3 @@ Keep a simple notebook. Write down which exercises you did, how many reps, and h
 Starting a new exercise routine can feel like a big step. But resistance bands make it wonderfully manageable. With just a few dollars, some floor space, and 20-30 minutes a few times a week, you'll build strength, improve balance, and feel more confident in your body. Every rep is an investment in your independence and your quality of life.
 
 Photo by [Customerbox](https://unsplash.com/@customerbox?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-
-## Sources
-
-- [Customerbox](https://unsplash.com/@customerbox?utm_source=seniorstrength&utm_medium=referral)
-- [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)

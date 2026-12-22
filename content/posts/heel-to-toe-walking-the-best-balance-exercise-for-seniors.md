@@ -125,11 +125,3 @@ Every step you take in this careful, deliberate way is a vote for your own indep
 Be patient with yourself, celebrate small victories, and know that every session is making your body stronger and more resilient. You've got this, one steady step at a time.
 
 Photo by [Rollz International](https://unsplash.com/@rollzint?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-
-## Sources
-
-- [Jack Lopez](https://unsplash.com/@jacklopezofficial?utm_source=seniorstrength&utm_medium=referral)
-- [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-- [daejeung Kim](https://unsplash.com/@kim_dae_jeung?utm_source=seniorstrength&utm_medium=referral)
-- [Vitaly Gariev](https://unsplash.com/@silverkblack?utm_source=seniorstrength&utm_medium=referral)
-- [Rollz International](https://unsplash.com/@rollzint?utm_source=seniorstrength&utm_medium=referral)

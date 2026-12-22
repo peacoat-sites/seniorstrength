@@ -121,12 +121,3 @@ Living with macular degeneration is undeniably challenging, but losing your inde
 Reading your grandchild's birthday card, following a recipe, enjoying a novel, doing a crossword puzzle. These things matter, and they're worth fighting for. Take your time exploring the options, ask your eye doctor for guidance, and don't hesitate to try a few different magnifiers until you find the one that truly works for you. Your vision loss does not have to define what you can do each day.
 
 Photo by [Ryo Ito](https://unsplash.com/@ryokyleito?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-
----
-
-## Sources
-
-- [Alex Gruber](https://unsplash.com/@alex_gruber?utm_source=seniorstrength&utm_medium=referral)
-- [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-- [Mobio Marketing](https://unsplash.com/@mobio_be?utm_source=seniorstrength&utm_medium=referral)
-- [Ryo Ito](https://unsplash.com/@ryokyleito?utm_source=seniorstrength&utm_medium=referral)

@@ -56,7 +56,7 @@ Over months, these small daily benefits compound into real, lasting change.
 
 Let's be honest about numbers. Walking 30 minutes a day, without changing your diet, may help you lose about half a pound to one pound per month. That might sound modest, but it adds up to 6-12 pounds over a year.
 
-When you combine daily walking with [mindful eating habits](/healthy-weight-for-seniors-what-bmi-means-after-65/), results tend to accelerate. Many seniors find they lose 1-2 pounds per month with both strategies in place.
+When you combine daily walking with [mindful eating habits](/), results tend to accelerate. Many seniors find they lose 1-2 pounds per month with both strategies in place.
 
 But here's the thing: the scale isn't the only measure of success. Walking regularly can lead to:
 

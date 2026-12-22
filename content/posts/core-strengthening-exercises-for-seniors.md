@@ -71,7 +71,7 @@ People with wrist issues can do a modified version from a bench or a countertop.
 
 **Seated Marching**
 
-Don't underestimate this one. Sit tall in a firm chair, feet flat on the floor. Brace your core, then lift one knee slowly until your foot is a few inches off the ground. Hold 3 seconds. Lower. Repeat on the other side. No gripping the chair. What you're training here is hip flexor strength in a functional position and the anti-rotation demand of keeping your trunk still as one side becomes unsupported. It's a bridge between floor exercises and standing movement patterns, and for clients who struggle to get down to the floor, it's often where we start.
+Don't underestimate this one. Sit tall in a firm chair, feet flat on the floor. Brace your core, then lift one knee slowly until your foot is a few inches off the ground. Hold 3 seconds. Lower. Repeat on the other side. No gripping the chair. What you're training here is hip flexor strength in a functional position and the anti-rotation demand of keeping your trunk still as one side becomes unsupported. It's a bridge between floor exercises and standing movement patterns, and it's a good starting point if getting down to the floor is hard.
 
 **Standing Anti-Rotation Press**
 
@@ -110,9 +110,3 @@ The real goal here isn't a stronger core for its own sake. It's the ability to s
 ---
 
 *This article is for general informational purposes only and does not constitute medical or fitness advice. Consult your physician or a licensed physical therapist before starting a new exercise program, especially if you have existing health conditions.*
-
----
-
-## Sources
-
-- [MART PRODUCTION](https://www.pexels.com/@mart-production)

@@ -129,13 +129,3 @@ Knee pain doesn't have to mean losing your independence or the activities you lo
 Pick one or two changes this week. Talk to your doctor about what's right for you. Every step toward better knee health is a step toward a more active, comfortable life.
 
 Photo by [Edagar Antoni Ann](https://unsplash.com/@xedgar94?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-
----
-
-## Sources
-
-- [Avesta](https://unsplash.com/@avesta1?utm_source=seniorstrength&utm_medium=referral)
-- [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-- [Gus Ruballo](https://unsplash.com/@gusruballo?utm_source=seniorstrength&utm_medium=referral)
-- [LOGAN WEAVER | @LGNWVR](https://unsplash.com/@lgnwvr?utm_source=seniorstrength&utm_medium=referral)
-- [Edagar Antoni Ann](https://unsplash.com/@xedgar94?utm_source=seniorstrength&utm_medium=referral)

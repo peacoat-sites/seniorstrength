@@ -37,7 +37,7 @@ Before you invest in a roller, it helps to understand exactly what it can do for
 * **Improves flexibility:** Regular use can increase your range of motion in joints like the hips, knees, and shoulders.
 * **Boosts circulation:** The gentle pressure encourages blood flow to soft tissues that may not move as freely as they once did.
 * **Supports better posture:** Rolling the upper back and chest can counteract the rounded shoulders that come from years of desk work or driving.
-* **Eases lower back tension:** Many seniors find that rolling the hips and glutes indirectly relieves chronic [lower back discomfort](/best-chair-for-seniors-with-back-pain-buying-guide/).
+* **Eases lower back tension:** Many seniors find that rolling the hips and glutes indirectly relieves chronic [lower back discomfort](/home-gym-essentials-for-seniors/).
 * **Helps with balance preparation:** Looser, more responsive muscles contribute to better balance and stability over time.
 
 Research published in the _Journal of Athletic Training_ confirms that foam rolling can significantly improve flexibility with consistent use. That's encouraging news for anyone who wants to stay active and independent well into their later years.
@@ -139,13 +139,3 @@ Adding a foam roller to your daily routine is one of the simplest, most cost-eff
 Start soft, start slow, and remember that every small step toward better mobility counts. Your body has carried you through decades of life, a little daily care goes a long way in keeping it strong and comfortable for all the adventures still ahead.
 
 Photo by [Artem Polezhaev](https://unsplash.com/@esver?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-
----
-
-## Sources
-
-- [Valentin Balan](https://unsplash.com/@valentinbalan?utm_source=seniorstrength&utm_medium=referral)
-- [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-- [Rollz International](https://unsplash.com/@rollzint?utm_source=seniorstrength&utm_medium=referral)
-- [Quan Jing](https://unsplash.com/@greedwolf97?utm_source=seniorstrength&utm_medium=referral)
-- [Artem Polezhaev](https://unsplash.com/@esver?utm_source=seniorstrength&utm_medium=referral)

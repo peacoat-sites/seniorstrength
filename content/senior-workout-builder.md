@@ -25,7 +25,7 @@ Here's what the builder accounts for:
 - **Physical limitations:** Knee or hip issues, shoulder problems, balance concerns, or very limited mobility: the builder automatically excludes exercises that aren't safe for you.
 - **Session length:** From 15-minute quick sessions to full 45-minute workouts, the builder fills the time with the right mix of lower body, upper body, core, balance, and flexibility work.
 
-{< workout-builder >}
+{{< workout-builder >}}
 
 ## Why Senior Strength Training Matters
 

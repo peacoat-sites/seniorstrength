@@ -142,12 +142,3 @@ Whether you're strolling through the park, doing mall laps, or keeping up with g
 Take your time. Get measured. Invest in your comfort. Your feet carry you through everything. They deserve the care.
 
 Photo by [jason hu](https://unsplash.com/@hujason?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-
----
-
-## Sources
-
-- [Avesta](https://unsplash.com/@avesta1?utm_source=seniorstrength&utm_medium=referral)
-- [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-- [Grab](https://unsplash.com/@grab?utm_source=seniorstrength&utm_medium=referral)
-- [jason hu](https://unsplash.com/@hujason?utm_source=seniorstrength&utm_medium=referral)

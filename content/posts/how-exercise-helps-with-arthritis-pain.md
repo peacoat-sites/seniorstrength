@@ -54,7 +54,7 @@ Aquatic exercise is genuinely wonderful. The buoyancy reduces joint load, the wa
 
 But it shouldn't be *all* you do.
 
-[Strength training, done correctly](/exercises-for-seniors-to-stay-independent/), is probably the most protective intervention available to someone with arthritis. When the muscles around a joint are strong, they absorb force that would otherwise be transmitted directly to cartilage and bone. Quadriceps strength, specifically, has a well-documented inverse relationship with knee osteoarthritis progression: weaker quads mean more pain and faster decline. This has been replicated enough times across enough populations that I consider it settled.
+[Strength training, done correctly](/senior-strength-workout-builder/), is probably the most protective intervention available to someone with arthritis. When the muscles around a joint are strong, they absorb force that would otherwise be transmitted directly to cartilage and bone. Quadriceps strength, specifically, has a well-documented inverse relationship with knee osteoarthritis progression: weaker quads mean more pain and faster decline. This has been replicated enough times across enough populations that I consider it settled.
 
 Here's a loose sense of what an effective weekly structure might look like for someone managing arthritis (keeping in mind that individual circumstances vary enormously and you should always work with your own healthcare provider to tailor this):
 
@@ -92,6 +92,10 @@ The goal is to return to your program as soon as the flare settles, which for mo
 
 ---
 
+The thing I want you to hold onto is this: your joints are not too far gone for movement to help. People in their 80s with significant arthritis changes on imaging can find meaningful relief through a carefully built exercise habit. It takes patience, and it takes starting where you actually are rather than where you wish you were. But the alternative, a body that moves less and hurts more, isn't a resting state. It's a direction.
+
+You get to choose a different one.
+
 ## Sources
 
 - Bannuru RR, et al. (2019): OARSI guidelines for the non-surgical management of knee, hip, and polyarticular osteoarthritis. *Osteoarthritis and Cartilage*. Comprehensive evidence-based guidelines including exercise recommendations.
@@ -101,12 +105,6 @@ The goal is to return to your program as soon as the flare settles, which for mo
 - American College of Rheumatology: Physical activity recommendations for adults with arthritis. Regularly updated clinical guidance.
 
 ---
-
----
-
-The thing I want you to hold onto is this: your joints are not too far gone for movement to help. People in their 80s with significant arthritis changes on imaging can find meaningful relief through a carefully built exercise habit. It takes patience, and it takes starting where you actually are rather than where you wish you were. But the alternative, a body that moves less and hurts more, isn't a resting state. It's a direction.
-
-You get to choose a different one.
 
 *Photo: [Ivan S](https://www.pexels.com/@ivan-s) via Pexels*
 

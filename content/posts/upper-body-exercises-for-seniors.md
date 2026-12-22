@@ -106,9 +106,3 @@ The shoulder that lets you reach overhead, the grip that keeps you steady on sta
 ---
 
 *This article is for general informational purposes only and does not constitute medical or fitness advice. Consult your physician or a licensed physical therapist before starting a new exercise program, especially if you have existing health conditions.*
-
----
-
-## Sources
-
-- [Wellness Gallery Catalyst Foundation](https://www.pexels.com/@wellness-gallery-catalyst-foundation-229759139)

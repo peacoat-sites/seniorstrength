@@ -27,7 +27,7 @@ Your balance system has three main inputs: your vision, your inner ear (the vest
 
 Muscle weakness is the other major piece. Specifically, weakness in the hips and ankles. The gluteus medius, which runs along the side of your hip, keeps your pelvis level when you're standing on one leg. Every step you take is technically a one-legged moment. If that muscle is weak, you'll sway and compensate with every stride. Ankle muscles matter just as much. They're your first line of defense on uneven ground, and they atrophy fast if you're not actively loading them.
 
-Then there's reaction time. A 2014 study in the journal *Age and Ageing* found that older adults have significantly slower [protective stepping response](/why-do-seniors-lose-their-balance/)s than younger adults, meaning when something does throw you off balance, you have less time to catch yourself. This is trainable, but it requires a specific type of exercise that most balance programs skip entirely.
+Then there's reaction time. A 2014 study in the journal *Age and Ageing* found that older adults have significantly slower [protective stepping response](/best-balance-exercises-for-elderly-at-home/)s than younger adults, meaning when something does throw you off balance, you have less time to catch yourself. This is trainable, but it requires a specific type of exercise that most balance programs skip entirely.
 
 Medications deserve a mention too. If you're on blood pressure medication, diuretics, sleep aids, or certain antihistamines, they're probably affecting your balance, especially first thing in the morning or when you stand up quickly. If you've noticed dizziness or unsteadiness and haven't talked to your doctor about your medication list, do that before attributing everything to age.
 

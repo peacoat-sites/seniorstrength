@@ -112,9 +112,3 @@ For most people over 60, the biggest obstacle isn't ability or even motivation. 
 ---
 
 *This article is for general informational purposes only and does not constitute medical or fitness advice. Consult your physician or a licensed physical therapist before starting a new exercise program, especially if you have existing health conditions.*
-
----
-
-## Sources
-
-- [Ketut Subiyanto](https://www.pexels.com/@ketut-subiyanto)

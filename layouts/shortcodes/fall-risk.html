@@ -96,7 +96,7 @@
           <span class="fr-badge hidden" id="fr-tug-badge"></span>
           <div class="fr-result-text" id="fr-tug-text"></div>
         </div>
-        <div class="fr-note">Source: Podsiadlo &amp; Richardson (1991); CDC TUG reference thresholds.</div>
+        <div class="fr-note">Source: Podsiadlo &amp; Richardson (1991); CDC STEADI cutoff of 12 seconds.</div>
       </div>
     </div>
 
@@ -139,8 +139,8 @@
   // Scoring tables for 30-sec Chair Stand
   // [below_avg_max, avg_min, avg_max] → below = <=below_avg_max, avg = avg_min..avg_max, above = >=avg_max+1
   var CST = {
-    M: { 60:[14,15,17], 65:[13,14,17], 70:[12,13,16], 75:[11,12,15], 80:[10,11,14], 85:[8,9,12] },
-    F: { 60:[11,12,15], 65:[10,11,14], 70:[10,11,14], 75:[9,10,13],  80:[8,9,12],   85:[7,8,11] }
+    M: { 60:[13,14,17], 65:[11,12,17], 70:[11,12,16], 75:[10,11,15], 80:[9,10,14], 85:[7,8,12] },
+    F: { 60:[11,12,15], 65:[10,11,14], 70:[9,10,14], 75:[9,10,13],  80:[8,9,12],   85:[7,8,11] }
   };
 
   var cstLevel = 'none', tugLevel = 'none', slbLevel = 'none';
@@ -219,16 +219,16 @@
     }
     var label, detail, level;
     if (secs < 10) {
-      level='good'; label='Low Fall Risk';
-      detail = 'Your TUG time of '+secs.toFixed(1)+' seconds is under 10 seconds — associated with low fall risk and good functional mobility.';
+      level='good'; label='Lower Fall Risk';
+      detail = 'Your TUG time of '+secs.toFixed(1)+' seconds is under 10 seconds, which points to good functional mobility.';
       tugLevel = 'good';
-    } else if (secs <= 13.5) {
-      level='warn'; label='Moderate Risk';
-      detail = 'Your TUG time of '+secs.toFixed(1)+' seconds (10–13.5 s) suggests moderate fall risk. Balance and gait exercises may help.';
+    } else if (secs < 12) {
+      level='warn'; label='Close to the Cut-off';
+      detail = 'Your TUG time of '+secs.toFixed(1)+' seconds is just under the 12 second mark the CDC uses for fall risk. Balance and walking practice may help.';
       tugLevel = 'warn';
     } else {
       level='risk'; label='Higher Risk';
-      detail = 'Your TUG time of '+secs.toFixed(1)+' seconds is above 13.5 seconds, which is associated with higher fall risk. Please discuss results with your healthcare provider.';
+      detail = 'Your TUG time of '+secs.toFixed(1)+' seconds is at or above 12 seconds, the point at which the CDC says an older adult is at risk for falling. Please discuss it with your healthcare provider.';
       tugLevel = 'risk';
     }
     badge.className = 'fr-badge '+level;
@@ -294,7 +294,9 @@
     var warnCount = levels.filter(function(l){ return l === 'warn'; }).length;
     var combined = riskCount + warnCount;
     var msg;
-    if (combined === 0) {
+    if (riskCount > 0) {
+      msg = 'At least one test came out in the <strong>higher fall risk</strong> range. One low result is enough to act on, even if the others were good. Share these numbers with your doctor or a physical therapist soon, and keep something sturdy within reach when you exercise.';
+    } else if (combined === 0) {
       msg = 'Based on the tests you completed, your results suggest <strong>lower fall risk</strong>. Keep up your activity and continue challenging your balance and strength!';
     } else if (combined === 1) {
       msg = 'Your results suggest <strong>low to moderate fall risk</strong>. One test flagged an area of concern. Consider adding targeted balance and strength exercises, and discuss with your doctor at your next visit.';

@@ -52,7 +52,7 @@ The fix is simple but counterintuitive: stretch after movement, not before it. A
 
 ## What Actually Works: The Approach That Holds Up
 
-The method that consistently produces results for adults in their 60s, 70s, and 80s looks nothing like what most people picture when they think "[stretching routine](/gentle-stretching-routine-for-seniors/)." It's slower, it uses props, and it borrows heavily from both physical therapy and yoga traditions.
+The method that consistently produces results for adults in their 60s, 70s, and 80s looks nothing like what most people picture when they think "[stretching routine](/yoga-for-osteoporosis/)." It's slower, it uses props, and it borrows heavily from both physical therapy and yoga traditions.
 
 Static stretching held for 30 to 60 seconds is the sweet spot for this age group. The old 10-second hold most of us learned in gym class does almost nothing for connective tissue remodeling. Research from the *American Journal of Physical Medicine and Rehabilitation* suggests that holds under 30 seconds produce minimal lasting change in tissue extensibility for adults over 60.
 

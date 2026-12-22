@@ -50,7 +50,7 @@ Research shows nature exposure lowers cortisol, the stress hormone. Thirty minut
  * **Reduced depression and anxiety:** Soil contains _Mycobacterium vaccae_, bacteria that triggers serotonin release when you handle it.
  * **Sharper cognitive function:** Planning layouts, learning plant names, tracking seasons all exercise your brain.
  * **Sense of purpose:** Watching something you planted grow creates real accomplishment.
- * **[Social connection](/social-activities-that-keep-seniors-physically-active/):** Community gardens connect you with people and fight loneliness.
+ * **[Social connection](/):** Community gardens connect you with people and fight loneliness.
 
 Most seniors who garden say it's the place where they feel most like themselves. That emotional anchor matters enormously as you age.
 

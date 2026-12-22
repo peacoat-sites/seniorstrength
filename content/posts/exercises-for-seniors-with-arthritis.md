@@ -89,16 +89,6 @@ Here's what actually works during a flare: switch to range-of-motion and gentle 
 
 Ice vs. heat is worth addressing because people get this wrong more often than not. During an active flare with swelling, ice (20 minutes on, 20 off) helps manage inflammation. For stiffness without active swelling, heat before exercise loosens things up. A warm shower or heating pad on stiff joints before morning exercise can make the first few minutes easier to tolerate.
 
-## Sources
-
-- Cochrane Systematic Review (2019): "Exercise for osteoarthritis of the knee", found land-based exercise reduces pain and improves function with effect sizes comparable to some pharmacological treatments.
-- *Arthritis & Rheumatology* (Messier et al.): 12-week strength training study showing 36% pain reduction and 38% functional improvement in older adults with knee OA.
-- Wang et al., *Annals of Internal Medicine* (2020): RCT of 204 adults with knee osteoarthritis showing tai chi equivalent to physical therapy for pain relief at 12 weeks.
-- American College of Rheumatology: Physical Activity Guidelines for Adults with Arthritis, recommending 150 minutes/week of moderate aerobic activity.
-- Arthritis Foundation: Exercise resources and Aquatic Program information, arthritis.org.
-
----
-
 ### Frequently Asked Questions
 
 #### Is it safe to exercise when my arthritis is flaring?
@@ -121,10 +111,18 @@ I'd be careful with this. Taking pain medication before exercise can mask warnin
 
 It's one of the best low-impact options, but it's not the only one, and it's not necessarily superior to tai chi or cycling for everyone. The best exercise is the one you'll actually do consistently. If you don't enjoy swimming, don't swim. Pick something from the table above that sounds manageable and appealing, and build from there.
 
+## Sources
+
+- Cochrane Systematic Review (2019): "Exercise for osteoarthritis of the knee", found land-based exercise reduces pain and improves function with effect sizes comparable to some pharmacological treatments.
+- *Arthritis & Rheumatology* (Messier et al.): 12-week strength training study showing 36% pain reduction and 38% functional improvement in older adults with knee OA.
+- Wang et al., *Annals of Internal Medicine* (2020): RCT of 204 adults with knee osteoarthritis showing tai chi equivalent to physical therapy for pain relief at 12 weeks.
+- American College of Rheumatology: Physical Activity Guidelines for Adults with Arthritis, recommending 150 minutes/week of moderate aerobic activity.
+- Arthritis Foundation: Exercise resources and Aquatic Program information, arthritis.org.
+
+---
+
 *Photo: [Kampus Production](https://www.pexels.com/@kampus) via Pexels*
 
 ---
 
 *This article is for general informational purposes only and does not constitute medical or fitness advice. Consult your physician or a licensed physical therapist before starting a new exercise program, especially if you have existing health conditions.*
-
----

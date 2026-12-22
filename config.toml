@@ -46,16 +46,12 @@ enableEmoji = true
   hero_color_2 = "#1a0610"
   hero_color_3 = "#f87171"
   hero_color_4 = "#080204"
-  monthly_readers = 61000
-  research_hours = 480
-  satisfaction = 97
   trust_extra = "Sources linked in every guide"
   impact_verification = ""
   impact_tracking_id = ""
   persona_name = "Carol Mitchum"
   persona_title = "Senior Wellness Editor"
   persona_bio = "Fitness writer who has spent years researching exercise science and physical wellness for adults over 60. Carol writes evidence-based guides on strength, balance, nutrition, and healthy aging."
-  persona_initials = "CM"
   disclaimer = "This content is for informational purposes only and is not a substitute for professional medical advice. Always consult your physician before starting any new exercise program."
 
 [taxonomies]

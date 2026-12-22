@@ -125,12 +125,3 @@ What truly matters after 65 is how you feel, how well you move, and how much ene
 You've spent a lifetime building wisdom and resilience. Give your body the same grace you'd give a good friend, and know that taking small, consistent steps toward better health is always worth celebrating, no matter what the scale says.
 
 Photo by [Frankie Cordoba](https://unsplash.com/@noorvoux?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-
----
-
-## Sources
-
-- [Vitaly Gariev](https://unsplash.com/@silverkblack?utm_source=seniorstrength&utm_medium=referral)
-- [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-- [Khanh Do](https://unsplash.com/@donguyenkhanhs?utm_source=seniorstrength&utm_medium=referral)
-- [Frankie Cordoba](https://unsplash.com/@noorvoux?utm_source=seniorstrength&utm_medium=referral)

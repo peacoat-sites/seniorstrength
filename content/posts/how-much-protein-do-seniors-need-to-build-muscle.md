@@ -121,6 +121,5 @@ Eating more protein at 65 or 70 isn't about following some aggressive bodybuilde
 
 ## Sources
 
-- [Yan Krukau](https://www.pexels.com/@yankrukov)
 - Older adults need more dietary protein than younger people to stimulate the same muscle protein synthesis response. The threshold is higher, and ignoring that means leaving real muscle-building potential on the table. This
 - The fear of protein-induced kidney damage in healthy older adults is not well-supported by current evidence and may actually lead people to undereat protein, which has its own serious health consequences. That

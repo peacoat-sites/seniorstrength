@@ -36,7 +36,7 @@ What I want to do here is walk you through a set of standing exercises that work
 
 ## Why Standing Exercises Specifically?
 
-You might be wondering why we're staying on our feet instead of doing [seated or floor-based work](/chair-exercises-for-seniors/). It's a fair question, and the answer is more specific than "standing is better."
+You might be wondering why we're staying on our feet instead of doing [seated or floor-based work](/senior-strength-workout-builder/). It's a fair question, and the answer is more specific than "standing is better."
 
 When you exercise while standing, your body has to manage balance continuously, not just during the obvious balance moves. Your ankles, your hip stabilizers, the small muscles along your spine, they're all working together just to keep you upright. That's exactly the kind of integrated, real-world demand your nervous system needs to stay sharp. A 2020 review in the *Journal of Aging and Physical Activity* found that exercise programs incorporating standing, weight-bearing movement improved balance outcomes significantly more than seated-only programs in adults over 65.
 
@@ -119,9 +119,3 @@ Start with what you can do today, not the version you'd like to be able to do in
 ---
 
 *This article is for general informational purposes only and does not constitute medical or fitness advice. Consult your physician or a licensed physical therapist before starting a new exercise program, especially if you have existing health conditions.*
-
----
-
-## Sources
-
-- [Mikhail Nilov](https://www.pexels.com/@mikhail-nilov)

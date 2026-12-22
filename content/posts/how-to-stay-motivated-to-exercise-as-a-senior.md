@@ -56,7 +56,7 @@ Consider these options. They're easy on the joints and great for overall health:
  * Tai chi for balance and flexibility
  * Nature walks or birdwatching hikes
  * Pickleball, one of the fastest-growing senior sports
- * [Gardening as active movement](/gardening-as-exercise-for-seniors-benefits-and-tips/)
+ * [Gardening as active movement](/how-walking-improves-longevity-in-seniors/)
 
 When exercise feels like play, you stop watching the clock and start looking forward to your next session.
 
@@ -119,12 +119,3 @@ Every single step you take, literally and figuratively, is an investment in your
 Be patient with yourself. Celebrate every small victory. And remember: you are never too old to feel strong, capable, and alive.
 
 Photo by [Age Cymru](https://unsplash.com/@agecymru?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-
----
-
-## Sources
-
-- [Junior REIS](https://unsplash.com/@juniorreisfoto?utm_source=seniorstrength&utm_medium=referral)
-- [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-- [Mobio Marketing](https://unsplash.com/@mobio_be?utm_source=seniorstrength&utm_medium=referral)
-- [Age Cymru](https://unsplash.com/@agecymru?utm_source=seniorstrength&utm_medium=referral)

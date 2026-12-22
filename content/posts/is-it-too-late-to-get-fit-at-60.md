@@ -49,7 +49,7 @@ If you can't hit 150 minutes yet, that's fine. The guidelines themselves say to 
 
 Muscle mass and strength decline with age, a process called sarcopenia when it becomes clinically significant. Strength falls faster than muscle size does, which is why climbing stairs or rising from a chair can feel harder well before anything looks different in the mirror.
 
-Resistance training is the main tool that pushes back. The National Institute on Aging's exercise guidance and the American College of Sports Medicine (ACSM) position stand on [exercise for older adults](/benefits-of-exercise-for-older-adults/) both endorse it, and the evidence for gains in older adults, including the very old, goes back decades. Beginners often see strength gains in the first couple of months, largely because the nervous system gets better at recruiting the muscle you already have.
+Resistance training is the main tool that pushes back. The National Institute on Aging's exercise guidance and the American College of Sports Medicine (ACSM) position stand on [exercise for older adults](/low-impact-aerobics-for-over-60/) both endorse it, and the evidence for gains in older adults, including the very old, goes back decades. Beginners often see strength gains in the first couple of months, largely because the nervous system gets better at recruiting the muscle you already have.
 
 Not sure where you stand? The [Strength Standards by Age](/strength-standards-by-age/) tool lets you compare yourself against others your age and sex, which is more useful than comparing against a 30-year-old.
 

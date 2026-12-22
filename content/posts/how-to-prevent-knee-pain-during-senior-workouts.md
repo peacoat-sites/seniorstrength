@@ -16,7 +16,7 @@ slug: "how-to-prevent-knee-pain-during-senior-workouts"
 affiliate_disclosure: true
 ---
 
-[Knee pain](/how-to-relieve-knee-pain-in-seniors-without-surgery/) is the number one reason I watch people quietly disappear from my group fitness classes. They come in motivated, push a little too hard or do something that doesn't suit their joints, and then they're gone. Often they don't resurface until they're sitting in a physical therapist's office six months later, frustrated and confused about what went wrong.
+[Knee pain](/lower-body-strength-exercises-for-seniors/) is the number one reason I watch people quietly disappear from my group fitness classes. They come in motivated, push a little too hard or do something that doesn't suit their joints, and then they're gone. Often they don't resurface until they're sitting in a physical therapist's office six months later, frustrated and confused about what went wrong.
 
 You might be wondering whether your knees are just "too far gone" for exercise to help. It's a concern worth addressing directly: in most cases, that assumption is exactly backwards. Inactivity is usually what makes arthritic, creaky knees worse, not better. The 2019 Cochrane Review on exercise for knee osteoarthritis, which pooled data from 152 separate trials, found that exercise reduced pain and improved physical function consistently across nearly every study format. The knees that hurt most are often the ones that need movement most urgently.
 
@@ -78,16 +78,6 @@ A proper warm-up for anyone with knee concerns should be at least 8-10 minutes a
 
 The one small thing I always have clients do that they're always surprised by: a set of 15 slow ankle alphabet exercises (drawing each letter with your foot) before any lower-body workout. Takes 90 seconds. Noticeably changes how the knee feels during the session. You'll just have to trust me on that one until you try it yourself.
 
-## Sources
-
-- Cochrane Database of Systematic Reviews (2019): "Exercise for osteoarthritis of the knee", pooled analysis of 152 trials showing consistent pain reduction and functional improvement.
-- *Osteoarthritis and Cartilage* (2017): Study examining the relationship between quadriceps strength and knee joint loading force during functional activities.
-- American College of Rheumatology: Current clinical guidelines (updated 2022) recommending exercise as a first-line treatment for knee osteoarthritis.
-- National Institute on Aging, NIH: Resource on strength training safety and recommendations for adults 65 and older.
-- Journal of Aging and Physical Activity: Research on aquatic exercise and pain reduction in older adults with lower-limb arthritis.
-
----
-
 ### FAQ
 
 #### Is walking bad for arthritic knees?
@@ -109,6 +99,16 @@ Yes, with modifications. Both disciplines have excellent, low-impact options for
 #### How long before I see results from a knee-strengthening program?
 
 Most people notice meaningful pain reduction within 4-6 weeks of consistent work (three sessions per week minimum). Structural improvements in muscle mass and joint support take closer to 10-12 weeks. Don't judge the program at week two, that's exactly when people quit, and it's exactly the wrong moment to do so.
+
+## Sources
+
+- Cochrane Database of Systematic Reviews (2019): "Exercise for osteoarthritis of the knee", pooled analysis of 152 trials showing consistent pain reduction and functional improvement.
+- *Osteoarthritis and Cartilage* (2017): Study examining the relationship between quadriceps strength and knee joint loading force during functional activities.
+- American College of Rheumatology: Current clinical guidelines (updated 2022) recommending exercise as a first-line treatment for knee osteoarthritis.
+- National Institute on Aging, NIH: Resource on strength training safety and recommendations for adults 65 and older.
+- Journal of Aging and Physical Activity: Research on aquatic exercise and pain reduction in older adults with lower-limb arthritis.
+
+---
 
 *Photo: [Wellness Gallery Catalyst Foundation](https://www.pexels.com/@wellness-gallery-catalyst-foundation-229759139) via Pexels*
 

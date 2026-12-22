@@ -97,10 +97,3 @@ Pickleball for seniors isn't just a trend. It's a genuinely life-improving activ
 Take one small step this week. Look up your nearest court, sign up for a beginner clinic, or simply watch a few games at your local recreation center. The pickleball community is waiting to welcome you, paddle in hand and a smile at the ready.
 
 Photo by [Jon Matthews](https://unsplash.com/@jkmatt?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-
-## Sources
-
-- [Babak Eshaghian](https://unsplash.com/@babak22ir?utm_source=seniorstrength&utm_medium=referral)
-- [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-- [Irving Trejo](https://unsplash.com/@irvingtt?utm_source=seniorstrength&utm_medium=referral)
-- [Jon Matthews](https://unsplash.com/@jkmatt?utm_source=seniorstrength&utm_medium=referral)

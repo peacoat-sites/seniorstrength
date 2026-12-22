@@ -136,12 +136,3 @@ Add these to your routine:
 Small daily choices compound. A little effort in each area creates real cumulative effects on your comfort and quality of life.
 
 You've already taken the hardest step by learning about stretching and back care. With patience, consistency, and a positive mindset, relief is within reach. Your most comfortable days are still coming.
-
----
-
-## Sources
-
-- [Ahmet Kurt](https://unsplash.com/@ahmetkurt?utm_source=seniorstrength&utm_medium=referral)
-- [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-- [Trọng Tín](https://unsplash.com/@nitgnort?utm_source=seniorstrength&utm_medium=referral)
-- [Christian Wiediger](https://unsplash.com/@christianw?utm_source=seniorstrength&utm_medium=referral)

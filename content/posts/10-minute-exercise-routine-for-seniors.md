@@ -57,7 +57,7 @@ Do this standing, in bare feet or thin-soled shoes if you can. Thick, cushioned 
 
 **Seated ankle circles and foot pumps (1 minute).** Start in a chair. Circle each ankle 10 times in each direction, then do 20 foot pumps (flexing and pointing). This warms up the lower legs and gets circulation moving. It also screens for any joint stiffness you should know about before you stand up.
 
-**Sit-to-stand (2 minutes, about 10 repetitions).** Stay at the chair. Scoot to the front edge, feet hip-width apart, and stand up without pushing off with your hands. Sit back down slowly. This single movement is arguably the most important thing an older adult can train. Research from the University of São Paulo published in 2012 in the *European Journal of Preventive Cardiology* found that the ability to lower yourself to the floor and rise without support was strongly correlated with all-cause mortality in adults 51-80. The [sit-to-stand from a chair](/chair-exercises-for-seniors/) is a stepping stone to that same capability. If you need to use your hands at first, use them. The goal is to need them less over time.
+**Sit-to-stand (2 minutes, about 10 repetitions).** Stay at the chair. Scoot to the front edge, feet hip-width apart, and stand up without pushing off with your hands. Sit back down slowly. This single movement is arguably the most important thing an older adult can train. Research from the University of São Paulo published in 2012 in the *European Journal of Preventive Cardiology* found that the ability to lower yourself to the floor and rise without support was strongly correlated with all-cause mortality in adults 51-80. The [sit-to-stand from a chair](/senior-strength-workout-builder/) is a stepping stone to that same capability. If you need to use your hands at first, use them. The goal is to need them less over time.
 
 **Standing marches (1 minute).** Hold the back of the chair lightly (fingers only, not a death grip). Lift each knee to about hip height alternately, like slow marching. This activates the hip flexors and challenges single-leg balance in a very safe way.
 
@@ -112,5 +112,3 @@ You don't need equipment. Squeeze a rolled-up hand towel as hard as you can for 
 ---
 
 *This article is for general informational purposes only and does not constitute medical or fitness advice. Consult your physician or a licensed physical therapist before starting a new exercise program, especially if you have existing health conditions.*
-
----

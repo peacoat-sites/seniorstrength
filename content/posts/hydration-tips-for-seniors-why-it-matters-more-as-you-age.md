@@ -120,12 +120,3 @@ Staying well-hydrated is one of the simplest and most powerful things you can do
 Start small. Fill up that water bottle, add a slice of lemon if you like, and take a sip right now. Every glass you drink is an act of self-care that your whole body will thank you for. You've got this, one sip at a time.
 
 Photo by [Alex Ugolkov](https://unsplash.com/@asysin?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-
----
-
-## Sources
-
-- [Supattra Khorasri](https://unsplash.com/@sup4114kho?utm_source=seniorstrength&utm_medium=referral)
-- [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-- [Luisa Brimble](https://unsplash.com/@luisabrimble?utm_source=seniorstrength&utm_medium=referral)
-- [Alex Ugolkov](https://unsplash.com/@asysin?utm_source=seniorstrength&utm_medium=referral)

@@ -27,7 +27,7 @@ faqs:
     a: "Walking is genuinely valuable, especially for cardiovascular health and mood. But it doesn't do enough for muscle mass or bone density on its own. After about age 60, we lose roughly 1-2% of muscle mass per year without resistance training to counteract it. That loss affects balance, metabolic health, and your ability to do everyday tasks. Walking plus two days a week of basic resistance training is a much stronger combination than either alone."
 ---
 
-Many injuries don't happen [during exercise](/how-to-protect-joints-during-exercise-seniors/) itself, but because of how people return to movement. A common pattern: someone takes a long break, feels okay on day one, feels great on day two, pushes hard on day three, and then ends up sidelined for weeks. Your enthusiasm is an asset, but your body needs time to catch up to it.
+Many injuries don't happen [during exercise](/water-aerobics-exercises-for-seniors/) itself, but because of how people return to movement. A common pattern: someone takes a long break, feels okay on day one, feels great on day two, pushes hard on day three, and then ends up sidelined for weeks. Your enthusiasm is an asset, but your body needs time to catch up to it.
 
 If you're reading this, you might be wondering where the line is between pushing yourself enough to make progress and pushing so hard you set yourself back. That's the right question. And here's what I tell people: there's no single answer, but there are principles that hold up across thousands of clients and decades of research. The goal of this article is to walk you through those principles in plain language, without the kind of hand-wringing caution that treats every older adult like they're made of glass.
 

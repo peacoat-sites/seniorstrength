@@ -119,9 +119,3 @@ The biggest obstacle many people face isn't physical. It's the belief, often qui
 ---
 
 *This article is for general informational purposes only and does not constitute medical or fitness advice. Consult your physician or a licensed physical therapist before starting a new exercise program, especially if you have existing health conditions.*
-
----
-
-## Sources
-
-- [Abhishek Navlakha](https://www.pexels.com/@navlakha)

@@ -141,5 +141,3 @@ As of July 2026, the National Institute on Aging recommends that adults over 65 
 ---
 
 *This article is for general informational purposes only and does not constitute medical or fitness advice. Consult your physician or a licensed physical therapist before starting a new exercise program, especially if you have existing health conditions.*
-
----

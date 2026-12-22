@@ -31,7 +31,7 @@ Osteoporotic bone has reduced density and altered architecture. The trabecular b
 
 Here's what most people don't realize: many fractures from osteoporosis don't cause immediate sharp pain. They're "silent" fractures that show up on imaging months later. By then, the person has often continued the activity that caused the problem. The feedback loop that normally teaches us to stop doing something harmful doesn't work the way it usually does.
 
-Your doctor may have told you to "be careful" and "[avoid falls](/home-safety-tips-to-prevent-senior-falls/)." That's necessary but nowhere near sufficient. Let's get specific.
+Your doctor may have told you to "be careful" and "[avoid falls](/fall-prevention-checklist/)." That's necessary but nowhere near sufficient. Let's get specific.
 
 ## The exercises to cut first
 

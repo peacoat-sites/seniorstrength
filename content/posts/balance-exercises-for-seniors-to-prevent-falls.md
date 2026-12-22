@@ -53,7 +53,7 @@ Most articles about balance skip over this, and I think that's a mistake. There 
 
 **Static balance** is holding a stable position, standing at the sink brushing your teeth, reaching for something in a high cabinet without swaying. This is your foundation.
 
-**Dynamic balance** is [staying in control while moving](/how-to-improve-balance-after-60/). Walking across a gravel lot, stepping off a curb, turning around while reaching for something. This is where most falls actually happen, and it's the one people usually undertrain.
+**Dynamic balance** is [staying in control while moving](/best-balance-exercises-for-elderly-at-home/). Walking across a gravel lot, stepping off a curb, turning around while reaching for something. This is where most falls actually happen, and it's the one people usually undertrain.
 
 A solid balance program builds your static foundation first, then gradually challenges your dynamic stability. Jump straight to dynamic work before the foundation is solid, and you'll actually increase your fall risk instead of decreasing it.
 

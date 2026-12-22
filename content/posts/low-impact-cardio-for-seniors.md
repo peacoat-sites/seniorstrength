@@ -63,7 +63,7 @@ Not all low impact cardio is interchangeable. Each option has a different profil
 
 **Dance-based exercise**, including programs like Zumba Gold, line dancing, or ballroom, adds something most cardio options don't: social engagement, music-driven motivation, and complex footwork that genuinely challenges balance. Sustainability is a real fitness variable.
 
-**[Chair-based cardio](/chair-exercises-for-seniors/)** deserves mention because it's often dismissed as "too easy." Done with intensity, seated cardio with vigorous arm movements and seated marching can elevate heart rate into useful training zones, especially for those with severe mobility limitations or fall risk. It's not ideal for everyone, but for the right person it opens a door that was otherwise closed.
+**[Chair-based cardio](/senior-strength-workout-builder/)** deserves mention because it's often dismissed as "too easy." Done with intensity, seated cardio with vigorous arm movements and seated marching can elevate heart rate into useful training zones, especially for those with severe mobility limitations or fall risk. It's not ideal for everyone, but for the right person it opens a door that was otherwise closed.
 
 ## How Hard Should You Actually Be Working?
 

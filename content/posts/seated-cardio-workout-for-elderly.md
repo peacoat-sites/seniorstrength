@@ -38,7 +38,7 @@ Here's something worth understanding from the start: cardiovascular fitness isn'
 
 What seated exercise does change is the risk profile. Removing the balance demand means you can work harder without fear of falling. For someone managing neuropathy, recovering from hip surgery, or simply dealing with the kind of dizziness that comes with certain blood pressure medications, that's not a compromise. That's an intelligent adaptation.
 
-The research supports this. A 2020 review published in the *Journal of Aging and Physical Activity* looked at [chair-based exercise programs](/chair-exercises-for-seniors/) across multiple studies and found meaningful improvements in cardiovascular endurance, leg strength, and self-reported quality of life in adults over 65. These weren't gentle stretching programs. They were structured, progressively challenging workouts done entirely from a seated position.
+The research supports this. A 2020 review published in the *Journal of Aging and Physical Activity* looked at [chair-based exercise programs](/senior-strength-workout-builder/) across multiple studies and found meaningful improvements in cardiovascular endurance, leg strength, and self-reported quality of life in adults over 65. These weren't gentle stretching programs. They were structured, progressively challenging workouts done entirely from a seated position.
 
 I'll also say this plainly: seated cardio isn't just for people who "can't do" standing exercise. Many people who are fully capable of standing exercise choose to mix in seated work because it lets them train longer, recover faster, and put intensity where they want it without loading their joints in ways that accumulate into injury. It's a tool. A good one.
 

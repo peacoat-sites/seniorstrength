@@ -46,7 +46,7 @@ The encouraging part? The vestibular system responds extremely well to targeted 
 
 ## How Vestibular Exercises Actually Help
 
-Vestibular rehabilitation exercises work through **neuroplasticity**, the brain's ability to rewire and adapt. When you repeatedly challenge your [balance system](/why-do-seniors-lose-their-balance/) in a safe, controlled way, your brain gradually learns to compensate for the faulty signals it's receiving.
+Vestibular rehabilitation exercises work through **neuroplasticity**, the brain's ability to rewire and adapt. When you repeatedly challenge your [balance system](/best-balance-exercises-for-elderly-at-home/) in a safe, controlled way, your brain gradually learns to compensate for the faulty signals it's receiving.
 
 Research published in journals like the _Journal of Vestibular Research_ consistently shows that vestibular rehabilitation therapy reduces dizziness frequency and severity. Studies also document improvements in gait stability, reduced [fall risk](/how-to-reduce-fall-risk-in-elderly-parents/), and better quality of life in older adults who do regular vestibular exercise programs.
 
@@ -88,7 +88,7 @@ This retrains the communication between your feet, legs, and balance centers in 
 
 Place one foot directly in front of the other, heel to toe, as if walking a tightrope. Take 10 steps forward, then carefully turn around and take 10 steps back. Keep a wall beside you for safety.
 
-Tandem walking challenges your [dynamic balance](/standing-balance-exercises-seniors-can-do-holding-a-chair/), which is what you use every time you walk across a room, go up stairs, or move around the kitchen.
+Tandem walking challenges your [dynamic balance](/best-balance-exercises-for-elderly-at-home/), which is what you use every time you walk across a room, go up stairs, or move around the kitchen.
 
 ## Building a Consistent Routine That Sticks
 
@@ -129,11 +129,3 @@ Start with just five minutes tomorrow morning. Move slowly, stay near your suppo
 Your best, most balanced days are absolutely still ahead of you.
 
 Photo by [Jessica Streser](https://unsplash.com/@rothaargebirge?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-
----
-
-## Sources
-
-- [Mark Timberlake](https://unsplash.com/@mtimber71?utm_source=seniorstrength&utm_medium=referral)
-- [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-- [Jessica Streser](https://unsplash.com/@rothaargebirge?utm_source=seniorstrength&utm_medium=referral)

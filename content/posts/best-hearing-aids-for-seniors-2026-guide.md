@@ -127,12 +127,3 @@ This is the question everyone asks. Traditional Medicare Part A and Part B don't
 Many Medicare Advantage (Part C) plans do include hearing benefits, though. Call your plan provider and ask specifically what hearing aid coverage looks like and which brands are in-network.
 
 Other options exist. Some state Medicaid programs cover hearing aids for low-income seniors. The VA provides hearing aids free to eligible veterans. Nonprofits like the Starkey Hearing Foundation and Lions Club International donate devices to people in financial need. You can also use pre-tax dollars from a Flexible Spending Account (FSA) or Health Savings Account (HSA) to pay for them.
-
----
-
-## Sources
-
-- [Age Cymru](https://unsplash.com/@agecymru?utm_source=seniorstrength&utm_medium=referral)
-- [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-- [Chua Zi Hui](https://unsplash.com/@zzzuly?utm_source=seniorstrength&utm_medium=referral)
-- [Rollz International](https://unsplash.com/@rollzint?utm_source=seniorstrength&utm_medium=referral)

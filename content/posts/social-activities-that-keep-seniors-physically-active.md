@@ -118,7 +118,7 @@ Most communities have senior sports leagues that meet weekly. The camaraderie, t
 
 Volunteering isn't usually the first thing you think of when someone says "stay active," but community gardens, Habitat builds, beach cleanups, food bank work, all of these involve real movement. You're walking, lifting, bending, stretching. All while doing something that matters.
 
-[Gardening especially appeals to seniors](/gardening-as-exercise-for-seniors-benefits-and-tips/). You build grip strength, flexibility, endurance. Do it alongside others and you grow friendships along with vegetables.
+[Gardening especially appeals to seniors](/how-walking-improves-longevity-in-seniors/). You build grip strength, flexibility, endurance. Do it alongside others and you grow friendships along with vegetables.
 
 Volunteering also gives your week structure. Knowing your community needs you? That's a powerful reason to stay engaged.
 
@@ -146,13 +146,3 @@ You don't need a monotonous gym routine or hours on a treadmill. The path to bet
 Pickleball leagues, dance classes, community gardens, every social step is an investment in your long-term health and happiness. You deserve to feel strong, connected, and joyful at every age. The activities are out there. So are the friends you haven't met yet.
 
 Photo by [Masjid MABA](https://unsplash.com/@masjidmaba?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-
----
-
-## Sources
-
-- [John Broks](https://unsplash.com/@johnbroks?utm_source=seniorstrength&utm_medium=referral)
-- [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-- [Big Dodzy](https://unsplash.com/@bigdodzy?utm_source=seniorstrength&utm_medium=referral)
-- [Masiyah](https://unsplash.com/@masiyah?utm_source=seniorstrength&utm_medium=referral)
-- [Masjid MABA](https://unsplash.com/@masjidmaba?utm_source=seniorstrength&utm_medium=referral)

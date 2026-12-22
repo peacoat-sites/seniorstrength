@@ -76,15 +76,6 @@ The CDC reports that falls are the leading cause of injury-related death among a
 
 Research on walking timing is mixed. Some studies suggest morning walks produce better glycemic control for people with type 2 diabetes, while others find no significant difference by time of day for general cardiovascular outcomes. The best time to walk is the time you'll actually do it consistently.
 
-## Sources
-
-- [Lee et al. (2019), JAMA Internal Medicine: Association of Step Volume and Intensity With All-Cause Mortality in Older Women](https://doi.org/10.1001/jamainternmed.2019.0899): Over 16,000 older women; the mortality benefit leveled off around 7,500 steps a day
-- [Banach et al. (2023), European Journal of Preventive Cardiology: Daily step count and all-cause and cardiovascular mortality](https://academic.oup.com/eurjpc/article/30/18/1975/7226309): Meta-analysis of 17 cohort studies with 226,889 participants
-- [WHO Guidelines on Physical Activity and Sedentary Behaviour (2020)](https://www.ncbi.nlm.nih.gov/books/NBK566046/): Global recommendations, including a section for adults 65 and older
-- [CDC, Older Adult Falls Data](https://www.cdc.gov/falls/data-research/index.html): CDC fall death and injury statistics for adults 65 and older
-
----
-
 ### FAQ
 
 #### Does walking every day actually improve balance, or is that a myth?
@@ -107,10 +98,17 @@ The "talk test" is the easiest field method: you should be able to carry on a co
 
 Pain is a signal, not something to push through. A physical therapist can assess whether your pain is mechanical (and potentially addressable through gait changes or strengthening work) or a sign of something that needs medical attention. Water walking in a pool produces similar cardiovascular benefits with a fraction of the joint impact, and as of July 2026, many community recreation centers offer senior aquatic programs for under $40 a month. It's an underused option.
 
+## Sources
+
+- [Lee et al. (2019), JAMA Internal Medicine: Association of Step Volume and Intensity With All-Cause Mortality in Older Women](https://doi.org/10.1001/jamainternmed.2019.0899): Over 16,000 older women; the mortality benefit leveled off around 7,500 steps a day
+- [Banach et al. (2023), European Journal of Preventive Cardiology: Daily step count and all-cause and cardiovascular mortality](https://academic.oup.com/eurjpc/article/30/18/1975/7226309): Meta-analysis of 17 cohort studies with 226,889 participants
+- [WHO Guidelines on Physical Activity and Sedentary Behaviour (2020)](https://www.ncbi.nlm.nih.gov/books/NBK566046/): Global recommendations, including a section for adults 65 and older
+- [CDC, Older Adult Falls Data](https://www.cdc.gov/falls/data-research/index.html): CDC fall death and injury statistics for adults 65 and older
+
+---
+
 *Photo: [Roman Biernacki](https://www.pexels.com/@szafran) via Pexels*
 
 ---
 
 *This article is for general informational purposes only and does not constitute medical or fitness advice. Consult your physician or a licensed physical therapist before starting a new exercise program, especially if you have existing health conditions.*
-
----

@@ -133,12 +133,3 @@ You deserve to sit comfortably without dreading the ache that follows. The best 
 Take your time, use this guide, and don't settle for a chair that just looks good. Your back will feel the difference every single day.
 
 Photo by [Priscilla Du Preez 🇨🇦](https://unsplash.com/@priscilladupreez?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-
----
-
-## Sources
-
-- [Timothy Newman](https://unsplash.com/@newmanphotog?utm_source=seniorstrength&utm_medium=referral)
-- [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-- [Marcelo Leal](https://unsplash.com/@marceloleal80?utm_source=seniorstrength&utm_medium=referral)
-- [Priscilla Du Preez 🇨🇦](https://unsplash.com/@priscilladupreez?utm_source=seniorstrength&utm_medium=referral)

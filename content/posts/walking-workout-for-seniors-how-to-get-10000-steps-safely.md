@@ -99,7 +99,7 @@ Safety is the foundation. A few simple precautions prevent most common problems.
 
 **Weather awareness:** Avoid walking outdoors in extreme heat or icy conditions. On very hot days, walk in the early morning or evening. In winter, consider a shopping mall. Many open early specifically for senior walkers.
 
-**Check with your doctor:** If you have heart disease, [arthritis](/best-low-impact-exercises-for-seniors-with-arthritis/), balance problems, or take medications that affect your heart rate or blood pressure, talk to your physician before significantly increasing your activity level. One conversation can protect you greatly.
+**Check with your doctor:** If you have heart disease, [arthritis](/water-aerobics-exercises-for-seniors/), balance problems, or take medications that affect your heart rate or blood pressure, talk to your physician before significantly increasing your activity level. One conversation can protect you greatly.
 
 **Tell someone your route:** If you walk alone, let a family member or neighbor know where you're going and when you expect to be back.
 
@@ -118,10 +118,3 @@ Walking with a friend or joining a local senior walking group adds a social elem
 Starting or rebuilding a walking habit in your 60s, 70s, or beyond is one of the most powerful things you can do for your health, independence, and happiness. You don't need a gym membership, special equipment, or a perfect body. Just comfortable shoes and the willingness to take the next step. Be patient with yourself. Celebrate small wins. Remember that every single step is an investment in a stronger, healthier you. You've got this.
 
 Photo by [Mobio Marketing](https://unsplash.com/@mobio_be?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-
----
-
-## Sources
-
-- [Mobio Marketing](https://unsplash.com/@mobio_be?utm_source=seniorstrength&utm_medium=referral)
-- [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)

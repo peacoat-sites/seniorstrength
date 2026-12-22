@@ -120,11 +120,3 @@ A healthy morning routine after 65 is one of the best investments you can make i
 Progress beats perfection every time. Every positive morning choice is a step toward a longer, healthier, happier life. You've got plenty of wonderful living left. Your mornings are where it starts.
 
 Photo by [nilufar nattaq](https://unsplash.com/@nillufar?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-
-## Sources
-
-- [Tran Phu](https://unsplash.com/@phuhunter142?utm_source=seniorstrength&utm_medium=referral)
-- [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-- [Frederick Shaw](https://unsplash.com/@dropfastcollective?utm_source=seniorstrength&utm_medium=referral)
-- [daejeung Kim](https://unsplash.com/@kim_dae_jeung?utm_source=seniorstrength&utm_medium=referral)
-- [nilufar nattaq](https://unsplash.com/@nillufar?utm_source=seniorstrength&utm_medium=referral)

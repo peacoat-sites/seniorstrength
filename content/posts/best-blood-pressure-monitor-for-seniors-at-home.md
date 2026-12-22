@@ -149,11 +149,3 @@ You don't need to be tech-savvy. These things are built for regular people.
 Every reading you take matters. Your heart's been working for you for decades. Now it's your turn.
 
 Photo by [Age Cymru](https://unsplash.com/@agecymru?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-
----
-
-## Sources
-
-- [Age Cymru](https://unsplash.com/@agecymru?utm_source=seniorstrength&utm_medium=referral)
-- [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-- [Claudio Schwarz](https://unsplash.com/@purzlbaum?utm_source=seniorstrength&utm_medium=referral)

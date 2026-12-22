@@ -126,9 +126,3 @@ You don't need to do all of this at once. Pick two or three exercises from this 
 ---
 
 *This article is for general informational purposes only and does not constitute medical or fitness advice. Consult your physician or a licensed physical therapist before starting a new exercise program, especially if you have existing health conditions.*
-
----
-
-## Sources
-
-- [RDNE Stock project](https://www.pexels.com/@rdne)

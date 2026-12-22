@@ -77,7 +77,7 @@ The body is efficient. Once it adapts to a load, it stops changing, so repeating
 
 Progressive overload for older adults doesn't have to mean adding weight every single week. That's actually too aggressive for most people over 60. Better approaches: add one rep per session, slow the lowering phase by a second, reduce rest time between sets, or simply improve your form and range of motion before adding any weight at all. All of these count as progression. You don't need heavier dumbbells every month to keep getting stronger.
 
-For example, a 71-year-old starting with goblet squats using 8 pounds might only manage 6 reps before form breaks down. Over 12 weeks, without ever increasing the weight, she improved to 3 sets of 12 clean reps, then we added weight. → By week 16, she was using 20 pounds and her chair-rise speed had improved enough that her daughter noticed unprompted. The weight increase eventually came, but the foundational progression was in quality and volume.
+For example, a 71-year-old starting with goblet squats using 8 pounds might only manage 6 reps before form breaks down. Over 12 weeks, without ever increasing the weight, they might build up to 3 sets of 12 clean reps before adding any weight. The early progress is in form and volume; heavier dumbbells come later.
 
 For example, someone following a generic "senior strength" YouTube program doing 3 sets of 20 with a 5-pound dumbbell may feel like they are just going through the motions.  Shifting to 3 sets of 8 with a 15-pound dumbbell on goblet squats, tracking reps carefully, and adding one rep per session is a more effective approach. After 10 weeks on this approach, it is realistic to progress from 8 to 15 reps at the same weight and then step up to 20 lbs. Chronic lower back pain that has persisted for years often "mostly disappears" with this kind of progression. That wasn't a coincidence. Stronger posterior chain.
 
@@ -111,5 +111,3 @@ If you have osteoporosis, spinal stenosis, or recent joint replacement surgery, 
 ---
 
 *This article is for general informational purposes only and does not constitute medical or fitness advice. Consult your physician or a licensed physical therapist before starting a new exercise program, especially if you have existing health conditions.*
-
----

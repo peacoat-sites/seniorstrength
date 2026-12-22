@@ -137,12 +137,3 @@ Photo by [Ahmet Kurt](https://unsplash.com/@ahmetkurt?utm_source=seniorstrength&
 Improving your balance is one of the most empowering things you can do for your long-term independence and quality of life. These standing balance exercises require no gym membership, no expensive equipment, and no special fitness background, just a chair and a few minutes of your day.
 
 Start where you are. Go at your own pace. Trust the process. The steadiness and confidence you're building will show up every time you walk to your mailbox, play with your grandchildren, or simply move through your home feeling sure-footed and free.
-
----
-
-## Sources
-
-- [Mobio Marketing](https://unsplash.com/@mobio_be?utm_source=seniorstrength&utm_medium=referral)
-- [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-- [Emre](https://unsplash.com/@reo?utm_source=seniorstrength&utm_medium=referral)
-- [Ahmet Kurt](https://unsplash.com/@ahmetkurt?utm_source=seniorstrength&utm_medium=referral)

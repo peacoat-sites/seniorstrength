@@ -107,9 +107,3 @@ Start with two or three of these exercises. Master those before adding more. And
 ---
 
 *This article is for general informational purposes only and does not constitute medical or fitness advice. Consult your physician or a licensed physical therapist before starting a new exercise program, especially if you have existing health conditions.*
-
----
-
-## Sources
-
-- [Marcus Aurelius](https://www.pexels.com/@marcus-aurelius)

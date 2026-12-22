@@ -64,13 +64,6 @@ Treadmills look like a logical choice for gait work: controlled surface, consist
 
 As of July 2026, there's increasing clinical interest in dual-task gait training (walking while performing a cognitive task, like counting backward from 100 by 3s), and the early results are promising. The research isn't deep enough yet to call it essential, but it is worth watching. If the basics are solid, adding a mental task to walks is a reasonable next experiment.
 
-## Sources
-
-- [CDC National Center for Injury Prevention and Control](https://www.cdc.gov/falls): Fall statistics for older adults, including emergency visit data cited in this article.
-- [NIH National Institute on Aging](https://www.nia.nih.gov): Gait speed thresholds and mortality/fall risk associations.
-
----
-
 ### FAQ
 
 #### How often should elderly adults practice gait exercises each week?
@@ -92,6 +85,13 @@ Sometimes, but this is tricky territory. Poor gait mechanics can contribute to k
 #### What shoes are best for gait training in older adults?
 
 Low-heel-drop shoes with a firm (not squishy) sole improve proprioceptive feedback, which matters for gait control. When you shop, compare the heel-to-toe drop and press on the midsole: it should compress only slightly. Stability-oriented models from major running brands are a reasonable place to start, and prices vary widely, so check current listings. Avoid maximalist cushioning shoes for this specific work; they dampen the ground-contact feedback your nervous system needs.
+
+## Sources
+
+- [CDC National Center for Injury Prevention and Control](https://www.cdc.gov/falls): Fall statistics for older adults, including emergency visit data cited in this article.
+- [NIH National Institute on Aging](https://www.nia.nih.gov): Gait speed thresholds and mortality/fall risk associations.
+
+---
 
 *Photo: [Mathias Reding](https://www.pexels.com/@matreding) via Pexels*
 

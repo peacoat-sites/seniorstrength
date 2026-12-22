@@ -64,7 +64,7 @@ This is where most advice I read goes wrong. It gives you the exercise types and
 
 A few things worth knowing before you begin:
 
-Your blood pressure rises during exercise. That's normal and expected. What matters is how it responds at rest afterward. Over weeks of consistent training, [your resting numbers come down](/benefits-of-exercise-for-older-adults/). But if your blood pressure is very high (say, systolic above 180) before you start, please talk to your doctor before beginning anything beyond gentle walking. This isn't liability boilerplate; it's because exercising at those levels can occasionally trigger a cardiovascular event.
+Your blood pressure rises during exercise. That's normal and expected. What matters is how it responds at rest afterward. Over weeks of consistent training, [your resting numbers come down](/low-impact-aerobics-for-over-60/). But if your blood pressure is very high (say, systolic above 180) before you start, please talk to your doctor before beginning anything beyond gentle walking. This isn't liability boilerplate; it's because exercising at those levels can occasionally trigger a cardiovascular event.
 
 Avoid breath-holding during effort. This is called the Valsalva maneuver, and it spikes blood pressure dramatically in the short term. It happens naturally when people strain. Coaches sometimes even cue it. For blood pressure management, you want to breathe steadily through every exercise, especially resistance training.
 
@@ -125,5 +125,3 @@ That framing matters more than people realize.
 ---
 
 *This article is for general informational purposes only and does not constitute medical or fitness advice. Consult your physician or a licensed physical therapist before starting a new exercise program, especially if you have existing health conditions.*
-
----
