@@ -125,3 +125,8 @@ Every step you take in this careful, deliberate way is a vote for your own indep
 Be patient with yourself, celebrate small victories, and know that every session is making your body stronger and more resilient. You've got this, one steady step at a time.
 
 Photo by [Rollz International](https://unsplash.com/@rollzint?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+
+## Further reading
+
+- [Sherrington et al. (2019), Cochrane Database of Systematic Reviews: Exercise for preventing falls in older people living in the community](https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD012424.pub2/full)
+- [STEADI: Older Adult Fall Prevention (CDC)](https://www.cdc.gov/steadi/)

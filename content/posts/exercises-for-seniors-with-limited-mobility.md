@@ -114,6 +114,10 @@ This isn't yoga philosophy. It's basic vascular physiology. Your anesthesiologis
 
 The biggest obstacle many people face isn't physical. It's the belief, often quietly held and rarely examined, that their body is too far gone to respond. That belief is usually wrong. The response is slower than it was at 35. The exercises look different. But the body adapts. It's still in there, waiting for a reason to.
 
+## Further reading
+
+- [Exercise for Older Adults (MedlinePlus)](https://medlineplus.gov/exerciseforolderadults.html)
+
 *Photo: [Abhishek Navlakha](https://www.pexels.com/@navlakha) via Pexels*
 
 ---

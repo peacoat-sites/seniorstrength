@@ -134,6 +134,11 @@ If you've already had a fall, if you have a diagnosed vestibular disorder like B
 
 Balance training at home doesn't require a gym, a trainer, or fancy equipment. It requires showing up to ten minutes of deliberate, progressively challenging practice most days of the week. The exercises above cover the full system: ankle stability, hip strength, gait mechanics, vestibular training, dual-task processing. Work through them in order. Get bored with them, because boredom means they're becoming easy, which means they're working.
 
+## Further reading
+
+- [Sherrington et al. (2019), Cochrane Database of Systematic Reviews: Exercise for preventing falls in older people living in the community](https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD012424.pub2/full)
+- [STEADI: Older Adult Fall Prevention (CDC)](https://www.cdc.gov/steadi/)
+
 *Photo: [SHVETS production](https://www.pexels.com/@shvets-production) via Pexels*
 
 ---

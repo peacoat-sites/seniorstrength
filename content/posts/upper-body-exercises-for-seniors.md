@@ -101,6 +101,12 @@ Progressive overload still applies after 60. You don't maintain strength by doin
 
 The shoulder that lets you reach overhead, the grip that keeps you steady on stairs, the back that stays upright through a long day: none of that is fixed by fate. It responds to work, at any age. Start simpler than you think you need to, stay consistent longer than feels necessary, and the results tend to take care of themselves.
 
+## Further reading
+
+- [Rotator Cuff and Shoulder Conditioning Program (American Academy of Orthopaedic Surgeons)](https://orthoinfo.aaos.org/en/recovery/rotator-cuff-and-shoulder-conditioning-program/)
+- [Bohannon (2019), Clinical Interventions in Aging: Grip Strength: An Indispensable Biomarker For Older Adults](https://doi.org/10.2147/cia.s194543)
+- [Liu & Latham (2009), Cochrane Database of Systematic Reviews: Progressive resistance strength training for improving physical function in older adults](https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD002759.pub2/full)
+
 *Photo: [Wellness Gallery Catalyst Foundation](https://www.pexels.com/@wellness-gallery-catalyst-foundation-229759139) via Pexels*
 
 ---

@@ -134,6 +134,10 @@ Once you've done seated work for four to six weeks and feel more confident in yo
 
 You don't need a gym membership, a perfect body, or years of athletic experience to build real leg strength. You need a chair, a consistent schedule, and the willingness to show up three times a week and do the work. Progress with these exercises is quieter than you might expect. It doesn't feel dramatic. It feels like standing up a little easier. Walking a little farther. Feeling steadier when you step off a curb. Those small things add up to something significant: staying capable, staying independent, staying in charge of your own life. That's worth twenty minutes, three times a week.
 
+## Further reading
+
+- [Liu & Latham (2009), Cochrane Database of Systematic Reviews: Progressive resistance strength training for improving physical function in older adults](https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD002759.pub2/full)
+
 ---
 
 *This article is for general informational purposes only and does not constitute medical or fitness advice. Consult your physician or a licensed physical therapist before starting a new exercise program, especially if you have existing health conditions.*

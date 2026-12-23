@@ -118,6 +118,12 @@ Collagen protein is where caution is warranted. It's everywhere right now, marke
 
 The gap between "eating enough" and "eating enough to actually build muscle after 60" is wider than most people expect. It's also absolutely closable with the right foods and a little structure. You don't need exotic supplements or perfect meals. You need consistent, adequate protein distributed across the day, paired with a resistance training program designed for where your body is right now. Work with a registered dietitian or sports medicine physician if you want a plan tailored to your specific health history. The effort is worth it. Stronger muscles mean better balance, fewer falls, more independence, and just feeling better in your own body. That's a return worth investing in.
 
+## Further reading
+
+- [Bauer et al. (2013), Journal of the American Medical Directors Association: Evidence-Based Recommendations for Optimal Dietary Protein Intake in Older People: A Position Paper From the PROT-AGE Study Group](https://doi.org/10.1016/j.jamda.2013.05.021)
+- [Dietary Proteins (MedlinePlus)](https://medlineplus.gov/dietaryproteins.html)
+- [Morton et al. (2017), British Journal of Sports Medicine: A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults](https://doi.org/10.1136/bjsports-2017-097608)
+
 ---
 
 *This article is for general informational purposes only and does not constitute medical or fitness advice. Consult your physician or a licensed physical therapist before starting a new exercise program, especially if you have existing health conditions.*

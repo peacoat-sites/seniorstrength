@@ -99,6 +99,10 @@ What you can skip, at least at the start: expensive hydrotherapy belts for deep 
 
 For those who've spent years avoiding exercise because of pain, fear, or frustration, water-based movement can feel different. Many people find they can move without bracing for impact in the pool. Start with one session, go easy, and see how your body responds.
 
+## Further reading
+
+- [Liu & Latham (2009), Cochrane Database of Systematic Reviews: Progressive resistance strength training for improving physical function in older adults](https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD002759.pub2/full)
+
 *Photo: [cottonbro studio](https://www.pexels.com/@cottonbro) via Pexels*
 
 *This article is for general informational purposes only and does not constitute medical or fitness advice. Consult your physician or a licensed physical therapist before starting a new exercise program, especially if you have existing health conditions.*

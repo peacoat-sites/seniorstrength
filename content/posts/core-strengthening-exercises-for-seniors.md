@@ -105,6 +105,10 @@ If you've had a recent back surgery, a compression fracture, significant osteopo
 
 The real goal here isn't a stronger core for its own sake. It's the ability to stay in your own home, to pick up your grandkids, to hike a trail at 75 without your back giving out two days later. Those outcomes are available to most people who do this work consistently. What makes the difference is starting with the right foundation rather than the exercises that just *look* like they're doing something.
 
+## Further reading
+
+- [Sherrington et al. (2019), Cochrane Database of Systematic Reviews: Exercise for preventing falls in older people living in the community](https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD012424.pub2/full)
+
 *Photo: [MART PRODUCTION](https://www.pexels.com/@mart-production) via Pexels*
 
 ---

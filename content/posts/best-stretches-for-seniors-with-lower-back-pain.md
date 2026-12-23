@@ -136,3 +136,8 @@ Add these to your routine:
 Small daily choices compound. A little effort in each area creates real cumulative effects on your comfort and quality of life.
 
 You've already taken the hardest step by learning about stretching and back care. With patience, consistency, and a positive mindset, relief is within reach. Your most comfortable days are still coming.
+
+## Further reading
+
+- [Back Pain (MedlinePlus)](https://medlineplus.gov/backpain.html)
+- [Spine Conditioning Program (American Academy of Orthopaedic Surgeons)](https://orthoinfo.aaos.org/en/recovery/spine-conditioning-program/)

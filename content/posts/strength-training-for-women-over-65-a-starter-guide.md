@@ -105,3 +105,8 @@ Progress in strength training is rarely dramatic week to week. Over months, the 
 Starting something new at any stage of life takes courage, and choosing to invest in your strength and health is one of the most empowering decisions you can make. Strength training for women over 65 isn't just about exercise. It's about reclaiming your energy, your independence, and your confidence.
 
 You don't have to do everything perfectly from day one. You simply have to begin. Start with two days a week, a handful of simple exercises, and a commitment to showing up for yourself. Your future self will be incredibly grateful that you did.
+
+## Further reading
+
+- [Liu & Latham (2009), Cochrane Database of Systematic Reviews: Progressive resistance strength training for improving physical function in older adults](https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD002759.pub2/full)
+- [Cruz-Jentoft et al. (2019), Age and Ageing: Sarcopenia: revised European consensus on definition and diagnosis](https://doi.org/10.1093/ageing/afz046)

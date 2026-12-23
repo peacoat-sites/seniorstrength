@@ -20,3 +20,7 @@ But starting something new always comes with questions. Is this a good fit for w
 {{< quiz >}}
 
 Wherever you landed, remember that everyone starts somewhere, and small, consistent steps add up fast. Browse our beginner guides for chair-based moves, simple home routines, and tips for staying motivated. And before you begin any new exercise program, have a quick chat with your doctor to make sure it's the right time for you.
+
+## Further reading
+
+- [Liu & Latham (2009), Cochrane Database of Systematic Reviews: Progressive resistance strength training for improving physical function in older adults](https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD002759.pub2/full)

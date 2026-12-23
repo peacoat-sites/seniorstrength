@@ -122,6 +122,11 @@ Track your weights. Write them down on paper, in a notes app, wherever. It sound
 Soreness is normal. Pain in a joint is not. Learn the difference between delayed onset muscle soreness (a dull ache in the muscle belly that peaks 24-48 hours after exercise and fades) and something that needs attention.
 
 Right now is when building strength is easiest, when injury risk from training is manageable, and when gains have the most time to compound. Not ten years ago, not "someday when things slow down." A 65-year-old woman who spends the next two years building a consistent strength and balance practice will be in a completely different physical situation at 70 than one who doesn't.
+
+## Further reading
+
+- [Liu & Latham (2009), Cochrane Database of Systematic Reviews: Progressive resistance strength training for improving physical function in older adults](https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD002759.pub2/full)
+
 *Photo: [Yan Krukau](https://www.pexels.com/@yankrukov) via Pexels*
 
 *This article is for general informational purposes only and does not constitute medical or fitness advice. Consult your physician or a licensed physical therapist before starting a new exercise program, especially if you have existing health conditions.*

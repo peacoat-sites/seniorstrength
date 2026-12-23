@@ -113,6 +113,10 @@ Rest days matter too. Doing the same exercises every single day doesn't accelera
 
 Starting a bodyweight training practice after 60 isn't about recapturing youth or competing with anyone. It's about making the next decade feel more capable, more confident, and more your own. The body you have right now is already capable of more than you might believe. Give it consistent, progressive challenge. Get enough protein and sleep to recover. Be patient and let adaptation happen. That's really all the formula requires. If you're not sure where to begin, a single session with a certified trainer or physical therapist who works with older adults can give you a personalized starting point that's worth far more than any generic program.
 
+## Further reading
+
+- [Sherrington et al. (2019), Cochrane Database of Systematic Reviews: Exercise for preventing falls in older people living in the community](https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD012424.pub2/full)
+
 *Photo: [Maksim Goncharenok](https://www.pexels.com/@maksgelatin) via Pexels*
 
 ---

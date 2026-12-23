@@ -139,3 +139,8 @@ Most seniors who keep a simple exercise journal, even just checking off complete
 * Remember that every single session builds toward a more active life
 
 Recovery isn't a straight line. Bad days are normal. What matters is showing up consistently, even when progress feels invisible. Your new knee can give you years of better quality of life. The exercises you do today make that happen.
+
+## Further reading
+
+- [Total Knee Replacement Exercise Guide (American Academy of Orthopaedic Surgeons)](https://orthoinfo.aaos.org/en/recovery/total-knee-replacement-exercise-guide/)
+- [Knee Replacement (MedlinePlus)](https://medlineplus.gov/kneereplacement.html)

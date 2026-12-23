@@ -83,6 +83,10 @@ Most older adults will do best starting at two days per week of full-body streng
 
 That last part sounds obvious. In practice, it's where almost everyone needs the most help.
 
+## Further reading
+
+- [2026 Resistance Training Guidelines (American College of Sports Medicine)](https://acsm.org/resistance-training-guidelines-update-2026/)
+
 *Photo: [Ketut Subiyanto](https://www.pexels.com/@ketut-subiyanto) via Pexels*
 
 ---

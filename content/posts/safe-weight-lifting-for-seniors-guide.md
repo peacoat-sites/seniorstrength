@@ -107,6 +107,12 @@ Protein intake is deeply underappreciated. You need more of it to trigger the sa
 
 For most people over 60, the biggest obstacle isn't ability or even motivation. It's that the information they've been given was too cautious to be useful. Your body responds to challenge. Give it one.
 
+## Further reading
+
+- [Chodzko-Zajko et al. (2009), Med Sci Sports Exerc: Exercise and Physical Activity for Older Adults](https://pubmed.ncbi.nlm.nih.gov/19516148/)
+- [Fiatarone et al. (1990), JAMA: High-Intensity Strength Training in Nonagenarians: Effects on Skeletal Muscle](https://jamanetwork.com/journals/jama/article-abstract/382128)
+- [Liu & Latham (2009), Cochrane Database of Systematic Reviews: Progressive resistance strength training for improving physical function in older adults](https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD002759.pub2/full)
+
 *Photo: [Ketut Subiyanto](https://www.pexels.com/@ketut-subiyanto) via Pexels*
 
 ---
