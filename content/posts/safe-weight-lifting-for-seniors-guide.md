@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Most fitness content aimed at older adults spends three paragraphs warning you about your doctor before it says anything useful. Let's skip that part. You're an adult. You know your own body. What you might not know is how badly the standard "light weights, high reps" advice that gets recycled for seniors actually serves you, and in some cases, actively works against you.
 
-Here's what the research is increasingly clear on: meaningful resistance training, with weights that actually challenge you, is one of the most protective things a person over 60 can do. A 2022 review published in the *British Journal of Sports Medicine* found that strength training two or more days per week was associated with a 23% lower risk of all-cause mortality. That's not a rounding error. And yet the default advice still tends to be "grab a light dumbbell and do some curls," which accomplishes roughly nothing after the first few weeks.
+Here's what the research is increasingly clear on: meaningful resistance training, with weights that actually challenge you, is one of the most protective things a person over 60 can do. Regular strength training has been linked to a lower risk of early death. And yet the default advice still tends to be "grab a light dumbbell and do some curls," which accomplishes roughly nothing after the first few weeks.
 
 So here's a guide that takes you seriously.
 
@@ -73,7 +73,7 @@ A common way people new to lifting get hurt isn't from lifting heavy but from mi
 
 **Shoulder position on pressing.** When you press anything overhead or in front of you, think about pulling your shoulder blades slightly together and down before you start. This puts the shoulder joint in a mechanically safer position and dramatically reduces impingement risk. A lot of shoulder pain during pressing comes from letting the shoulder blade wing forward, which is a habit most people don't know they have until someone points it out.
 
-You don't need to memorize biomechanics textbooks. You need these four cues. Get them right consistently and you've solved maybe 80% of the injury risk that comes from lifting.
+You don't need to memorize biomechanics textbooks. You need these four cues. Get them right consistently and you've addressed many of the common injury risks that come with lifting.
 
 ## Machines vs. Free Weights: A Real Answer
 

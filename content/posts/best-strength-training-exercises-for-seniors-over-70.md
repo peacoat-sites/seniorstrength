@@ -1,5 +1,5 @@
 ---
-title: "7 Best Strength Exercises for Seniors Over 70"
+title: "6 Best Strength Exercises for Seniors Over 70"
 date: 2026-07-08T21:09:40.947236+00:00
 lastmod: 2026-12-21T16:00:00Z
 draft: false
@@ -32,7 +32,7 @@ Most people 70 or older start strength training carrying one of two things: fear
 
 It's not too late. Not even close.
 
-Research published in the Journal of Strength and Conditioning Research has consistently shown that adults in their 70s and 80s can increase muscle strength by 25 to 30 percent over 12 weeks of progressive resistance training.
+Research has shown that adults in their 70s and 80s can increase muscle strength with progressive resistance training.
 
 ## What are the best exercises for seniors over 70?
 
@@ -57,7 +57,7 @@ These starting points are ranges, not rules. With arthritis, osteoporosis, a joi
 
 Here's something that might surprise you: most content aimed at older adults dramatically underestimates what you're capable of. Pink dumbbells, seated arm circles, five-pound lateral raises. None of this is meant to be dismissive, because movement is always better than no movement. But when the goal is building the strength that protects against falls, keeps you out of assisted living, and lets you carry on the life you actually want to live, that programming isn't going to get you there.
 
-The research supports this. A 2019 meta-analysis in Sports Medicine reviewed 49 studies on resistance training in adults over 60 and found that higher-intensity programs (meaning loads at 70 to 85 percent of a one-rep max) produced significantly greater gains in functional strength than low-intensity programs. The older adults in those studies didn't get hurt at higher rates, either. Proper form and progressive overload matter far more than keeping the weight light "just to be safe."
+The research supports this. Higher-intensity programs, built up gradually, often produce greater strength gains in older adults than low-intensity programs. Proper form and progressive overload matter far more than keeping the weight light "just to be safe."
 
 That said, walking into a gym tomorrow and maxing out a leg press is not the goal. There's a smart way to build up to challenging loads, and that's what the rest of this article is about.
 

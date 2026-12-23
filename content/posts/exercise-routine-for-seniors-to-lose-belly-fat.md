@@ -28,7 +28,7 @@ faqs:
 
 Belly fat in your 60s and 70s doesn't behave the way it did when you were 40. Endless crunches are a common first move, and they rarely change much. The fat sitting around your midsection at this stage of life is largely visceral fat, the deep kind wrapped around your organs, and it responds to a very different set of signals than the subcutaneous fat of your younger years. The good news is it does respond. The frustrating news is that the approach most people try first is almost exactly wrong.
 
-People who make real progress on belly fat often aren't the ones doing the most ab work. They're the ones who figured out that strength training, not cardio marathons, is the engine that changes their body composition over time. That's not a trendy opinion. A 2017 study in the journal *Obesity* followed over 10,500 men across 12 years and found that those who added strength training to their routine gained significantly less abdominal fat than those who did equivalent amounts of aerobic exercise. The researchers measured visceral fat specifically. The difference was real.
+People who make real progress on belly fat often aren't the ones doing the most ab work. They're the ones who figured out that strength training, not cardio marathons, is the engine that changes their body composition over time. That's not a trendy opinion. A 2014 study in the journal *Obesity* followed about 10,500 men across 12 years and found that, for the same amount of time spent, weight training was linked to less waist gain than aerobic exercise.
 
 Before we get into the actual routine, one more thing worth knowing: no exercise plan targets belly fat directly. Spot reduction is a myth, and it's been thoroughly debunked. What you can do is create the metabolic and hormonal conditions where your body preferentially sheds visceral fat, and that's exactly what the approach below is designed to do.
 
@@ -48,11 +48,11 @@ Three components. That's it. [Resistance training](/what-the-new-acsm-resistance
 
 Focus on compound movements. Squats (bodyweight or goblet squat with a light kettlebell), seated rows with a [resistance band](https://www.amazon.com/s?k=resistance+band&tag=contentportfo-20), step-ups onto a low step, wall push-ups or incline push-ups, and a hip hinge like a Romanian deadlift with light dumbbells. These exercises recruit large muscle groups simultaneously, which matters because more muscle mass means a higher resting metabolic rate.
 
-Start squats by squatting *to* a chair, not all the way down. Sit gently, then stand. This is called a box squat, and it removes the fear of falling that kills form in older beginners. Also, use tempo. Slow the lowering phase to a 3-second count. That's not a warmup drill, that's the actual workout. Research from McMaster University has shown that slow-tempo resistance work with lighter loads produces comparable muscle gains to heavier lifting in older adults, which means you don't need to go heavy to get results.
+Start squats by squatting *to* a chair, not all the way down. Sit gently, then stand. This is called a box squat, and it removes the fear of falling that kills form in older beginners. Also, use tempo. Slow the lowering phase to a 3-second count. That's not a warmup drill, that's the actual workout. Lighter loads can also build muscle when sets are challenging, which means you don't always need to go heavy to get results.
 
 **Days 2, 4, 6: Walking, 20-30 minutes**
 
-Not a long slow walk first thing in the morning, though that's not harmful. A short walk after each meal is what the research specifically supports for visceral fat reduction. A 2022 study in *Sports Medicine* found that 2-3 minute walks after eating significantly blunted post-meal blood sugar spikes compared to sitting. Chronically elevated post-meal blood sugar is a direct driver of visceral fat accumulation, and this one small habit is worth adopting whatever your other goals are, especially after 60. Start with one meal a day, then add the others.
+Not a long slow walk first thing in the morning, though that's not harmful. A short walk after each meal is especially useful. A 2022 review in *Sports Medicine* found that short bouts of light walking lowered post-meal blood sugar compared to sitting. Chronically elevated post-meal blood sugar can contribute to visceral fat accumulation, and this one small habit is worth adopting whatever your other goals are, especially after 60. Start with one meal a day, then add the others.
 
 **Once or twice a week: Gentle intervals**
 
@@ -64,7 +64,7 @@ These numbers are general ranges, not the results of a controlled trial, so take
 
 ## The Protein Question
 
-Most older adults are eating nowhere near enough protein to support the muscle they're trying to build. The old RDA of 0.8g per kg of body weight was set to prevent deficiency, not to support muscle synthesis in aging adults. Current research, including a 2020 position statement from the International Society of Sports Nutrition, puts the effective range for older adults at 1.2-1.6g per kg of body weight per day.
+Many older adults aren't eating enough protein to support the muscle they're trying to build. The old RDA of 0.8g per kg of body weight was set to prevent deficiency, not to support muscle synthesis in aging adults. A commonly suggested range for older adults is 1.2-1.6g per kg of body weight per day.
 
 For a 170-pound (77 kg) person, that's roughly 92-123 grams of protein daily. A typical breakfast of toast and coffee gets you maybe 5 grams. This is a real gap.
 
@@ -82,11 +82,9 @@ Protein supplements are often overlooked by older adults, but they're practical 
 
 ## A Few Worked Examples
 
-Take a hypothetical example: a 68-year-old retired teacher with knee osteoarthritis replaces her daily 45-minute treadmill walks with 3 weekly resistance sessions plus short post-meal walks. Over 14 weeks, a result like a 1.8 inch drop in waist measurement would be a reasonable goal (example numbers only). Knee pain may also ease as the muscles around the joint get stronger. Knee response can take longer than waist changes, so give it time and tell your doctor or physical therapist if pain worsens.
+For example, suppose a retired teacher with knee osteoarthritis has been relying on daily treadmill walks. She could shift some of that time to resistance sessions and add short post-meal walks. Stronger muscles around the joint may help with knee comfort, but she should tell her doctor or physical therapist if pain worsens.
 
-Here is another example, with made-up numbers: a 72-year-old man has done sit-ups every day for a year with no change in his belly. He cuts the sit-ups entirely, adds goblet squats and banded rows three times a week, and raises his daily protein from an estimated 55g to around 100g with a morning protein shake and a chicken thigh at dinner. After twelve weeks, a result such as 2.2 inches off the waist and 6 pounds down on the scale would be a good outcome. There is no secret here. It comes down to strength work, enough protein, and consistency.
-
-A 65-year-old woman with mild osteoporosis started with bodyweight-only work, chair-assisted squats and wall push-ups, combined with 10-minute post-meal walks. After 20 weeks she'd lost 1.9 inches at the waist. Slow, but real, and her bone density scan at the end of that year showed a small improvement in her hip score, which her doctor noted was unusual at her age.
+Or suppose an older man does sit-ups every day and sees no change in his belly. He could swap them for goblet squats and banded rows and work more protein into his meals. There is no secret here. It comes down to strength work, enough protein, and consistency.
 
 ## Sources
 

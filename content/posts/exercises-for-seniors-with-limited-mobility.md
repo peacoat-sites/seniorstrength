@@ -36,7 +36,7 @@ The rest of the article covers chair-based exercises, supported standing exercis
 
 Starting slow doesn't mean staying slow. And it definitely doesn't mean avoiding any movement that challenges you.
 
-The research on strength training in older adults is actually pretty striking. A landmark study published in the Journal of the American Medical Association followed adults in their late 70s and 80s through a progressive resistance program and found meaningful gains in muscle strength and walking speed. These weren't athletes. Several were nursing home residents. The takeaway is that muscle responds to load at any age, even in people who haven't exercised in decades.
+The research on strength training in older adults is encouraging. Muscle can respond to load even late in life, including in people who haven't exercised in decades.
 
 Well-meaning caregivers and even some clinicians often interpret "start slow" as "avoid anything that feels like effort." That's not protective. That's actually harmful. Muscle loss accelerates with inactivity. Falls become more likely, not less. The goal should be finding the minimum effective dose of challenge, not minimizing challenge altogether. A useful check: if an exercise feels easy for two sessions in a row, it is time to add a few reps, a little resistance, or a slower lowering phase.
 
@@ -60,7 +60,7 @@ This one is not flashy and it is absolutely worth doing every single day. From a
 
 If that's too hard, start with your hands on the armrests. Progress to no hands over weeks or months. If ten reps gets easy, try a slightly lower surface (a firm couch cushion reduces the height by a few inches and meaningfully increases difficulty).
 
-Make this the centerpiece of a limited-mobility routine, because the ability to get out of a chair is one of the strongest predictors of independence and fall risk we have. A 2019 study in the European Journal of Preventive Cardiology used a sit-to-stand test as a mortality predictor. The results were sobering. It matters. To track your own progress, count how many clean stands you can do in 30 seconds and note the number every few weeks.
+Make this the centerpiece of a limited-mobility routine, because the ability to get out of a chair is closely tied to independence and fall risk. To track your own progress, count how many clean stands you can do in 30 seconds and note the number every few weeks.
 
 **Seated torso rotation**
 

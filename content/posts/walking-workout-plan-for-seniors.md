@@ -86,8 +86,6 @@ Because the research on fall prevention is clear, and walking alone isn't quite 
 
 The good news is that you don't need to join a gym or spend an hour lifting weights. Two short strength sessions per week, 15-20 minutes each, targeting the hips, glutes, and lower legs, amplifies what the walking is building. Sit-to-stands from a chair (10-15 reps), heel raises while holding a counter (15-20 reps), and side-lying hip abductions (10-12 per side) cover a lot of ground. None of these require equipment.
 
-For example, consider someone who starts walking 20 minutes three times a week with no strength work added. After 12 weeks, resting heart rate may drop noticeably and overall energy improves. Adding two short strength sessions per week builds on that foundation. Eight weeks later, timed-up-and-go scores can improve substantially, for example from around 13 seconds to under 10 seconds. That is the difference between a score that flags moderate fall risk and one that falls within the normal range for that age group. Walking got her started; the strength work changed her functional outcomes.
-
 ## What "Progress" Actually Looks Like
 
 Progress in walking programs for older adults doesn't always look the way people expect.

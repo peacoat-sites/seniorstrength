@@ -51,7 +51,7 @@ While we're here: your aerobic capacity also changes with age.
 
 Untrained. If you run 3x/week, add ~20-30% to these numbers. Elite endurance athletes can hit 70+ mL/kg/min at any age.
 
-## Flexibility Standards (Sit & Reach, inches)
+## Flexibility and Age (Sit & Reach)
 
 | Age Group | VO2 Max (mL/kg/min) | Flexibility - Sit & Reach (inches) |
 | --- | --- | --- |

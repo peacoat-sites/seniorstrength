@@ -26,9 +26,9 @@ faqs:
     a: "Hold onto a countertop, a sturdy chair back, or TRX straps. Using support is not cheating. It lets you practice the movement pattern safely while your balance improves, which it will, if you're consistent. Balance and squatting actually train each other."
 ---
 
-Nearly half of all fall-related deaths in the United States involve adults over 65, and the CDC reports that falls are the leading cause of both fatal and nonfatal injuries in that age group. A significant portion of those falls are directly linked to weak quadriceps and poor lower-body stability. In other words, the muscle group that squats train most directly is the exact muscle group standing between older adults and a trip to the ER.
+The CDC reports that falls are the leading cause of both fatal and nonfatal injuries in adults over 65. Weak quadriceps and poor lower-body stability can contribute to those falls. In other words, the muscle group that squats train most directly is an important one for helping older adults stay on their feet.
 
-A common question from older adults is whether squats are bad for the knees at their age. The answer is no. The research doesn't support that fear. A 2021 review published in the *British Journal of Sports Medicine* found that progressive resistance training, including squat-pattern movements, actually reduces knee pain in older adults with osteoarthritis rather than worsening it. What does cause problems is doing squats wrong, or jumping to a depth and load your body isn't ready for. That's a very different thing from squats themselves being dangerous.
+A common question from older adults is whether squats are bad for the knees at their age. As a general rule, no. Progressive resistance training, including squat-pattern movements, is widely used to help older adults with knee osteoarthritis. What does cause problems is doing squats wrong, or jumping to a depth and load your body isn't ready for. That's a very different thing from squats themselves being dangerous.
 
 This article covers what actually works, because there's a lot of bad advice floating around online, and some of it is risky.
 
@@ -38,7 +38,7 @@ This article covers what actually works, because there's a lot of bad advice flo
 
 A common early mistake in working with older adults is believing that any knee pain history means avoiding loaded squatting entirely. Consider, for example, a 67-year-old woman with mild patellofemoral syndrome whose trainer initially kept her away from any squat loading. The concern in cases like that is that well-intentioned caution can protect someone into weakness. 
 
-The research backs him up. A 2019 study in *JAMA Internal Medicine* followed 1,564 adults aged 60 to 79 and found that those who performed lower-body resistance training at least twice a week had a 34% lower rate of mobility disability at 4-year follow-up compared to those who did stretching only. Squats, lunges, and leg press movements were specifically named in the protocol. The control group, the one that only stretched, didn't see those gains. Flexibility alone isn't enough.
+Lower-body resistance training, such as squats, lunges, and leg presses, can help older adults stay mobile. Stretching has its place, but flexibility alone isn't enough.
 
 What actually hurts knees in older adults isn't the squat pattern. It's usually one of three things: heels rising off the floor (which dumps load directly onto the knee joint), knees collapsing inward (weak hip abductors, extremely common after 60), or going too deep too fast. Fix those, and most knee discomfort resolves on its own.
 
@@ -89,7 +89,7 @@ Second mistake: holding your breath. Breath-holding under effort (the Valsalva m
 
 Third: going too wide or too narrow. Hip-width stance, toes slightly out. Most people do well with toes at roughly the 11 o'clock and 1 o'clock positions on a clock face. This accommodates normal hip anatomy and lets the knees track over the second toe naturally.
 
-One more: rushing. A 3-second lowering phase isn't slow, it's correct. Dropping fast looks fine when you're 30. After 60, your proprioception (your body's sense of where it is in space) has measurably declined, and a controlled tempo compensates for that. A 2020 study in *Age and Ageing* found that slower controlled-tempo resistance training produced comparable strength gains to faster lifting in adults over 65, with significantly lower injury rates.
+One more: rushing. A 3-second lowering phase isn't slow, it's correct. Dropping fast looks fine when you're 30. After 60, your proprioception (your body's sense of where it is in space) has often declined, and a controlled tempo helps compensate for that.
 
 ## When to Actually Be Cautious
 

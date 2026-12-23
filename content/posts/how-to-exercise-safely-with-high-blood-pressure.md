@@ -23,7 +23,7 @@ faqs:
   - q: "Should I check my blood pressure before every workout?"
     a: "If your hypertension is well-controlled and stable, daily pre-workout checks aren't strictly required, though they're useful early on to learn your baseline pattern. If your BP has been fluctuating or you're adjusting medications, yes, check it before every session and log the numbers. Ten days of pre-workout readings will tell you more than almost anything else."
   - q: "How long before exercise starts lowering my resting blood pressure?"
-    a: "Some people see modest reductions within two to four weeks of consistent aerobic exercise. More meaningful, sustained changes typically take six to twelve weeks. David's drop of 9 mmHg systolic came at the six-week mark, which lines up with what most studies show."
+    a: "Some people see modest reductions within two to four weeks of consistent aerobic exercise. More meaningful, sustained changes typically take six to twelve weeks."
 ---
 
 Most exercise advice for people with high blood pressure is either terrifyingly vague or so cautious it's basically useless. "Check with your doctor before starting any exercise program" tells you nothing about what to actually do when you get to the gym. So let's talk specifics.
@@ -38,7 +38,7 @@ The catch is that exercise can also temporarily spike blood pressure quite high,
 
 Most people assume exercise is either safe or dangerous with hypertension. The actual situation is more nuanced.
 
-During aerobic exercise, your systolic pressure rises (sometimes to 160-180 mmHg, which is normal and expected), while diastolic stays relatively stable or even drops slightly. That temporary spike is not the problem. The problem is when systolic climbs past 220 or diastolic past 100 during moderate effort, a condition called an exaggerated exercise blood pressure response. A 2018 study in *Hypertension* found that people with this response had significantly elevated cardiovascular risk even if their resting BP was controlled.
+During aerobic exercise, your systolic pressure rises (sometimes to 160-180 mmHg, which is normal and expected), while diastolic stays relatively stable or even drops slightly. That temporary spike is not the problem. The problem is when systolic climbs past 220 or diastolic past 100 during moderate effort, a condition called an exaggerated exercise blood pressure response. This response has been linked to higher cardiovascular risk, even in some people whose resting BP is controlled.
 
 The other pressure spike to know about is the Valsalva response. When you hold your breath and strain during heavy resistance training, blood pressure can spike to 300/200 mmHg or higher. Healthy younger adults may tolerate this, but in someone over 60 with existing hypertension it poses greater risk.
 
@@ -50,7 +50,7 @@ Not all exercise is created equal here, so a plain ranking follows.
 
 **Best: Moderate aerobic activity.** Walking, cycling, swimming, water aerobics, dancing. These produce the sustained BP-lowering adaptations shown in the research, and the temporary spikes are manageable. Aim for 150 minutes per week at moderate intensity. If you're using a [heart rate monitor](https://www.amazon.com/s?k=heart+rate+monitor+watch&tag=contentportfo-20), that's roughly 50-70% of your max HR, or a rate of perceived exertion (RPE) of 5-6 out of 10 (the "I can still hold a conversation" test).
 
-**Good, with modifications: Resistance training.** Strength training done correctly, meaning moderate loads, controlled breathing, and no breath-holding, doesn't significantly elevate resting BP and can improve metabolic factors that help manage hypertension long-term. The key is lighter loads (think 12-20 reps per set rather than 4-6) and exhaling on the exertion phase. A 2016 meta-analysis in the *Journal of Human Hypertension* found that dynamic resistance training reduced resting systolic BP by about 1.8 mmHg and diastolic by 3.2 mmHg. Modest, but real.
+**Good, with modifications: Resistance training.** Strength training done correctly, meaning moderate loads, controlled breathing, and no breath-holding, doesn't significantly elevate resting BP and can improve metabolic factors that help manage hypertension long-term. The key is lighter loads (think 12-20 reps per set rather than 4-6) and exhaling on the exertion phase. Research suggests that dynamic resistance training can also lower resting blood pressure. The effect is modest, but real.
 
 **Avoid or modify: Isometric exercises.** This is the one most trainers don't flag clearly enough. Static holds, wall sits, planks held for extended periods, any exercise where you're contracting muscle without movement, produce disproportionate BP spikes compared to dynamic exercise. Counterintuitive, right? A plank feels easier than a squat. But the sustained muscular contraction compresses blood vessels and drives pressure up. This does not mean planks are off limits. It means that anyone holding one should keep it under 20 seconds per set and monitor how they feel.
 
@@ -79,15 +79,15 @@ A person with a resting BP of 148/92, already on one medication, might be nervou
 
 Here's a structure that works for most people in a situation like this, using the example of someone with a resting BP of 148/92 who is on one medication:
 
-**Warmup (10-12 minutes, not 5).** This is non-negotiable. Cold muscle and cold cardiovascular system equals sharper BP spikes at the start of exercise. We did slow walking, progressing to a moderate pace, with some gentle range-of-motion work. No stretching-in-place as a warmup; actual movement. By minute ten, his body was ready.
+**Warmup (10-12 minutes, not 5).** This is non-negotiable. Cold muscle and cold cardiovascular system equals sharper BP spikes at the start of exercise. Start with slow walking and progress to a moderate pace, with some gentle range-of-motion work. No stretching-in-place as a warmup; use actual movement.
 
-**Main session (20-30 minutes to start).** For this example, try [stationary cycling](https://www.amazon.com/s?k=stationary+exercise+bike&tag=contentportfo-20) at RPE 5, three days a week. On the first few sessions, check your BP about 15 minutes into exercise with a [wrist monitor](https://www.amazon.com/s?k=wrist+blood+pressure+monitor&tag=contentportfo-20) (not ideal for accuracy, but useful for trend-watching). Say your systolic reaches about 174 during moderate effort. That is normal and expected. Write the number down and compare it from week to week.
+**Main session (20-30 minutes to start).** For this example, try [stationary cycling](https://www.amazon.com/s?k=stationary+exercise+bike&tag=contentportfo-20) at RPE 5, three days a week. On the first few sessions, check your BP about 15 minutes into exercise with a [wrist monitor](https://www.amazon.com/s?k=wrist+blood+pressure+monitor&tag=contentportfo-20) (not ideal for accuracy, but useful for trend-watching). A rise in systolic pressure during moderate effort is normal and expected. Write the number down and compare it from week to week.
 
-Give it six weeks and then recheck your resting numbers. As a hypothetical example, a drop from 148/92 to 139/86 would be a meaningful improvement, and it is worth bringing to your doctor, who may decide whether your medication dose still fits. Don't change doses on your own. Some people also report feeling calmer after a few weeks of regular aerobic exercise, which may relate to better vagal tone, though that is harder to measure than blood pressure.
+Give it six weeks and then recheck your resting numbers. Bring any changes to your doctor, who may decide whether your medication dose still fits. Don't change doses on your own. Some people also report feeling calmer after a few weeks of regular aerobic exercise, which may relate to better vagal tone, though that is harder to measure than blood pressure.
 
 **Cooldown (10 minutes minimum).** Stopping abruptly after aerobic exercise can cause blood to pool in the legs and trigger a sudden BP drop. This is another place where incidents happen. Slow the pace gradually. Don't just step off the treadmill and sit down.
 
-Scenario 2: A 67-year-old woman, stage 1 hypertension, wanted to keep doing her yoga class. Some yoga is fine, some isn't. We identified the problematic poses (extended inversions, long isometric holds like chair pose without breaks) and swapped in alternatives. She kept going to class, modified about four poses, and her BP over three months: 152/94 to 143/88. Not dramatic, but consistent.
+Yoga can often be adapted, too. Some yoga is fine, some isn't. Potentially problematic poses include extended inversions and long isometric holds, such as chair pose without breaks, so swap in alternatives for those.
 
 ## The Medication Factor
 

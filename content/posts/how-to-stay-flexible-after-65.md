@@ -28,7 +28,7 @@ faqs:
 
 Most people assume flexibility is the first thing to go after 65, and that once it's gone, it's gone. 
 
-For example, a 71-year-old beginning with significant hip stiffness can progress to a full seated forward fold, fingers past her toes, after six months of consistent work. That kind of hip stiffness, the kind that makes getting out of a car look like a negotiation, is a common starting point. The research confirms that flexibility responds to training at any age, though it responds differently than it did at 35, and that difference matters a lot if you want to avoid getting hurt while trying to get more mobile.
+Significant hip stiffness, the kind that makes getting out of a car look like a negotiation, is a common starting point. The research confirms that flexibility responds to training at any age, though it responds differently than it did at 35, and that difference matters a lot if you want to avoid getting hurt while trying to get more mobile.
 
 Flexibility work carries real injury risk for older adults, particularly when it's pursued too aggressively or at the wrong time. The way we talk about stretching for older adults is often badly incomplete.
 
@@ -38,7 +38,7 @@ Flexibility work carries real injury risk for older adults, particularly when it
 
 Here's what the textbooks say, simplified: as we age, the water content in connective tissue decreases. Tendons and ligaments get stiffer. The fascia, that webbing of tissue surrounding muscles, thickens and loses elasticity. Sarcopenia (muscle loss) also changes how loads are distributed across joints, which means the muscles you're trying to stretch are often working harder than they should just to stabilize you.
 
-Research reveals that much of the stiffness people attribute to "just getting older" is actually disuse. A landmark study published in the *Journal of Aging and Physical Activity* found that sedentary older adults lost hip flexor flexibility at roughly twice the rate of active peers. The decline isn't purely biological. It's behavioral too, and behavioral is something you can change.
+Much of the stiffness people attribute to "just getting older" is actually disuse. Sedentary older adults often lose more hip flexibility than their active peers. The decline isn't purely biological. It's behavioral too, and behavioral is something you can change.
 
 The nervous system piece gets underappreciated. Older adults tend to have a lower stretch tolerance, partly because the proprioceptors (the sensory receptors that tell your brain where your body is in space) become less accurate over time. That means the sensation of "this stretch is too intense" can fire earlier, before real tissue damage is anywhere close. Understanding this helps coaches and trainers guide people through discomfort during stretching more effectively.
 
@@ -48,13 +48,13 @@ A common mistake is stretching first thing in the morning, when muscles are stif
 
 Interstitial fluid in the spinal discs is higher in the morning. Core structures are literally more compressed and less mobile before your body has had time to move around. Connective tissue is cooler and stiffer. The risk of small tears or overstretching is measurably higher.
 
-The fix is simple but counterintuitive: stretch after movement, not before it. A 10-minute walk, a few minutes of gentle marching in place, even a warm shower first. The research on this is pretty clear. A 2022 review in *Sports Medicine* confirmed that warm tissue has significantly better extensibility, and that the gains from stretching cold tissue are smaller and come with higher injury risk.
+The fix is simple but counterintuitive: stretch after movement, not before it. A 10-minute walk, a few minutes of gentle marching in place, even a warm shower first. Warm tissue stretches more easily, while stretching cold tissue tends to bring smaller gains and a higher risk of injury.
 
 ## What Actually Works: The Approach That Holds Up
 
 The method that consistently produces results for adults in their 60s, 70s, and 80s looks nothing like what most people picture when they think "[stretching routine](/yoga-for-osteoporosis/)." It's slower, it uses props, and it borrows heavily from both physical therapy and yoga traditions.
 
-Static stretching held for 30 to 60 seconds is the sweet spot for this age group. The old 10-second hold most of us learned in gym class does almost nothing for connective tissue remodeling. Research from the *American Journal of Physical Medicine and Rehabilitation* suggests that holds under 30 seconds produce minimal lasting change in tissue extensibility for adults over 60.
+Static stretching held for 30 to 60 seconds is the sweet spot for this age group. The old 10-second hold most of us learned in gym class is often too short to produce much lasting change in connective tissue.
 
 Here's a practical comparison of the most common flexibility approaches, and how they actually play out for adults over 65:
 
@@ -93,9 +93,7 @@ One pattern to avoid is trying to do a 90-minute yoga class twice a week with no
 
 Chair yoga and pool stretching deserve a special mention for people with significant arthritis or balance concerns. The buoyancy of water reduces joint compression dramatically during movement. A class at a local YMCA (typically $5-$15 per session, or included in membership) is often the safest entry point for anyone coming back from an injury or surgery.
 
-**For example:** Someone with knee pain may have tried and quit floor-based yoga multiple times due to difficulty getting down and up. Switching to a 40-minute chair yoga routine, such as those available from channels like "Chair Yoga World" on YouTube, can remove that barrier entirely. Within eight weeks, that kind of consistent chair-based practice can improve hip mobility enough to allow getting in and out of a car without holding the door for support.  
-
-<div class="stat-chart"><div class="sc-title">Flexibility improvement by weekly session frequency (older adults, 12-week avg)</div><div class="sc-row"><span class="sc-label">1x per week</span><span class="sc-track"><span class="sc-bar" style="width:26%"></span></span><span class="sc-val">8 % range-</span></div><div class="sc-row"><span class="sc-label">3x per week</span><span class="sc-track"><span class="sc-bar" style="width:55%"></span></span><span class="sc-val">17 % range-</span></div><div class="sc-row"><span class="sc-label">5x per week</span><span class="sc-track"><span class="sc-bar" style="width:77%"></span></span><span class="sc-val">24 % range-</span></div><div class="sc-row"><span class="sc-label">Daily</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">31 % range-</span></div><div class="sc-src">Source: AJPM&amp;R 2021 meta-analysis</div></div>
+**For example:** Suppose someone with knee pain has tried and quit floor-based yoga because getting down and up is difficult. Switching to a chair yoga routine, such as those available from channels like "Chair Yoga World" on YouTube, could remove that barrier.
 
 ## Sources
 

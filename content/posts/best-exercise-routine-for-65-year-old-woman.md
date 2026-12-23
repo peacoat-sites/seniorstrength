@@ -46,7 +46,7 @@ A lot of the programs marketed to women over 60 are, honestly, too gentle. Chair
 
 Here's what most people don't know: sarcopenia (age-related muscle loss) doesn't happen slowly. After 60, you can lose 1-2% of your muscle mass per year if you're not actively working against it. That's not background noise. That's a significant shift in how you move, how stable you are, and what you can do independently a decade from now.
 
-The research is pretty clear on this: progressive resistance training is the most effective way to preserve muscle and bone density in older women. A 2022 review in the *Journal of Strength and Conditioning Research* looked at 30-plus studies and found that twice-weekly strength training with progressive load consistently improved lean mass, functional strength, and fall risk in women over 60. "Progressive" is the key word. You have to gradually increase the challenge over time, not just repeat the same light workout forever.
+Progressive resistance training is one of the most effective ways to preserve muscle and bone density in older women. Strength training with a gradually increasing load can improve lean mass and functional strength and help lower fall risk. "Progressive" is the key word. You have to gradually increase the challenge over time, not just repeat the same light workout forever.
 
 Some women who've done water aerobics for years find they still can't get up from the floor. Cardiovascular fitness and muscular strength are different systems. You need to train both.
 
@@ -83,13 +83,13 @@ Falls are the leading cause of injury-related death in adults over 65, according
 
 A 30-minute balance and mobility session might include single-leg stands (eyes open, then closed), tandem walking (heel to toe along a line), hip circles, thoracic rotation exercises, and yoga-inspired moves like warrior I and tree pose. You don't need a studio. You need a clear floor and something nearby to hold if you lose your footing.
 
-Tai chi is worth singling out because the evidence for it in preventing falls is remarkably strong. A 2021 meta-analysis in *JAMA Internal Medicine* found that tai chi reduced fall rates by 21% in older adults compared to other interventions. If a local senior center or community rec program offers it, trying it is a good idea, especially in the first year.
+Tai chi is worth singling out because there is good evidence that it helps prevent falls in older adults. If a local senior center or community rec program offers it, trying it is a good idea, especially in the first year.
 
 **Cardio day (one longer session per week)**
 
 Brisk walking, cycling, swimming, a rowing machine, a dance class, something that gets your heart rate into a moderate zone (roughly 60-70% of max heart rate, which for a 65-year-old is approximately 93-110 BPM) for 30-45 minutes.
 
-The specific activity matters less than your actual effort level. "Brisk walking" means you can still hold a conversation but wouldn't want to sing. A 2019 study in the *British Journal of Sports Medicine* found that 150 minutes of moderate aerobic activity per week was associated with a 35% lower risk of cardiovascular disease in adults over 60. You don't have to hit that all in one session. Your two shorter walks on strength days count toward it.
+The specific activity matters less than your actual effort level. "Brisk walking" means you can still hold a conversation but wouldn't want to sing. A common target is 150 minutes of moderate aerobic activity per week, which supports heart health. You don't have to hit that all in one session. Your two shorter walks on strength days count toward it.
 
 ## The Equipment Question
 

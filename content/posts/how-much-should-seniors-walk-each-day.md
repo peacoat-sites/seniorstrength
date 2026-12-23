@@ -88,7 +88,7 @@ For cardiovascular benefit, research suggests that accumulating steps in bouts o
 
 #### Should I use a cane or walking poles?
 
-[Walking poles](https://www.amazon.com/s?k=nordic+walking+poles+seniors&tag=contentportfo-20) (often called Nordic walking poles) have solid evidence behind them for older adults: a 2019 study in the Journal of Geriatric Physical Therapy found they increased upper-body muscle activation by up to 22% compared to regular walking and improved stability. If you have any history of falls or significant balance issues, they're worth considering, not as a sign of limitation but as a tool that makes walking both safer and harder.
+[Walking poles](https://www.amazon.com/s?k=nordic+walking+poles+seniors&tag=contentportfo-20) (often called Nordic walking poles) can be useful for older adults: they bring the upper body into the walk more than regular walking does and can help with stability. If you have any history of falls or significant balance issues, they're worth considering, not as a sign of limitation but as a tool that makes walking both safer and harder.
 
 #### How do I know if I'm walking fast enough to get a real benefit?
 

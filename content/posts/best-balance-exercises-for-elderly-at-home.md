@@ -64,7 +64,7 @@ These are ranked by difficulty and by what they train, starting with the ones th
 
 Walk a straight line, placing your heel directly in front of the toes of the back foot, like you're walking a tightrope. Ten steps forward, turn carefully, ten steps back. Do two or three passes.
 
-This looks simple. It isn't. The first time most people try it, they're shocked by how much they wobble. It trains the kind of dynamic balance you actually use every day: the micro-corrections your body makes mid-stride. A 2020 study published in *Age and Ageing* found that gait-based training consistently outperformed static balance training alone in reducing fall risk. If you only pick one exercise from this whole article, pick this one.
+This looks simple. It isn't. The first time many people try it, they're surprised by how much they wobble. It trains the kind of dynamic balance you actually use every day: the micro-corrections your body makes mid-stride. If you only pick one exercise from this whole article, pick this one.
 
 Use the wall lightly with your fingertips if you need it. The goal is to gradually reduce that contact, not to white-knuckle your way through it.
 
@@ -92,7 +92,7 @@ This sounds almost too easy. It's not. You're training what researchers call "li
 
 Clear about 10 feet of space. Walk backward slowly, five steps, then forward, five steps. Repeat five times. Keep your chin up and don't look at your feet.
 
-Backward walking activates different muscles than forward walking (the tibialis anterior and hip extensors in a reversed pattern) and forces your brain to process spatial awareness differently. A 2019 paper in *Gait & Posture* found improvements in postural stability after just four weeks of backward walking practice. It's also oddly fun once you get past the initial strangeness of it.
+Backward walking activates different muscles than forward walking (the tibialis anterior and hip extensors in a reversed pattern) and forces your brain to process spatial awareness differently. It's also oddly fun once you get past the initial strangeness of it.
 
 **Standing Leg Raises**
 
@@ -122,7 +122,7 @@ Falls in real life don't happen when you're focused exclusively on walking. They
 
 Dual-task training is practicing balance while doing something else simultaneously. At home, this is easy: count backward from 100 by threes while doing your tandem walk. Name every country you can think of while doing single-leg stands. Carry a glass of water (not full) while doing backward walking.
 
-It feels awkward and slightly ridiculous, and it will feel harder than the exercises alone. That's exactly the point. A small 2021 study from the University of Sydney found that dual-task balance training reduced fall rates in older adults at significantly higher rates than single-task training alone. The research in this area is still growing, but the logic is solid and adding it carries zero risk.
+It feels awkward and slightly ridiculous, and it will feel harder than the exercises alone. That's exactly the point. The research in this area is still growing, but the logic is solid.
 
 ---
 

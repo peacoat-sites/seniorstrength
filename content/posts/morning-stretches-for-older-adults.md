@@ -49,7 +49,7 @@ Stand only with the chair or a doorframe for support, because standing unsupport
 
 Here's what most people don't realize: your body is at its stiffest roughly 30 to 60 minutes after waking. Synovial fluid, the lubricant in your joints, needs movement to distribute properly after hours of stillness. Morning stiffness that lasts more than 45 minutes can actually signal inflammatory arthritis and is worth mentioning to a doctor, according to guidance from the American College of Rheumatology. But the everyday stiffness almost everyone feels? That responds beautifully to a short, deliberate movement sequence before you do anything else.
 
-There's also a neurological argument here. A 2019 study in the *Journal of Aging and Physical Activity* found that older adults who performed morning mobility work showed measurably better proprioceptive accuracy (your body's sense of where it is in space) throughout the day compared to days they skipped it. Proprioception is exactly what keeps you from catching your foot on a curb or losing your balance stepping off a bus.
+There's also a neurological argument here. Gentle morning movement may help wake up proprioception (your body's sense of where it is in space). Proprioception is exactly what keeps you from catching your foot on a curb or losing your balance stepping off a bus.
 
 The proprioception argument is easy to doubt, so test it yourself. For two weeks, stretch on some mornings and skip others, and note how steady your ankles feel by mid-morning, for example when you stand on one leg while brushing your teeth, with a counter within reach. If you feel steadier on stretching days, the effect is showing up in your own routine. The difference may be subtle, but it is worth noticing.
 
@@ -61,7 +61,7 @@ Before anything else: this routine is designed to be done primarily seated or wi
 Sit in a firm chair with both feet flat on the floor. Lift one foot just enough to clear the floor, then trace slow, large circles with your toes, ten circles clockwise, ten counterclockwise. Switch feet. This isn't just warming up your ankles. Your calf muscles, the gastrocnemius and soleus, act as a secondary pump for blood returning from your lower extremities. Getting them moving early reduces morning swelling in the feet and legs, which is especially relevant if you take blood pressure medication that causes fluid retention.
 
 **Seated Cat-Cow (90 seconds)**
-Sit toward the front edge of the chair, feet hip-width apart. Place both hands on your thighs. As you inhale, arch your lower back gently and lift your chest (this is the "cow" position). As you exhale, round your spine and drop your chin toward your chest (the "cat"). Move slowly. The goal isn't range of motion here. It's getting spinal fluid moving and waking up the multifidus muscles that support your vertebrae. A 2022 analysis in *Spine* found that multifidus atrophy is present in over 80% of adults with chronic low back pain, and it accelerates with age if those muscles aren't regularly recruited.
+Sit toward the front edge of the chair, feet hip-width apart. Place both hands on your thighs. As you inhale, arch your lower back gently and lift your chest (this is the "cow" position). As you exhale, round your spine and drop your chin toward your chest (the "cat"). Move slowly. The goal isn't range of motion here. It's getting spinal fluid moving and waking up the multifidus muscles that support your vertebrae. These muscles are often weakened in adults with chronic low back pain, so it's worth using them regularly.
 
 **Doorframe Chest Opener (60 seconds)**
 Stand in a doorway, placing both forearms on the frame at roughly shoulder height. Lean gently forward until you feel a mild stretch across your chest and the fronts of your shoulders. Hold for 20 to 30 seconds, three times. This one matters because prolonged sitting and driving create chronic shortening of the pectoralis minor, which pulls the shoulder blades forward and contributes to the rounded-shoulder posture you see in so many people over 70. That forward posture shifts your center of gravity, making falls more likely. Stretching it isn't cosmetic. It's structural.
@@ -79,7 +79,7 @@ Drop your chin toward your chest. Slowly roll your head to one side until your e
 
 The data here is more nuanced than most articles let on.
 
-Static stretching (the hold-for-30-seconds kind) improves range of motion effectively in older adults. A meta-analysis published in *Physical Therapy* in 2021 pooled data from 35 studies and found that older adults who stretched consistently for eight weeks or more showed an average 10 to 14 degree improvement in joint range of motion across major joints. That's meaningful. It means being able to reach the top shelf again, or turning to look over your shoulder while backing the car out.
+Static stretching (the hold-for-30-seconds kind) can improve range of motion in older adults who do it consistently. That's meaningful. It can help with things like reaching the top shelf, or turning to look over your shoulder while backing the car out.
 
 What's less clear is the direct fall prevention link for stretching alone. The strongest fall prevention evidence, from a 2019 Cochrane Review, points to programs that combine balance training with strength work. Stretching supports those activities by keeping the joints mobile enough to train safely, but if you're choosing between twelve minutes of stretching and twelve minutes of resistance training, the resistance training wins on fall prevention metrics. The honest answer is that you want both.
 
@@ -108,9 +108,7 @@ Stretching does not "tear" scar tissue in any meaningful sense. A common belief 
 
 Warmth helps dramatically. If your bathroom has a heated floor, do your routine there. If not, a warm shower before stretching changes the experience noticeably. This aligns with basic physiology.
 
-Consistency beats intensity every single time. For example, someone who does a stripped-down version of a balance routine, just ankle circles, hip flexor stretch, and chest opener, for six months without adding anything else can see meaningful results. Single-leg stance time (a standard balance test) can improve from 4 seconds to 11 seconds. The key isn't doing something heroic. It's showing up every morning.
-
-Scenario: Adult male, 74, moderate hip and lower back stiffness, history of one fall, no formal exercise habit for ten years. Started chair-assisted routine five days per week, added a 10-minute walk after week four. Result at 12 weeks: self-reported morning pain scores dropped from 6/10 to 2/10, sit-to-stand test improved from 9 repetitions in 30 seconds to 14.
+Consistency beats intensity. A stripped-down routine of ankle circles, the hip flexor stretch, and the chest opener that you keep doing is more useful than an ambitious one you abandon. The key isn't doing something heroic. It's showing up every morning.
 
 ## Sources
 

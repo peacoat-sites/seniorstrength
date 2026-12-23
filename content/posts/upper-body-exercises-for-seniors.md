@@ -29,7 +29,7 @@ Most upper body exercise advice for older adults is, bluntly, watered-down nonse
 
 Let's fix that.
 
-The upper body work that matters most for adults over 60 breaks into four categories: pushing strength, pulling strength, shoulder stability, and grip. Most programs hit the first two and ignore the last two entirely. That's a mistake. Rotator cuff integrity and grip strength are two of the best predictors of how well you'll function and stay independent as you age. A 2018 study in the *British Medical Journal* found that grip strength alone predicted mortality risk better than blood pressure in a large cohort of adults over 50. That's not a minor finding.
+The upper body work that matters most for adults over 60 breaks into four categories: pushing strength, pulling strength, shoulder stability, and grip. Most programs hit the first two and ignore the last two entirely. That's a mistake. Rotator cuff health and grip strength both matter for how well you'll function and stay independent as you age. Weaker grip is also often linked with poorer health in older adults.
 
 Here's what to actually do about it.
 

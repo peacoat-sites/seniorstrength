@@ -38,7 +38,7 @@ Balance isn't a single thing. It's a three-way conversation between your eyes, y
 
 The inner ear piece is real too. The tiny hair cells in your vestibular system thin out over time, and some medications (certain blood pressure drugs, diuretics, and especially antihistamines like diphenhydramine) make this worse. If you started feeling unsteady around the same time you started a new medication, that's not a coincidence worth dismissing.
 
-What most people don't realize is that muscle weakness, specifically in the hip stabilizers and ankle complex, is probably the most correctable factor in the mix. A 2023 study published in the *Journal of Gerontology* found that targeted strength training in adults 65-85 improved postural sway measurements by an average of 31% over 12 weeks. That's a significant number. And you don't need a gym to get there.
+What most people don't realize is that muscle weakness, specifically in the hip stabilizers and ankle complex, is probably the most correctable factor in the mix. Targeted strength training can help many older adults stand and walk more steadily. And you don't need a gym to get there.
 
 ## The Actual Mechanics of Unsteady Walking
 
@@ -76,7 +76,7 @@ Many people wonder whether they should get a cane, a walking pole, or some kind 
 
 A cane used correctly can reduce the load on a weak hip and improve stability. A cane used as a crutch, leaned on heavily with a shortened stride, can actually accelerate weakness by offloading the muscles you need to strengthen.
 
-[Nordic walking poles](https://www.amazon.com/s?k=nordic+walking+poles+adjustable&tag=contentportfo-20) (two poles, used like cross-country ski poles) are interesting because the research on them is more promising than most people expect. A 2022 study in *Gait & Posture* found that Nordic walking significantly improved walking speed and reduced postural sway in adults over 65, with effect sizes comparable to some supervised exercise programs. They also engage the upper body and core in ways a standard cane doesn't. Leki makes a solid adjustable set for around $70-$90 that holds up well.
+[Nordic walking poles](https://www.amazon.com/s?k=nordic+walking+poles+adjustable&tag=contentportfo-20) (two poles, used like cross-country ski poles) are interesting because they may help some older adults with walking and balance. They also engage the upper body and core in ways a standard cane doesn't. Leki makes a solid adjustable set for around $70-$90 that holds up well.
 
 Here's a rough breakdown of options and what they're actually suited for:
 
@@ -88,13 +88,13 @@ Here's a rough breakdown of options and what they're actually suited for:
 | Rollator walker | Significant frailty, fear of falling | $80-$200 | Can cause forward lean if too far ahead |
 | Hiking poles (single) | Outdoor walking on varied terrain | $30-$80 each | Less clinical support, more trail use |
 
-None of these is a permanent sentence. Five months of consistent targeted strengthening work can be enough for someone relying on a quad cane after a fall to progress to walking unaided on flat ground and using a single pole only for uneven terrain. That's not unusual if someone puts in consistent effort.
+None of these is a permanent sentence. With consistent, targeted strengthening work, some people are able to rely less on a walking aid over time. Check with a physical therapist or physician before cutting back on one.
 
 ## What Your Doctor May Not Have Mentioned
 
 The medication angle is worth a direct conversation with whoever manages your prescriptions. Polypharmacy (taking five or more medications) is associated with significantly higher fall risk, and as of this year, the updated American Geriatrics Society Beers Criteria still flags benzodiazepines, sedating antihistamines, and tricyclic antidepressants as particularly problematic for balance in older adults. If you take any of these and feel unsteady, that's not just aging. Ask about alternatives.
 
-Vitamin D deficiency also shows up in this conversation more than people expect. A meta-analysis in the *British Medical Journal* found that supplementing Vitamin D in deficient older adults reduced fall risk by about 22%. The threshold for deficiency is generally under 20 ng/mL on a serum 25(OH)D test. It's a routine blood test. If it's been more than a year since you had one, it's worth asking for.
+Vitamin D deficiency also shows up in this conversation more than people expect. Correcting a deficiency may help lower fall risk for some older adults. The threshold for deficiency is generally under 20 ng/mL on a serum 25(OH)D test. It's a routine blood test. If it's been more than a year since you had one, it's worth asking for.
 
 Unsupportive slip-ons and worn-down soles are common and can affect stability. A shoe with a firm heel counter, a slight taper, and no more than a half-inch heel-to-toe drop will serve you better than most "comfort" footwear marketed to seniors. The [New Balance 928v3](https://www.amazon.com/s?k=new+balance+928v3+shoes&tag=contentportfo-20) (around $130) gets recommended by podiatrists frequently, and that reputation is well-supported by user and clinical feedback.
 

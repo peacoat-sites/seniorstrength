@@ -42,7 +42,7 @@ That's the official answer. Here's what it leaves out.
 
 Those guidelines were written to be achievable across a huge population range. They're not optimized for your particular situation. A 65-year-old former athlete and a 70-year-old with osteoporosis and mild heart failure are both reading the same recommendation, and treating them identically would be a mistake. The guidelines acknowledge this in footnotes that most people never read: adults with chronic conditions should consult their doctor and do as much as their condition allows.
 
-The research consistently shows that *any* increase from a sedentary baseline produces significant health benefits. A 2019 study published in JAMA Network Open found that adults 65 and older who went from completely sedentary to just 48 minutes of light-to-moderate activity per week reduced all-cause mortality risk meaningfully, well below the 150-minute threshold. The dose-response curve is steepest right at the bottom. If you're doing nothing, doing a little delivers enormous returns.
+The research consistently shows that *any* increase from a sedentary baseline produces significant health benefits, even well below the 150-minute threshold. The dose-response curve is steepest right at the bottom. If you're doing nothing, doing a little delivers enormous returns.
 
 ## The Four Types You Actually Need
 
@@ -72,7 +72,7 @@ Rather than parsing guidelines abstractly, here's a concrete breakdown designed 
 
 That adds up to roughly 155 to 175 minutes of aerobic activity, two strength sessions, and two rounds of balance work. It also builds in recovery, which cannot be stressed enough. Recovery capacity decreases with age. A 40-year-old can lift hard on Monday and do it again Wednesday. Many 70-year-olds need 48 to 72 hours between strength sessions, and ignoring that leads to joint irritation, fatigue, and eventually giving up.
 
-If this looks like too much to start, cut everything in half. Seriously. Ten-minute walks count. The body doesn't care that you split 30 minutes into three 10-minute segments. A small study published in the *Journal of the American Geriatrics Society* in 2018 confirmed that accumulated short bouts of activity produce similar cardiovascular benefits to continuous bouts of the same total duration.
+If this looks like too much to start, cut everything in half. Seriously. Ten-minute walks count. The body doesn't care that you split 30 minutes into three 10-minute segments. Short bouts of activity that add up over the day can benefit your heart much as one continuous session does.
 
 ## The Strength Training Question Most People Get Wrong
 

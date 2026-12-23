@@ -88,7 +88,7 @@ Here's a rough timeline:
 
 These aren't guarantees, and the research here is mixed enough that results are not identical for everyone. People with advanced sarcopenia (significant muscle loss) may see slower gains. Those on beta blockers may not see the same blood pressure response. As of July 2026, there is still a lack of strong longitudinal data on isometric training specifically in adults over 80. Good numbers for that population are not available, so confidence shouldn't be overstated.
 
-Here is what progress can look like, using hypothetical examples. Say someone does 3 weeks of wall sits plus doorframe presses, 4 times per week, 10-12 minutes per session. A systolic reading that moves from 138 to 130 would be an 8 point drop, and fewer aches after a short walk would be a good sign. Now say a beginner starts a wall sit at max effort and lasts 10 seconds. After 6 weeks at a comfortable effort level, holding 52 seconds with no knee pain would be a realistic win. To track your own balance, ask a physical therapist to test you on the Berg Balance Scale before you start and again after 8 weeks. A higher score means better balance, and your therapist can tell you whether your change is meaningful for fall risk.
+Progress can show up in small ways, such as fewer aches after a short walk or being able to hold a wall sit longer at a comfortable effort level without knee pain. To track your own balance, ask a physical therapist to test you on the Berg Balance Scale before you start and again after 8 weeks. A higher score means better balance, and your therapist can tell you whether your change is meaningful for fall risk.
 
 ## The Blood Pressure Thing Deserves More Attention
 

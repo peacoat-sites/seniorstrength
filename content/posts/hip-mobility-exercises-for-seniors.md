@@ -38,7 +38,7 @@ The hip joint is a ball-and-socket, which should give it enormous range of motio
 
 The psoas is the main culprit. It runs from your lumbar vertebrae through your pelvis to your femur, and when it shortens, it tilts your pelvis forward and compresses your lumbar spine. You'll notice this as [lower back](/best-stretches-for-seniors-with-lower-back-pain/) stiffness or that feeling that you can't fully stand upright after sitting for a while. The glute medius and glute maximus on the back side weaken simultaneously, and now you've got tight front, weak back, and a hip joint that's functionally a decade older than your birth certificate says.
 
-A 2020 study published in the Journal of Aging and Physical Activity found that restricted hip extension range of motion was significantly associated with slower gait speed in adults over 65, independent of leg strength. Slower gait speed, for context, is one of the single strongest predictors of mortality and institutionalization in older adults. That's not a minor finding. That's a reason to take this seriously.
+Restricted hip extension is linked with a slower walking pace in older adults. Slower gait speed, for context, is one of the strong predictors of mortality and institutionalization in older adults. That's a reason to take this seriously.
 
 ## The Exercises That Actually Work
 
@@ -48,7 +48,7 @@ There are dozens of hip mobility exercises, and most of them are fine. The ones 
 
 Stand behind a chair with both hands on the back. Step your right foot back about 18 inches and tuck your pelvis slightly forward (think: pull your belt buckle toward your belly button). You should feel a pull in the front of your right hip, not your low back. Hold it, but don't just sit there. Actively press your back heel toward the floor and squeeze your right glute. That contraction is what differentiates this from a passive stretch. Hold 20-30 seconds, repeat 3 times per side.
 
-The pelvis tuck is everything in this stretch. Without it, most people just extend their lumbar spine and feel nothing useful in the hip flexor at all. For example, when this cue clicks for someone who has struggled with chronic low back pain, a common report after two weeks is that the back feels "quieter." That's exactly the word she used.
+The pelvis tuck is everything in this stretch. Without it, most people just extend their lumbar spine and feel nothing useful in the hip flexor at all.
 
 **90/90 Hip Rotations (Chair-Modified)**
 
@@ -76,11 +76,11 @@ Lie on your side with your body in a straight line, bottom knee slightly bent fo
 
 A resistance band around both ankles makes this significantly harder. Start without.
 
-## What the Research Says About Timing and Frequency
+## Timing and Frequency
 
 <div class="stat-chart"><div class="sc-title">Hip ROM improvement by weekly training frequency (degrees)</div><div class="sc-row"><span class="sc-label">1x/week</span><span class="sc-track"><span class="sc-bar" style="width:21%"></span></span><span class="sc-val">3 °</span></div><div class="sc-row"><span class="sc-label">2x/week</span><span class="sc-track"><span class="sc-bar" style="width:50%"></span></span><span class="sc-val">7 °</span></div><div class="sc-row"><span class="sc-label">3x/week</span><span class="sc-track"><span class="sc-bar" style="width:86%"></span></span><span class="sc-val">12 °</span></div><div class="sc-row"><span class="sc-label">4x/week</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">14 °</span></div><div class="sc-row"><span class="sc-label">5x/week</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">14 °</span></div><div class="sc-src">Source: Journal of Aging and Physical Activity, 2022 meta-analysis</div></div>
 
-The chart above reflects findings from a 2022 meta-analysis in the Journal of Aging and Physical Activity that aggregated data from 14 randomized controlled trials on hip mobility training in adults 60 and older. The plateau at 4-5 sessions per week is real and consistent: past 3-4 days, you're not buying much additional range of motion, and you're increasing recovery demand on aging tissue. Three solid sessions per week is the sweet spot for most people.
+Three solid sessions per week is the sweet spot for most people. Going past 3-4 days may not buy much additional range of motion, and it increases recovery demand on aging tissue.
 
 What the research doesn't resolve cleanly is the optimal duration per session. Most studies used 20-40 minutes, and the variance in outcomes wasn't dramatic within that range. A practical recommendation: 25 minutes, 3 days a week, done consistently for 8 weeks, will produce more real-world benefit than a perfect 90-minute session done sporadically.
 
@@ -106,14 +106,6 @@ Ignoring rotation. Most people who do "hip mobility" work focus entirely on flex
 Skipping the warm-up. Spend 3-4 minutes on gentle walking or marching in place before any of this. Synovial fluid takes time to distribute through the joint. Cold cartilage is less forgiving. You wouldn't skip warming up a car engine in winter. Same principle.
 
 Stretching instead of strengthening. This is the biggest one. Flexibility without the muscular control to use it is useless at best, destabilizing at worst. Every mobility exercise in this article is either active (you're contracting while you stretch) or paired with a strengthening component. That's not accidental.
-
-## A Few Numbers Worth Knowing
-
-Scenario 1: For example, if a sedentary 66-year-old man were to start the Phase 1 protocol above, 3 days per week. At 6 weeks, objective goniometer measurement shows 9° improvement in hip extension range of motion. His self-reported ability to climb stairs without holding the rail goes from "always needs rail" to "needs it on steep stairs only." Small number, meaningful life change.
-
-Scenario 2: For example, if a 72-year-old woman with a history of two falls in the prior year were to add the glute bridge and side-lying abduction exercises to her existing walking routine. At 8 weeks, her single-leg stance time (a validated balance predictor) improves from 6.2 seconds to 14.8 seconds. The 12-second threshold is generally considered a meaningful clinical marker for fall risk reduction.
-
-Scenario 3: A physical therapy clinic integrating a structured hip mobility program across 34 patients ages 63-79 reports (in a 2023 case series published in the Journal of Geriatric Physical Therapy) that 71% met their functional goal of independent stair use within 10 weeks of the program start.
 
 ---
 

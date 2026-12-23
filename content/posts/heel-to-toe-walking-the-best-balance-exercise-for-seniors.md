@@ -51,7 +51,7 @@ Photo by [Jack Lopez](https://unsplash.com/@jacklopezofficial?utm_source=seniors
 
 When you narrow your base of support as you do in heel-to-toe walking, your nervous system fires up balance reflexes that often go underused in normal daily movement. This is called proprioceptive training, and it's one of the most effective tools in fall prevention.
 
-Research published in the _Journal of Aging and Physical Activity_ found that regular tandem walking exercises significantly improved balance scores and reduced fall risk in older adults. Physical therapists use this exact technique as a frontline intervention for seniors with balance concerns.
+Regular tandem walking practice can help older adults work on their balance. Physical therapists often use this technique with seniors who have balance concerns.
 
 The more you practice walking in this narrow, controlled manner, the more automatic and reliable your balance responses become. Think of it as retraining your body to catch itself before a stumble turns into a fall.
 

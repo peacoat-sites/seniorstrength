@@ -35,7 +35,7 @@ Here's why that happens, and what to do instead.
 
 Let's clear something up. The core isn't your abs. Or rather, it's not *only* your abs. The system includes your deep spinal muscles (the multifidus, the erector spinae), your pelvic floor, your diaphragm, and the transverse abdominis, which wraps around your midsection like a corset. These muscles don't work by producing big movements. They work by creating pressure and stiffness to protect the spine and transfer force between your legs and arms.
 
-After 60, this distinction matters more than most people realize. Research published in *The Journals of Gerontology* (2016 and several follow-up studies) has pretty consistently found that deep spinal muscle mass and coordination decline with age, often before people notice anything going wrong. The multifidus in particular shows significant atrophy in older adults, even ones who are otherwise active. Doing crunches doesn't train the multifidus. Not even close.
+After 60, this distinction matters more than most people realize. Deep spinal muscle mass and coordination tend to decline with age, often before people notice anything going wrong. The multifidus in particular can atrophy in older adults, even ones who are otherwise active. Doing crunches doesn't train the multifidus. Not even close.
 
 Then there's the fall problem. The CDC reports that one in four Americans over 65 falls each year, and fall-related injuries are a leading cause of both mortality and loss of independence in that population. Good core training doesn't just make your waist look better. It changes the reflexive stability that kicks in when you stumble off a curb or when someone bumps you in a grocery store. That's what we're actually chasing.
 
@@ -51,7 +51,7 @@ The technique you're working toward is called an "abdominal brace." Not a suck-i
 
 Here's the practice: lie on your back, knees bent, feet flat. Breathe in through your nose. On the exhale, brace gently and hold for 5 seconds while continuing to breathe normally. That combination, bracing while still breathing, is where a lot of people struggle at first. It takes a few sessions before it feels natural, and that's okay. Once you can do it lying down, practice it seated, then standing.
 
-This isn't just warmup fluff. A 2018 paper in the *Journal of Strength and Conditioning Research* found that proper bracing technique significantly improves force transfer and spinal stability during loaded movements. If you're skipping this step and jumping straight to planks, you're missing the part that actually makes the planks do something useful.
+This isn't just warmup fluff. Proper bracing helps with spinal stability and with transferring force during movement. If you're skipping this step and jumping straight to planks, you're missing the part that actually makes the planks do something useful.
 
 ## The Exercises That Actually Work
 
@@ -97,7 +97,7 @@ The third mistake is more of a system issue: training core in isolation and neve
 
 Three days a week of dedicated core work is plenty for most people, with at least one rest day between sessions. More is not better here, especially with deep stabilizer muscles that need recovery time. A session doesn't need to be long: 15 to 20 minutes of focused, well-executed work is more valuable than an hour of going through the motions.
 
-Progress slowly. The research on older adult motor learning, including a useful review from *Physical Therapy* journal in 2020, suggests that neurological adaptation in this population is absolutely possible but tends to happen over a longer timeline than in younger adults. Expect to spend 4 to 6 weeks on foundational movements before the patterns become automatic.
+Progress slowly. Older adults can absolutely build new movement patterns, but it often takes longer than it does for younger adults. Expect to spend 4 to 6 weeks on foundational movements before the patterns become automatic.
 
 If you've had a recent back surgery, a compression fracture, significant osteoporosis, or any history of spinal instability, please work with a physical therapist before starting any of this. Some of these exercises require modification in those situations, and the right starting point looks very different.
 

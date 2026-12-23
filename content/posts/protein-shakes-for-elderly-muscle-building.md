@@ -28,7 +28,7 @@ faqs:
 
 After 65, your body loses muscle roughly three times faster than it did in your 30s.
 
-That's not a scare tactic. That's the actual rate. A landmark paper published in the *Journal of Cachexia, Sarcopenia and Muscle* put the average muscle loss in adults over 60 at around 1 to 2 percent per year, but for many people who are sedentary or undereating protein, the rate climbs considerably higher. And here's the part that catches most people off guard: the muscle you lose in your 60s and 70s directly affects your balance, your bone density, and your ability to recover from illness. This isn't about vanity. It's about staying independent.
+That's not a scare tactic. Many adults over 60 steadily lose muscle, and for people who are sedentary or undereating protein, the loss can be considerably faster. And here's the part that catches most people off guard: the muscle you lose in your 60s and 70s directly affects your balance, your bone density, and your ability to recover from illness. This isn't about vanity. It's about staying independent.
 
 You might be wondering whether protein shakes can actually do anything meaningful about this, or whether they're just expensive flavored powder sold to people who are worried. That's a fair question, and it deserves a real answer, not a sales pitch.
 
@@ -38,9 +38,9 @@ You might be wondering whether protein shakes can actually do anything meaningfu
 
 The official Recommended Dietary Allowance of 0.8 grams of protein per kilogram of bodyweight per day is often applied to older adults, but this approach misses an important distinction. This number is the minimum to prevent deficiency, not the amount needed to maintain or build muscle in older adults.
 
-The research has shifted decisively on this. A 2017 study in the *American Journal of Clinical Nutrition* (Bauer et al.) and subsequent work from the PROT-AGE Study Group recommend 1.2 to 1.6 grams per kilogram per day for healthy older adults, and up to 2.0 grams per kilogram for those dealing with illness or recovering from surgery. For a 160-pound (73 kg) person, that's roughly 88 to 117 grams of protein daily, sometimes more.
+The research has shifted decisively on this. The PROT-AGE Study Group recommends 1.2 to 1.6 grams per kilogram per day for healthy older adults, and up to 2.0 grams per kilogram for those dealing with illness or recovering from surgery. For a 160-pound (73 kg) person, that's roughly 88 to 117 grams of protein daily, sometimes more.
 
-Most older adults aren't close to hitting those numbers. A National Health and Nutrition Examination Survey analysis found that approximately 46% of adults over 70 consume less than the already-conservative 0.8g/kg recommendation. When reduced appetite (which is common with aging), difficulties chewing, and the simple fact that cooking a full protein-rich meal three times a day takes energy are factored in, it becomes clear why supplementation isn't just a convenience. It fills a real gap.
+Many older adults aren't close to hitting those numbers. When reduced appetite (which is common with aging), difficulties chewing, and the simple fact that cooking a full protein-rich meal three times a day takes energy are factored in, it becomes clear why supplementation isn't just a convenience. It fills a real gap.
 
 There's also a biological wrinkle called "anabolic resistance." Older muscle tissue doesn't respond to protein as efficiently as younger muscle does. You need more protein to trigger the same muscle-building response. This is well documented, and it's the main reason a 65-year-old can't simply follow the same nutrition plan as a 35-year-old at the gym.
 
@@ -52,7 +52,7 @@ That said, shakes are useful tools for a few specific reasons.
 
 Older adults often experience early satiety, meaning feeling full faster. A 30-gram protein shake takes about two minutes to drink, while getting the same protein from food might require eating 5 ounces of chicken breast. For those with a smaller appetite, meeting protein targets through solid food alone can be difficult, making protein shakes a practical option.
 
-The timing piece also matters more than most people realize. A 2021 meta-analysis in *Nutrients* confirmed that consuming protein within two hours of resistance exercise significantly improves muscle protein synthesis in adults over 65, more so than spreading protein intake randomly throughout the day. A shake immediately after your strength workout is one of the easiest ways to nail that window.
+The timing piece also matters more than most people realize. Consuming protein in the hours after resistance exercise can help support muscle protein synthesis in older adults. A shake immediately after your strength workout is one of the easiest ways to do that.
 
 ## Comparing Your Real Options
 
@@ -87,9 +87,7 @@ Mixing whey into hot liquids (like oatmeal or soup) can cause it to clump badly.
 
 Some people over 65 experience GI discomfort from whey concentrate, particularly if they have any lactose sensitivity. The fix is usually switching to whey isolate (most of the lactose is removed during processing) or a high-quality pea-rice blend. Orgain Organic Protein is a decent plant-based option around $1.30 per serving; for whey, Momentous Essential Whey Protein and Thorne Whey Protein are both third-party tested, which matters if you're taking other medications and want to be careful about what's in your supplements.
 
-For example, a woman in her early 70s doing twice-weekly resistance training who can manage only around 50g of protein daily from food might target 75–98g/day by adding one serving of whey isolate post-workout plus one casein shake before bed, which research suggests could support reduced muscle soreness and measurable grip strength gains over several months.
-
-Similarly, someone recovering from a knee replacement and restricted to upper-body exercise might maintain 1.5g/kg protein intake through food plus one daily whey shake to limit muscle loss during rehab, an approach that physical therapists often associate with faster-than-average strength recovery and better muscle retention during periods of limb disuse.
+For example, suppose someone who does twice-weekly resistance training can't get enough protein from food alone. That person might add a whey isolate shake after workouts and, if there's still a gap, a casein shake before bed.
 
 ## The Kidney Question (Let's Actually Answer It)
 

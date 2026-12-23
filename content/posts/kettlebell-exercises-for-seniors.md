@@ -68,8 +68,6 @@ Skip the complex stuff for now. Four movements cover the vast majority of what k
 
 **The Goblet Squat** is the most important lower-body exercise most people over 60 aren't doing. Hold the kettlebell vertically at your chest, elbows pointing down. Feet shoulder-width, toes turned out slightly. Sit back and down, keeping your chest up and your knees tracking over your toes. Drive through your heels to stand. One thing newcomers never expect: the weight in front actually counterbalances you and makes the squat feel more stable, not less. Most people hit better depth immediately.
 
-Scenario: A 71-year-old client who hadn't been able to squat past parallel in years, partly from hip tightness and partly from fear of falling backward. We started with a 10 lb goblet squat, hands gripping the horns of the bell. Within three weeks, she hit full depth consistently. By week six, she moved to 15 lb and reported she could get up from low chairs without pushing off the armrests for the first time in several years.
-
 **The Deadlift** teaches you to pick things up correctly. Stand with the kettlebell between your feet, hinge at your hips (not your waist), grip the handle, and drive your hips forward to stand. Lower back stays neutral the entire time. This is the most functional movement in the list. It maps directly to lifting bags, grandchildren, and laundry baskets.
 
 **The Halo** builds rotational mobility in the shoulders and thoracic spine. Hold the bell by the horns at chest height, circle it slowly around your head in one direction, then reverse. Start light because the leverage is deceptive. An 8 lb bell feels like 15 when it's circling around your head. Let the bell tip slightly as it passes behind your head. Trying to keep it perfectly level causes shoulder strain.
@@ -84,9 +82,7 @@ Weak grip predicts fall risk with uncomfortable accuracy. When grip goes, reacti
 
 The farmer's carry is the most direct grip builder. The swing (once you're ready for it) is another. Even basic goblet squats, if you're squeezing the bell hard throughout, generate meaningful grip training stimulus.
 
-<div class="stat-chart"><div class="sc-title">Grip strength decline by decade (average, adults)</div><div class="sc-row"><span class="sc-label">Age 40s</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">98 lbs</span></div><div class="sc-row"><span class="sc-label">Age 50s</span><span class="sc-track"><span class="sc-bar" style="width:90%"></span></span><span class="sc-val">88 lbs</span></div><div class="sc-row"><span class="sc-label">Age 60s</span><span class="sc-track"><span class="sc-bar" style="width:78%"></span></span><span class="sc-val">76 lbs</span></div><div class="sc-row"><span class="sc-label">Age 70s</span><span class="sc-track"><span class="sc-bar" style="width:65%"></span></span><span class="sc-val">64 lbs</span></div><div class="sc-row"><span class="sc-label">Age 80s</span><span class="sc-track"><span class="sc-bar" style="width:52%"></span></span><span class="sc-val">51 lbs</span></div><div class="sc-src">Source: Journal of Hand Surgery, 2020</div></div>
-
-The decline is real, but it's also trainable. Research from the Journal of Aging and Physical Activity found that older adults following a resistance program for 12 weeks improved grip strength by an average of 18-22%. Kettlebells are particularly well-suited because you can't cheat the grip.
+Grip strength tends to decline with age, but it's also trainable. Resistance training can help many older adults improve it. Kettlebells are particularly well-suited because you can't cheat the grip.
 
 ## A Practical Starting Schedule
 
@@ -99,8 +95,6 @@ Warm-up (5 minutes): Hip circles, shoulder rolls, bodyweight squats, and 30 seco
 Main work (15 minutes): Goblet squats, 3 sets of 8-10. Rest 90 seconds between sets. Deadlifts, 3 sets of 8. Halos, 2 sets of 6 each direction. Farmer's carry, 3 lengths of your hallway.
 
 Cool-down (5 minutes): Gentle hip flexor stretch, thoracic rotation, deep breathing.
-
-Scenario: A 68-year-old retired teacher started this exact schedule in January, two sessions per week. At the eight-week mark, she tested herself on a 30-second chair stand test (a validated measure of lower-body strength). Her score moved from 11 repetitions to 16. The normative score for a healthy woman in her late sixties is 12-17, so she went from slightly below average to the high end of normal in two months.
 
 ## What to Skip, At Least for Now
 

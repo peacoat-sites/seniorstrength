@@ -36,19 +36,17 @@ You might be wondering whether your body is simply too old for that kind of stre
 
 ## What the Research Actually Shows
 
-A common assumption is that older adults need gentler, lower-intensity work because their muscles are more fragile. That's wrong. A landmark study published in the *Journal of the American Medical Association* (Fiatarone et al., 1994) put frail nursing home residents with an average age of 87 through high-intensity leg press training. Ten weeks later, they had increased muscle strength by an average of 113% and walking speed improved measurably. These were people in their late 80s. In a nursing home.
+A common assumption is that older adults need gentler, lower-intensity work because their muscles are more fragile. That's wrong. A landmark study published in the *New England Journal of Medicine* (Fiatarone et al., 1994) put frail nursing home residents with an average age of 87 through high-intensity leg press training. Ten weeks later, they had increased muscle strength by an average of 113% and walking speed improved measurably. These were people in their late 80s. In a nursing home.
 
-More recently, a 2019 meta-analysis in *Sports Medicine* reviewed 49 randomized controlled trials on resistance training in adults over 60 and found consistent, meaningful improvements in muscle mass, strength, and functional performance regardless of baseline fitness. The researchers noted that training age (how long you've been lifting) matters far less past 60 than people assume. Your muscles respond to progressive overload at 72 the same basic way they do at 42, just a bit more slowly.
+Resistance training can improve muscle mass, strength, and physical function in adults over 60, including those starting from a low fitness level. Your muscles respond to progressive overload at 72 in much the same basic way they do at 42, just a bit more slowly.
 
 What changes after 70 is recovery time. You need 48 to 72 hours between sessions working the same muscle groups, compared to 24 to 48 hours for younger adults. A common problem is lifting Monday, Wednesday, and Friday with no recovery time between sessions working the same muscles, which leads to feeling worse each week and mistakenly concluding that lifting isn't suitable.
-
-<div class="stat-chart"><div class="sc-title">Strength gain % in adults 70+ by training duration</div><div class="sc-row"><span class="sc-label">4 weeks</span><span class="sc-track"><span class="sc-bar" style="width:34%"></span></span><span class="sc-val">12%</span></div><div class="sc-row"><span class="sc-label">8 weeks</span><span class="sc-track"><span class="sc-bar" style="width:63%"></span></span><span class="sc-val">22%</span></div><div class="sc-row"><span class="sc-label">12 weeks</span><span class="sc-track"><span class="sc-bar" style="width:80%"></span></span><span class="sc-val">28%</span></div><div class="sc-row"><span class="sc-label">20 weeks</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">35%</span></div><div class="sc-src">Source: Sports Medicine meta-analysis, 2019</div></div>
 
 ## The Real Risks (and Which Ones Actually Apply to You)
 
 There are situations where jumping straight into a weight room without guidance is risky. Uncontrolled hypertension is the big one. Heavy resistance training temporarily spikes blood pressure significantly, and if resting blood pressure is running 160/100, that needs to be addressed before loading a barbell. The same goes for recent cardiac events, unhealed fractures, or severe osteoporosis with vertebral compression fractures already present.
 
-But here's where most generic medical advice falls short: "talk to your doctor" often gets translated into "don't do it" in the exam room, because many physicians simply haven't been trained in exercise prescription for older adults. A 2017 survey published in *BMC Medical Education* found that only 17% of medical schools required a dedicated course in exercise medicine. Your cardiologist might be brilliant and still have no idea how to structure a resistance training program for someone with a pacemaker.
+But here's where most generic medical advice falls short: "talk to your doctor" often gets translated into "don't do it" in the exam room, because many physicians haven't been trained in exercise prescription for older adults. Your cardiologist might be brilliant and still have no idea how to structure a resistance training program for someone with a pacemaker.
 
 The more useful questions to ask your doctor aren't "can I lift weights?" They're: "Are there specific movements I should avoid? Do I need a cardiac stress test before starting? What blood pressure range should I stay within during exercise?" That gives you workable information.
 
@@ -67,7 +65,7 @@ A safe starting point for most adults over 70 who are new or returning to resist
 
 Frequency: 2 days per week, non-consecutive (Monday and Thursday, for example). Not three. Not five. Two.
 
-Exercises: Focus on compound movements that mirror daily life. Sit-to-stand (essentially a squat), a pulling motion (seated row or [lat pulldown](https://www.amazon.com/s?k=lat+pulldown+machine&tag=contentportfo-20)), a pushing motion (chest press on a machine), and a hip hinge (Romanian deadlift with very light weight or a [resistance band](https://www.amazon.com/s?k=resistance+bands+for+seniors&tag=contentportfo-20)). These four patterns cover 80% of what your body needs functionally.
+Exercises: Focus on compound movements that mirror daily life. Sit-to-stand (essentially a squat), a pulling motion (seated row or [lat pulldown](https://www.amazon.com/s?k=lat+pulldown+machine&tag=contentportfo-20)), a pushing motion (chest press on a machine), and a hip hinge (Romanian deadlift with very light weight or a [resistance band](https://www.amazon.com/s?k=resistance+bands+for+seniors&tag=contentportfo-20)). These four patterns cover much of what your body needs functionally.
 
 Load: Start light enough that the last rep of a set of 12 is somewhat challenging but your form is still clean. If you're grimacing and your back is rounding at rep 8, the weight is too heavy. Research and clinical experience consistently show that older adults tend to underload far more than they overload, and both are problems.
 
@@ -75,7 +73,7 @@ Rest: 90 seconds to 2 minutes between sets. This is longer than gym culture ofte
 
 Here's a practical scenario that illustrates how this plays out:
 
-For example, someone aged 74 with no prior gym experience and mild osteoarthritis in both knees might start with a 2x/week machine circuit (leg press, seated row, chest press, cable pull-down) at very light loads for 12 reps per set, and after 8 weeks could reasonably expect to increase leg press load substantially, notice less difficulty climbing stairs, and see improved balance on single-leg stance testing.
+For example, suppose someone aged 74 has no prior gym experience and mild osteoarthritis in both knees. A reasonable start might be a 2x/week machine circuit (leg press, seated row, chest press, cable pull-down) at very light loads for 12 reps per set, adding weight gradually as the movements become easier and the knees tolerate it.
 
 ## The Sarcopenia Problem Nobody Talks About Enough
 
@@ -87,12 +85,12 @@ That gap isn't laziness. It's misinformation, access, and fear.
 
 | Starting point | Expected strength gain in 12 weeks | Expected lean mass change | Fall risk reduction |
 |---|---|---|---|
-| No prior training, 70-74 | 25-35% | +0.5 to 1.5 kg | Moderate (15-20% fewer falls in trials) |
+| No prior training, 70-74 | Meaningful | Modest gain | Moderate |
 | No prior training, 75-80 | 20-30% | +0.3 to 1.0 kg | Moderate |
 | Prior training, returning after gap | 30-40% | +0.5 to 2.0 kg | Significant |
 | Frail/institutionalized | 50-100%+ | Modest | Meaningful (per Fiatarone 1994) |
 
-*Ranges drawn from the 2019 Sports Medicine meta-analysis and ACSM position stand. Individual results vary; consult a qualified trainer or physical therapist for personalized programming.*
+*These are general expectations, not guarantees. Individual results vary; consult a qualified trainer or physical therapist for personalized programming.*
 
 ## Sources
 
