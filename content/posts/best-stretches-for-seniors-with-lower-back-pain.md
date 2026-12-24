@@ -13,7 +13,7 @@ faqs:
  - q: "How long does it take for stretching to relieve lower back pain in seniors?"
    a: "Most people begin to notice some improvement in flexibility and a reduction in discomfort within two to four weeks of consistent daily stretching. Significant pain relief and improved mobility often become more noticeable after six to eight weeks. Consistency is the most important factor, even short daily sessions add up over time."
  - q: "What stretches should seniors avoid if they have lower back pain?"
-   a: "Seniors with lower back pain should generally avoid deep forward bends with straight legs, high-impact jumping movements, and any twist that causes sharp pain. Sit-ups and double leg raises can also place too much stress on the lumbar spine. Always choose gentle, controlled stretches and stop immediately if any movement causes sharp or shooting pain. Photo by The Good Funeral Guide on Unsplash"
+   a: "Seniors with lower back pain should generally avoid deep forward bends with straight legs, high-impact jumping movements, and any twist that causes sharp pain. Sit-ups and double leg raises can also place too much stress on the lumbar spine. Always choose gentle, controlled stretches and stop immediately if any movement causes sharp or shooting pain."
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
