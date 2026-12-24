@@ -2,7 +2,7 @@
 title: "Strengthen Your Legs Without Standing: Seated Exercises"
 date: 2026-05-21T00:45:03.089364+00:00
 draft: false
-description: "Discover the best seated leg exercises for seniors to build strength, improve circulation, and boost mobility, all from the comfort of a chair. Safe and easy t"
+description: "Discover the best seated leg exercises for seniors to build strength, improve circulation, and boost mobility, all from the comfort of a chair."
 image: "/img/heroes/4971007.jpg"
 categories: ["Low-Impact Workouts"]
 tags: ["chair exercises", "strength training"]

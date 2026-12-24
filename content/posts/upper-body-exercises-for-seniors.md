@@ -2,7 +2,7 @@
 title: "Strengthen Your Upper Body: Safe Exercises for Seniors"
 date: 2026-06-10T22:01:37.372556+00:00
 draft: false
-description: "Discover the best upper body exercises for seniors to build strength, improve mobility, and boost independence. Safe, effective moves suitable for all fitness l"
+description: "Discover the best upper body exercises for seniors to build strength, improve mobility, and boost independence."
 image: "/img/heroes/12086689.jpg"
 categories: ["Strength Training"]
 tags: ["strength training", "mobility limitations"]

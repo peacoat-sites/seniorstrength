@@ -2,7 +2,7 @@
 title: "Best stretches for seniors with lower back pain"
 date: 2026-05-27T22:49:11.265858+00:00
 draft: false
-description: "Discover the best stretches for lower back pain seniors can safely do every day. Reduce stiffness, ease discomfort, and move better with these gentle, expert"
+description: "Discover the best stretches for lower back pain seniors can safely do every day."
 image: "/img/heroes/6815738.jpg"
 categories: ["Pain Relief"]
 slug: "best-stretches-for-seniors-with-lower-back-pain"

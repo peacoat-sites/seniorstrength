@@ -2,7 +2,7 @@
 title: "Stronger Core, Better Balance: Exercises Seniors Can Do Daily"
 date: 2026-06-05T12:21:15.699287+00:00
 draft: false
-description: "Discover the best core strengthening exercises for seniors to improve balance, posture, and stability. Safe, effective moves to help older adults stay active an"
+description: "Discover the best core strengthening exercises for seniors to improve balance, posture, and stability."
 image: "/img/heroes/8032898.jpg"
 categories: ["Strength Training"]
 tags: ["strength training", "balance training"]

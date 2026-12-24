@@ -2,7 +2,7 @@
 title: "Water Aerobics: Low-Impact Exercises for Stronger Seniors"
 date: 2026-06-02T12:55:53.503306+00:00
 draft: false
-description: "Discover the best water aerobics exercises for seniors to boost strength, flexibility, and balance while protecting joints. Stay active and healthy in the pool "
+description: "Discover the best water aerobics exercises for seniors to boost strength, flexibility, and balance while protecting joints."
 image: "/img/heroes/7222189.jpg"
 categories: ["Low-Impact Workouts"]
 tags: ["low impact exercise", "cardio", "flexibility"]

@@ -2,7 +2,7 @@
 title: "Safe Weight Lifting for Seniors: Lift Smarter, Stay Strong"
 date: 2026-06-05T12:23:18.327157+00:00
 draft: false
-description: "Discover safe weight lifting tips for seniors. Learn proper techniques, recommended exercises, and expert advice to build strength, improve balance, and stay in"
+description: "Discover safe weight lifting tips for seniors, including proper techniques, recommended exercises, and expert advice to build strength and improve balance."
 image: "/img/heroes/4720813.jpg"
 categories: ["Strength Training"]
 tags: ["strength training", "injury prevention"]

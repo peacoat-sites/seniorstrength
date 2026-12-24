@@ -2,7 +2,7 @@
 title: "Fitness Programs for Older Adults Just Hit Their Highest ACSM Ranking Ever"
 date: 2026-07-14T20:59:49.090953+00:00
 draft: false
-description: "Fitness Programs for Older Adults Just Hit Their Highest ACSM Ranking Ever. Discover evidence-based exercise strategies designed specifically for seniors to imp"
+description: "Fitness Programs for Older Adults Just Hit Their Highest ACSM Ranking Ever."
 image: "/img/heroes/6815698.jpg"
 categories: ["trending"]
 tags: ["exercise guidelines", "strength training", "cardio"]
