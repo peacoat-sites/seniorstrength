@@ -1,7 +1,7 @@
 ---
 title: "6 Best Strength Exercises for Seniors Over 70"
 date: 2026-07-08T21:09:40.947236+00:00
-lastmod: 2026-12-21T16:00:00Z
+lastmod: 2026-12-24T16:00:00Z
 draft: false
 description: "The best exercises for seniors over 70: goblet squat, row, step-up, hip hinge, push-up and farmer's carry, done 2 to 3 days a week."
 image: "/img/heroes/6922175.jpg"
@@ -126,7 +126,7 @@ It's easy to lose sight of progress in the early weeks. Writing down your starti
 
 Strength and balance are related but not identical. You can be strong and still fall if your balance systems aren't being trained. Single-leg work (like the step-up, done slowly) helps. So does standing on one foot while you brush your teeth, or walking heel-to-toe along a line on the floor. These are not a substitute for strength training, but they work together with it.
 
-As of July 2026, the National Institute on Aging recommends that adults over 65 include both muscle-strengthening activities and balance training at least two days per week. Their Go4Life program is a solid free resource if you want supplemental guidance.
+Federal physical activity guidelines advise adults 65 and older to do muscle-strengthening activities at least two days a week and to include balance training. The National Institute on Aging has free [exercise guidance for older adults](https://www.nia.nih.gov/health/exercise-and-physical-activity) that covers both.
 
 ## Sources
 
