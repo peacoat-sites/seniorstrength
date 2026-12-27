@@ -29,9 +29,9 @@ lastmod: 2026-07-08
 
 Most people who find their way to this page are sitting in a chair right now, wondering if that's a problem. It isn't. In fact, that chair might be exactly where your comeback starts.
 
-You might be wondering whether seated exercises are "real" exercise, or whether you've somehow graduated past the point where they'd do anything useful. Some of the most meaningful strength gains seen in older adults happen in people who never left their chair for the first eight weeks. For example, someone recovering from a hip replacement might feel convinced they are "too far gone" to get strong again. Doing everything seated for months is a perfectly valid approach. With that kind of consistent, progressive effort, returning to activities like hiking within a couple of years is a realistic goal. The chair wasn't a limitation. It was the starting point.
+You might be wondering whether seated exercises are "real" exercise, or whether you've somehow graduated past the point where they'd do anything useful. Even if you feel "too far gone" to get strong again, doing everything seated for months is a perfectly valid approach. The chair isn't a limitation. It's a starting point.
 
-That said, I want to be honest with you about what seated exercise can and can't do, walk you through the exercises that actually work, and flag a few things that the generic "senior fitness" content on the internet gets dangerously wrong.
+That said, it helps to know what seated exercise can and can't do, which exercises actually work, and what the generic "senior fitness" content on the internet gets dangerously wrong.
 
 ---
 
@@ -41,7 +41,7 @@ The standard fitness world has a bias toward standing, loaded, compound movement
 
 What seated exercises offer is controlled, supported resistance training that removes the balance variable from the equation. That's not cheating. That's smart engineering. You can load a muscle just as effectively seated as standing, and for someone who hasn't trained in years, even body weight resistance against gravity is a legitimate training stimulus.
 
-There's also a confidence factor that's real and that I don't think gets discussed enough. Fear of falling is one of the biggest barriers to exercise in older adults, and it's not irrational. Falls are the leading cause of injury-related death in adults 65 and over. When you remove that fear by sitting down, people actually do the work. They focus on the movement. They come back the next day. And consistency, more than anything else, is what produces results.
+There's also a real confidence factor that doesn't get discussed enough. Fear of falling is one of the biggest barriers to exercise in older adults, and it's not irrational. Falls are the leading cause of injury-related death in adults 65 and over. When you remove that fear by sitting down, people actually do the work. They focus on the movement. They come back the next day. And consistency, more than anything else, is what produces results.
 
 ---
 
@@ -90,7 +90,7 @@ Shoulder strength matters for independence. Reaching overhead, putting on a jack
 
 **Seated Ankle Circles and Dorsiflexion**
 
-I'm grouping these together because they're mobility work rather than pure strength, but I'd argue they belong in every seated routine. Lift one foot slightly off the floor and make slow, deliberate circles with your ankle. 10 in each direction, then switch feet. Then flex and point the foot 10 times.
+These two are grouped together because they're mobility work rather than pure strength, but they belong in every seated routine. Lift one foot slightly off the floor and make slow, deliberate circles with your ankle. 10 in each direction, then switch feet. Then flex and point the foot 10 times.
 
 After 60, the range of motion in your ankles is directly tied to your fall risk. Reduced dorsiflexion (the ability to pull your toes up toward your shin) is one of the most consistent predictors of tripping and falling. This takes three minutes. Do it every session.
 
@@ -100,7 +100,7 @@ After 60, the range of motion in your ankles is directly tied to your fall risk.
 
 The biggest mistake people make isn't choosing the wrong exercises. It's starting too ambitiously and burning out by week two.
 
-A good approach is to start with three days a week, never two days back to back, and keep the first two weeks intentionally easy. I mean genuinely easy, like you finish and think "that wasn't much." That's the point. You're establishing the habit and letting your connective tissue adapt before you load it. Muscle adapts faster than tendons and ligaments, and that gap is where injuries happen when people go too hard too fast.
+A good approach is to start with three days a week, never two days back to back, and keep the first two weeks intentionally easy. That means genuinely easy, like you finish and think "that wasn't much." That's the point. You're establishing the habit and letting your connective tissue adapt before you load it. Muscle adapts faster than tendons and ligaments, and that gap is where injuries happen when people go too hard too fast.
 
 A realistic starter routine looks like this: seated marching and ankle work as a warmup (3-5 minutes), then three or four of the strength exercises above (2 sets of 10-12 reps each), then some gentle seated torso rotation or neck stretches to cool down. Total time: 20-25 minutes.
 
@@ -112,7 +112,7 @@ One important principle that sometimes gets pushback: don't train to exhaustion.
 
 ## The One Thing Most Senior Fitness Content Gets Wrong
 
-Here's my contrarian take, and I stand by it: most seated exercise content for seniors is too easy, not because it starts too hard, but because it never progresses. Dozens of videos and articles show the same light range-of-motion movements forever, as if older adults can't or shouldn't get stronger over time.
+Here's a contrarian take: most seated exercise content for seniors is too easy, not because it starts too hard, but because it never progresses. Dozens of videos and articles show the same light range-of-motion movements forever, as if older adults can't or shouldn't get stronger over time.
 
 That is wrong. And it's a little bit condescending.
 

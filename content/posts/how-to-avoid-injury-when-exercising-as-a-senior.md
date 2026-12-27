@@ -29,7 +29,7 @@ faqs:
 
 Many injuries don't happen [during exercise](/water-aerobics-exercises-for-seniors/) itself, but because of how people return to movement. A common pattern: someone takes a long break, feels okay on day one, feels great on day two, pushes hard on day three, and then ends up sidelined for weeks. Your enthusiasm is an asset, but your body needs time to catch up to it.
 
-If you're reading this, you might be wondering where the line is between pushing yourself enough to make progress and pushing so hard you set yourself back. That's the right question. And here's what I tell people: there's no single answer, but there are principles that hold up across thousands of clients and decades of research. The goal of this article is to walk you through those principles in plain language, without the kind of hand-wringing caution that treats every older adult like they're made of glass.
+If you're reading this, you might be wondering where the line is between pushing yourself enough to make progress and pushing so hard you set yourself back. That's the right question. There's no single answer, but there are principles that hold up across decades of research. The goal of this article is to walk you through those principles in plain language, without the kind of hand-wringing caution that treats every older adult like they're made of glass.
 
 You're not fragile. But you are operating with a body that responds differently to stress than it did at 35. That distinction matters a lot.
 
@@ -37,7 +37,7 @@ You're not fragile. But you are operating with a body that responds differently 
 
 ## The Warm-Up Is Not Optional
 
-I'll be honest: for years, I underestimated how much the warm-up mattered for older adults specifically. I thought five minutes of light walking was sufficient for anyone. I was wrong. Here's what changed my mind.
+The warm-up matters a great deal for older adults, and five minutes of light walking may not be enough.
 
 For example, a calf muscle tear can happen during a [water aerobics](/water-aerobics-exercises-for-seniors/) class if you push off the pool wall before your muscles have time to adjust to the water temperature and activity, especially if the instructor jumps straight into the routine. Such an injury can sideline you for eleven weeks or more.
 
@@ -47,7 +47,7 @@ What does a good warm-up look like for someone over 60? Start with five minutes 
 
 ## Understanding the "10% Rule" and Why Your Body Needs Ramp-Up Time
 
-Here's what I tell people who are coming back to exercise after months or years away: your cardiovascular system will adapt faster than your connective tissue. Every single time. You'll feel like you can do more because your heart rate recovers quickly and you're not out of breath. But your tendons and ligaments are on a completely different timeline.
+If you're coming back to exercise after months or years away, your cardiovascular system will adapt faster than your connective tissue. Every single time. You'll feel like you can do more because your heart rate recovers quickly and you're not out of breath. But your tendons and ligaments are on a completely different timeline.
 
 The 10% rule is a rough but useful guideline. Don't increase the total volume or intensity of your workouts by more than 10% in any given week. If you're walking 20 minutes three times a week, don't jump to 45 minutes three times a week next week. That's a 125% jump. Your tendons don't care that your heart can handle it.
 
@@ -55,21 +55,21 @@ This isn't overly conservative. A 2018 review in the British Journal of Sports M
 
 A sensible starting point for someone returning to resistance training after four years of inactivity: two sets of ten repetitions on eight exercises, twice a week, at very light resistance.
 
-Gerald: started with 2x/week, 2 sets, light resistance → progressed 10% per week for 12 weeks → reached 3x/week, 3 sets, moderate resistance with zero injuries. He'd tried jumping back in on his own six months earlier and strained his rotator cuff within three weeks.
+From there, build up gradually. Jumping back in too fast can lead to injuries such as a rotator cuff strain.
 
 Slow is fast. That's not a paradox. It's just how tissue remodeling works.
 
 ## The Difference Between Good Pain and Bad Pain
 
-This is probably the conversation I have more than any other. People are understandably confused, and some of the confusion comes from decades of "no pain, no gain" messaging that was never accurate and is particularly unhelpful after 60.
+People are understandably confused about this, and some of the confusion comes from decades of "no pain, no gain" messaging that was never accurate and is particularly unhelpful after 60.
 
 Muscle fatigue during exercise: normal. The burning sensation during the last few reps of a squat or a wall push-up: expected, productive, fine. General soreness 24-48 hours after a workout you haven't done in a while (delayed onset muscle soreness, or DOMS): normal, though often more pronounced in older adults and lasting slightly longer.
 
 Sharp pain during movement: stop. Joint pain (not muscle fatigue, specifically the joint): stop. Pain that's localized to a tendon or the area just around a joint: stop. Chest pain, dizziness, unusual shortness of breath: stop and seek medical attention immediately.
 
-The nuance that trips people up is that dull aching can go either way. A deep ache in a muscle belly is usually fine. A deep ache in or around a joint, especially if it persists after you've warmed up, is not something to push through. Here's a rule of thumb I give clients: on a scale of 1-10, mild discomfort (1-3) is often fine during exercise. Anything at a 4 or above that feels joint-related deserves your full attention, not toughness.
+The nuance that trips people up is that dull aching can go either way. A deep ache in a muscle belly is usually fine. A deep ache in or around a joint, especially if it persists after you've warmed up, is not something to push through. As a rule of thumb, on a scale of 1-10, mild discomfort (1-3) is often fine during exercise. Anything at a 4 or above that feels joint-related deserves your full attention, not toughness.
 
-One important caveat: I'm speaking in general terms here. If you have a history of joint replacement, osteoporosis, heart disease, or any significant musculoskeletal condition, please work with your physician and a qualified fitness professional to understand your specific boundaries. The general advice here won't always apply.
+One important caveat: this is general advice, and it won't always apply. If you have a history of joint replacement, osteoporosis, heart disease, or any significant musculoskeletal condition, please work with your physician and a qualified fitness professional to understand your specific boundaries.
 
 ## Balance Training: The Most Underrated Injury Prevention Tool
 
@@ -77,11 +77,11 @@ Falls are the leading cause of injury-related death among adults 65 and older, a
 
 A 2019 Cochrane systematic review of 108 studies found that balance and functional exercise programs reduced fall rates in older adults by approximately 37%. That's a meaningful number. And the interventions in those studies weren't complicated or expensive. Standing on one foot. Heel-to-toe walking. Tai chi. Side-stepping. Things you can do in your kitchen.
 
-I recommend to virtually every client over 65 that they spend five minutes of every workout doing balance-specific work. Not instead of strength training or cardio, in addition to it. The two most accessible starting points: single-leg stance (stand near a counter for safety, lift one foot slightly, hold 10-30 seconds) and tandem walking (walk heel-to-toe along a straight line, like a sobriety test). Both feel silly at first. Both are quietly doing important work.
+If you're over 65, spend five minutes of every workout on balance-specific work. Do it in addition to strength training or cardio, not instead of them. The two most accessible starting points: single-leg stance (stand near a counter for safety, lift one foot slightly, hold 10-30 seconds) and tandem walking (walk heel-to-toe along a straight line, like a sobriety test). Both feel silly at first. Both are quietly doing important work.
 
 ## Common Exercises That Carry Higher Risk (and What to Do Instead)
 
-Not all exercises are equal risk for older adults, and I'd rather be direct about this than vague.
+Not all exercises carry equal risk for older adults.
 
 | Exercise | Primary Risk for Seniors | Lower-Risk Alternative |
 |---|---|---|
@@ -100,11 +100,11 @@ As of July 2026, a certified personal trainer specializing in senior fitness typ
 
 You don't need much. But a few things matter.
 
-Footwear is the one I push hardest on. Exercising in flat, worn-out shoes is a genuinely avoidable risk. You want a shoe with adequate cushioning, a slightly elevated heel-to-toe drop (between 8mm and 12mm works well for most seniors), and a firm heel counter. The [Brooks Ghost 16](https://www.amazon.com/s?k=brooks+ghost+16+running+shoes&tag=contentportfo-20) (around $140) and the [New Balance Fresh Foam 1080v14](https://www.amazon.com/s?k=new+balance+fresh+foam+1080v14&tag=contentportfo-20) (around $165) are both solid options I've recommended regularly. Avoid fashion sneakers. Those flat soles that look like running shoes but have zero cushioning do nothing for you.
+Footwear deserves special attention. Exercising in flat, worn-out shoes is a genuinely avoidable risk. You want a shoe with adequate cushioning, a slightly elevated heel-to-toe drop (between 8mm and 12mm works well for most seniors), and a firm heel counter. The [Brooks Ghost 16](https://www.amazon.com/s?k=brooks+ghost+16+running+shoes&tag=contentportfo-20) (around $140) and the [New Balance Fresh Foam 1080v14](https://www.amazon.com/s?k=new+balance+fresh+foam+1080v14&tag=contentportfo-20) (around $165) are both solid options. Avoid fashion sneakers. Those flat soles that look like running shoes but have zero cushioning do nothing for you.
 
 For resistance training at home, a set of [resistance bands](https://www.amazon.com/s?k=resistance+bands+set+exercise&tag=contentportfo-20) (a quality set from TheraBand or Perform Better runs about $20-45) is a genuinely useful investment. The tension is predictable, the failure mode is benign (a snapped band is annoying, not dangerous), and they travel easily.
 
-One small thing only people who've actually used resistance bands regularly know: they degrade in direct sunlight and near heat sources faster than you'd expect. Check yours every few months for small nicks or discoloration near the handles. A band that's about to snap will often show you before it does.
+Resistance bands degrade in direct sunlight and near heat sources faster than you'd expect. Check yours every few months for small nicks or discoloration near the handles. A band that's about to snap will often show you before it does.
 
 ## Sources
 

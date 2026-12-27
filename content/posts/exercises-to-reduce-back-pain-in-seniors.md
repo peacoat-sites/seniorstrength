@@ -28,7 +28,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Most people dealing with back pain arrive frustrated. They've tried stretches from a doctor's handout, maybe watched YouTube videos, probably rested more than they should have. And nothing stuck, or it helped briefly, then the pain crept back.
 
-Here's what I tell people in that situation: back pain in adults over 60 is almost never just about the back. It's almost always about what the back is compensating for.
+Here's the key point: back pain in adults over 60 is almost never just about the back. It's almost always about what the back is compensating for.
 
 That sounds like a small distinction. It isn't.
 
@@ -57,9 +57,9 @@ Movement is medicine. Gentle, appropriate, consistent movement. That's the frame
 | Standing Hip Flexor Stretch | Per side | Per side | 30 sec hold | Addresses tight hip flexors |
 | Wall Sits | 1 set | 1 set | 20-30 sec hold | Quad and glute strength without spinal load |
 
-I want to be specific here rather than give you a generic list. Not all "back exercises" are created equal for people over 60, and some popular ones, I'd argue, are actively counterproductive for certain presentations. (More on that in a moment.)
+Not all "back exercises" are created equal for people over 60, and some popular ones can be actively counterproductive for certain presentations. (More on that in a moment.)
 
-**Pelvic tilts.** This is where I start with almost every new client dealing with low back pain. Lying on your back with knees bent, feet flat on the floor: gently flatten your lower back against the floor by tightening your abdominals, hold for five seconds, release. That's it. It sounds too simple to matter. It matters enormously because it teaches the body to recruit the deep core stabilizers rather than relying on the lumbar extensors to do all the work. Do 10 repetitions, twice a day. You'll feel almost nothing while doing them. Give it two weeks.
+**Pelvic tilts.** This is a good place to start if you're dealing with low back pain. Lying on your back with knees bent, feet flat on the floor: gently flatten your lower back against the floor by tightening your abdominals, hold for five seconds, release. That's it. It sounds too simple to matter. It matters enormously because it teaches the body to recruit the deep core stabilizers rather than relying on the lumbar extensors to do all the work. Do 10 repetitions, twice a day. You'll feel almost nothing while doing them. Give it two weeks.
 
 **Glute bridges.** Same starting position as the pelvic tilt. Tilt your pelvis first (see above), then press through your heels and lift your hips off the floor until your body forms a straight line from knees to shoulders. Hold for two to three seconds, lower slowly. The key word is "slowly." Most people rush this movement, which shifts the work from the glutes to the lower back. The glutes are the primary movers here, and strengthening them directly reduces the demand on the lumbar spine during everyday activities like walking, climbing stairs, and getting up from a chair.
 
@@ -77,13 +77,11 @@ Start with 8 repetitions. Work toward 15 before you add difficulty.
 
 ## The Contrarian Take: Core Work Is Often Done Wrong
 
-Here's where I expect some pushback.
-
 A lot of seniors have been told to "strengthen your core" and so they've been doing crunches, or sit-ups, or some variation of both. That's been the conventional wisdom for decades. But for adults over 60 with degenerative disc disease, spinal stenosis, or osteoporosis (all very common), repeated spinal flexion under load is a real problem. Stuart McGill, a spinal biomechanics researcher at the University of Waterloo whose work has substantially reshaped how clinicians think about back rehabilitation, has documented how flexion-based movements can accelerate disc damage over time.
 
-The "core" most people need to strengthen is not the six-pack musculature. It's the deep, circumferential stabilizing system: the muscles that resist movement rather than produce it. That's what pelvic tilts and bird dogs are training. That's why I'd rather have a 68-year-old doing a 20-second plank (properly, with a neutral spine) than 20 crunches.
+The "core" most people need to strengthen is not the six-pack musculature. It's the deep, circumferential stabilizing system: the muscles that resist movement rather than produce it. That's what pelvic tilts and bird dogs are training. That's also why a 20-second plank (done properly, with a neutral spine) is a better choice than 20 crunches.
 
-If you've been doing crunches and they've been helping, I'm not saying stop immediately. I'm saying there's a better option, and the research backs it up.
+If you've been doing crunches and they've been helping, you don't necessarily need to stop immediately. There's a better option, though, and the research backs it up.
 
 ---
 
@@ -91,7 +89,7 @@ If you've been doing crunches and they've been helping, I'm not saying stop imme
 
 The diaphragm is part of the deep core system. When it functions correctly, the intra-abdominal pressure it helps generate acts as a natural brace for the spine. When people are in chronic pain, breathing patterns almost always get disrupted: they breathe shallowly into the chest, the diaphragm disengages, and that natural bracing mechanism disappears.
 
-This isn't abstract. I have clients who've gotten meaningful reduction in back pain just by working on breathing mechanics. Before every session, spend two minutes doing this: lie on your back, one hand on your chest, one on your belly. Breathe so that only the hand on your belly rises. That's diaphragmatic breathing. Practice it until it becomes automatic during movement.
+This isn't abstract, so give your breathing mechanics some attention. Before every exercise session, spend two minutes doing this: lie on your back, one hand on your chest, one on your belly. Breathe so that only the hand on your belly rises. That's diaphragmatic breathing. Practice it until it becomes automatic during movement.
 
 It sounds like a small thing. Add it anyway.
 
@@ -115,11 +113,11 @@ Genuinely and honestly? Most people feel some improvement within two to three we
 
 Consistency matters more than intensity here. Three times a week, every week, will do more for your back than an ambitious session followed by four days off.
 
-I'd also strongly encourage working with a physical therapist at least a few times, especially at the start. The exercises I've described are appropriate for most people with common age-related back issues, but "most people" isn't "everyone," and someone who can watch you move and give real-time feedback is worth more than any article.
+Consider working with a physical therapist at least a few times, especially at the start. The exercises described here are appropriate for most people with common age-related back issues, but "most people" isn't "everyone," and someone who can watch you move and give real-time feedback is worth more than any article.
 
 ---
 
-You don't need to do all of this at once. Pick two or three exercises from this list, do them consistently for two weeks, and notice what changes. Most people are surprised by how much difference the basics make when done correctly and regularly. The back you have at 70 can genuinely function better than the one you had at 65, if you give it the right inputs. That's not optimism. That's just what I've watched happen, over and over again.
+You don't need to do all of this at once. Pick two or three exercises from this list, do them consistently for two weeks, and notice what changes. Most people are surprised by how much difference the basics make when done correctly and regularly. The back you have at 70 can genuinely function better than the one you had at 65, if you give it the right inputs.
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
 

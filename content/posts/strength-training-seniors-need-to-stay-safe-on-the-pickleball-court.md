@@ -34,7 +34,7 @@ You might be wondering why pickleball specifically generates so many injuries wh
 
 For an adult over 60, the issue isn't usually cardiovascular fitness. The heart handles pickleball reasonably well for most players. The problem is the neuromuscular gap, the difference between how fast your brain sends a signal and how quickly your muscles actually respond and stabilize a joint. That gap widens with age. When you change direction suddenly on a pickleball court, your ankle, knee, and hip need to absorb and redirect force in a fraction of a second. If the muscles supporting those joints aren't trained for that demand, something else absorbs the force instead, and that something else is often a tendon, a ligament, or your balance itself.
 
-Achilles tendons are especially vulnerable. They become stiffer and less elastic with age, and they don't like sudden explosive loads without preparation. McGovern Medical School's specialists specifically called out Achilles injuries as a serious concern for older recreational players this spring, and it's a warning I think gets underestimated.
+Achilles tendons are especially vulnerable. They become stiffer and less elastic with age, and they don't like sudden explosive loads without preparation. McGovern Medical School's specialists specifically called out Achilles injuries as a serious concern for older recreational players this spring, and it's a warning that deserves attention.
 
 ## What the Research Says About Building Lower-Body Resilience
 
@@ -44,7 +44,7 @@ A February 2026 systematic review and meta-analysis published in *Frontiers in P
 
 For pickleball, that means single-leg work. Not both legs at once on a leg press machine, but standing on one foot, loading one hip, controlling one knee. A simple single-leg squat to a chair trains the quad, glute, and hip stabilizers in the exact pattern your body uses when you push off a court surface laterally. Calf raises, done slowly and with control, load the Achilles progressively so it adapts rather than snaps. Balance drills on slightly unstable surfaces, even just a folded [yoga mat](https://www.amazon.com/s?k=folded+yoga+mat&tag=contentportfo-20), train the ankle proprioceptors that fire during those reactive direction changes.
 
-None of this requires a gym membership. Most of it can be done in your living room, three days a week, in about 25 minutes. A physical therapist or certified trainer can help you calibrate the intensity correctly for where you are right now, which I'd genuinely recommend if you've had any prior joint issues or recent injury.
+None of this requires a gym membership. Most of it can be done in your living room, three days a week, in about 25 minutes. A physical therapist or certified trainer can help you calibrate the intensity correctly for where you are right now, which is a good idea if you've had any prior joint issues or recent injury.
 
 ## The Strength Gap Most Players Don't Know They Have
 
@@ -58,7 +58,7 @@ Upper body matters too, particularly for shoulder health, since reaching and swi
 
 ## Warming Up Is Not Optional Anymore
 
-You might be rolling your eyes slightly at this one. I get it. Standing around doing leg swings before a match when everyone else is already rallying feels awkward. But the data on Achilles and ankle injuries in older players makes a strong case for taking this seriously.
+You might be rolling your eyes slightly at this one. Standing around doing leg swings before a match when everyone else is already rallying feels awkward. But the data on Achilles and ankle injuries in older players makes a strong case for taking this seriously.
 
 A proper warm-up at this stage of life isn't about flexibility, it's about tissue temperature and neuromuscular activation. Cold tendons don't absorb load the way warm ones do. A five-minute brisk walk followed by dynamic leg swings, ankle circles, lateral shuffles at half speed, and a few bodyweight squats genuinely changes the risk profile of the first ten minutes of play, which is when cold-tissue injuries tend to happen.
 

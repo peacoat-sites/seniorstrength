@@ -16,7 +16,7 @@ slug: "pickleball-is-surging-among-seniors-so-are-the-injuries"
 affiliate_disclosure: true
 ---
 
-Something is happening on courts across the country right now, and it deserves more attention than it's getting. Pickleball participation exploded by 158.6% between 2020 and 2022, and the sport hasn't slowed down since. The majority of players, roughly 75% of regular participants, are adults 55 and older. That's a genuinely wonderful thing. The social connection, the light cardio, the competitive engagement, the sense of community at 7am on a Tuesday, it's exactly the kind of active lifestyle we want older adults living. But here's what's not making the cheerful press releases: emergency rooms are filling up at almost exactly the same rate the sport is growing. Approximately 19,000 pickleball-related injuries land people in U.S. emergency departments every year, and sports medicine professionals in mid-2026 are starting to say, loudly, that the fun is outpacing the preparation.
+Something is happening on courts across the country right now, and it deserves more attention than it's getting. Pickleball participation exploded by 158.6% between 2020 and 2022, and the sport hasn't slowed down since. The majority of players, roughly 75% of regular participants, are adults 55 and older. That's a genuinely wonderful thing. The social connection, the light cardio, the competitive engagement, the sense of community at 7am on a Tuesday, it's exactly the kind of active lifestyle worth encouraging in older adults. But here's what's not making the cheerful press releases: emergency rooms are filling up at almost exactly the same rate the sport is growing. Approximately 19,000 pickleball-related injuries land people in U.S. emergency departments every year, and sports medicine professionals in mid-2026 are starting to say, loudly, that the fun is outpacing the preparation.
 
 While overuse injuries like sore elbows and tweaked shoulders do occur, falls are actually the dominant injury mechanism for older players, and the consequences tend to be more serious.
 
@@ -30,13 +30,13 @@ So why are falls happening at this rate? Pickleball involves sudden lateral cuts
 
 ## What "Getting Ready for Pickleball" Actually Means
 
-This is where I want to be direct with you, because the standard advice tends to be vague. Stretch first. Wear [good shoes](https://www.amazon.com/s?k=pickleball+court+shoes&tag=contentportfo-20). Warm up. That's all fine, and none of it is the point.
+The standard advice tends to be vague. Stretch first. Wear [good shoes](https://www.amazon.com/s?k=pickleball+court+shoes&tag=contentportfo-20). Warm up. That's all fine, and none of it is the point.
 
 The research increasingly points to specific types of training that actually move the needle on fall prevention and overuse injury reduction. Sports Medicine Weekly reported in May 2026 that two sessions per week of targeted leg strengthening, core work, and balance training can significantly reduce falls and overuse injuries in pickleball players ([Sports Medicine Weekly, May 2026](https://sportsmedicineweekly.com/fitness/pickleball-injuries-rising-2026-prevention-tips/)). Two sessions. That's it. The problem is most people aren't doing even that before they show up to play four days a week.
 
-Leg strength, specifically hip abductor and glute medius strength, is what keeps you from buckling sideways when you reach for a wide shot. Single-leg stability work trains the ankle and knee to absorb unexpected weight shifts. Core training, and I don't mean crunches, I mean anti-rotation and anti-lateral flexion work, is what keeps your spine protected when you're twisting to return a shot from an awkward position. These aren't abstract fitness concepts. They're directly applicable to what the sport actually demands.
+Leg strength, specifically hip abductor and glute medius strength, is what keeps you from buckling sideways when you reach for a wide shot. Single-leg stability work trains the ankle and knee to absorb unexpected weight shifts. Core training (not crunches, but anti-rotation and anti-lateral flexion work) is what keeps your spine protected when you're twisting to return a shot from an awkward position. These aren't abstract fitness concepts. They're directly applicable to what the sport actually demands.
 
-The research here is mixed when it comes to exactly how much of an injury reduction you can expect, and I'd be skeptical of anyone giving you a precise percentage. What the evidence does support clearly is the direction: structured conditioning before and alongside play reduces injury risk in older adults, and most recreational pickleball players over 60 aren't doing it.
+The research here is mixed when it comes to exactly how much of an injury reduction you can expect, so be skeptical of anyone giving you a precise percentage. What the evidence does support clearly is the direction: structured conditioning before and alongside play reduces injury risk in older adults, and most recreational pickleball players over 60 aren't doing it.
 
 ## The Shoulder and Elbow Problem Nobody Talks About Enough
 
@@ -44,7 +44,7 @@ Falls get the headlines because they send people to the ER. But the day-to-day i
 
 Tennis elbow, or lateral epicondylitis, deserves particular attention for older adults because tendons lose elasticity and resilience with age. The repetitive forehand and dinking motion in pickleball loads the lateral elbow in a way that accumulates quietly and then suddenly becomes a problem that takes months to resolve. Wrist extensors need progressive loading before you play regularly, not just stretching. The shoulder rotator cuff has the same issue. These are tendons that need to be prepared for load, not just loosened up.
 
-What I see in practice is that people do their warm-up laps around the court, maybe some arm circles, and consider themselves ready. That's not tendon preparation. That's blood flow. There's a meaningful difference.
+Doing a few warm-up laps around the court, maybe with some arm circles, doesn't mean you're ready. That's not tendon preparation. That's blood flow. There's a meaningful difference.
 
 ## Why 2026 Is a Turning Point for This Conversation
 
@@ -54,7 +54,7 @@ The orthopedic community is paying attention too. A March 2025 national study su
 
 ## What You Can Actually Do About This
 
-I want to be careful here, because the right answer genuinely depends on your baseline fitness, your injury history, any orthopedic issues you're managing, and how your body moves. This isn't a situation where generic advice is good enough, and talking to a physical therapist or certified trainer who works with older adults before you ramp up your pickleball schedule is genuinely worthwhile, not just a liability disclaimer.
+The right answer genuinely depends on your baseline fitness, your injury history, any orthopedic issues you're managing, and how your body moves. This isn't a situation where generic advice is good enough, and talking to a physical therapist or certified trainer who works with older adults before you ramp up your pickleball schedule is genuinely worthwhile, not just a liability disclaimer.
 
 That said, the broad strokes are clear. Single-leg balance work, progressive hip and glute strengthening, shoulder and wrist tendon loading, and lateral movement practice should be part of your weekly routine alongside the sport itself, not instead of it. Two sessions a week of that kind of targeted work is what the current evidence points to. The sport is genuinely good for you. The preparation that makes it safer doesn't have to be complicated. It just has to happen.
 

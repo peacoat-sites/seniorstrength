@@ -40,7 +40,7 @@ Bone loss is the obvious concern, but it's not the only one. Low vitamin D is as
 
 The National Academy of Medicine recommends 1,200 mg of calcium daily for women over 50 and men over 70. For men between 51 and 70, it's 1,000 mg. For vitamin D, the recommendation sits at 600-800 IU daily depending on age, though many physicians and the Endocrine Society suggest that 1,500-2,000 IU is closer to what older adults need to actually maintain adequate blood levels.
 
-Here's where I'll be direct: those baseline recommendations are conservative. They're set to prevent deficiency in most of the population, not to optimize bone health in someone who's already showing early osteopenia. If your serum 25(OH)D level, the standard blood test for vitamin D status, comes back below 30 ng/mL, you and your doctor should probably be talking about a higher dose.
+Those baseline recommendations are conservative. They're set to prevent deficiency in most of the population, not to optimize bone health in someone who's already showing early osteopenia. If your serum 25(OH)D level, the standard blood test for vitamin D status, comes back below 30 ng/mL, you and your doctor should probably be talking about a higher dose.
 
 Don't self-prescribe mega-doses, though. Vitamin D toxicity is real, though uncommon, and it typically happens when people take 10,000 IU or more daily for extended periods without monitoring. Get your levels tested. It's a cheap blood test, often covered under Medicare, and it takes the guesswork out entirely.
 
@@ -84,7 +84,7 @@ Don't take calcium at the same time as iron or zinc supplements, since they comp
 
 Vitamin D with a meal that contains fat. Not complicated, just effective. A handful of nuts, an egg, anything with a bit of dietary fat will improve absorption noticeably. Given that D is fat-soluble, taking it with a fat-free snack or on an empty stomach wastes some of what you're paying for.
 
-The most common mistake I see isn't choosing the wrong supplement. It's inconsistency. Calcium and vitamin D work through accumulation, not one-time dosing. A 2019 review in *Osteoporosis International* found that consistency of supplementation was a stronger predictor of bone density outcomes than the specific supplement form. Take it daily. Write it into a routine. Pair it with something you already do every day.
+Choosing the right supplement matters, but don't overlook consistency. Calcium and vitamin D work through accumulation, not one-time dosing. A 2019 review in *Osteoporosis International* found that consistency of supplementation was a stronger predictor of bone density outcomes than the specific supplement form. Take it daily. Write it into a routine. Pair it with something you already do every day.
 
 ## What to Watch For
 

@@ -19,7 +19,7 @@ faqs:
  - q: "Is it safe to lift weights at home without supervision?"
    a: "Yes, for most people, with a few conditions: start with a weight you can control through the full range of motion with good form, progress gradually rather than jumping to heavier loads, and learn the movement patterns first with light or no weight. If you have a specific injury history or recent surgery, get clearance first and consider one session with a physical therapist to establish your baseline."
  - q: "What's the best exercise to prevent falls?"
-   a: "Single-leg balance progressions combined with hip and ankle strengthening give you the most direct fall-prevention return. No single exercise wins outright, but if I had to pick one starting point for someone specifically concerned about falling, it's standing on one leg with eyes closed, practiced daily, progressed over time."
+   a: "Single-leg balance progressions combined with hip and ankle strengthening give you the most direct fall-prevention return. No single exercise wins outright, but if you're specifically concerned about falling, one starting point is standing on one leg with eyes closed, practiced daily, progressed over time."
  - q: "Can I build real muscle after 60?"
    a: "Yes. The research on this has gotten significantly clearer over the past decade. Older adults build muscle more slowly than younger adults and require slightly higher protein intake to support it (most guidelines currently suggest around 1.2-1.6 grams per kilogram of body weight per day for active older adults), but the process works. The window doesn't close at 60 or 70 or even 80."
  - q: "What if getting up and down from the floor is difficult?"
@@ -53,7 +53,7 @@ One honest caveat: if you have significant joint replacements, osteoporosis, or 
 
 ## Strength Training at Home: What Actually Produces Results
 
-The single biggest mistake I see in home-based senior fitness programs is the failure to progress. Week one, you do 10 bodyweight squats. Week six, you're still doing 10 bodyweight squats. Nothing has changed and nothing will change. Your muscles adapt to a stimulus in roughly two to four weeks. After that, you need to add difficulty or you're just maintaining, not building.
+A major mistake to avoid in home-based senior fitness is failing to progress. Week one, you do 10 bodyweight squats. Week six, you're still doing 10 bodyweight squats. Nothing has changed and nothing will change. Your muscles adapt to a stimulus in roughly two to four weeks. After that, you need to add difficulty or you're just maintaining, not building.
 
 Progressive overload at home looks like this: you start with a bodyweight squat, then a squat holding a light dumbbell, then a heavier one, then a goblet squat with a full range of motion, then a split squat. That's a progression you could work through over three to six months and still be making real gains. The principle is identical to what younger lifters use. Your physiology responds to the same inputs.
 
@@ -75,11 +75,11 @@ Ten minutes of dedicated balance work three times a week is enough to see improv
 
 Walking is first, and it's not even close. It loads the skeleton, it's free, it requires no equipment, it can be dosed accurately (pace, incline, duration), and the research on its benefits for cardiovascular health, mood, and cognitive function in older adults is more consistent than almost any other single intervention. Thirty minutes, most days. If that's not possible yet, ten minutes is still worth doing. Start where you are.
 
-Marching in place is a legitimate alternative when weather or mobility limits outdoor walking. It's not glamorous, but done with intention (arms swinging, knees lifting to hip height, pace increasing in intervals) it gets your heart rate up and keeps joints moving. I'd estimate 80% of people skip this option because it feels too simple. That's a mistake.
+Marching in place is a legitimate alternative when weather or mobility limits outdoor walking. It's not glamorous, but done with intention (arms swinging, knees lifting to hip height, pace increasing in intervals) it gets your heart rate up and keeps joints moving. Don't skip this option just because it feels too simple.
 
 Stationary cycling is excellent for people with knee pain who find walking aggravating. Recumbent bikes are easier to get on and off if hip mobility is limited. A decent recumbent bike runs $300-600 new, less used. Swimming is ideal, full-stop, if you have access. The buoyancy unloads every joint simultaneously while still providing cardiovascular demand and mild resistance.
 
-The one I'd argue against for most beginners: high-intensity interval training, specifically the version marketed as "HIIT for seniors." Short work intervals followed by rest periods do have good evidence behind them, but the implementations I see in online programs push intensity too high too fast. The risk-benefit calculus is fine for someone already fit who's used to training. For someone returning after years of inactivity, start with steady-state work, build a base, then add intensity variation after three months.
+The one to be cautious about as a beginner: high-intensity interval training, specifically the version marketed as "HIIT for seniors." Short work intervals followed by rest periods do have good evidence behind them, but watch for online programs that push intensity too high too fast. The risk-benefit calculus is fine for someone already fit who's used to training. If you're returning after years of inactivity, start with steady-state work, build a base, then add intensity variation after three months.
 
 ## Mobility: The Part Everyone Skips Until They Can't
 

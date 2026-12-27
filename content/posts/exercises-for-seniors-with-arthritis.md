@@ -16,7 +16,7 @@ slug: "exercises-for-seniors-with-arthritis"
 affiliate_disclosure: true
 ---
 
-Arthritis affects roughly 58.5 million American adults, and a significant portion of them have been told, at some point, to "take it easy." I understand where that advice comes from. But after years of working with people in their 60s, 70s, and 80s, I can tell you that "taking it easy" is often the worst thing you can do for arthritic joints. Movement, done right, is medicine.
+Arthritis affects roughly 58.5 million American adults, and a significant portion of them have been told, at some point, to "take it easy." But movement, done right, is medicine.
 
 You might be wondering whether exercise will make your pain worse. That fear is completely reasonable. People who move consistently, even gently, often report less stiffness, better sleep, and fewer days where pain stops them from doing what they want. Those who rest more tend to decline faster. A 2019 Cochrane systematic review of land-based exercise for osteoarthritis of the knee found that exercise reduced pain and improved physical function with effects comparable to some NSAID medications. Read that again. Comparable to medication.
 
@@ -28,25 +28,25 @@ Cartilage doesn't have its own blood supply. It gets nutrients from the synovial
 
 On top of that, the muscles around your joints act as shock absorbers. Weak quads, for example, put far more compressive load on the knee joint than strong ones do. Strengthening those muscles doesn't damage the joint; it protects it. A study published in *Arthritis & Rheumatology* found that older adults with knee osteoarthritis who completed a 12-week strength training program showed a 36% reduction in pain and a 38% improvement in physical function.
 
-You're probably thinking: "Okay, but won't strengthening exercises hurt while I do them?" Sometimes, a little. The guideline I use with clients is this: mild discomfort during exercise (say, a 3 out of 10) is generally acceptable. Pain that spikes above a 5, or that lingers for more than two hours after you finish, is a signal to dial back. That's not a magic rule, and it's not medical advice you should follow without also talking to your doctor or physical therapist. But it's a useful working framework.
+You're probably thinking: "Okay, but won't strengthening exercises hurt while I do them?" Sometimes, a little. A helpful guideline is this: mild discomfort during exercise (say, a 3 out of 10) is generally acceptable. Pain that spikes above a 5, or that lingers for more than two hours after you finish, is a signal to dial back. That's not a magic rule, and it's not medical advice you should follow without also talking to your doctor or physical therapist. But it's a useful working framework.
 
 ## The Exercises That Actually Work
 
-Let me be direct: not all exercise is equal for arthritic joints, and some popular fitness advice is actively counterproductive for this population.
+Not all exercise is equal for arthritic joints, and some popular fitness advice is actively counterproductive for this population.
 
-**Water-based exercise** is where I'd start most people. The buoyancy of water reduces joint loading by up to 90% depending on how deep you're standing, which means you can move through a full range of motion without the same compressive forces you'd face on land. Water walking, pool aerobics, and even simple arm and leg movements while standing chest-deep in water are all excellent starting points. Many YMCAs offer warm-water pool classes specifically for people with arthritis; the Arthritis Foundation's Aquatic Program runs at locations across the country and typically costs around $5 to $10 per class through community programs.
+**Water-based exercise** is a good place to start. The buoyancy of water reduces joint loading by up to 90% depending on how deep you're standing, which means you can move through a full range of motion without the same compressive forces you'd face on land. Water walking, pool aerobics, and even simple arm and leg movements while standing chest-deep in water are all excellent starting points. Many YMCAs offer warm-water pool classes specifically for people with arthritis; the Arthritis Foundation's Aquatic Program runs at locations across the country and typically costs around $5 to $10 per class through community programs.
 
 One thing people don't expect: warm water works better than cold. The temperature relaxes muscles and reduces pain sensitivity in a way that 72-degree lap pool water doesn't. If you have access to a hydrotherapy pool or a warm-water fitness class, prioritize that over a standard lap pool.
 
-**Chair-based and seated strength work** is the second thing I'd introduce. Not because you're fragile, but because it's smart to build a stable foundation before adding standing load. Seated leg raises, ankle pumps, and seated marching all activate the muscles around the hip and knee without putting significant weight through the joints. From there, wall squats (where your back is against the wall and you slide down only a few inches) are a great bridge to more functional movement.
+**Chair-based and seated strength work** is a good next step. Not because you're fragile, but because it's smart to build a stable foundation before adding standing load. Seated leg raises, ankle pumps, and seated marching all activate the muscles around the hip and knee without putting significant weight through the joints. From there, wall squats (where your back is against the wall and you slide down only a few inches) are a great bridge to more functional movement.
 
 **Tai chi** has more research behind it than most people realize. A 2020 study published in *Annals of Internal Medicine* followed 204 adults with knee osteoarthritis and found that tai chi produced equivalent pain relief to physical therapy after 12 weeks. It's also been shown to improve balance significantly, which matters because falls are a leading cause of serious injury in adults over 65.
 
-**Walking** is good, with caveats. If your pain is well-controlled, walking on flat surfaces, with supportive footwear, is beneficial. Asphalt is softer than concrete. Trails with slight give are better than sidewalks. Uneven terrain, hills, and long distances are things to build toward, not start with. And if you're having a flare, skip the walk and do seated range-of-motion work instead. Pushing through a significant flare is one of the most common mistakes I see.
+**Walking** is good, with caveats. If your pain is well-controlled, walking on flat surfaces, with supportive footwear, is beneficial. Asphalt is softer than concrete. Trails with slight give are better than sidewalks. Uneven terrain, hills, and long distances are things to build toward, not start with. And if you're having a flare, skip the walk and do seated range-of-motion work instead. Avoid pushing through a significant flare.
 
 ## Exercises to Approach With Caution
 
-Here's where I want to push back on some conventional gym wisdom, because some exercises that are perfectly fine for younger adults can be genuinely problematic when you're managing arthritis.
+Some conventional gym wisdom deserves pushback, because some exercises that are perfectly fine for younger adults can be genuinely problematic when you're managing arthritis.
 
 High-impact activities like running, jumping jacks, or jump rope significantly increase compressive forces on the knees and hips. That doesn't mean they're universally off-limits, but if you haven't been doing them consistently, a flare is not the time to start. Similarly, deep squats below 90 degrees and lunges with significant range of motion load the knee joint in ways that can aggravate inflammation, especially during active flares.
 
@@ -77,13 +77,13 @@ Here's a comparison of common exercise types that work well for arthritis, so yo
 
 A practical starting point: two days per week of any activity on this list, sessions of 20 minutes, staying below a 4 out of 10 on the pain scale. After two weeks of consistency, add a third day. After a month, assess honestly whether you're moving better, whether the morning stiffness is taking less time to ease up, whether you're climbing stairs with less hesitation.
 
-Take Margaret, a 71-year-old I worked with who had bilateral knee osteoarthritis and had largely stopped moving because every attempt to "exercise" left her sore for days. We started with 15 minutes of chair exercises and two days of warm-water walking at a local YMCA. Twelve weeks in, she had reduced her resting pain from a 5 to a 2, dropped about 8 pounds (which takes significant compressive load off the knees), and was walking to her mailbox and back without thinking twice about it. Nothing dramatic. Just consistent, appropriate movement.
+If past attempts to "exercise" have left you sore for days, try starting with short sessions of chair exercises and warm-water walking. Aim for consistent, appropriate movement rather than anything dramatic.
 
-Or consider David, 68, with rheumatoid arthritis in his hands and wrists, who was avoiding all upper body work because he'd been told to "protect his joints." We introduced gentle wrist circles, putty squeezes (using [Theraputty](https://www.amazon.com/s?k=theraputty+hand+exercise+putty&tag=contentportfo-20), about $12 for a standard pack), and eventually light [resistance band](https://www.amazon.com/s?k=resistance+bands+exercise&tag=contentportfo-20) work. His grip strength improved measurably over 10 weeks, and he reported less morning stiffness in his hands than he'd had in years. Protecting arthritic joints and strengthening them aren't opposites.
+If you have arthritis in your hands and wrists, being told to "protect your joints" doesn't have to mean avoiding all upper body work. Start with gentle wrist circles and putty squeezes (using [Theraputty](https://www.amazon.com/s?k=theraputty+hand+exercise+putty&tag=contentportfo-20), about $12 for a standard pack), and eventually add light [resistance band](https://www.amazon.com/s?k=resistance+bands+exercise&tag=contentportfo-20) work. Protecting arthritic joints and strengthening them aren't opposites.
 
 ## Managing Flares Without Losing Ground
 
-A flare happens. Inflammation spikes, pain goes up, everything feels harder. The mistake I see most often is complete rest during a flare followed by starting over from scratch once it passes. That cycle is exhausting and demoralizing.
+A flare happens. Inflammation spikes, pain goes up, everything feels harder. Try not to rest completely during a flare and then start over from scratch once it passes. That cycle is exhausting and demoralizing.
 
 Here's what actually works during a flare: switch to range-of-motion and gentle mobility work only. Seated ankle pumps, gentle wrist circles, neck rolls, lying knee-to-chest stretches. These maintain circulation and keep the joints moving without adding load or intensity. Five to ten minutes, twice a day, during the worst of it. When the flare settles, you haven't lost your baseline and you can ease back into your regular routine within a few days rather than weeks.
 
@@ -105,7 +105,7 @@ Most people report less morning stiffness and modest pain improvement within fou
 
 #### Should I take pain medication before exercising to get through the workout?
 
-I'd be careful with this. Taking pain medication before exercise can mask warning signals your body sends, which increases the risk of overdoing it and causing a worse flare afterward. If pain is so severe that you need medication just to exercise at all, that's a conversation to have with your doctor about whether your overall pain management plan needs adjustment.
+Be careful with this. Taking pain medication before exercise can mask warning signals your body sends, which increases the risk of overdoing it and causing a worse flare afterward. If pain is so severe that you need medication just to exercise at all, that's a conversation to have with your doctor about whether your overall pain management plan needs adjustment.
 
 #### Is swimming the best exercise for arthritis?
 

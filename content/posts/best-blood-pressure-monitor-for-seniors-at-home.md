@@ -80,7 +80,7 @@ Upper arm monitors sit at heart level naturally. Less room for error. They also 
 | Best For | Doctors' recommendation | Automated data organization | Simplicity & affordability | Solo living/arthritis |
 | Cuff Size Range | 9-17 inches | Standard | Standard | Wrap cuff (one-hand) |
 
-We looked at accuracy, ease of use, display clarity, cuff comfort, and price. Here's what we recommend.
+We haven't tested these monitors ourselves. Compare them on validated accuracy, ease of use, display clarity, cuff size, and price.
 
 ### Omron Platinum Upper Arm Monitor
 

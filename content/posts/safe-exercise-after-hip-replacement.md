@@ -27,7 +27,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Every week, someone sits across from me and says some version of the same thing: "My surgeon cleared me at twelve weeks, so I figured I could just... get back to normal." They're not wrong to feel hopeful. But "cleared" and "ready for full activity" are two very different things, and that gap is where most post-hip-replacement setbacks happen.
+Being "cleared" by your surgeon at twelve weeks does not mean you can just get back to normal. It's reasonable to feel hopeful, but "cleared" and "ready for full activity" are two very different things, and that gap is where most post-hip-replacement setbacks happen.
 
 Many people sail through surgery and complete six weeks of standard PT, then lose their gains because they don't know what comes next. The difference between those who regress and those who continue improving usually isn't the surgery itself. It's what they did in the months after the formal rehab ended.
 
@@ -41,13 +41,13 @@ Orthopedic surgeons are extraordinary at what they do. Reconstructing a joint th
 
 Most total hip replacements today use either a posterior or anterior approach. This matters for your exercise program because it changes which movements carry risk early on. Posterior approach surgeries traditionally came with strict hip precautions: don't bend past 90 degrees at the hip, don't cross your legs, don't rotate your foot inward. Anterior approach surgeries often come with fewer or no formal precautions, which sounds like good news but sometimes leads people to push too hard, too fast.
 
-The first thing I tell anyone who's fresh out of surgery: ask your surgeon specifically which approach was used, and ask them to write down your precautions. Bring that piece of paper to every PT session and any fitness professional you work with afterward. I cannot count how many times I've started working with someone who didn't know which approach they'd had.
+If you're fresh out of surgery, ask your surgeon specifically which approach was used, and ask them to write down your precautions. Bring that piece of paper to every PT session and to any fitness professional you work with afterward. Don't assume you'll remember which approach you had.
 
 ---
 
 ## The First Three Months: Less Is More, Done Right
 
-The immediate post-surgical period (roughly weeks one through twelve) is genuinely not the time to be ambitious. I know that's frustrating to hear, especially if you were active before surgery. But the implant is still integrating with surrounding bone, and the soft tissue around the joint is healing from a significant trauma.
+The immediate post-surgical period (roughly weeks one through twelve) is genuinely not the time to be ambitious. That can be frustrating, especially if you were active before surgery. But the implant is still integrating with surrounding bone, and the soft tissue around the joint is healing from a significant trauma.
 
 During this window, the most productive things you can do are also the least glamorous.
 
@@ -86,9 +86,9 @@ Pool exercise, if you have access, is excellent in this phase. The buoyancy redu
 
 At six months, assuming recovery has been uncomplicated, most people can return to a reasonably full exercise life. The question is which activities are actually appropriate.
 
-Low-impact activities with strong evidence for safety after hip replacement: walking, cycling (road and stationary), swimming, water aerobics, low-impact dance classes, golf (with some modification in the early months), doubles tennis, resistance training with proper technique, yoga with appropriate modifications. These are well-supported by orthopedic literature and by what I've observed in practice.
+Low-impact activities with strong evidence for safety after hip replacement: walking, cycling (road and stationary), swimming, water aerobics, low-impact dance classes, golf (with some modification in the early months), doubles tennis, resistance training with proper technique, yoga with appropriate modifications. These are well-supported by orthopedic literature.
 
-Higher-impact activities where the research is less definitive: pickleball (this is the hot-button question I get constantly right now), hiking on challenging terrain, elliptical training, cross-country skiing. These aren't categorically forbidden, but they carry more joint impact than the list above and warrant a specific conversation with your surgeon. Pickleball deserves its own mention because it's exploded in popularity among adults over 60, and the lateral movement patterns and unpredictable stop-start load are genuinely different from walking or cycling. I don't tell patients to avoid it forever. I tell them to wait until they have real single-leg stability, which many people underestimate how long that takes.
+Higher-impact activities where the research is less definitive: pickleball, hiking on challenging terrain, elliptical training, cross-country skiing. These aren't categorically forbidden, but they carry more joint impact than the list above and warrant a specific conversation with your surgeon. Pickleball deserves its own mention because it's exploded in popularity among adults over 60, and the lateral movement patterns and unpredictable stop-start load are genuinely different from walking or cycling. You don't necessarily have to avoid it forever. Wait until you have real single-leg stability, which can take much longer than you might expect.
 
 True high-impact activities: running, jumping, contact sports, singles tennis. Most orthopedic surgeons currently advise against these, not because the implant will immediately fail, but because cumulative impact loads accelerate wear on the bearing surfaces over years and decades. If you're 67 and planning to have this hip for thirty years, those choices compound.
 
@@ -100,13 +100,13 @@ If you've never done formal strength training and don't know where to start, a t
 
 ## What to Watch For (And When to Call Someone)
 
-A certain amount of achiness after exercise is normal, especially in the early months. The benchmark I give patients: if discomfort during activity is above a 3 out of 10, scale back. If you're sore the next morning but it resolves within a few hours, that's typically fine. If soreness persists beyond 24 hours, you did too much.
+A certain amount of achiness after exercise is normal, especially in the early months. Use this benchmark: if discomfort during activity is above a 3 out of 10, scale back. If you're sore the next morning but it resolves within a few hours, that's typically fine. If soreness persists beyond 24 hours, you did too much.
 
 Red flags that warrant a call to your surgeon, not a wait-and-see approach: sudden increase in pain at the hip joint itself (not muscle soreness, but deep joint pain), clicking or clunking that wasn't there before, any sensation that the joint feels unstable or like it might give way, swelling or heat around the incision site, or any pop followed by increased pain. Dislocation after hip replacement is relatively rare but does happen, and it requires immediate medical attention. Don't convince yourself it's nothing if something feels genuinely wrong in the joint.
 
 ---
 
-The longer I do this work, the more convinced I am that hip replacement patients are set up to do well in surgery and too often left to figure out the rest on their own. The surgery restores the joint. Everything that follows determines what you actually do with it. That part is on us, together.
+Hip replacement surgery can set you up to do well, but don't leave the rest to chance. The surgery restores the joint. Everything that follows determines what you actually do with it.
 
 *Photo: [Mathias Reding](https://www.pexels.com/@matreding) via Pexels*
 

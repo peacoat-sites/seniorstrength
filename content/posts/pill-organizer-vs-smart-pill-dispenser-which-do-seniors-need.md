@@ -124,15 +124,15 @@ Whether you go simple or smart, certain features make a big difference in daily 
 
 Read a few real customer reviews from other seniors before buying. Look specifically for comments about ease of opening, alarm loudness, and how easy refilling is.
 
-## Real-Life Situations to Help You Decide
+## Which One Fits Your Situation?
 
-Sometimes the best way to figure out what you need is to see how similar situations play out.
+Match your own routine to the closest description below.
 
-**Margaret, 72, takes two medications, one in the morning, one at night.** She has a consistent daily routine, good eyesight, and just needs a simple visual reminder that she's taken her doses. A seven-day pill organizer with AM and PM compartments is all she needs. She refills it every Sunday while watching the morning news.
+**You take one or two medications at set times.** If you have a steady daily routine and good eyesight, a simple visual reminder may be all you need. A seven-day pill organizer with AM and PM compartments does that. Refill it on the same day each week.
 
-**Robert, 78, takes seven different medications at three different times of day.** He lives alone and his daughter in another city worries about him. He switched to a smart dispenser with remote monitoring, and now his daughter gets a phone notification if he misses a dose. The peace of mind for both of them is priceless.
+**You take several medications at different times of day, or you live alone.** A smart dispenser with remote monitoring can alert a family member if you miss a dose.
 
-**Carol, 68, travels frequently to visit grandchildren.** A compact travel pill organizer with daily compartments fits perfectly in her carry-on and keeps things simple no matter what time zone she lands in.
+**You travel often.** A compact travel pill organizer with daily compartments fits in a carry-on and keeps doses sorted by day.
 
 ## You Deserve a System That Works for You
 

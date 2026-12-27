@@ -27,9 +27,9 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Most people assume balance gets worse with age the same way hair goes gray: inevitable, random, not much you can do about it. I believed that too, for longer than I'd like to admit. For example, a 71-year-old can go from grabbing door frames every time she stands up to hiking a moderately technical trail in the Catskills within twelve weeks of starting a structured balance program. That doesn't happen if balance decline is just "aging."
+Most people assume balance gets worse with age the same way hair goes gray: inevitable, random, not much you can do about it. But balance decline isn't just "aging," and you can work on it.
 
-So I went looking for the actual reasons. And what I found is that the story most people get, even from their own doctors sometimes, is incomplete in ways that really matter.
+The story most people get about the reasons, even from their own doctors sometimes, is incomplete in ways that really matter.
 
 ---
 
@@ -45,7 +45,7 @@ Balance isn't a single thing your body does. It's the product of three separate 
 
 The three systems are your vestibular system (the inner ear, which detects movement and head position), your visual system (your eyes), and your proprioceptive system (sensors throughout your muscles, tendons, and joints that tell your brain where your body is in space without you having to look).
 
-In younger adults, these systems overlap enough that if one gives you bad data, the others compensate. The problem with aging is that all three tend to degrade on roughly the same timeline. The vestibular system starts losing hair cells (the mechanical sensors in the inner ear) after about age 55. Vision deteriorates, especially depth perception and the ability to see in low light. And proprioception, which I'd argue is the most underappreciated of the three, quietly erodes as nerve conduction velocity slows and joint receptors become less sensitive.
+In younger adults, these systems overlap enough that if one gives you bad data, the others compensate. The problem with aging is that all three tend to degrade on roughly the same timeline. The vestibular system starts losing hair cells (the mechanical sensors in the inner ear) after about age 55. Vision deteriorates, especially depth perception and the ability to see in low light. And proprioception, arguably the most underappreciated of the three, quietly erodes as nerve conduction velocity slows and joint receptors become less sensitive.
 
 When all three are declining at once, there's no redundancy left. A 72-year-old getting up in the middle of the night, moving through a dark room, walking on carpet that compresses unevenly underfoot, that person is operating on degraded signals from all three systems simultaneously. That's when falls happen.
 
@@ -55,19 +55,19 @@ When all three are declining at once, there's no redundancy left. A 72-year-old 
 
 Sarcopenia, the age-related loss of muscle mass and strength, gets a lot of attention, and it deserves some. Muscle mass can decline at roughly 1-2% per year after age 50 if you're not doing anything to fight it, with the rate accelerating after 70. But the piece that gets less attention is which muscles matter most for balance, and the answer isn't what most people expect.
 
-It's not core strength. (I know. I was surprised too.) Or rather, core strength matters, but it's not the limiting factor most commonly responsible for balance failures in older adults. The ankles are.
+It's not core strength. Or rather, core strength matters, but it's not the limiting factor most commonly responsible for balance failures in older adults. The ankles are.
 
 The ankle musculature, specifically the tibialis anterior at the front and the peroneals on the outside, provides the micro-adjustments that keep you upright during normal standing and walking. These are fast-twitch, reactive movements. They happen before your conscious brain is even aware you're losing your footing. And those fast-twitch muscle fibers are exactly what sarcopenia hits hardest and earliest.
 
 A study published in the Journal of Gerontology found that ankle plantar flexor power was a stronger predictor of fall risk in adults over 65 than any other single muscle group tested. Not hip strength, not knee extension, not grip strength. Ankles.
 
-A common mistake in older adult fitness programming is loading it heavily with seated leg presses and core exercises while expecting balance to improve. Once I started prioritizing single-leg standing, heel raises, and ankle-stability work, the improvements were faster and more durable.
+A common mistake in older adult fitness programming is loading it heavily with seated leg presses and core exercises while expecting balance to improve. Make single-leg standing, heel raises, and ankle-stability work a priority.
 
 ---
 
 ## Medications: The Underreported Culprit
 
-I'll be honest: this is the section I wish more people talked about openly.
+This topic deserves to be talked about more openly.
 
 As of July 2026, the average American over 65 takes somewhere between four and five prescription medications simultaneously. That number comes from CDC tracking data, and it's been climbing for years. And a significant subset of those medications, individually or in combination, directly impair balance.
 
@@ -87,13 +87,11 @@ After one fall, or even a near-fall, many older adults start restricting their m
 
 Fear of falling is now recognized as an independent risk factor for future falls in the gerontology literature. The psychological component is real and it interacts with the physical components in ways that make both worse.
 
-The worked examples here are telling:
+If fear keeps you from your daily walks while you recover from a fall, the inactivity can set your balance back, and rebuilding it can take months.
 
-Consider someone who falls and fractures a wrist, then stops taking daily walks out of fear during recovery.  Six months of fear-driven inactivity can produce meaningful decline across three of four standardized balance measures. When a structured walking and balance program eventually resumes, returning to the pre-fall functional level can take four months or more. That fear-driven gap can cost close to a year of capacity.
+Once you have medical clearance, aim to return to structured activity soon. Start slowly, work on proprioceptive training, and gradually reintroduce outdoor and uneven surfaces.
 
-By contrast, returning to structured activity within three weeks of medical clearance following a fall leads to much better outcomes. Starting slowly, working on proprioceptive training, and including gradual exposure to outdoor and uneven surfaces can support a full recovery. With this approach, returning to trails in eight weeks with better measured balance scores than before the fall is achievable.
-
-The difference in outcomes like these is not just physical. Early return to activity short-circuits the psychological restriction spiral before it can take hold.
+The benefit is not just physical. Early return to activity can short-circuit the psychological restriction spiral before it takes hold.
 
 ---
 
@@ -105,7 +103,7 @@ Tai chi is the intervention with the strongest evidence base. A meta-analysis co
 
 Single-leg standing, done consistently, is cheap, requires no equipment, and has solid evidence behind it. Practice standing on one foot while doing dishes or brushing your teeth. The goal isn't to hold it forever: just building up to 10 seconds per side with eyes open, then eventually with eyes closed, challenges the vestibular and proprioceptive systems meaningfully.
 
-For example, consider a 77-year-old flagged on a fall-risk screening with no recent falls but worrying patterns on a Berg Balance Scale assessment.  Adding 10 minutes of daily single-leg standing practice plus two weekly tai chi classes is a straightforward intervention. After 12 weeks, this combination has been shown to produce improvements on the order of 9 Berg Balance Score points, moving a person from moderate to low fall risk by standard clinical thresholds.
+If a fall-risk screening flags worrying patterns, even if you haven't fallen recently, adding 10 minutes of daily single-leg standing practice plus two weekly tai chi classes is a straightforward step.
 
 The overrated intervention? Grip rails and [grab bars](https://www.amazon.com/s?k=safety+grab+bars+elderly&tag=contentportfo-20) installed without any accompanying balance training. They're not harmful, and for someone already at high fall risk in the home, they're sensible. Families sometimes invest heavily in home modifications while skipping balance training, which typically offers greater functional improvement. The bars are a safety net; they don't address the underlying problem.
 

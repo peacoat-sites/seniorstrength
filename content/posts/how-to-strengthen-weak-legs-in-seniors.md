@@ -30,7 +30,7 @@ Most people don't realize how fast leg strength actually declines after 60. Rese
 
 If you're reading this, you might be wondering whether you've waited too long. You haven't. People in their late 80s can make real, measurable gains in leg strength. The timeline is longer and the approach needs to be smarter, but the body's capacity to adapt doesn't just switch off.
 
-Here's what I tell people when they first sit down with me: weak legs in older adults are almost never just a muscle problem. They're a combination of muscle loss, reduced neural firing efficiency, tighter hip flexors, and in many cases, months or years of unconsciously moving less to avoid the fear of falling. All of that compounds. Which means the solution isn't just "do more squats." It means addressing the full picture systematically.
+Weak legs in older adults are almost never just a muscle problem. They're a combination of muscle loss, reduced neural firing efficiency, tighter hip flexors, and in many cases, months or years of unconsciously moving less to avoid the fear of falling. All of that compounds. Which means the solution isn't just "do more squats." It means addressing the full picture systematically.
 
 ## Why Your Legs Got Weaker (And Why That Matters for How You Fix Them)
 
@@ -38,7 +38,7 @@ Sarcopenia is the clinical term for age-related muscle loss, and it's real. But 
 
 There's also the inactivity spiral that nobody talks about honestly. You feel unsteady, so you sit more. You sit more, so your hip flexors tighten and your glutes essentially go to sleep. Tight hip flexors tilt your pelvis forward, which shortens your stride, which makes you shuffle, which increases fall risk. All from sitting too much.
 
-Pain is another factor. Knee osteoarthritis affects a significant portion of adults over 65, and the instinct to protect a painful joint by avoiding loading it actually accelerates the muscle loss around it. I'm not saying push through serious pain, but a blanket "rest it if it hurts" approach can make things significantly worse over time. This is one of those areas where working with a physical therapist, at least initially, is genuinely worth the time and cost.
+Pain is another factor. Knee osteoarthritis affects a significant portion of adults over 65, and the instinct to protect a painful joint by avoiding loading it actually accelerates the muscle loss around it. That doesn't mean you should push through serious pain, but a blanket "rest it if it hurts" approach can make things significantly worse over time. This is one of those areas where working with a physical therapist, at least initially, is genuinely worth the time and cost.
 
 ## The Exercises That Actually Work
 
@@ -50,7 +50,7 @@ Pain is another factor. Knee osteoarthritis affects a significant portion of adu
 | Mini/wall squats | Quads, glutes | 10-30 second holds | Extend hold time or deeper angle |
 | Resistance band hip work | Hip abductors | Light band, 2-3 sets | Progress band resistance or reps |
 
-I want to be direct here: the single most effective exercise category for building leg strength in older adults is [progressive resistance training](/safe-weight-lifting-for-seniors-guide/). Not walking (though walking has its own benefits), not stretching, not the machines at the gym that isolate one muscle at a time. Compound, weight-bearing movements that challenge multiple muscle groups at once.
+The single most effective exercise category for building leg strength in older adults is [progressive resistance training](/safe-weight-lifting-for-seniors-guide/). Not walking (though walking has its own benefits), not stretching, not the machines at the gym that isolate one muscle at a time. Compound, weight-bearing movements that challenge multiple muscle groups at once.
 
 That said, you have to build up to them.
 
@@ -74,7 +74,7 @@ When you practice standing on one foot while brushing your teeth, or walking hee
 
 The research behind balance training in older adults is some of the most consistent in the field. The Otago Exercise Programme, developed in New Zealand and studied extensively since the 1990s, has shown meaningful reductions in falls among older adults through a combination of leg strengthening and balance exercises done at home. It's not fancy. It's systematic.
 
-Here's what I tell people about balance work: do it near something you can grab if needed, like a kitchen counter. But use it as little as possible. The goal is to gradually shift from needing the support to barely touching it to hovering your fingers an inch above it.
+Do balance work near something you can grab if needed, like a kitchen counter. But use it as little as possible. The goal is to gradually shift from needing the support to barely touching it to hovering your fingers an inch above it.
 
 ## What Not to Do (Seriously)
 
@@ -84,7 +84,7 @@ Starting with machines at the gym is a common mistake. Leg press and knee extens
 
 Doing too much too fast. The enthusiasm is great. Acting on it by doing 40 squats on day one usually results in two days of serious soreness followed by a week off, which puts you back to square one. Three days a week, with a rest day between sessions, is the sweet spot for most people.
 
-Ignoring pain signals. There's a real difference between muscle fatigue, a burning, working sensation in the muscle itself, and joint pain, sharp and localized or accompanied by swelling. The first one you push through. The second one you stop and investigate. I'd never tell someone to train through knee swelling or sharp hip pain.
+Ignoring pain signals. There's a real difference between muscle fatigue, a burning, working sensation in the muscle itself, and joint pain, sharp and localized or accompanied by swelling. The first one you push through. The second one you stop and investigate. Don't train through knee swelling or sharp hip pain.
 
 And honestly, skipping the doctor conversation before starting. If you have osteoporosis, a recent fracture, cardiovascular disease, or significant arthritis, a brief conversation with your physician before increasing your exercise intensity is genuinely the right move. Not because exercise is dangerous, but because a few small adjustments to your plan could make it significantly safer and more effective.
 
@@ -94,7 +94,7 @@ Most people feel noticeably more stable within three to four weeks of consistent
 
 That's not a long time. Four months from now exists regardless of whether you start today.
 
-Starting is the hard part. Not physically. Mentally. Because when your legs feel unreliable, the natural instinct is to protect yourself by doing less. I understand that instinct completely. But doing less is exactly what made things worse, and moving more carefully, more consistently, and more progressively is what turns it around.
+Starting is the hard part. Not physically. Mentally. Because when your legs feel unreliable, the natural instinct is to protect yourself by doing less. That instinct is completely understandable. But doing less is exactly what made things worse, and moving more carefully, more consistently, and more progressively is what turns it around.
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
 

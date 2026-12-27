@@ -44,7 +44,7 @@ Then there's the dizziness problem. Blood pressure changes when you move from ly
 
 ## The Safe Get-Up Sequence, Step by Step
 
-I teach a version of what physical therapists call the "Turkish get-up" pattern, stripped of the overhead weight component and simplified for practical use. It works whether you ended up on the floor intentionally (stretching, playing with grandkids) or unintentionally. Practice it when you're not in distress, so if the moment actually comes, your body knows what to do.
+This is a version of what physical therapists call the "Turkish get-up" pattern, stripped of the overhead weight component and simplified for practical use. It works whether you ended up on the floor intentionally (stretching, playing with grandkids) or unintentionally. Practice it when you're not in distress, so if the moment actually comes, your body knows what to do.
 
 **Step 1: Don't panic, and don't immediately thrash upward.** Take two or three slow breaths. Assess whether you're in pain or just startled. If there's sharp pain in a hip, wrist, or head, this becomes a call-911 situation, not a get-up situation.
 
@@ -90,13 +90,11 @@ And if you've been on the floor for more than 15 minutes and can't get up, call 
 
 ## The Contrarian Take: Practicing Falling Is More Important Than Practicing Getting Up
 
-Here's where I'll lose some of you, but hear me out. Most fall prevention programs focus entirely on preventing the fall. Almost none of them teach you what to do while you're falling. This is backwards.
+Most fall prevention programs focus entirely on preventing the fall. Almost none of them teach you what to do while you're falling. This is backwards.
 
 You will not always catch yourself. And the injury severity of a fall correlates heavily with how you land, not just the fact that you fell. A person who tenses up, reaches backward, and takes the impact on an outstretched wrist is likely to fracture something. A person who tucks, leans into a controlled descent, and lands on soft tissue (thigh, hip, shoulder) often walks away. This is why judokas, who fall thousands of times, have dramatically fewer fall-related fractures despite falling more frequently.
 
-I'm not suggesting everyone needs to take martial arts classes (though Tai Chi has solid evidence behind it for balance improvement). I'm suggesting that practicing a controlled lowering to the floor, intentionally, is something most people over 60 should do weekly. Get down on the floor. Practice the get-up. Repeat. The more familiar that territory is, the less catastrophic it feels when you end up there unexpectedly.
-
-A number of physical therapists I respect are beginning to incorporate this into fall prevention programs. It's not fringe thinking.
+Not everyone needs to take martial arts classes (though Tai Chi has solid evidence behind it for balance improvement). But practicing a controlled lowering to the floor, intentionally, is something most people over 60 should do weekly. Get down on the floor. Practice the get-up. Repeat. The more familiar that territory is, the less catastrophic it feels when you end up there unexpectedly.
 
 ---
 

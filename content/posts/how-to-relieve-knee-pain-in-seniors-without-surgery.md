@@ -25,7 +25,7 @@ lastmod: 2026-07-07
 
 That moment when you swing your legs out of bed and your knees ache before your feet even touch the floor. Millions of older adults know exactly what that feels like, and most of them don't want surgery. The good news is that surgery often isn't necessary.
 
-Knee pain ranks among the most common complaints I hear from people over 60. Whether it's from osteoarthritis, an old injury that never quite healed, or simply decades of use, the impact is real. It chips away at independence. But relief is absolutely possible without going under the knife.
+Whether your knee pain comes from osteoarthritis, an old injury that never quite healed, or simply decades of use, the impact is real. It chips away at independence. But relief is absolutely possible without going under the knife.
 
 ## Understanding What Is Causing Your Knee Pain
 

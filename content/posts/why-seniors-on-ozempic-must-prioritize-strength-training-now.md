@@ -58,7 +58,7 @@ Protein intake matters here too. If you're eating significantly less because of 
 
 It's not just clinical researchers paying attention. The American College of Sports Medicine's 2026 Worldwide Fitness Trends report, based on a survey of 2,000 clinicians and researchers, ranked fitness programs for older adults as the number two global fitness trend for 2026. That's a significant signal. The people who study and practice exercise medicine professionally are watching what's happening with this population and responding to it.
 
-The ranking reflects something I see in the gym and in clinical settings: there's growing recognition that structured, supervised exercise for older adults isn't a soft wellness add-on. It's a medical intervention. And for someone on a GLP-1 drug, it may be the most important one you're not doing.
+Structured, supervised exercise for older adults isn't a soft wellness add-on. It's a medical intervention. And for someone on a GLP-1 drug, it may be the most important one you're not doing.
 
 If you've been told by your doctor to "stay active" while on Ozempic and left the appointment without anything more specific than that, you're not alone. Many prescribers are still calibrating their guidance on the exercise side of this equation. Pushing for specifics, asking about referrals to physical therapy or certified trainers who work with older adults, and bringing up your concerns about muscle loss by name are all reasonable and productive steps.
 

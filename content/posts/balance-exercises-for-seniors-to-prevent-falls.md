@@ -15,7 +15,7 @@ faqs:
   - q: "Is it safe to do balance exercises if I've already had a fall?"
     a: "In most cases, yes, with appropriate modifications and professional guidance. A recent fall is actually one of the strongest reasons to start a structured balance program. That said, if the fall involved a head injury, significant pain, or a medical event like dizziness or fainting, please speak with your physician before starting any new exercise program. A physical therapist can assess your specific situation and build a program around your current abilities, which is always the safest route after a fall."
   - q: "What's the single best balance exercise for someone just starting out?"
-    a: "If I had to pick one, it would be the single-leg stand. It's simple, requires no equipment, takes under two minutes, and directly measures and trains the stability you need most. Start with your hands resting on a counter. Aim for 10 seconds. Track your progress weekly. When you can hold it comfortably for 30 seconds with eyes open, try 10 seconds with eyes closed. The progression itself will show you exactly how your balance is improving."
+    a: "A strong choice is the single-leg stand. It's simple, requires no equipment, takes under two minutes, and directly measures and trains the stability you need most. Start with your hands resting on a counter. Aim for 10 seconds. Track your progress weekly. When you can hold it comfortably for 30 seconds with eyes open, try 10 seconds with eyes closed. The progression itself will show you exactly how your balance is improving."
   - q: "Can medications affect balance, and should I tell my trainer?"
     a: "Absolutely yes, and absolutely yes. Many common medications affect balance, including blood pressure medications (which can cause dizziness when you stand), sedatives, sleep aids, antihistamines, and some antidepressants. Your trainer needs to know what you're taking. If you've noticed new dizziness or unsteadiness after starting a medication, that conversation belongs with your prescribing doctor first. A medication review by your physician or pharmacist is one of the most overlooked fall prevention strategies available."
   - q: "At what point should I work with a physical therapist rather than exercising on my own?"
@@ -49,7 +49,7 @@ What most people don't realize is that balance training isn't just about standin
 
 ## The Two Types of Balance You Actually Need to Train
 
-Most articles about balance skip over this, and I think that's a mistake. There are two types of balance, and you need to work on both.
+There are two types of balance, and you need to work on both.
 
 **Static balance** is holding a stable position, standing at the sink brushing your teeth, reaching for something in a high cabinet without swaying. This is your foundation.
 
@@ -59,7 +59,7 @@ A solid balance program builds your static foundation first, then gradually chal
 
 ## A Practical Balance Exercise Progression (Step-by-Step)
 
-This is the progression I use with most clients starting out. Pick the level that feels challenging but manageable, and only move forward when you can do a full set without grabbing onto something. Always do these near a sturdy counter, wall, or chair you can reach if you need to.
+Use this progression as a starting point. Pick the level that feels challenging but manageable, and only move forward when you can do a full set without grabbing onto something. Always do these near a sturdy counter, wall, or chair you can reach if you need to.
 
 **Level 1: Two-Foot Stability (Building the Foundation)**
 
@@ -83,7 +83,7 @@ This is the progression I use with most clients starting out. Pick the level tha
 
 ## The Exercises You Might Be Doing That Aren't Helping As Much As You Think
 
-Seated leg lifts and light ankle circles have their place, especially early on in recovery. But I see a lot of older adults spending most of their exercise time seated because it feels safer, and I want to be straight with you: seated exercises don't meaningfully train your balance system. Balance requires you on your feet, managing your center of mass against gravity.
+Seated leg lifts and light ankle circles have their place, especially early on in recovery. Spending most of your exercise time seated may feel safer, but seated exercises don't meaningfully train your balance system. Balance requires you on your feet, managing your center of mass against gravity.
 
 Walking on a treadmill is fine cardiovascular work, but it's controlled and predictable. Your brain doesn't have to adapt much. Walking on grass, gravel, or a gentle slope actually challenges the systems that prevent falls.
 
@@ -91,7 +91,7 @@ Tai Chi deserves a mention here because it genuinely lives up to its reputation.
 
 ## What Strength Has to Do With Balance (More Than Most People Realize)
 
-I'd be doing you a disservice if I talked only about balance exercises without talking about strength, because they're tied together. When you trip, what saves you isn't just knowing you're falling. It's whether your hip muscles can fire fast enough to correct your step, whether your calves can push off in time, whether your core can stabilize your trunk while your legs try to catch you.
+Balance exercises and strength are tied together. When you trip, what saves you isn't just knowing you're falling. It's whether your hip muscles can fire fast enough to correct your step, whether your calves can push off in time, whether your core can stabilize your trunk while your legs try to catch you.
 
 Ankle strength is especially overlooked in fall prevention. Your ankle strategy is your body's first line of defense against small balance disturbances. Weak or slow ankles, and you skip straight to your hip strategy, which is harder, or worse, you fall.
 

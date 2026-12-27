@@ -19,16 +19,16 @@ faqs:
  - q: "How much should I budget to make my home reasonably fall-safe?"
    a: "There's no universal number, but a focused effort covering grab bars (professionally installed), better lighting, non-slip surfaces in the bathroom, and a stair handrail assessment can often be done for under $500 if you don't need major structural work. Some states and municipalities offer home modification grants for older adults; the Eldercare Locator (1-800-677-1116) can point you toward local programs."
  - q: "My parent refuses to make any changes because they don't want to 'look like they need help.' How do I approach this?"
-   a: "This comes up constantly. The reframe that works most often: point out that most of these changes look like good design, not medical equipment. Motion-activated lighting is just a smart home feature. A good step stool is practical. Grab bars in the shower look intentional if they're well-chosen, and matte black or brushed nickel versions from brands like Moen are genuinely nice-looking. Lead with the aesthetics, not the fall statistics."
+   a: "Point out that most of these changes look like good design, not medical equipment. Motion-activated lighting is just a smart home feature. A good step stool is practical. Grab bars in the shower look intentional if they're well-chosen, and matte black or brushed nickel versions from brands like Moen are genuinely nice-looking. Lead with the aesthetics, not the fall statistics."
  - q: "Does carpet actually reduce fall risk compared to hard floors?"
-   a: "It reduces injury severity if a fall happens, because there's more cushioning. Whether it reduces the likelihood of a fall is less clear. Thick, plush carpet can actually catch feet and contribute to trips. Low-pile, firmly-secured carpet is the safest option. Loose area rugs on any surface are the opposite of safe, even with non-slip backing, and I'd remove them without much hesitation."
+   a: "It reduces injury severity if a fall happens, because there's more cushioning. Whether it reduces the likelihood of a fall is less clear. Thick, plush carpet can actually catch feet and contribute to trips. Low-pile, firmly-secured carpet is the safest option. Loose area rugs on any surface are the opposite of safe, even with non-slip backing, so it's best to remove them."
  - q: "My doctor said I should see a 'fall prevention specialist.' Is that a real thing?"
    a: "Yes. Physical therapists who specialize in vestibular and balance rehabilitation exist in most metro areas and many smaller cities. Occupational therapists can do home assessments and are often the more relevant referral for modifying your specific living environment. Ask for a referral to both if your physician isn't sure which to recommend. They address different parts of the problem and often work well in combination."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Falls are the leading cause of injury-related death in adults over 65 in the United States. Not car accidents. Not heart events. Falls. And yet most articles on the topic offer the same recycled checklist: "remove throw rugs, install grab bars, improve lighting." Fine advice, technically. But it skips the parts that actually trip people up, sometimes literally.
 
-Here's what I see consistently working with older clients: the danger isn't usually one obvious hazard. It's the combination of a slightly dimmer hallway, a dog that likes to sleep by the bathroom door, and the fact that night vision declines significantly after 60. Fix one of those and you've done almost nothing. Address all three and you've actually changed the odds.
+The danger usually isn't one obvious hazard. It's the combination of a slightly dimmer hallway, a dog that likes to sleep by the bathroom door, and the fact that night vision declines significantly after 60. Fix one of those and you've done almost nothing. Address all three and you've actually changed the odds.
 
 Let's be specific about that.
 
@@ -58,7 +58,7 @@ The shower floor is wet. That's obvious. What isn't always obvious: bath mats ou
 
 **Stairs.** Two things matter here more than almost anything else. First: handrails on both sides. Most homes have one. Adding a second isn't expensive. A carpenter can do it in a few hours. Second: the top and bottom steps need a strip of contrasting-color non-slip tape. Not just texture, but actual color contrast. Depth perception changes with age, and marking the step's edge visually gives your brain more information. Stair nosing tape costs about $10-$15 at any home improvement store. The impact is hard to overstate. There's almost no reason not to do it.
 
-**Kitchen.** Standing on chairs to reach high shelves is the most dangerous habit I see, every single time. If something lives in a cabinet you need to climb for, it needs a new home at counter height or below, or you need a proper step stool with a handle grip. The Cosco Signature Series Step Stool runs about $35-$40 and has a top handle built in. It's not glamorous. Neither is a hip fracture.
+**Kitchen.** Standing on chairs to reach high shelves is a dangerous habit. If something lives in a cabinet you need to climb for, it needs a new home at counter height or below, or you need a proper step stool with a handle grip. The Cosco Signature Series Step Stool runs about $35-$40 and has a top handle built in. It's not glamorous. Neither is a hip fracture.
 
 **Living room and hallways.** Walk every path you take regularly, especially in low light. Furniture edges at shin height. Extension cords crossing floor space. That decorative side table you haven't really looked at in years. These become invisible through habit. Ask someone else to walk the path with fresh eyes, or do it yourself and actively hunt for trip hazards.
 

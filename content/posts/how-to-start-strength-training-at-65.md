@@ -31,7 +31,7 @@ Thirty percent. That's how much muscle mass the average adult loses between age 
 
 The single biggest mistake isn't choosing the wrong exercise. It's waiting. A common misconception is that 65 is too late to start something "serious," that the window has closed. It hasn't. But the second-biggest mistake is starting the way a 28-year-old would start, and that one actually causes harm.
 
-Let me tell you what the data says, what I've watched work, and where popular advice goes badly wrong.
+Here is what the data says, what to do, and where popular advice goes badly wrong.
 
 ## The Numbers You Actually Need to See
 
@@ -59,7 +59,7 @@ Thirty-four percent is not a rounding error.
 
 Most beginner programs are designed implicitly for people in their 20s or 30s. The sets, reps, and rest periods assume rapid recovery, connective tissue that handles load easily, and no pre-existing joint considerations. At 65, you need a different starting architecture.
 
-Here's what I've found works, based on watching a lot of people start, quit, get hurt, or thrive:
+Use this phased approach:
 
 **Week 1-2: Movement assessment and baseline.** Before loading anything, you need to know what you're working with. Can you sit down to a chair and stand up without using your hands? Can you stand on one leg for ten seconds? Can you lower yourself slowly to the floor and get back up? These aren't trick questions. They're diagnostic. For example, skipping the baseline and moving directly to loaded exercises like goblet squats can result in injury within weeks. The baseline isn't busywork. It tells you where to start the load.
 
@@ -71,7 +71,7 @@ Here's what I've found works, based on watching a lot of people start, quit, get
 
 ## Equipment: What You Need, What You Don't
 
-The fitness industry will sell you a lot of equipment you don't need. Let me be direct.
+The fitness industry will sell you a lot of equipment you don't need.
 
 For a beginner over 65, here's the honest priority ranking:
 
@@ -101,13 +101,11 @@ The RDA was once considered a reasonable target for older adults, but research h
 
 Practical implication: at every meal, aim for 30 to 40 grams of protein. Greek yogurt, eggs, cottage cheese, chicken, fish, legumes paired with a complete protein source. If appetite is an issue (common in older adults), a plain whey or pea protein powder mixed into oatmeal or a smoothie is a perfectly legitimate strategy, not a shortcut.
 
-## Three Worked Examples
+## Where to Start in Common Situations
 
-Margaret, 67, sedentary for eight years post-retirement, no gym experience → Started with two bodyweight sessions per week at home, chair squats, wall push-ups, band rows → After 12 weeks, sit-to-stand time improved 31%, she reported climbing stairs without gripping the railing for the first time in four years.
+If you've been sedentary and have no gym experience, start with two bodyweight sessions per week at home: chair squats, wall push-ups, and band rows.
 
-Robert, 71, history of knee replacement, cleared by orthopedic surgeon for low-impact resistance work → Began with seated leg press at the YMCA (light load, high rep), progressed over 16 weeks → Increased leg press load from 45 lbs to 110 lbs, walked 2.3 miles without knee pain (previously 0.8 miles was his limit).
-
-A small group I ran at a community rec center in 2023: eight women, average age 68, twelve-week program two days per week → Average grip strength increased 18%, average single-leg balance time improved from 6 seconds to 14 seconds. Falls in that group over the following year: zero.
+If you've had a knee replacement, get clearance from your orthopedic surgeon for low-impact resistance work first. Ask whether a seated leg press with a light load and high reps is a suitable starting point, and progress gradually.
 
 ## Sources
 

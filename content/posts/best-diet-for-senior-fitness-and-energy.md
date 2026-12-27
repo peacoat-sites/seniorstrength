@@ -19,18 +19,18 @@ faqs:
  - q: "Are carbohydrates bad for seniors trying to lose weight?"
    a: "Not categorically. Whole food carbohydrates like oats, legumes, fruit, and sweet potatoes support energy, gut health, and exercise performance. The issue is refined carbohydrates and added sugars, not carbohydrates as a category. Cutting carbs aggressively tends to hurt performance and energy in active older adults."
  - q: "What vitamins do seniors most commonly lack?"
-   a: "Vitamin D, B12, and magnesium are the three I see come up most often in this population. All three are testable, and deficiency in any of them can directly affect energy, muscle function, and recovery. A conversation with your doctor about bloodwork is the right starting point."
+   a: "Vitamin D, B12, and magnesium are three to watch. All three are testable, and deficiency in any of them can directly affect energy, muscle function, and recovery. A conversation with your doctor about bloodwork is the right starting point."
  - q: "Does meal timing actually matter for older adults?"
    a: "More than most people expect. Getting protein earlier in the day rather than loaded at dinner supports muscle protein synthesis throughout the day. Eating something with protein and carbohydrates shortly after exercise (within an hour) meaningfully improves recovery, particularly in older adults whose repair processes are already slower."
  - q: "Can diet really affect energy levels that much after 60?"
-   a: "Yes, and I'd argue it's the lever most people underestimate. Chronic dehydration, protein deficiency, gut inflammation from a low-fiber diet, and micronutrient gaps can all mimic fatigue that people assume is just aging. That's not always the case. Many of my clients have seen meaningful energy improvements by addressing nutrition before changing anything else."
+   a: "Yes, and it's easy to underestimate. Chronic dehydration, protein deficiency, gut inflammation from a low-fiber diet, and micronutrient gaps can all mimic fatigue that people assume is just aging. That's not always the case. Consider addressing nutrition before changing anything else."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people start from a place of confusion rather than zero. They've already tried something, cut back on sugar, started drinking more water, picked up a [protein shake](https://www.amazon.com/s?k=protein+shake&tag=contentportfo-20). But the conflicting advice online leaves them uncertain, and their body isn't responding the way it did years ago. That's a common experience: putting in effort without seeing the results expected.
 
-You might be wondering if your diet is the reason your energy crashes by 2pm, or why strength gains feel slower than they should. Honestly? It probably is a factor. Not the only one. But food is where I see the biggest gap between what older adults are actually eating and what their bodies actually need.
+You might be wondering if your diet is the reason your energy crashes by 2pm, or why strength gains feel slower than they should. Honestly? It probably is a factor. Not the only one. But check for gaps between what you're actually eating and what your body actually needs.
 
-Here's what I tell people at the start: the rules changed. Not because nutrition science is a moving target (though it is), but because *your physiology* changed. The diet that kept you lean at 50 may be actively working against you at 68. That's not failure. That's biology.
+The rules changed. Not because nutrition science is a moving target (though it is), but because *your physiology* changed. The diet that kept you lean at 50 may be actively working against you at 68. That's not failure. That's biology.
 
 ---
 
@@ -41,13 +41,12 @@ Here's what I tell people at the start: the rules changed. Not because nutrition
 | Protein needed per meal for muscle stimulus | ~20 grams | 35-40 grams |
 | Recommended daily protein intake | 0.8 g/kg body weight | 1.2-1.6 g/kg body weight |
 | Example for 160-pound person | N/A | 87-116 grams/day |
-| Typical intake observed in seniors | N/A | 50-60 grams/day |
 | Gut microbiome diversity target | N/A | 30+ different plant foods/week |
 | Post-workout carb + protein window | N/A | 30-60 minutes |
 
-I'll be direct about this one: almost every person over 60 who walks into my sessions is under-eating protein. Not slightly. Significantly.
+If you're over 60, take a close look at whether you're eating enough protein.
 
-The old recommended daily allowance of 0.8 grams per kilogram of body weight was set based on what prevents deficiency, not what supports muscle maintenance or active aging. There's a meaningful difference. Research published in the *Journal of Nutrition, Health & Aging* and replicated across multiple institutions points consistently toward older adults needing somewhere between 1.2 and 1.6 grams per kilogram of body weight daily, especially if they're strength training. For a 160-pound person, that's roughly 87 to 116 grams of protein a day. Most people I test are hitting 50 to 60.
+The old recommended daily allowance of 0.8 grams per kilogram of body weight was set based on what prevents deficiency, not what supports muscle maintenance or active aging. There's a meaningful difference. Research published in the *Journal of Nutrition, Health & Aging* and replicated across multiple institutions points consistently toward older adults needing somewhere between 1.2 and 1.6 grams per kilogram of body weight daily, especially if they're strength training. For a 160-pound person, that's roughly 87 to 116 grams of protein a day.
 
 Why does it matter so much after 60? Something called anabolic resistance. Your muscles become less responsive to the protein signals that trigger growth and repair. To get the same muscle-building stimulus a 35-year-old gets from 20 grams of protein at a meal, you may need 35 to 40 grams. The dose has to go up to get the same result. It's not fair. It's just what's true.
 
@@ -73,13 +72,13 @@ The "when" question matters more than most people realize. A small carbohydrate-
 
 ## The Gut Connection Nobody Tells You About
 
-This is the part most fitness articles skip entirely, and I think it's a mistake.
+This is the part most fitness articles skip entirely, and that's a mistake.
 
 After 60, the diversity of your gut microbiome tends to decline. This matters for energy because gut bacteria influence everything from how efficiently you absorb nutrients, to how well you regulate blood sugar, to your systemic inflammation levels. Chronic low-grade inflammation is one of the biggest drivers of fatigue and slow recovery in older adults, and the gut is a major contributor.
 
 Eating for gut health isn't exotic. It means getting a variety of fiber-rich plant foods (shoot for 30 different plant foods per week, which sounds like a lot until you count herbs, spices, and different colored vegetables separately). It means including fermented foods regularly: plain yogurt with live cultures, kefir, sauerkraut, kimchi. Even a small daily serving of fermented food shows up in the research as meaningful for microbiome diversity.
 
-And it means not over-relying on ultra-processed foods, which are genuinely damaging to gut lining integrity over time. I'm not saying never. I'm saying look at the pattern.
+And it means not over-relying on ultra-processed foods, which are genuinely damaging to gut lining integrity over time. That doesn't mean never. Look at the overall pattern.
 
 ---
 
@@ -91,17 +90,17 @@ By your 60s and 70s, your thirst mechanism becomes less reliable. You can be mea
 
 On the micronutrient side, a few deserve specific attention in this population. Vitamin D is the most important one. Deficiency is extremely common in older adults, it's associated with muscle weakness and increased fall risk, and most people don't get enough from sun exposure or diet alone. A simple blood test tells you where you stand. Magnesium is another one that many seniors run low on, and it's involved in hundreds of enzymatic processes including muscle function and sleep quality. Calcium still matters for bone density, but the current evidence suggests food sources are preferable to supplements for most people, and that vitamin D adequacy matters more for calcium absorption than simply taking more calcium. B12 absorption also decreases with age due to reduced stomach acid, which is worth discussing with your doctor, especially if you're on a proton pump inhibitor.
 
-I'm not listing these to send you to the supplement aisle. I'm listing them because they're the specific gaps I see routinely, and a simple conversation with your physician or a registered dietitian can clarify what you actually need.
+None of this means you need to head to the supplement aisle. These are specific gaps to check, and a simple conversation with your physician or a registered dietitian can clarify what you actually need.
 
 ---
 
 ## A Contrarian Take: You Probably Don't Need to Eat Less
 
-Almost everyone assumes the answer is eating less. Especially people who've gained weight gradually and are trying to reverse it. And while there's a real conversation to have about caloric balance, I push back hard on the reflex to restrict in older adults who are exercising.
+Almost everyone assumes the answer is eating less. Especially people who've gained weight gradually and are trying to reverse it. And while there's a real conversation to have about caloric balance, be very wary of the reflex to restrict if you're an older adult who exercises.
 
-Under-eating while training is one of the most counterproductive things you can do after 60. Your body doesn't have as much metabolic flexibility as it did at 40. Eat too little, and you're not just burning fat, you're losing muscle at a rate that genuinely compromises your long-term function and independence. Muscle mass is the single best predictor of healthy aging I know of, and protecting it requires adequate fuel. Not excessive fuel. Adequate.
+Under-eating while training is one of the most counterproductive things you can do after 60. Your body doesn't have as much metabolic flexibility as it did at 40. Eat too little, and you're not just burning fat, you're losing muscle at a rate that genuinely compromises your long-term function and independence. Muscle mass matters a great deal for healthy aging, and protecting it requires adequate fuel. Not excessive fuel. Adequate.
 
-The goal, for most active older adults I work with, is to eat enough of the right things rather than less of everything. Higher protein, better carbohydrate quality, enough healthy fats for hormone function and joint health (olive oil, avocado, fatty fish), and plenty of micronutrient-dense vegetables. That's the framework. It's not glamorous. But it works.
+If you're an active older adult, the goal is usually to eat enough of the right things rather than less of everything. Higher protein, better carbohydrate quality, enough healthy fats for hormone function and joint health (olive oil, avocado, fatty fish), and plenty of micronutrient-dense vegetables. That's the framework. It's not glamorous. But it works.
 
 ---
 

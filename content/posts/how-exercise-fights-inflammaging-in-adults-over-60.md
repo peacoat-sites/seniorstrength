@@ -15,7 +15,7 @@ slug: "how-exercise-fights-inflammaging-in-adults-over-60"
 affiliate_disclosure: true
 lastmod: 2026-11-16T16:00:00Z
 ---
-A client of mine, a 67-year-old retired teacher, came in a few months ago frustrated. She'd been eating well, walking her neighborhood every morning, doing everything she thought she was supposed to do. But her doctor kept flagging elevated inflammatory markers at her annual bloodwork, and nobody was giving her a clear explanation of why, or what to do differently. She's not alone. And right now, the research is finally catching up to that frustration in a meaningful way.
+You can eat well, walk every morning, and still have your doctor flag elevated inflammatory markers on your annual bloodwork. If that happens, ask why it might be and what you could do differently. Research is starting to catch up to those questions in a meaningful way.
 
 In May 2026, researchers at the University of Virginia published a review in *Frontiers in Aging* that brought a term most people outside of immunology have never heard into sharp focus: inflammaging. It's the slow, chronic, low-grade inflammation that accumulates as we age, quietly driving the conditions that most threaten older adults, including heart disease, dementia, cancer, and frailty. The review's finding wasn't subtle. Global physical inactivity is actively accelerating immune aging, and regular exercise is one of the most powerful tools we have to fight back. Combined with a clinical trial currently enrolling adults 65 to 80, which NPR spotlighted in January 2026, this moment feels like a genuine turning point in how the medical and fitness communities are talking about exercise in your 60s and beyond.
 
@@ -53,7 +53,7 @@ A few things that actually matter more than most trainers emphasize: recovery ti
 
 ## Supplements, Skepticism, and the Honest Picture
 
-The ongoing clinical trial is combining exercise with anti-inflammatory supplements, which is generating a lot of interest. I'd caution against jumping ahead of the results. The trial is still running. We don't yet have outcome data showing that specific supplement combinations meaningfully amplify exercise's anti-inflammatory effects in older adults. What the trial is doing is testing that hypothesis carefully, which is exactly what should happen before any of us start spending money or adjusting medications based on speculation.
+The ongoing clinical trial is combining exercise with anti-inflammatory supplements, which is generating a lot of interest. Don't jump ahead of the results. The trial is still running. We don't yet have outcome data showing that specific supplement combinations meaningfully amplify exercise's anti-inflammatory effects in older adults. What the trial is doing is testing that hypothesis carefully, which is exactly what should happen before anyone starts spending money or adjusting medications based on speculation.
 
 What we do know is that diet patterns with established anti-inflammatory properties, especially Mediterranean-style eating with emphasis on olive oil, fatty fish, vegetables, legumes, and nuts, have consistent research support. Supplements may eventually prove to add benefit on top of that. Right now, the exercise component is the part with the strongest and most immediate evidence.
 

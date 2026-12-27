@@ -30,7 +30,7 @@ You might be wondering: what does gene expression have to do with how my knee fe
 
 What the Nature Aging researchers showed is that consistent training doesn't just counteract those effects downstream. It changes the molecular programming upstream. The muscle tissue of trained older adults wasn't just functionally better. It was expressing genes in patterns that looked like younger tissue. That's a different kind of evidence than "exercise improves strength scores." It's biological. It's measurable in a lab. And it applies to people who started training later in life, not just lifelong athletes.
 
-Here's what I tell people when they hear this: your muscles haven't forgotten how to be young. They've just been waiting for the right signal.
+Put simply, your muscles haven't forgotten how to be young. They've just been waiting for the right signal.
 
 ## Three Hours a Week Is the Number Worth Knowing
 
@@ -59,13 +59,13 @@ The difference matters enormously. A program built for adults over 60 accounts f
 
 ## Getting Started Without Getting Hurt
 
-This is where I see the most mistakes, and they almost always come from good intentions. People read something motivating, they push too hard too soon, they get sore or tweak something, and then they conclude that exercise "isn't for them." It is for them. They just got bad guidance on pacing.
+Good intentions can lead to mistakes here. If you read something motivating and push too hard too soon, you may get sore or tweak something, then conclude that exercise "isn't for you." It is for you. You just need better guidance on pacing.
 
-Here's what I tell people who are starting or restarting: your first goal is consistency, not intensity. Two sessions a week of bodyweight or light resistance work, focusing on movements you can control fully through the complete range, is worth infinitely more than one heroic session followed by a week of soreness and avoidance. Progress comes from showing up repeatedly, not from suffering occasionally.
+If you're starting or restarting, your first goal is consistency, not intensity. Two sessions a week of bodyweight or light resistance work, focusing on movements you can control fully through the complete range, is worth infinitely more than one heroic session followed by a week of soreness and avoidance. Progress comes from showing up repeatedly, not from suffering occasionally.
 
 If you have a history of osteoporosis, joint replacement, or cardiovascular issues, please work with a physical therapist or a trainer who has real experience with your specific situation before loading up. The research is clear that exercise helps, but how you start matters. Getting a baseline assessment, even one session with a professional, gives you a map instead of guesswork.
 
-The science is now pointing somewhere most of us in this field have believed for a long time: your muscles are far more adaptable than aging mythology suggests. The July 2026 findings don't mean exercise is magic. They mean it works through mechanisms we're only beginning to fully understand, and the window to benefit from those mechanisms is much wider than people think. If you've been on the fence, this is a reasonable moment to step off it.
+Your muscles are far more adaptable than aging mythology suggests. The July 2026 findings don't mean exercise is magic. They mean it works through mechanisms we're only beginning to fully understand, and the window to benefit from those mechanisms is much wider than people think. If you've been on the fence, this is a reasonable moment to step off it.
 
 ## Sources
 

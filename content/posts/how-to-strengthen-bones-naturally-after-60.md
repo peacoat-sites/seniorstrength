@@ -24,18 +24,16 @@ faqs:
   - q: "What's the difference between osteoporosis and osteopenia, and does it change what I should do?"
     a: "Osteopenia is defined as a bone density T-score between -1.0 and -2.5; osteoporosis is -2.5 or below. The approaches overlap heavily: resistance training, adequate protein, vitamin D, K2, and magnesium matter for both. The difference is mainly in how aggressively your doctor may also discuss pharmaceutical options (like bisphosphonates) and how carefully you'll want to manage fall risk."
   - q: "Are bisphosphonate medications (like Fosamax) necessary, or can I do this with lifestyle alone?"
-    a: "This is genuinely a conversation to have with your doctor, not a question I can answer for you. I'll say this: for many people with moderate osteopenia, lifestyle changes are a legitimate first line. For people with severe osteoporosis, especially with prior fragility fractures, medication combined with lifestyle changes tends to show better outcomes than either alone. The research here supports considering both, not choosing one instead of the other."
+    a: "This is genuinely a conversation to have with your doctor. For many people with moderate osteopenia, lifestyle changes are a legitimate first line. For people with severe osteoporosis, especially with prior fragility fractures, medication combined with lifestyle changes tends to show better outcomes than either alone. The research here supports considering both, not choosing one instead of the other."
 ---
 
-Most people are told the same three things about bone health after 60: drink your milk, take calcium, and don't fall. I spent years repeating some version of that myself before I started actually digging into the research. What I found was messier, more interesting, and honestly more hopeful than that tidy little checklist suggests.
+Most people are told the same three things about bone health after 60: drink your milk, take calcium, and don't fall. The full picture is messier, more interesting, and honestly more hopeful than that tidy little checklist suggests.
 
 Taking 1,200mg of calcium supplements daily doesn't guarantee improved bone density. A person could follow this regimen for years and still see declining bone density on a DEXA scan, suggesting that calcium alone is only part of the picture.
 
-That experience sent me down a serious rabbit hole. And what surprised me was how much of the standard bone health guidance has quietly been revised by researchers, while the public-facing advice hasn't caught up.
-
 ## The Calcium Myth Isn't Quite What You Think
 
-Here's the part that stings a little: calcium supplementation alone, especially in high doses from pills, has a genuinely mixed track record in older adults. A large 2019 JAMA Internal Medicine analysis found that dietary calcium was associated with reduced fracture risk, but calcium supplements were not, and higher supplement doses were linked in some studies to cardiovascular concerns. The research here is legitimately contested. I don't want to overstate it or wave you off calcium entirely. But the idea that swallowing a pill fills in for bone architecture? That's oversimplified.
+Here's the part that stings a little: calcium supplementation alone, especially in high doses from pills, has a genuinely mixed track record in older adults. A large 2019 JAMA Internal Medicine analysis found that dietary calcium was associated with reduced fracture risk, but calcium supplements were not, and higher supplement doses were linked in some studies to cardiovascular concerns. The research here is legitimately contested, and it is no reason to write off calcium entirely. But the idea that swallowing a pill fills in for bone architecture? That's oversimplified.
 
 What matters more is how your body uses calcium, which is where the real story gets interesting.
 
@@ -71,21 +69,21 @@ Balance and proprioception work, which doesn't build bone directly but radically
 | Magnesium | Required for D3 activation; 60% of body's supply is in bone | 320mg (women), 420mg (men) | Pumpkin seeds, dark chocolate, black beans, almonds | Often depleted; deficiency stalls D3 conversion |
 | Protein | Provides collagen scaffold for bone | 1.0-1.2g per kg body weight | Eggs, fish, chicken, legumes | Older adults often under-eat protein; this is a real gap |
 
-The magnesium piece took me a while to internalize. I thought I understood vitamin D, but I didn't fully appreciate that D3 has to be converted to its active form (calcitriol) in the kidneys, and that process requires magnesium. If you're D3-deficient despite supplementing, low magnesium might be the quiet reason. Testing serum magnesium is cheap and worth asking your doctor about.
+Magnesium is easy to overlook. Vitamin D3 has to be converted to its active form (calcitriol) in the kidneys, and that process requires magnesium. If you're D3-deficient despite supplementing, low magnesium might be the quiet reason. Testing serum magnesium is cheap and worth asking your doctor about.
 
 ## The Protein Question No One Wants to Answer Honestly
 
-For decades, there was a low-grade fear that high protein intake was bad for bones, the logic being that metabolizing protein generates acid that leaches calcium from the skeleton. I believed this for longer than I'd like to admit.
+For decades, there was a low-grade fear that high protein intake was bad for bones, the logic being that metabolizing protein generates acid that leaches calcium from the skeleton.
 
 The current evidence has largely moved past this. The fear was based on studies using purified amino acids, not whole food protein, and it doesn't appear to hold up when you look at actual populations eating normal food. If anything, adequate protein is correlated with better bone density in older adults, not worse. The NHANES data consistently shows that adults over 60 are chronically under-eating protein, often getting 0.6-0.7g per kg when they need closer to 1.0-1.2g.
 
 Why does this matter for bone? Collagen makes up roughly 30% of bone by weight and is the structural scaffold that gives bone its toughness (as opposed to just its hardness, which is what mineral content determines). You can't make collagen without adequate protein. Full stop.
 
-Scenario: A 72-year-old man, 180 lbs, eating around 60g of protein daily, starts progressive resistance training. He plateaus quickly and his joints feel beat up. He increases protein to 100g daily through eggs, Greek yogurt, and canned salmon. Three months later, recovery improves, he's lifting more, and his six-month DEXA shows his hip T-score held stable instead of declining as projected. Not a cure, not magic, but a real and measurable difference.
+If you're doing resistance training, check how much protein you're actually eating. If you're falling short, foods such as eggs, Greek yogurt, and canned salmon can help close the gap.
 
 ## Starting (or Restarting) the Bone-Building Process
 
-I want to be direct about timelines here, because unrealistic expectations cause people to quit.
+Be realistic about timelines, because unrealistic expectations cause people to quit.
 
 Bone remodeling is slow. A full remodeling cycle takes roughly three to six months. Meaningful DEXA changes are typically measured over 12-24 months. You will not feel your bones getting stronger the way you feel a muscle pump. This is invisible progress for a long time, and that's psychologically hard.
 
@@ -95,9 +93,7 @@ Get a baseline DEXA scan if you haven't had one. Many insurance plans cover it a
 
 Ask your doctor to run a full bone panel: 25(OH)D, PTH, serum calcium, and magnesium. These four together tell a much more complete story than vitamin D alone.
 
-Start a resistance training program with qualified supervision if you're new to it. This is the one place I'd actually spend money before spending it on supplements. Two sessions a week with a trainer who understands older adult physiology will do more in 12 months than a shelf full of calcium pills.
-
-Scenario: Margaret (my Portland client from the beginning of this piece) stopped her 1,200mg calcium supplement, got her D3 level tested (it was 19 ng/mL, significantly low), started 2,000 IU of D3 daily with K2 MK-7 at 120 mcg, and began twice-weekly resistance training focused on squats, hip hinges, and rows. At her 18-month DEXA, her lumbar spine T-score had improved from -2.4 to -2.1. Modest, but statistically meaningful, and the first improvement she'd shown in years.
+Start a resistance training program of two sessions a week, with qualified supervision if you're new to it. Consider spending money on a trainer who understands older adult physiology before spending it on supplements.
 
 As of July 2026, DEXA scans typically cost between $75 and $250 out of pocket at imaging centers depending on your location, though Medicare Part B covers them every 24 months for people who meet certain risk criteria. Worth calling your plan directly.
 

@@ -80,7 +80,7 @@ These tiny devices fit partially or fully inside the ear canal, making them near
 
 ## Best Hearing Aids for Seniors in 2026
 
-After reviewing audiologist recommendations, actual user feedback, and clinical performance data, here are the hearing aids that actually deliver.
+We haven't tested these hearing aids ourselves. Use this list as a starting point, then compare options with an audiologist.
 
 **Phonak Audéo Sphere Infinio** is a top-tier prescription device powered by AI. It handles speech clarity in loud environments better than most competitors, which matters if you're at restaurants or family gatherings. It's rechargeable, Bluetooth-enabled, and connects smoothly with smartphones.
 

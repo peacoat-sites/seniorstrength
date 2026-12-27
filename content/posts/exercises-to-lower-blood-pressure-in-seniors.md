@@ -44,7 +44,7 @@ This article covers exactly what kinds of exercise work, why they work, and how 
 
 Not all exercise affects blood pressure the same way, and a generic "cardio plus weights" plan without attention to sequencing or intensity often produces disappointing results.
 
-Here's what the research actually points to, and what I tell people now.
+Here's what the research actually points to.
 
 **Aerobic exercise** is your strongest tool. Walking, swimming, cycling, water aerobics, even dancing. The mechanism isn't mysterious: sustained moderate-intensity cardio prompts your blood vessels to become more elastic over time, your heart pumps more efficiently, and resting blood pressure drops. A 2023 study in *Hypertension* (the American Heart Association's journal) found that 150 minutes of moderate aerobic activity per week was associated with an average 5 to 7 mmHg reduction in systolic pressure in adults over 65.
 
@@ -60,7 +60,7 @@ It does not replace aerobic work, but it deserves a place in any senior fitness 
 
 ## How to Start Without Hurting Yourself
 
-This is where most advice I read goes wrong. It gives you the exercise types and then leaves you to figure out the rest. What gets left unsaid is that several common approaches to "starting exercise" are genuinely risky for someone over 60 with elevated blood pressure.
+This is where most advice goes wrong. It gives you the exercise types and then leaves you to figure out the rest. What gets left unsaid is that several common approaches to "starting exercise" are genuinely risky for someone over 60 with elevated blood pressure.
 
 A few things worth knowing before you begin:
 
@@ -78,9 +78,7 @@ Weeks 3 to 4: Add one session of simple bodyweight resistance work ([chair squat
 
 Month 2 onward: Build walking to 30 minutes, add a second resistance session, begin monitoring blood pressure at home at the same time each morning.
 
-For example, someone 68 years old and sedentary might begin with the walking structure above, add a twice-weekly chair-based strength circuit at week three, and introduce wall sits (three 30-second holds, three times per week) at week five. Eight weeks of 150-minute walking plus isometric holds and basic resistance work can produce a 10-point drop in resting systolic pressure without medication or diet changes.
-
-That's not a miracle. That's physiology.
+For example, someone 68 years old and sedentary might begin with the walking structure above, add a twice-weekly chair-based strength circuit at week three, and introduce wall sits (three 30-second holds, three times per week) at week five. Keep taking any blood pressure medication as prescribed, and share your home readings with your doctor.
 
 ## The Isometric Protocol Worth Knowing
 
@@ -106,7 +104,7 @@ As of July 2026, the research consensus is clear: dose and consistency predict o
 
 People who get the best results are often those who attach exercise to something already in their lives, such as a regular walk to a familiar destination several mornings a week. Done consistently over time, this kind of routine can produce meaningful and lasting reductions in systolic pressure.
 
-For example, consider someone in their early 70s who is an avid gardener and has been resistant to formal exercise for years, with a doctor nudging them toward medication for borderline hypertension (consistently 145 to 150 systolic). By reframing the approach, adding 20-minute evening walks three times a week and wall sits during commercial breaks (four sets of 45 seconds), it is realistic to see a six-month follow-up average around 139 systolic, enough for a doctor to hold off on medication, and that person may not even think of the wall sits as exercise.
+If you resist formal exercise, try reframing it. Fit it into your day with 20-minute evening walks three times a week and wall sits during commercial breaks (four sets of 45 seconds). You may not even think of the wall sits as exercise.
 
 That framing matters more than people realize.
 

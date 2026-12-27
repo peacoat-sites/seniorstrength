@@ -31,7 +31,7 @@ Most articles about morning exercise for seniors show a 70-year-old doing yoga o
 
 What you actually need is something you can do in your living room, before coffee if necessary, that doesn't require getting down on the floor and wondering how you're going to get back up. The gap between what fitness media prescribes and what older adults can actually do safely at 7 AM is significant.
 
-Let me close that gap.
+Here's how to close that gap.
 
 ---
 
@@ -39,7 +39,7 @@ Let me close that gap.
 
 Most fitness content skips an important fact: older adults tend to be stiffest in the morning. Synovial fluid needs time and movement to redistribute through the joints. Muscles that haven't moved since 10 PM the night before aren't ready to be pushed. This isn't weakness or aging poorly. It's basic physiology, and it applies to everyone.
 
-The mistake I see constantly is recommending the same workout intensity regardless of the time of day. A HIIT video labeled "senior-friendly" is not morning-appropriate just because it shows someone with gray hair doing it. A 2019 study published in the *British Journal of Sports Medicine* found that musculoskeletal injury risk is meaningfully higher in the first hour after waking, particularly for adults over 55, compared to mid-morning exercise at equivalent intensity. The joints need a warm-up phase that most programs skip entirely.
+One mistake is recommending the same workout intensity regardless of the time of day. A HIIT video labeled "senior-friendly" is not morning-appropriate just because it shows someone with gray hair doing it. A 2019 study published in the *British Journal of Sports Medicine* found that musculoskeletal injury risk is meaningfully higher in the first hour after waking, particularly for adults over 55, compared to mid-morning exercise at equivalent intensity. The joints need a warm-up phase that most programs skip entirely.
 
 The good news: a genuinely gentle morning routine, done consistently, produces real results. Not despite being gentle. Because of it.
 
@@ -47,11 +47,11 @@ The good news: a genuinely gentle morning routine, done consistently, produces r
 
 ## The Actual Routine: What to Do, in What Order
 
-I'm going to give you a 20-to-25-minute routine. No floor work unless I flag it as optional. No equipment required, though I'll note where a chair or [resistance band](https://www.amazon.com/s?k=resistance+bands+for+seniors&tag=contentportfo-20) can upgrade things.
+Here is a 20-to-25-minute routine. There's no floor work unless it's marked as optional. No equipment is required, though a chair or [resistance band](https://www.amazon.com/s?k=resistance+bands+for+seniors&tag=contentportfo-20) can upgrade things.
 
 **Start with 3-5 minutes of seated joint circles.** Sit on the edge of a firm chair (not a soft couch). Roll your ankles five times each direction, then your wrists, then your shoulders. Finish with slow neck rotations, ear toward shoulder rather than full circles, which can strain the cervical spine. This sounds almost insultingly simple. It isn't. You're literally warming the joints before loading them.
 
-**Seated marching: 2 minutes.** Still in the chair, alternate lifting each knee as high as comfortably possible. Arms swing opposite to the leg. This gets your heart rate gently rising and activates the hip flexors, which are almost universally tight in adults who spend time sitting. For example, someone might skip this exercise thinking it's too basic, but after three weeks of consistent practice often notices that climbing stairs feels noticeably easier.
+**Seated marching: 2 minutes.** Still in the chair, alternate lifting each knee as high as comfortably possible. Arms swing opposite to the leg. This gets your heart rate gently rising and activates the hip flexors, which are almost universally tight in adults who spend time sitting. Don't skip this exercise just because it seems too basic.
 
 **Chair-assisted standing: 10 repetitions.** Stand up from the chair slowly, pause fully upright, then sit back down with control. Do not plop. This is functionally a squat, and it might be the single most important exercise in this entire routine. Falls often happen during transitions, standing from a chair, stepping out of a car, getting off a toilet. Training these exact movements is specific and protective. Aim for control over speed.
 
@@ -69,11 +69,11 @@ I'm going to give you a 20-to-25-minute routine. No floor work unless I flag it 
 
 ## The Chair Is a Tool, Not a Crutch
 
-There's a persistent idea, and I've heard it from clients and read it in fitness forums, that using a [chair for balance support](/senior-strength-workout-builder/) means you're cheating or taking the easy way out. I want to push back on this directly.
+There's a persistent idea that using a [chair for balance support](/senior-strength-workout-builder/) means you're cheating or taking the easy way out. That idea is wrong.
 
 Using a chair correctly during balance training actually teaches your nervous system more effectively than wobbling through an unsupported movement with poor form. The goal is to gradually reduce reliance on the support as stability improves, from full grip, to fingertip contact, to hovering the hand nearby, to free-standing. That progression can take weeks or months, depending on where someone starts. Both timelines are fine.
 
-I had a client, a 72-year-old retired electrician named Frank, who refused the chair out of pride. His standing balance attempts looked like a drunk at a bowling alley. When he finally accepted the chair and worked through the proper progression, he was doing 45-second single-leg stands unassisted within eight weeks. Pride costs you progress.
+Don't let pride keep you from using the chair. Accept the support and work through the progression at your own pace.
 
 ---
 
@@ -83,21 +83,11 @@ How often? Four to five mornings a week produces meaningfully better results tha
 
 Progression matters, though, and most people underestimate when they're ready for it. A rough benchmark: when you can complete the full routine without pausing to rest and with good form throughout, add one repetition to each exercise or add a second set to one movement. Don't try to add both at once.
 
-Here's a worked example of what reasonable progress looks like:
-
-Starting point: 67-year-old woman, sedentary for several years, can't hold single-leg balance for more than 3 seconds without grabbing the chair. 
-
-Action: Followed this routine five mornings per week for 12 weeks. Used the chair for all balance work initially.
-
-Result: At 12 weeks, single-leg hold reached 28 seconds unassisted. Chair-to-stand repetitions increased from 10 to 18 per set with full control. Self-reported confidence on stairs went from 4/10 to 8/10.
-
-That's not a dramatic transformation story. It's what consistent, appropriate work actually produces. Real results, not a miracle.
-
 ---
 
 ## What to Skip (and Why Those Exercises Show Up Anyway)
 
-A few movements appear constantly in "senior workout" content that I'd steer you away from, at least first thing in the morning.
+A few movements appear constantly in "senior workout" content that are best avoided, at least first thing in the morning.
 
 Full sit-ups or crunches. Spinal flexion under load when the discs are still relatively hydrated from horizontal sleep is not the time. If core work matters to you (it does), seated abdominal compressions or standing core bracing are far safer morning options.
 

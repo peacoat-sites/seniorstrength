@@ -26,7 +26,7 @@ author_title: "Editorial team"
 author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-You're at the gym, or maybe just standing in your living room with a pair of light dumbbells, and someone's told you that building muscle after 65 is basically impossible. That your body is too far gone. I've heard that from so many clients when they first walk through my door. And I'll be direct: it's wrong. Provably, scientifically wrong. What *is* true is that muscle building after 65 looks different, requires smarter strategy, and punishes the mistakes that younger people can get away with. Get those things right, and your body will respond in ways that genuinely surprise you.
+You're at the gym, or maybe just standing in your living room with a pair of light dumbbells, and someone's told you that building muscle after 65 is basically impossible. That your body is too far gone. That's wrong. Provably, scientifically wrong. What *is* true is that muscle building after 65 looks different, requires smarter strategy, and punishes the mistakes that younger people can get away with. Get those things right, and your body will respond in ways that genuinely surprise you.
 
 ---
 
@@ -131,7 +131,7 @@ Compare your current performance to week one. Most people notice real improvemen
 
 ---
 
-Your body at 65, 70, or 75 isn't the body it was at 35. But it's still a body that responds to the right inputs, still builds new muscle tissue, still gets stronger. People in their late 60s can go from struggling with a flight of stairs to hiking trails they'd written off entirely. The biology supports it. The research supports it. What it takes is a program built on sound principles, enough protein, honest recovery, and the patience to let the process work. That's genuinely within reach for most people.
+Your body at 65, 70, or 75 isn't the body it was at 35. But it's still a body that responds to the right inputs, still builds new muscle tissue, still gets stronger. The biology supports it. The research supports it. What it takes is a program built on sound principles, enough protein, honest recovery, and the patience to let the process work. That's genuinely within reach for most people.
 
 ---
 

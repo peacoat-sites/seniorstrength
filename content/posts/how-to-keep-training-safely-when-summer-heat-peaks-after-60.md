@@ -16,7 +16,7 @@ slug: "how-to-keep-training-safely-when-summer-heat-peaks-after-60"
 affiliate_disclosure: true
 ---
 
-It's 7:45 a.m. and you've already checked the forecast twice. Ninety-four degrees by noon, heat index pushing 103. You've been consistent all summer, three mornings a week, and the last thing you want is to lose your momentum. But you're also not sure exactly where the line is between pushing through and pushing your luck. This is the conversation I'm having constantly right now with clients, and if you're over 60 and active, you need to hear it too.
+It's 7:45 a.m. and you've already checked the forecast twice. Ninety-four degrees by noon, heat index pushing 103. You've been consistent all summer, three mornings a week, and the last thing you want is to lose your momentum. But you're also not sure exactly where the line is between pushing through and pushing your luck. If you're over 60 and active, you need to know where that line is.
 
 August 2026 is shaping up to be one of those summers that reminds everyone how serious heat really is. Physicians are speaking up in real time: a feature published August 5, 2026 by Rough Draft Atlanta specifically warned older adults to stay out of outdoor conditions between 10 a.m. and 4 p.m., and to either drop the intensity or move the workout indoors entirely on high-risk days. That's not overly cautious advice. That's sound, protective advice backed by what we know about how aging bodies handle heat stress.
 
@@ -30,7 +30,7 @@ Aging changes your cooling system in ways that aren't obvious until something go
 
 Then add medications to the picture. A large majority of adults over 60 take at least one daily prescription, and several of the most common ones make heat risk significantly worse. Diuretics, which many people take for blood pressure or heart conditions, reduce fluid in the body to begin with. Beta-blockers limit how fast the heart can respond to heat stress. Antihistamines, which are often taken casually as over-the-counter allergy or sleep aids, reduce sweating directly. According to guidance from the American Geriatrics Society's HealthInAging.org, this combination means the body's normal heat-regulation responses are working at a fraction of their usual capacity.
 
-If you take any of these, please talk to your doctor before your next outdoor workout in August heat. That's not me being overly cautious. That's me having seen what happens when people don't.
+If you take any of these, please talk to your doctor before your next outdoor workout in August heat.
 
 ## The Timing Problem Most Active Seniors Get Wrong
 
@@ -50,9 +50,9 @@ Avoid alcohol the night before a hot-weather workout. Skip the extra coffee that
 
 ## Indoor Alternatives That Actually Work
 
-Here's something I want to push back on gently: the idea that training indoors during a heat wave means you're losing ground. You're not. Physicians and senior fitness specialists are actively recommending air-conditioned gyms, treadmill walking, and pool-based exercise this summer as substitutes that preserve training consistency without the heat exposure. And they're right.
+Training indoors during a heat wave doesn't mean you're losing ground. Physicians and senior fitness specialists are actively recommending air-conditioned gyms, treadmill walking, and pool-based exercise this summer as substitutes that preserve training consistency without the heat exposure. And they're right.
 
-Pool exercise, in particular, is worth more attention than it usually gets. The water keeps core temperature regulated automatically. Resistance is built in. Balance challenges are real, but with a lower fall risk than on land. And for anyone dealing with joint pain that gets amplified by August heat and inflammation, the pool is frequently where I recommend people spend the majority of their summer training time.
+Pool exercise, in particular, is worth more attention than it usually gets. The water keeps core temperature regulated automatically. Resistance is built in. Balance challenges are real, but with a lower fall risk than on land. And if you have joint pain that gets amplified by August heat and inflammation, consider spending much of your summer training time in the pool.
 
 Here's a quick look at how your main options compare when the heat index is dangerous:
 

@@ -23,13 +23,13 @@ faqs:
  - q: "Can diet reduce my need for arthritis medication?"
    a: "Possibly, over time, but this should only happen in coordination with your rheumatologist or primary care physician, not by quietly cutting your doses. Some patients do reduce their NSAID use after sustained dietary changes. Never adjust prescription medications on your own based on dietary improvements."
  - q: "What's the single most impactful change someone can make?"
-   a: "If I had to pick one: replace refined seed oils with extra-virgin olive oil and eat fatty fish twice a week. Those two changes address the omega-6 to omega-3 imbalance more directly than almost anything else you can do with food alone. Everything else builds on that foundation."
+   a: "A strong place to start is to replace refined seed oils with extra-virgin olive oil and eat fatty fish twice a week. Those two changes address the omega-6 to omega-3 imbalance more directly than almost anything else you can do with food alone. Everything else builds on that foundation."
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-My refrigerator used to look like a pharmacy. Prescription bottles on the counter, anti-inflammatory meds next to the coffee maker, and a fridge full of frozen dinners because cooking felt like one more thing I didn't have the energy for. I've sat across from clients in that exact place, joints aching, frustrated, wondering if diet changes were just another thing someone was going to try to sell them.
+When your joints ache, cooking can feel like one more thing you don't have the energy for. It's easy to feel frustrated and wonder if diet changes are just another thing someone is going to try to sell you.
 
-So let me be straight with you from the start: food is not a cure for arthritis. Anyone who tells you that a specific diet will eliminate your joint pain is overselling. But the research on diet and systemic inflammation is compelling. People who make specific, consistent changes to what they eat often report less morning stiffness, fewer bad days, and reduced reliance on NSAIDs. Not dramatic overhauls. Specific swaps.
+So here's the straight answer from the start: food is not a cure for arthritis. Anyone who tells you that a specific diet will eliminate your joint pain is overselling. But the research on diet and systemic inflammation is compelling. People who make specific, consistent changes to what they eat often report less morning stiffness, fewer bad days, and reduced reliance on NSAIDs. Not dramatic overhauls. Specific swaps.
 
 Here's what actually matters, and what most people don't realize: the goal isn't to find one magical anti-inflammatory food. It's to shift the overall pattern of your diet away from foods that crank up inflammatory signals and toward foods that quiet them down. That shift is cumulative. It takes weeks, sometimes months. And it's worth doing.
 
@@ -62,17 +62,17 @@ Here's the practical upshot: you don't need to memorize biochemistry. You need t
 | Fatty fish (salmon, sardines, mackerel, herring) | EPA and DHA (omega-3s) | Compete with inflammatory omega-6s at cellular level | 2016 *Annals of the Rheumatic Diseases*: fish >2x/week showed significantly lower RA disease activity |
 | Extra-virgin olive oil | Oleocanthal | Inhibits COX-1 and COX-2 enzymes (similar to ibuprofen) | Spanish study in *Current Pharmaceutical Design*: ~50g (3.5 tbsp) provides ~10% of standard ibuprofen dose anti-inflammatory effect |
 
-Let me walk through the specific foods that have real evidence behind them, not just "may help" language, but actual clinical data or consistent practitioner observation.
+Here are the specific foods that have real evidence behind them, not just "may help" language, but actual clinical data or consistent practitioner observation.
 
 **Fatty fish.** Salmon, sardines, mackerel, and herring are loaded with EPA and DHA, the long-chain omega-3 fatty acids that directly compete with inflammatory omega-6s at the cellular level. A 2016 study in *Annals of the Rheumatic Diseases* found that people with rheumatoid arthritis who ate fish more than twice a week had significantly lower disease activity than those who ate little or none. Wild-caught sockeye salmon is consistently high in omega-3s and lower in contaminants than farmed Atlantic salmon. Canned sardines in olive oil, around $2.50 a tin, are an affordable option.
 
-**Extra-virgin olive oil.** Not "light" olive oil, not vegetable oil, not canola. Extra-virgin. The compound oleocanthal, found in quality EVOO, inhibits the same enzymes as ibuprofen, COX-1 and COX-2. A Spanish study published in *Current Pharmaceutical Design* estimated that roughly 50 grams (about 3.5 tablespoons) of EVOO provides a mild anti-inflammatory effect comparable to about 10% of a standard ibuprofen dose. That's not a replacement for your medication. But it's not nothing either. I use California Olive Ranch EVOO, which runs about $12 for 16.9 oz at most grocery stores and consistently tests clean on quality checks.
+**Extra-virgin olive oil.** Not "light" olive oil, not vegetable oil, not canola. Extra-virgin. The compound oleocanthal, found in quality EVOO, inhibits the same enzymes as ibuprofen, COX-1 and COX-2. A Spanish study published in *Current Pharmaceutical Design* estimated that roughly 50 grams (about 3.5 tablespoons) of EVOO provides a mild anti-inflammatory effect comparable to about 10% of a standard ibuprofen dose. That's not a replacement for your medication. But it's not nothing either. One option is California Olive Ranch EVOO, which runs about $12 for 16.9 oz at most grocery stores and consistently tests clean on quality checks.
 
-**Tart cherries.** I know this sounds like folk medicine. It's not. A randomized controlled trial out of Oregon Health & Science University found that tart cherry juice significantly reduced inflammatory markers in women with osteoarthritis. The active compounds are anthocyanins, and they're also present in [frozen tart cherries](https://www.amazon.com/s?k=frozen+tart+cherries&tag=contentportfo-20) and tart cherry concentrate. Fresh tart cherries are hard to find outside of July and August, but Montmorency tart cherry concentrate (brands like Cheribundi or Dynamic Health) is available year-round and dissolves easily into water or sparkling water.
+**Tart cherries.** This may sound like folk medicine. It's not. A randomized controlled trial out of Oregon Health & Science University found that tart cherry juice significantly reduced inflammatory markers in women with osteoarthritis. The active compounds are anthocyanins, and they're also present in [frozen tart cherries](https://www.amazon.com/s?k=frozen+tart+cherries&tag=contentportfo-20) and tart cherry concentrate. Fresh tart cherries are hard to find outside of July and August, but Montmorency tart cherry concentrate (brands like Cheribundi or Dynamic Health) is available year-round and dissolves easily into water or sparkling water.
 
 **Leafy greens, particularly spinach and kale.** They're high in vitamin K, which plays a role in cartilage metabolism, and rich in antioxidants that mop up the free radicals generated by chronic inflammation. A large study following over 25,000 adults found that higher vitamin K intake was associated with lower levels of CRP and other inflammatory markers. The catch: if you're on warfarin, you need to keep your vitamin K intake consistent, not necessarily low. Talk to your doctor or pharmacist before making big changes here.
 
-**Walnuts.** Most nuts have some anti-inflammatory benefit, but walnuts stand out because they're one of the only plant-based sources of ALA (alpha-linolenic acid), a precursor to EPA and DHA. They're also high in magnesium, which is frequently low in people with inflammatory conditions. A small handful (about an ounce, or roughly 14 walnut halves) a day is plenty. I keep them in the freezer to stop them going rancid, walnuts go bad faster than most people realize, and rancid nuts aren't doing you any favors.
+**Walnuts.** Most nuts have some anti-inflammatory benefit, but walnuts stand out because they're one of the only plant-based sources of ALA (alpha-linolenic acid), a precursor to EPA and DHA. They're also high in magnesium, which is frequently low in people with inflammatory conditions. A small handful (about an ounce, or roughly 14 walnut halves) a day is plenty. Keep them in the freezer to stop them going rancid. Walnuts go bad faster than most people realize, and rancid nuts aren't doing you any favors.
 
 **Turmeric.** Yes, it's real, and no, just sprinkling it on your food probably isn't enough. The active compound curcumin has impressive anti-inflammatory properties in lab studies, but it's poorly absorbed on its own. What makes a meaningful difference is combining it with black pepper (piperine boosts curcumin absorption by up to 2000%, according to research from *Planta Medica*) and a fat source. A golden milk recipe with turmeric, black pepper, and full-fat coconut milk or whole milk is actually a physiologically reasonable thing to drink, not just a wellness trend.
 
@@ -88,9 +88,9 @@ This section matters just as much as the previous one, and most articles skip it
 
 Processed seed oils, soybean oil, corn oil, sunflower oil, safflower oil, are extremely high in omega-6 linoleic acid. In excess, omega-6 fats compete with omega-3s and tip the balance toward pro-inflammatory signaling. The average American currently consumes an omega-6 to omega-3 ratio of roughly 15:1 to 20:1. The ratio associated with lower inflammation in population research is closer to 4:1. That gap matters enormously, and it's mostly driven by processed food and restaurant cooking.
 
-Sugar is the other one I won't sugarcoat. A 2014 study published in *the American Journal of Clinical Nutrition* found that regular consumption of sugar-sweetened beverages was strongly associated with elevated CRP levels. Soda, sweetened tea, most flavored yogurts, breakfast cereals, they all contribute. I'm not saying you can never have birthday cake. I'm saying that daily sugar is chronically cranking up the signals your body is already struggling to quiet.
+Sugar is the other one, and there's no sugarcoating it. A 2014 study published in *the American Journal of Clinical Nutrition* found that regular consumption of sugar-sweetened beverages was strongly associated with elevated CRP levels. Soda, sweetened tea, most flavored yogurts, breakfast cereals, they all contribute. That doesn't mean you can never have birthday cake. It means that daily sugar is chronically cranking up the signals your body is already struggling to quiet.
 
-Red and processed meats deserve an honest mention. The research here is more mixed than some sources admit, grass-fed beef, for instance, has a notably better omega-6 to omega-3 ratio than conventional grain-fed beef. Processed meats (bacon, deli meats, sausage) are more consistently associated with elevated inflammatory markers due to the combination of saturated fat, nitrates, and advanced glycation end products (AGEs) formed during high-heat processing. I'm not telling anyone to go vegetarian. I am suggesting that a daily ham sandwich probably isn't serving your joints.
+Red and processed meats deserve an honest mention. The research here is more mixed than some sources admit, grass-fed beef, for instance, has a notably better omega-6 to omega-3 ratio than conventional grain-fed beef. Processed meats (bacon, deli meats, sausage) are more consistently associated with elevated inflammatory markers due to the combination of saturated fat, nitrates, and advanced glycation end products (AGEs) formed during high-heat processing. You don't need to go vegetarian, but a daily ham sandwich probably isn't serving your joints.
 
 Refined carbohydrates, white bread, white rice, most crackers and pastries, spike blood sugar rapidly. That blood sugar spike triggers an insulin response, and high insulin levels promote the same inflammatory pathways we're trying to quiet. Swapping to whole grain bread (look for "whole wheat" as the first ingredient, not "enriched wheat flour") is one of the lower-effort changes with real payoff.
 
@@ -100,7 +100,7 @@ Refined carbohydrates, white bread, white rice, most crackers and pastries, spik
 
 ## A Realistic Week of Anti-Inflammatory Eating (What This Actually Looks Like)
 
-I want to give you something concrete because "eat more omega-3s and antioxidants" is useful in the abstract and useless in the kitchen.
+Concrete examples help, because "eat more omega-3s and antioxidants" is useful in the abstract and useless in the kitchen.
 
 Monday breakfast: plain Greek yogurt with frozen blueberries and a tablespoon of ground flaxseed. Monday dinner: baked salmon with roasted broccoli and a drizzle of California Olive Ranch EVOO.
 
@@ -114,7 +114,7 @@ Friday dinner: mackerel (canned, in olive oil, incredibly underrated) mixed into
 
 Rheumatologists regularly recommend Mediterranean-style eating to arthritis patients. Some report that consistent dietary changes over two months can noticeably reduce morning stiffness.
 
-The pattern you're looking at here is: fatty fish at least twice a week, olive oil as your primary cooking fat, plenty of colorful vegetables, some fruit, whole grains, and nuts. That's the Mediterranean diet in plain English, and it has more clinical evidence behind it for inflammatory conditions than any supplement protocol I've ever seen.
+The pattern you're looking at here is: fatty fish at least twice a week, olive oil as your primary cooking fat, plenty of colorful vegetables, some fruit, whole grains, and nuts. That's the Mediterranean diet in plain English, and it has clinical evidence behind it for inflammatory conditions.
 
 **Get a head start by stocking your pantry with three staples this week:** [canned sardines](https://www.amazon.com/s?k=canned+sardines+in+olive+oil&tag=contentportfo-20) or salmon, [extra-virgin olive oil](https://www.amazon.com/s?k=extra+virgin+olive+oil&tag=contentportfo-20), and frozen wild blueberries. [See our complete anti-inflammatory pantry checklist here.]
 
@@ -128,9 +128,7 @@ Longer answer: fish oil supplements are genuinely useful if you can't eat fatty 
 
 Curcumin supplements with piperine (like Thorne's Meriva or Life Extension's Super Bio-Curcumin) have more clinical backing than straight turmeric powder capsules, specifically because the bioavailability problem has been addressed through formulation. Some small trials have shown meaningful reductions in joint pain scores with high-dose curcumin. The research is promising but not conclusive.
 
-Dr. Andrew Putnam, a licensed clinical pharmacist with a specialty in integrative medicine who consults for several senior living communities in the Pacific Northwest, offers this caution: "Fish oil can have mild blood-thinning effects, and high-dose curcumin can interact with certain medications including blood thinners and diabetes drugs. I tell anyone on multiple medications to run new supplements by their pharmacist before starting. It's a five-minute conversation that can prevent real problems."
-
-That's not bureaucratic caution. That's practical advice worth taking.
+Fish oil can have mild blood-thinning effects, and high-dose curcumin can interact with certain medications including blood thinners and diabetes drugs. If you take multiple medications, run new supplements by your pharmacist before starting. It's a five-minute conversation that can prevent real problems.
 
 ---
 
@@ -138,7 +136,6 @@ The changes that stick aren't the dramatic ones. They're the tin of sardines you
 
 ## Sources
 
-- Fish oil can have mild blood-thinning effects, and high-dose curcumin can interact with certain medications including blood thinners and diabetes drugs. I tell anyone on multiple medications to run new supplements by their pharmacist before starting. It's a five-minute conversation that can prevent real problems. That
 - on diet and systemic inflammation is genuinely compelling
 - team found that "diets high in refined starches
 

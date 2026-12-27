@@ -17,7 +17,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Most of us have heard the advice so many times it's stopped registering: you need at least 150 minutes of moderate activity per week, plus two days of strength training. Good advice on paper. But for adults over 65, that prescription has a compliance problem so severe it's almost embarrassing to mention. Fewer than one in five older adults actually meet the muscle-strengthening recommendation. Not because they're lazy. Because the bar feels impossibly high when your knees hurt, your schedule is unpredictable, and the gym is 20 minutes away.
 
-So when a randomized trial from Penn State College of Medicine landed in *PLOS One* on June 12, 2026, showing that four minutes of daily home exercise produced dramatic fitness improvements in adults averaging 74 years old, I'll be honest: my first instinct was skepticism. Four minutes sounds like the kind of number that gets inflated in press releases. But then I read the actual trial data, and what surprised me was how specific and clinically meaningful the results were.
+A randomized trial from Penn State College of Medicine, published in *PLOS One* on June 12, 2026, showed that four minutes of daily home exercise produced dramatic fitness improvements in adults averaging 74 years old. Skepticism is understandable, since four minutes sounds like the kind of number that gets inflated in press releases. But the actual trial results are specific and clinically meaningful.
 
 ## What the FAST-2 Trial Actually Found
 
@@ -36,7 +36,7 @@ Chair-stand performance and one-legged balance aren't arbitrary fitness metrics.
 
 ## Why Adherence Is the Real Story Here
 
-Here's the part that I think deserves more attention than it's getting. The participants completed this workout on 81% of study days. That's an adherence rate that would make most fitness researchers do a double-take. Traditional exercise programs for older adults routinely see dropout rates climb past 50% within the first few months. The format itself, four minutes, daily, at home, appears to have fundamentally changed people's relationship with showing up.
+This part deserves more attention than it's getting. The participants completed this workout on 81% of study days. That's an adherence rate that would make most fitness researchers do a double-take. Traditional exercise programs for older adults routinely see dropout rates climb past 50% within the first few months. The format itself, four minutes, daily, at home, appears to have fundamentally changed people's relationship with showing up.
 
 A companion survey published in *PLOS One* in August 2025 helps explain why. When researchers asked older adults which they'd prefer, a daily five-minute program or a traditional 45-minute, three-days-a-week program, 68.4% chose the shorter daily format. That's 2.2 times as many people drawn to brevity over volume. The perceived time burden of longer workouts isn't just an inconvenience. It's a genuine barrier that keeps people from starting at all.
 
@@ -52,7 +52,7 @@ The research here is mixed on one important point: how much of the improvement c
 
 ## The Honest Caveats Worth Knowing
 
-I wouldn't be doing you any favors if I didn't flag a few things. Ninety-seven participants is a meaningful sample for a pilot trial, but it's not large enough to draw sweeping conclusions about every older adult. The study was conducted at Penn State, which means participants were recruited through a specific institution and may not reflect the full diversity of adults over 65. We don't yet know how results differ across varying baseline fitness levels, chronic conditions, or mobility limitations.
+A few caveats matter. Ninety-seven participants is a meaningful sample for a pilot trial, but it's not large enough to draw sweeping conclusions about every older adult. The study was conducted at Penn State, which means participants were recruited through a specific institution and may not reflect the full diversity of adults over 65. We don't yet know how results differ across varying baseline fitness levels, chronic conditions, or mobility limitations.
 
 The exercises themselves, particularly push-ups and stair stepping, may need modification for people with certain joint conditions, balance impairments, or cardiovascular concerns. Chair stands can be made easier by using armrests or a higher seat. Push-ups can be performed against a wall or countertop rather than on the floor. But those modifications should ideally be worked out with a physical therapist or a trainer experienced with older adults, not guessed at independently. If you have a history of falls, cardiovascular disease, or significant arthritis, please loop in your healthcare provider before starting any new strength program, even a four-minute one.
 

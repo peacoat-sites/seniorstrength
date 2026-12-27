@@ -26,7 +26,7 @@ author_title: "Editorial team"
 author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Most people assume that once you're sitting down, you're not really working out. That assumption has kept a lot of older adults from making real progress with their cardiovascular health. It happens constantly: someone is recovering from a fall, a knee replacement, or a long stretch of being sedentary, and they've been told to "stay active" without anyone actually showing them how. Seated cardio is how we bridge that gap. And done right, it's more effective than most people expect.
+Most people assume that once you're sitting down, you're not really working out. That assumption has kept a lot of older adults from making real progress with their cardiovascular health. If you're recovering from a fall, a knee replacement, or a long stretch of being sedentary, you may have been told to "stay active" without anyone actually showing you how. Seated cardio can bridge that gap. And done right, it's more effective than most people expect.
 
 You might be wondering whether sitting down can actually raise your heart rate enough to matter. It can. The real question is understanding what "enough" actually means for your body right now.
 
@@ -40,7 +40,7 @@ What seated exercise does change is the risk profile. Removing the balance deman
 
 The research supports this. A 2020 review published in the *Journal of Aging and Physical Activity* looked at [chair-based exercise programs](/senior-strength-workout-builder/) across multiple studies and found meaningful improvements in cardiovascular endurance, leg strength, and self-reported quality of life in adults over 65. These weren't gentle stretching programs. They were structured, progressively challenging workouts done entirely from a seated position.
 
-I'll also say this plainly: seated cardio isn't just for people who "can't do" standing exercise. Many people who are fully capable of standing exercise choose to mix in seated work because it lets them train longer, recover faster, and put intensity where they want it without loading their joints in ways that accumulate into injury. It's a tool. A good one.
+Seated cardio also isn't just for people who "can't do" standing exercise. Many people who are fully capable of standing exercise choose to mix in seated work because it lets them train longer, recover faster, and put intensity where they want it without loading their joints in ways that accumulate into injury. It's a tool. A good one.
 
 ---
 

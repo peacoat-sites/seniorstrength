@@ -26,11 +26,11 @@ author_title: "Editorial team"
 author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Most people don't start thinking seriously about strength training until something goes wrong. A stumble on the porch steps. A moment of grabbing the wall to steady themselves. A doctor's appointment where the words "bone density" or "fall risk" come up for the first time. If that sounds familiar, you're not behind. You're exactly where a lot of people are when they first walk into my office.
+Most people don't start thinking seriously about strength training until something goes wrong. A stumble on the porch steps. A moment of grabbing the wall to steady themselves. A doctor's appointment where the words "bone density" or "fall risk" come up for the first time. If that sounds familiar, you're not behind. You're exactly where a lot of people are when they start.
 
-Here's what I tell them: you don't need a gym membership, a set of dumbbells, or anything you can buy on Amazon to start building real, functional strength. Your own body weight, a sturdy chair nearby for reassurance, and about twenty minutes of floor space is genuinely enough to make a meaningful difference, especially if you're starting from scratch or coming back after a long time away from exercise.
+You don't need a gym membership, a set of dumbbells, or anything you can buy on Amazon to start building real, functional strength. Your own body weight, a sturdy chair nearby for reassurance, and about twenty minutes of floor space is genuinely enough to make a meaningful difference, especially if you're starting from scratch or coming back after a long time away from exercise.
 
-What I want to do here is walk you through a set of standing exercises that work for adults over 60, explain *why* each one matters in practical terms (not vague fitness-speak), and address the questions I hear most often before you have to ask them.
+Below is a set of standing exercises that work for adults over 60, with an explanation of *why* each one matters in practical terms (not vague fitness-speak) and answers to common questions before you have to ask them.
 
 ---
 
@@ -48,7 +48,7 @@ One more thing: standing exercises don't have to be hard on your joints. Done wi
 
 ## The Exercises, Done Right
 
-Let me take you through seven moves I use regularly with clients. None of them require equipment. All of them have real, specific benefits worth understanding.
+Here are seven moves. None of them require equipment. All of them have real, specific benefits worth understanding.
 
 **Chair-Assisted Heel Raises**
 
@@ -64,7 +64,7 @@ If you can't do this without your arms yet, that's fine. Use them. The goal over
 
 **Tandem Stance Hold**
 
-Put one foot directly in front of the other, heel to toe, like you're standing on a balance beam. Hold for 30 seconds. Switch which foot is in front. Stand next to a wall or counter in case you need it. This one looks easy. Most of my new clients last about eight seconds the first time, and that's okay.
+Put one foot directly in front of the other, heel to toe, like you're standing on a balance beam. Hold for 30 seconds. Switch which foot is in front. Stand next to a wall or counter in case you need it. This one looks easy, but if you can only hold it for a few seconds the first time, that's okay.
 
 Your inner ear, proprioceptive sensors in your feet and ankles, and your visual system all have to coordinate here. Practicing this regularly trains that coordination directly.
 
@@ -84,7 +84,7 @@ Upper body strength is not just about arms. The ability to catch yourself during
 
 Stand behind a chair, feet together. Keeping your body upright and your core gently engaged, lift one leg out to the side, about 12 to 18 inches. Lower with control. Do 10 to 12 repetitions per side.
 
-The hip abductors, the muscles that do this movement, are central to sideways stability. When someone's knee buckles inward while walking or they lose balance stepping off a curb, weak hip abductors are often part of the picture. This is one of the most important exercises on this list for fall prevention, and it's almost never mentioned in the senior exercise content I see online.
+The hip abductors, the muscles that do this movement, are central to sideways stability. When someone's knee buckles inward while walking or they lose balance stepping off a curb, weak hip abductors are often part of the picture. This is one of the most important exercises on this list for fall prevention.
 
 **Standing Calf-to-Heel Rocks**
 
@@ -98,9 +98,9 @@ This trains your ankle's range of motion in both directions, which is critical f
 
 Don't try to do all seven in one go on day one. Pick three or four, do them on alternating days, and give your muscles 48 hours to recover between sessions. Two to three times a week is genuinely enough to make progress at this stage.
 
-The biggest mistake I see is enthusiasm in week one followed by soreness and discouragement in week two. Muscle soreness the day after starting a new routine is normal. If you're not sore at all, you may need to increase the challenge, more reps, slower tempo, less hand support. If you're in significant pain during or after, that's a different story, and it's worth checking in with your doctor or a physical therapist before continuing.
+Avoid letting enthusiasm in week one turn into soreness and discouragement in week two. Muscle soreness the day after starting a new routine is normal. If you're not sore at all, you may need to increase the challenge, more reps, slower tempo, less hand support. If you're in significant pain during or after, that's a different story, and it's worth checking in with your doctor or a physical therapist before continuing.
 
-One small but meaningful thing: do these exercises in bare feet or thin-soled shoes when you can. Thick cushioned soles reduce proprioceptive feedback from the floor, the sensory input your feet use to tell your brain where you are in space. I wore running shoes during my own balance training for months before a physical therapist pointed this out to me. Switched to bare feet, and my single-leg balance time improved noticeably within a few weeks.
+One small but meaningful thing: do these exercises in bare feet or thin-soled shoes when you can. Thick cushioned soles reduce proprioceptive feedback from the floor, the sensory input your feet use to tell your brain where you are in space.
 
 ---
 

@@ -29,8 +29,6 @@ faqs:
 
 Most advice about exercising with osteoporosis is either so cautious it's useless, or so generic it might actually hurt you. "Stay active and do weight-bearing exercise" gets repeated endlessly without anyone explaining which exercises are actively dangerous for thinning bones, why the wrong yoga class can fracture a vertebra, or how to actually build the strength that makes the difference between a fall that's embarrassing and a fall that ends independence.
 
-Let me fix that.
-
 A common mistake with osteoporosis and osteopenia isn't doing too much exercise. It's doing the wrong kinds of exercise with confidence based on outdated guidance.
 
 ## What Osteoporosis Actually Does to Your Risk Profile
@@ -51,7 +49,7 @@ This is the section that never makes it into the cheerful fitness pamphlets.
 
 **Twisting under load.** A golf swing with a driver, heavy cable rotations, even some dance moves that combine rotation with a weighted lower body. Torsional forces on already-compromised vertebrae are underappreciated.
 
-**Vinyasa yoga and hot yoga at general fitness studios.** I know this one stings. But unless the instructor has specific osteoporosis training (not just "senior experience"), the spinal flexion, deep forward folds, and cues to "round through the spine" are genuinely risky. There are excellent yoga programs designed specifically for osteoporosis, including Dr. Loren Fishman's protocol that has actual RCT data behind it (published in *Topics in Geriatric Rehabilitation*, 2016). That's a completely different category from a standard Tuesday morning yoga class.
+**Vinyasa yoga and hot yoga at general fitness studios.** Unless the instructor has specific osteoporosis training (not just "senior experience"), the spinal flexion, deep forward folds, and cues to "round through the spine" are genuinely risky. There are excellent yoga programs designed specifically for osteoporosis, including Dr. Loren Fishman's protocol that has actual RCT data behind it (published in *Topics in Geriatric Rehabilitation*, 2016). That's a completely different category from a standard Tuesday morning yoga class.
 
 ## What Actually Works
 
@@ -85,17 +83,17 @@ If your T-score is -2.5 or below (osteoporosis range), working with a physical t
 
 The hip hinge is the single most important movement pattern to master. Every time you bend to pick something up, you're doing a hip hinge. Getting that pattern right, weight back, spine neutral, movement from the hips not the waist, protects your lumbar spine on every single repetitive daily task.
 
-For example, someone with a T-score of -2.7 at the lumbar spine who had been doing a twice-weekly general yoga class for three years might switch to a Fishman-protocol [yoga DVD](https://www.amazon.com/s?k=osteoporosis+yoga+dvd&tag=contentportfo-20) and add twice-weekly resistance training (goblet squats, banded hip abduction, wall-supported overhead press) with a trainer for 10 weeks, and see a follow-up DEXA at 12 months showing improved BMD at the lumbar spine along with fewer near-fall moments.
+If a general yoga class is part of your routine, consider switching to an osteoporosis-specific option, such as a Fishman-protocol [yoga DVD](https://www.amazon.com/s?k=osteoporosis+yoga+dvd&tag=contentportfo-20), and adding twice-weekly resistance training (goblet squats, banded hip abduction, wall-supported overhead press) with a trainer.
 
-For example, someone with a femoral neck T-score of -2.1 who was told to stop all running might be cleared by a physician for a supervised LIFTMOR-style protocol, starting with bodyweight deadlifts and progressing to meaningful loads over 16 weeks, with no adverse events and a return to regular walking.
+If you've been told to stop running, ask your physician whether a supervised LIFTMOR-style protocol is appropriate for you. Such a program might start with bodyweight deadlifts and progress gradually to meaningful loads.
 
-For example, someone with multiple vertebral fractures starting from a very conservative baseline might begin with seated resistance band work, progress to standing with wall support, and focus heavily on hip extension and balance, potentially reaching 30 minutes of daily walking without pain and avoiding new fractures over an extended follow-up period.
+If you have multiple vertebral fractures, start from a very conservative baseline. You might begin with seated resistance band work, progress to standing with wall support, and focus heavily on hip extension and balance.
 
 ## Medications, Supplements, and the Exercise Equation
 
 Exercise does not work in isolation, and treating it as the whole solution would be a disservice.
 
-If your physician has recommended bisphosphonates (alendronate/Fosamax, risedronate/Actonel) or other bone medications, those work on a completely different mechanism than exercise. They're not either/or. The research suggests the combination of medication and resistance exercise produces better outcomes than either alone, though I'll be honest that the long-term data on exactly how much better is still being refined.
+If your physician has recommended bisphosphonates (alendronate/Fosamax, risedronate/Actonel) or other bone medications, those work on a completely different mechanism than exercise. They're not either/or. The research suggests the combination of medication and resistance exercise produces better outcomes than either alone, though the long-term data on exactly how much better is still being refined.
 
 Calcium and vitamin D matter, but the dosing question is more complicated than "take 1200mg of calcium." The research on calcium supplementation specifically has gotten murkier over the past decade, with some studies raising questions about cardiovascular effects from high-dose supplements. Current guidance from the National Osteoporosis Foundation (as of 2026) generally favors getting calcium from food sources first, supplementing only to close the gap, and ensuring vitamin D is in an adequate range (typically 800-1000 IU/day for most older adults, though your physician should check your serum 25(OH)D level before recommending a specific dose).
 

@@ -61,7 +61,7 @@ Hunt for shoes in 2E (wide) or 4E (extra wide). Most specialty brands offer widt
 
 Photo by [Avesta](https://unsplash.com/@avesta1?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
 
-We've dug through podiatrist recommendations, customer reviews, and actual biomechanical design to pull together these shoes for 2026. They keep showing up in conversations about comfort, stability, and wide-width options.
+We haven't tested these shoes ourselves. Compare them on stability features and the widths they come in, and try them on before you commit.
 
 ### New Balance 928v3
 
@@ -73,7 +73,7 @@ The leather upper stretches to accommodate bunions, and the cushioned insole han
 
 If you need maximum support, the [Brooks Addiction Walker 2](https://www.amazon.com/s?k=brooks+addiction+walker+2+shoes&tag=contentportfo-20) is the premium pick. It's got a wide platform, an extended progressive diagonal rollbar, and comes in up to 4E width.
 
-Seniors with plantar fasciitis and flat feet report serious pain relief after switching to this shoe. It looks elegant, feels solid, and lasts through thousands of miles.
+If you have plantar fasciitis or flat feet, ask your podiatrist whether this level of support suits you.
 
 ### Saucony Echelon 9
 

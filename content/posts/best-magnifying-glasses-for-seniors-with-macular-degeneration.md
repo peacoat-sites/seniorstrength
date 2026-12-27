@@ -84,7 +84,7 @@ LED lighting is non-negotiable. Proper illumination doesn't just make the image 
 
 ## Our Recommended Magnifying Glasses for Seniors with Macular Degeneration
 
-Based on what eye care professionals recommend and what seniors with AMD consistently say works best in real life, here are standout options across categories.
+We haven't tested these magnifiers ourselves. Here are options to compare in each category, and a low vision specialist can help you choose the right strength.
 
 **For everyday portability:** Look for an illuminated handheld magnifier in the 5x range with an ergonomic handle, a wide optical-grade glass lens, and built-in LED lights with adjustable brightness. Models from brands like Carson, Eschenbach, and MagniPros consistently earn high praise from seniors and vision specialists alike.
 

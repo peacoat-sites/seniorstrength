@@ -13,7 +13,7 @@ faqs:
  - q: "Can I exercise if my knee is currently swollen or inflamed?"
    a: "Swelling is your knee's way of saying something is irritated. You can still move, but you should avoid anything that increases the swelling further. Gentle range-of-motion work, like seated heel slides, ankle pumps, and straight leg raises, is generally safe and actually helps reduce swelling by encouraging circulation. Ice for 15 to 20 minutes after any activity can help. If significant swelling persists beyond a few days without a clear cause, that warrants a conversation with your doctor before continuing a strengthening program."
  - q: "How long before I notice a difference in strength and pain?"
-   a: "Most of my clients notice meaningful improvement in pain levels within 4 to 6 weeks of consistent training. Measurable strength gains start showing up around the 6 to 8 week mark. That's not a guarantee, it's a pattern, and individual factors like starting strength, consistency, sleep, and nutrition all play a role. The people who see the fastest results are usually the ones who show up 3 to 4 times per week without exception, even on days when motivation is low."
+   a: "There's no guaranteed timeline for less pain or more strength. Individual factors like starting strength, consistency, sleep, and nutrition all play a role. Aim to train consistently, 3 to 4 times per week, even on days when motivation is low."
  - q: "Is walking enough to strengthen my knees?"
    a: "Walking is beneficial for cardiovascular health, bone density, and mood, and it has some strengthening effect on the legs. But it's generally not enough on its own to meaningfully address knee weakness or osteoarthritis pain. Walking doesn't load the quadriceps and hip muscles sufficiently to create the kind of progressive overload needed for strength gains. Think of walking as a complement to your strengthening program, not a substitute for it."
  - q: "Should I use a knee brace during exercise?"
@@ -26,11 +26,11 @@ author_title: "Editorial team"
 author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-You wake up in the morning, swing your legs over the side of the bed, and feel that familiar ache in your knees before you've even taken a single step. Maybe you've started avoiding stairs. Maybe a walk around the block that used to feel effortless now requires planning around the soreness you know is coming afterward. If any of this sounds familiar, you're not alone, and you're not stuck. Knee pain and weakness in adults over 60 is one of the most common complaints I hear, but it's also one of the most responsive to the right kind of exercise. The key word there is "right." Not all knee exercises are created equal, and some popular advice that gets passed around can actually make things worse.
+You wake up in the morning, swing your legs over the side of the bed, and feel that familiar ache in your knees before you've even taken a single step. Maybe you've started avoiding stairs. Maybe a walk around the block that used to feel effortless now requires planning around the soreness you know is coming afterward. If any of this sounds familiar, you're not alone, and you're not stuck. Knee pain and weakness after 60 can respond well to the right kind of exercise. The key word there is "right." Not all knee exercises are created equal, and some popular advice that gets passed around can actually make things worse.
 
 ## Why Your Knees Feel the Way They Do Right Now
 
-Before jumping into what to do, it helps to understand what's actually happening. You might be wondering whether your knee pain means your joints are just "worn out" and whether exercise could make things worse. This is one of the biggest fears I hear from clients, and I want to address it directly.
+Before jumping into what to do, it helps to understand what's actually happening. You might be wondering whether your knee pain means your joints are just "worn out" and whether exercise could make things worse.
 
 The cartilage in your knees does thin over time. Osteoarthritis affects roughly 13% of women and 10% of men over 60 in the United States, and that number climbs with age. Here's what most people don't realize: cartilage itself has no nerve supply. The pain you feel usually comes from inflammation, from muscles that are too weak to properly support the joint, and from the structures around the knee being asked to do more work than they should.
 
@@ -52,7 +52,7 @@ The goal in the early stages is building strength through controlled, low-load m
 
 ## The Best Exercises to Strengthen Your Knees
 
-These are the exercises I return to again and again with clients in their 60s, 70s, and beyond. They're organized from least to most demanding, so you can find your starting point honestly.
+These exercises are suited to a range of starting points for people in their 60s, 70s, and beyond. They're organized from least to most demanding, so you can find your starting point honestly.
 
 **Straight Leg Raises**
 

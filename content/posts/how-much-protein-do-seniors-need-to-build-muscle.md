@@ -51,7 +51,7 @@ The research has been building on this for years. A position paper published in 
 
 To put that in real numbers: a 160-pound (73 kg) person aiming to build muscle would be looking at roughly 88 to 110 grams of protein per day at the conservative end, potentially up to 110 grams at the higher recommendation. That's a significant jump from the 55-gram baseline many people are still working from.
 
-You might be wondering whether eating that much protein is safe for your kidneys. It's a fair concern, and I'll get to it. But first, let's talk about where that protein actually has to come from.
+You might be wondering whether eating that much protein is safe for your kidneys. It's a fair concern, covered below. But first, here is where that protein actually has to come from.
 
 **Check out our Senior Nutrition Tracker tool to see how your current intake stacks up against these targets.**
 
@@ -69,7 +69,7 @@ So what does 30 to 40 grams of protein actually look like at breakfast? Here are
 
 Lunch and dinner can carry similar loads without much difficulty if you're anchoring the meal around a meaningful protein source. A six-ounce chicken breast has roughly 50 grams. A can of tuna packs about 25. A cup of cooked lentils gets you 18, though plant proteins come with additional considerations (more on that in a moment).
 
-One thing I've noticed working with clients in their 60s and 70s is that appetite often decreases with age, which makes hitting higher protein targets genuinely harder. If you're finding it difficult to eat enough food, protein supplements aren't cheating. They're practical. A good whey protein powder, something like Optimum Nutrition Gold Standard or Thorne Whey, runs about $35 to $55 for a month's supply and adds 20 to 25 grams per serving with minimal volume. For smaller appetites, that can be the difference between hitting your target and falling short by 40 grams every day.
+Appetite can decrease with age, which makes hitting higher protein targets genuinely harder. If you're finding it difficult to eat enough food, protein supplements aren't cheating. They're practical. A good whey protein powder, something like Optimum Nutrition Gold Standard or Thorne Whey, runs about $35 to $55 for a month's supply and adds 20 to 25 grams per serving with minimal volume. For smaller appetites, that can be the difference between hitting your target and falling short by 40 grams every day.
 
 **Build a realistic weekly meal plan around your protein goals with our Senior Meal Planning Guide.**
 
@@ -87,7 +87,7 @@ The research here is genuinely mixed on exactly how much more plant-based older 
 
 ## What About Kidney Health?
 
-Let me address this directly because it's the question I get every single time I discuss higher protein intakes with older clients.
+This question deserves a direct answer when you're considering a higher protein intake.
 
 The concern comes from the fact that the kidneys process protein byproducts, and there is genuine research showing that very high protein intakes can accelerate kidney decline in people who already have chronic kidney disease (CKD). That's real, and it matters.
 
@@ -95,7 +95,7 @@ But here's the distinction that often gets lost: the concern about protein and k
 
 Dr. Bettina Mittendorfer, a professor at the University of Missouri School of Medicine who studies protein metabolism and aging, has been direct on this point in her published work: "The fear of protein-induced kidney damage in healthy older adults is not well-supported by current evidence and may actually lead people to undereat protein, which has its own serious health consequences."
 
-That said, if you have diagnosed kidney disease, diabetes with kidney involvement, or any condition affecting kidney function, please talk to your doctor or a registered dietitian before significantly increasing your protein intake. This is one of those situations where individual medical history genuinely changes the recommendation, and I'd be doing you a disservice to suggest otherwise.
+That said, if you have diagnosed kidney disease, diabetes with kidney involvement, or any condition affecting kidney function, please talk to your doctor or a registered dietitian before significantly increasing your protein intake. This is one of those situations where individual medical history genuinely changes the recommendation.
 
 **Get personalized guidance by connecting with a registered dietitian through our Find a Senior Nutrition Professional directory.**
 
@@ -109,7 +109,7 @@ If you're working out in the morning, that means breakfast isn't just breakfast.
 
 ---
 
-Eating more protein at 65 or 70 isn't about following some aggressive bodybuilder protocol. It's about compensating for real, measurable changes in how your body uses what you give it. The goal is to stay strong, stay independent, and keep doing the things that matter to you. The protein target is just one part of that, but it's a part a lot of people are unknowingly getting wrong. Fixing it is usually one of the most impactful single changes I see people make.
+Eating more protein at 65 or 70 isn't about following some aggressive bodybuilder protocol. It's about compensating for real, measurable changes in how your body uses what you give it. The goal is to stay strong, stay independent, and keep doing the things that matter to you. The protein target is just one part of that, but it's a part that's easy to get wrong without knowing it, so check yours.
 
 *Photo: [Yan Krukau](https://www.pexels.com/@yankrukov) via Pexels*
 

@@ -27,7 +27,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Most people don't realize that ten minutes is enough. Not ten minutes as a warm-up. Ten minutes as the whole workout. I know that sounds like I'm trying to sell you something, but stay with me, because this is one of those cases where the conventional wisdom ("more is always better") actually works against older adults, especially those who are just getting back to movement after a long break.
+Most people don't realize that ten minutes is enough. Not ten minutes as a warm-up. Ten minutes as the whole workout. That may sound like a sales pitch, but this is one of those cases where the conventional wisdom ("more is always better") actually works against older adults, especially those who are just getting back to movement after a long break.
 
 A common pattern: someone commits to a 45-minute routine, sticks with it for three days, gets sore or exhausted or just overwhelmed, and quits entirely. Then guilt sets in, followed by months of inactivity. That cycle does far more damage than a "short" workout ever could.
 
@@ -49,9 +49,9 @@ The ten-minute format works because it's short enough to feel non-threatening, w
 
 ## The Routine: What Goes Into 10 Minutes
 
-I want to give you something concrete here, not vague categories. This is the foundational sequence I use with clients who are starting from scratch or coming back after injury, illness, or just a long sedentary stretch. As of July 2026, this is still the structure I'd recommend before adding any equipment or complexity.
+Here is something concrete, not vague categories. This is a foundational sequence for anyone starting from scratch or coming back after injury, illness, or just a long sedentary stretch. As of July 2026, start with this structure before adding any equipment or complexity.
 
-Do this standing, in bare feet or thin-soled shoes if you can. Thick, cushioned sneakers actually dampen the sensory feedback your feet use for balance. (I learned that one the hard way after recommending supportive trainers to everyone for the first few years of my career. Turns out, too much support can work against proprioception in lower-risk individuals. Now I think about footwear on a case-by-case basis.)
+Do this standing, in bare feet or thin-soled shoes if you can. Thick, cushioned sneakers actually dampen the sensory feedback your feet use for balance. Supportive shoes aren't automatically the best choice, so think about footwear on a case-by-case basis.
 
 **The sequence (about 10 minutes total):**
 
@@ -75,15 +75,13 @@ Do this standing, in bare feet or thin-soled shoes if you can. Thick, cushioned 
 
 ## The Part Most Routines Get Wrong: Progression
 
-Here's something I find genuinely frustrating about a lot of "senior exercise" content online. It either never progresses (the same beginner sequence forever) or it jumps to things like resistance bands and stability discs before the basics are solid. Both extremes leave people stuck.
+A lot of "senior exercise" content online has a frustrating flaw. It either never progresses (the same beginner sequence forever) or it jumps to things like resistance bands and stability discs before the basics are solid. Both extremes leave people stuck.
 
 Progression doesn't have to mean more time. It can mean: slower movement (slower lowering in the sit-to-stand), fewer support points (fingers on the chair instead of a full grip), or added challenge to one element (balance hold on a folded towel instead of flat floor). Those small changes keep the routine working for you six months in, not just week one.
 
 A 72-year-old who does the same chair exercises from a YouTube video for eight months might feel fine but notice no real improvement in strength. This kind of plateau happens when a routine doesn't change, the body adapts to familiar movements and stops making gains.
 
-Scenario: Margaret doing the same 10-rep routine with full chair support for 8 months → Added single-finger balance holds and slow eccentric lowering on sit-to-stands over 6 weeks → She reported feeling stable enough to walk her granddaughter's dog without holding the leash with both hands. Functionally, that's a real outcome.
-
-Another example, from a group class I ran last fall: a group of seven adults aged 65-79 who'd never done structured exercise together → I added heel raise progressions (from two-legged to one-legged, using wall support) over 8 weeks → Five of the seven reported fewer incidents of ankle "giving way" on uneven surfaces. Not a clinical trial, but these are real people living better.
+To move past a plateau, try balance holds with just one finger on the chair and lower yourself slowly during sit-to-stands. For heel raises, you can progress from two legs to one, using the wall for support.
 
 The point is: the progression matters as much as the routine itself.
 
@@ -91,7 +89,7 @@ The point is: the progression matters as much as the routine itself.
 
 ## One Thing to Add If You Have Two Extra Minutes
 
-Grip strength. I know it sounds random in an article about a standing routine, but grip strength is one of the best single predictors of overall functional health in older adults. A 2015 study in *The Lancet* that followed nearly 140,000 people across 17 countries found that grip strength was a stronger predictor of cardiovascular mortality than systolic blood pressure.
+Grip strength. It may sound random in an article about a standing routine, but grip strength is one of the best single predictors of overall functional health in older adults. A 2015 study in *The Lancet* that followed nearly 140,000 people across 17 countries found that grip strength was a stronger predictor of cardiovascular mortality than systolic blood pressure.
 
 You don't need equipment. Squeeze a rolled-up hand towel as hard as you can for 5 seconds, release, repeat 10 times per hand. Do it while you're watching the morning news. It takes two minutes and it matters more than most people think.
 

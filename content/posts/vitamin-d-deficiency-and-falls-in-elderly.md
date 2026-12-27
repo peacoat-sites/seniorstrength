@@ -39,7 +39,7 @@ What follows is the actual story. Not the reassuring summary version.
 
 Most people think of vitamin D as a calcium helper. Good for bones, obviously important, but kind of passive. Here's what changes the picture: vitamin D receptors (VDRs) are present in skeletal muscle tissue, and they're not decorative. A 2010 meta-analysis published in the *British Medical Journal* by Bischoff-Ferrari and colleagues found that supplementation with 700–1,000 IU of vitamin D per day reduced [fall risk](/how-to-reduce-fall-risk-in-elderly-parents/) by 19% in older adults. That's a meaningful number. But the mechanism is the part that gets overlooked.
 
-Fast-twitch muscle fibers, the type II fibers responsible for rapid, reactive movements like catching yourself when you trip, are disproportionately affected by vitamin D deficiency. For example, an older adult with genuinely impressive lower body strength on standard testing might still show serious deficits in reactive balance. Leg press, seated calf raise, no problems. But reactive balance can still be poor. Someone like this might score poorly on perturbation tests involving a small unexpected nudge. A 25(OH)D test in such a case might come back at 14 ng/mL. After four months of supervised supplementation alongside a continuing exercise program, reactive balance scores can improve substantially. The improvement cannot be attributed entirely to vitamin D, but the pattern is striking.
+Fast-twitch muscle fibers, the type II fibers responsible for rapid, reactive movements like catching yourself when you trip, are disproportionately affected by vitamin D deficiency. Strong results on standard lower body tests, such as the leg press or seated calf raise, don't guarantee good reactive balance, which is your ability to recover from a small unexpected nudge. If your reactive balance is poor despite good strength, ask your doctor about a 25(OH)D test.
 
 The research here is mixed in some important ways, though. Not every trial shows dramatic fall reduction. A large 2022 trial published in the *New England Journal of Medicine* (the VITAL Rhythm follow-up work) found that very high-dose supplementation (2,000 IU daily) did not reduce falls or fractures in a generally healthy older adult population. The critical detail: that population was largely not deficient at baseline. Correction matters when there's something to correct.
 
@@ -63,25 +63,23 @@ One thing that does not get discussed enough is the retest. Lots of people get d
 
 ## What the Research Actually Shows About Supplementation and Falls
 
-Three worked examples from the clinical literature that I find instructive:
+Two randomized trials show how mixed the picture is:
 
-**Scenario 1:** Deficient community-dwelling adults, average age 73, enrolled in a Swiss RCT (Bischoff-Ferrari, 2006) with a mean baseline 25(OH)D of 18 ng/mL received 700 IU vitamin D plus 500 mg calcium daily for three years, resulting in a 65% reduction in non-vertebral fractures and a 26% reduction in falls versus placebo.
+**Falls in people living at home.** A [three-year trial](https://pubmed.ncbi.nlm.nih.gov/16505262/) gave 445 adults 65 and older either 700 IU of vitamin D plus 500 mg of calcium a day or a placebo. The odds of falling were 46% lower in women who took the supplements. Men saw no clear benefit.
 
-**Scenario 2:** Nursing home residents in Boston, average age 82, severely deficient at baseline (~10 ng/mL). Action: 800 IU daily plus calcium supplementation. Result: The *Lancet*-published Chapuy trial found a 43% reduction in hip fractures over 18 months, with significant reduction in falls.
-
-**Scenario 3:** For example, someone with a vitamin D level of 16 ng/mL who has been doing balance classes with limited progress might add 1,500 IU daily under physician guidance. Retesting four months later at 34 ng/mL could correspond with noticeable improvements in reactive stepping during class.
+**Hip fractures in older women.** An [18-month trial](https://pubmed.ncbi.nlm.nih.gov/1331788/) gave 3,270 women, average age 84, either 800 IU of vitamin D plus 1.2 g of calcium a day or a placebo. Among women who finished the study, those who took the supplements had 43% fewer hip fractures.
 
 ## The Sun Exposure Problem Nobody Talks About Honestly
 
 Older skin synthesizes vitamin D from UVB radiation at roughly 25% the efficiency of younger skin, according to data from the National Institutes of Health Office of Dietary Supplements. That's not a rounding error. A 70-year-old spending the same time in the sun as a 25-year-old will produce dramatically less vitamin D.
 
-Add to that: sunscreen (SPF 15 blocks about 93% of UVB synthesis), glass windows (which block UVB entirely, so sitting in a sunny room does nothing for D production), geographic latitude above roughly 35 degrees North from November through March, and darker skin pigmentation, which requires significantly longer sun exposure for equivalent synthesis. As of July 2026, the National Institute on Aging continues to recommend that adults over 70 consume 800 IU of vitamin D daily from food and supplements combined, though many practitioners I respect suggest this recommendation lags behind the evidence for people who are actually deficient.
+Add to that: sunscreen (SPF 15 blocks about 93% of UVB synthesis), glass windows (which block UVB entirely, so sitting in a sunny room does nothing for D production), geographic latitude above roughly 35 degrees North from November through March, and darker skin pigmentation, which requires significantly longer sun exposure for equivalent synthesis. As of July 2026, the National Institute on Aging continues to recommend that adults over 70 consume 800 IU of vitamin D daily from food and supplements combined. If you are deficient, ask your doctor whether you need more than that.
 
 Dietary sources help but rarely close the gap. A 3.5-ounce serving of wild-caught salmon contains roughly 600–700 IU. Fortified milk has about 120 IU per cup. Egg yolks hover around 40 IU each. You can see how reaching even 800 IU from food alone is genuinely difficult for someone who doesn't eat fatty fish regularly.
 
 ## Getting Tested, and What to Do With the Results
 
-The test you want is a serum 25-hydroxyvitamin D, sometimes written as 25(OH)D. Not 1,25-dihydroxyvitamin D, which measures the active hormone form and misses early deficiency. It is not uncommon for someone to arrive with a "normal" vitamin D result that turned out to be the wrong test. Ask specifically for 25(OH)D.
+The test you want is a serum 25-hydroxyvitamin D, sometimes written as 25(OH)D. Not 1,25-dihydroxyvitamin D, which measures the active hormone form and misses early deficiency. A "normal" vitamin D result may come from the wrong test, so ask specifically for 25(OH)D.
 
 Standard labs (Quest, LabCorp) run this at roughly $40–$60 out of pocket; most insurance covers it if your physician notes clinical suspicion of deficiency or documents fall risk. Medicare Part B covers it under certain diagnostic codes. It takes about two business days for results.
 
@@ -90,9 +88,9 @@ If you're deficient, the conversation with your physician about dosing is worth 
 ## Sources
 
 - Bischoff-Ferrari HA et al. (2009): "Fall prevention with supplemental and active forms of vitamin D," *BMJ*. Meta-analysis of 8 RCTs showing 19% fall reduction with 700–1,000 IU daily.
-- Chapuy MC et al. (1992): "Vitamin D3 and calcium to prevent hip fractures in the elderly women," *The Lancet*. Landmark nursing home RCT.
+- Chapuy MC et al. (1992): ["Vitamin D3 and calcium to prevent hip fractures in elderly women"](https://pubmed.ncbi.nlm.nih.gov/1331788/), *New England Journal of Medicine*. 18-month trial in 3,270 women.
 - National Institutes of Health Office of Dietary Supplements: Vitamin D Fact Sheet for Health Professionals. Current dosage, safety, and testing recommendations.
-- Bischoff-Ferrari HA et al. (2006): "Fracture prevention with vitamin D supplementation," *JAMA*. RCT data on fracture and fall outcomes.
+- Bischoff-Ferrari HA et al. (2006): ["Effect of cholecalciferol plus calcium on falling in ambulatory older men and women"](https://pubmed.ncbi.nlm.nih.gov/16505262/), *Archives of Internal Medicine*. 3-year trial in 445 adults.
 - National Institute on Aging: Fall prevention resources and current supplement guidance for adults over 70.
 
 ---

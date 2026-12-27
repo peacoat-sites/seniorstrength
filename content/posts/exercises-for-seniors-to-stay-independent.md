@@ -19,7 +19,7 @@ faqs:
  - q: "Can I improve my balance even if I've already had a fall?"
    a: "Yes, absolutely. In fact, a fall is often a signal that balance training is overdue, not that it's too late. Post-fall exercise programs supervised by physical therapists have strong evidence behind them. Many hospitals and rehab centers also offer fall prevention programs specifically for people who've already experienced a fall."
  - q: "How long before I notice improvements?"
-   a: "Most people notice meaningful changes in 4 to 8 weeks with consistent effort. Balance often improves faster than strength. The first thing many people report isn't something dramatic: it's that they reached for the railing and then didn't bother, because they didn't need it."
+   a: "Most people notice meaningful changes in 4 to 8 weeks with consistent effort. Balance often improves faster than strength. The first sign may not be dramatic: you might reach for the railing and then find you don't need it."
 author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -38,9 +38,9 @@ You might be wondering whether you should join a gym, take a class, or just do s
 
 Functional strength means training your body to do the movements real life actually requires: pushing, pulling, standing, sitting, carrying, reaching. A bicep curl has its place, but it won't save you when you're getting up from a deep couch or steadying yourself on an uneven sidewalk. The research backs this up. A 2019 study published in JAMA Internal Medicine found that exercise programs emphasizing functional movements reduced fall risk more significantly than general fitness routines in adults over 70.
 
-When I build a program for someone in their 60s or 70s, I'm always asking the same thing: what physical tasks matter most to this person's daily life? Then we train those patterns relentlessly.
+When you plan a program in your 60s or 70s, start by asking which physical tasks matter most to your daily life. Then train those patterns relentlessly.
 
-The five movement patterns I come back to again and again are the sit-to-stand, the hip hinge, the single-leg stance, overhead reaching with control, and the floor-to-standing transition. If you can do all five reasonably well, you're protecting a huge portion of what independence actually requires.
+Five movement patterns are worth coming back to again and again: the sit-to-stand, the hip hinge, the single-leg stance, overhead reaching with control, and the floor-to-standing transition. If you can do all five reasonably well, you're protecting a huge portion of what independence actually requires.
 
 ## The Exercises That Matter Most (And How to Do Them Right)
 
@@ -58,7 +58,7 @@ Aim for 10 to 15 repetitions, twice a day. Yes, twice. This is one of those exer
 
 Balance doesn't fail all at once. It degrades slowly, and we stop noticing because we subconsciously compensate: wider stances, furniture-grazing, avoiding uneven surfaces. Single-leg standing trains the ankle, knee, and hip stabilizers that are first to go.
 
-Here's how I teach it: stand next to a counter or sturdy chair. Lift one foot just an inch off the floor and hold for 10 seconds. Switch sides. That's the starting point.
+Here's how to do it: stand next to a counter or sturdy chair. Lift one foot just an inch off the floor and hold for 10 seconds. Switch sides. That's the starting point.
 
 Over time, work toward 30 seconds on each leg without touching the support. When that becomes easy, try closing your eyes. The difference is startling. With eyes closed, your balance system has to work without visual compensation, which is exactly what happens in the split second before a fall.
 
@@ -76,7 +76,7 @@ Then drive through your hips to return upright. Practice this without any weight
 
 This one scares people, which is exactly why it matters. Falling isn't the catastrophe. Lying on the floor unable to get up is. The statistics are sobering: among adults 65 and older who fall and can't get up without help, long-term care admission rates increase significantly.
 
-I teach this in stages. First: can you get down to the floor in a controlled way? Then: can you roll to your side, push to hands and knees, and step one foot forward to a half-kneeling position? From there, you can push up to standing using a chair or couch for support.
+Learn this in stages. First: can you get down to the floor in a controlled way? Then: can you roll to your side, push to hands and knees, and step one foot forward to a half-kneeling position? From there, you can push up to standing using a chair or couch for support.
 
 Practice this when you're not in an emergency. On a carpeted surface, slowly. Work through the sequence a few times a week. Your brain will remember it when it matters.
 
@@ -88,7 +88,7 @@ Tai chi is probably the most researched balance intervention for older adults in
 
 If tai chi isn't accessible, a simple progression called tandem walking works well at home. Walk heel-to-toe in a straight line, arms out slightly, for about 10 steps. Turn slowly. Walk back. A hallway is perfect for this. Use the wall lightly if you need it.
 
-Here's something that might surprise you: I think the Bosu ball, those half-sphere balance trainers you see at gyms, gets overused with older adults who aren't ready for it. Unstable surface training has its place, but it needs a solid baseline first. If you can't balance well on flat ground, an unstable surface just introduces fall risk without proportional benefit. Work up to it.
+Here's something that might surprise you: the Bosu ball, those half-sphere balance trainers you see at gyms, is a poor choice for older adults who aren't ready for it. Unstable surface training has its place, but it needs a solid baseline first. If you can't balance well on flat ground, an unstable surface just introduces fall risk without proportional benefit. Work up to it.
 
 ## What to Do About Grip Strength (It's Not Just for Opening Jars)
 
@@ -106,7 +106,7 @@ Attach new exercise habits to things you already do. Standing calf raises while 
 
 For a more structured approach, three 30-minute sessions per week is a solid target, backed by the American College of Sports Medicine's guidelines for older adults. Some people can't start at that level, and that's fine. Ten minutes a day, every day, beats an ambitious plan that falls apart after two weeks.
 
-The only equipment I'd actually recommend having at home: a [resistance band set](https://www.amazon.com/s?k=resistance+band+set&tag=contentportfo-20) (the TheraBand Resistance Band Set runs about $20 for three levels), a sturdy chair, and comfortable non-slip shoes. That's genuinely enough to run a thorough functional program.
+Useful equipment to have at home: a [resistance band set](https://www.amazon.com/s?k=resistance+band+set&tag=contentportfo-20) (the TheraBand Resistance Band Set runs about $20 for three levels), a sturdy chair, and comfortable non-slip shoes. That's genuinely enough to run a thorough functional program.
 
 If you have osteoporosis, a recent joint replacement, or significant balance impairment, please work with a physical therapist before starting on your own. This isn't a disclaimer to brush past. A physical therapist can identify compensations and asymmetries that you'd never spot yourself, and they can keep you from reinforcing movement patterns that cause injury over time.
 

@@ -27,7 +27,7 @@ faqs:
     a: "They do, especially at the beginning of a program when someone is significantly deconditioned. Seated leg extensions, seated marching, and chair sit-to-stands all produce measurable improvements in quadriceps strength and functional performance. They're a legitimate starting point, not a permanent ceiling."
 ---
 
-Forty percent of [adults over](/how-exercise-fights-inflammaging-in-adults-over-60/) 80 fall every year, and the single strongest predictor of who gets back up, who stays independent, and who ends up in a care facility isn't balance programs or medication management. It's muscle mass. That one fact, pulled from a 2022 analysis in *The Journals of Gerontology*, changed how I approach every client who walks through my door leaning on a walker.
+Forty percent of [adults over](/how-exercise-fights-inflammaging-in-adults-over-60/) 80 fall every year, and the single strongest predictor of who gets back up, who stays independent, and who ends up in a care facility isn't balance programs or medication management. It's muscle mass. That one fact comes from a 2022 analysis in *The Journals of Gerontology*.
 
 You might be wondering if it's too late. Whether someone who's 78, or 85, or 91, and who hasn't lifted anything heavier than a grocery bag in years, can actually build meaningful strength.
 
@@ -37,15 +37,13 @@ The answer is yes. With important caveats.
 
 ## What "Frail" Actually Means (And Why the Word Matters)
 
-Most people don't love the word frail. I get that. But clinically, frailty has a specific meaning: it's a syndrome characterized by low muscle mass (sarcopenia), reduced grip strength, slow walking speed, exhaustion, and low physical activity. Researchers use a tool called the Fried Frailty Phenotype, developed at Johns Hopkins, to identify it. You need three or more of those five markers to be classified as frail; one or two puts you in the "pre-frail" category.
+Most people don't love the word frail. But clinically, frailty has a specific meaning: it's a syndrome characterized by low muscle mass (sarcopenia), reduced grip strength, slow walking speed, exhaustion, and low physical activity. Researchers use a tool called the Fried Frailty Phenotype, developed at Johns Hopkins, to identify it. You need three or more of those five markers to be classified as frail; one or two puts you in the "pre-frail" category.
 
 Why does the label matter? Because the training approach for a pre-frail 70-year-old who's just deconditioned and a genuinely frail 84-year-old with osteoporosis and a recent hospitalization are genuinely different. Treating them the same is where a lot of well-meaning programs go wrong, and where a lot of older adults get hurt or burned out in the first two weeks.
 
-Here's what I tell people who bristle at the term: frailty isn't a life sentence, it's a clinical baseline. It tells us where to start, not where you'll end up.
+If the term bothers you, keep in mind that frailty isn't a life sentence, it's a clinical baseline. It tells you where to start, not where you'll end up.
 
 ## The Research Is More Encouraging Than You Think
-
-I spent years assuming the evidence on strength training in the very old was thin. I was wrong, and I'll tell you exactly what changed my mind.
 
 A landmark 1994 study by Maria Fiatarone Singh and colleagues at Tufts University put 100 nursing home residents, average age 87, through a 10-week progressive resistance program. These weren't healthy 70-year-olds. Many used walkers. Several had multiple chronic conditions. After 10 weeks, participants gained an average of 113% in leg strength and several were able to discontinue walking aids entirely. That study is now 30 years old, and the replication evidence since then has been consistent.
 
@@ -57,9 +55,7 @@ That downward slope is real. Gains are smaller at 88 than at 68. But 11% strengt
 
 ## Where to Actually Start
 
-This is the section most articles get wrong, so I'm going to be specific.
-
-The single most common mistake I see is beginning with too much resistance, too fast. A well-meaning family member buys a set of [5-pound dumbbells](https://www.amazon.com/s?k=5+pound+dumbbells&tag=contentportfo-20) because that "sounds light," and within a week the program is abandoned because the person's shoulder hurts or they're simply exhausted. For a genuinely frail adult who hasn't trained, starting with 1-pound wrist weights, or even just the weight of their own limbs, is appropriate and evidence-backed.
+Avoid beginning with too much resistance, too fast. A set of [5-pound dumbbells](https://www.amazon.com/s?k=5+pound+dumbbells&tag=contentportfo-20) may "sound light," but it can be too much for a sore shoulder or leave a frail person exhausted. For a genuinely frail adult who hasn't trained, starting with 1-pound wrist weights, or even just the weight of their own limbs, is appropriate and evidence-backed.
 
 Here's a practical starting framework, based on what actually works in supervised settings:
 
@@ -67,7 +63,7 @@ Here's a practical starting framework, based on what actually works in supervise
 
 **Weeks 3-4:** Add 1-2 lb resistance to leg movements. Introduce sit-to-stand from a firm chair (this is one of the most functional exercises that exists, by the way). Three sets of 8 repetitions is a reasonable starting target, but honestly, three sets of 5 is fine if that's what's manageable.
 
-**Weeks 5-8:** If the person is tolerating the above without excess soreness (mild muscle fatigue the day after is normal; sharp pain is not), increase resistance by the smallest available increment. [TheraBand resistance bands](https://www.amazon.com/s?k=theraband+resistance+bands&tag=contentportfo-20) in yellow and red are my go-to for this phase, around $10-$14 for a set. [Ankle weights](https://www.amazon.com/s?k=ankle+weights+1+lb&tag=contentportfo-20) in 1-lb increments, like the SPRI brand available at most sporting goods stores for about $12-$18 a pair, work well for lower body work.
+**Weeks 5-8:** If the person is tolerating the above without excess soreness (mild muscle fatigue the day after is normal; sharp pain is not), increase resistance by the smallest available increment. [TheraBand resistance bands](https://www.amazon.com/s?k=theraband+resistance+bands&tag=contentportfo-20) in yellow and red are a good option for this phase, around $10-$14 for a set. [Ankle weights](https://www.amazon.com/s?k=ankle+weights+1+lb&tag=contentportfo-20) in 1-lb increments, like the SPRI brand available at most sporting goods stores for about $12-$18 a pair, work well for lower body work.
 
 When someone is genuinely deconditioned, the first week often produces disproportionate soreness, even from movements that look trivially easy. Warn your person about this. For example, someone doing seated leg lifts might experience leg stiffness that feels surprising relative to the effort. Setting this expectation upfront helps people stick with the program.
 
@@ -87,7 +83,7 @@ Most frail older adults are eating around 50-60 grams. That gap is significant, 
 | 170 lbs (77 kg) | 92 g | 123 g |
 | 190 lbs (86 kg) | 103 g | 138 g |
 
-Getting protein up isn't always easy for older adults. Appetite decreases, dental issues affect what people can comfortably chew, and some medications affect taste. I don't have a magic solution for every situation, and I'll be honest: if someone has kidney disease, these targets need to go through their physician first, full stop, because high protein is contraindicated in certain stages of CKD.
+Getting protein up isn't always easy for older adults. Appetite decreases, dental issues affect what people can comfortably chew, and some medications affect taste. There's no magic solution for every situation, and if someone has kidney disease, these targets need to go through their physician first, full stop, because high protein is contraindicated in certain stages of CKD.
 
 For those without restrictions, practical tactics include Greek yogurt (around 17g per 3/4 cup), eggs, cottage cheese, and if appetite is genuinely poor, a protein supplement like Orgain Organic or Ensure High Protein. The research on leucine-enriched protein taken within an hour of exercise is encouraging, though the effect size in very old adults is modest. Worth doing, but it's not going to compensate for inadequate total intake.
 

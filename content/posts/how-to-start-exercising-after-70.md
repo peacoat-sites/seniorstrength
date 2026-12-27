@@ -38,9 +38,9 @@ Here's what trips people up immediately: they try to start where they left off, 
 
 After 70, sarcopenia (the gradual loss of muscle mass) has likely been quietly happening for years. Balance and reaction time aren't what they were at 50. Connective tissue is less forgiving. None of this is catastrophic, and none of it means you're stuck. It just means the first eight to twelve weeks of any new program need to be genuinely gentle, not "gentle" in the way that fitness marketing uses the word, but actually easy enough that you finish a session feeling like you could have done more.
 
-That feeling, where you end slightly energized rather than exhausted, is exactly where you want to be at the start. I've seen too many people do too much in week one, spend the next ten days sore and stiff, and conclude that exercise "isn't for them." It's not a failure of willpower. It's a failure of pacing.
+That feeling, where you end slightly energized rather than exhausted, is exactly where you want to be at the start. Doing too much in week one can leave you sore and stiff for the next ten days and convinced that exercise "isn't for you." It's not a failure of willpower. It's a failure of pacing.
 
-The research backs this up, though I'll acknowledge that most big exercise studies still underrepresent adults over 70. What we do know from the available evidence, including longitudinal work published in the *British Journal of Sports Medicine* and data from the National Institute on Aging, is this: consistent, low-to-moderate intensity activity produces significant gains in strength, balance, and cardiovascular health in this age group, often faster than expected once the body starts adapting.
+The research backs this up, though most big exercise studies still underrepresent adults over 70. The available evidence, including longitudinal work published in the *British Journal of Sports Medicine* and data from the National Institute on Aging, indicates this: consistent, low-to-moderate intensity activity produces significant gains in strength, balance, and cardiovascular health in this age group, often faster than expected once the body starts adapting.
 
 ---
 
@@ -86,19 +86,19 @@ Weeks six through eight: strength gains become noticeable if you've been consist
 
 Around week ten or twelve: this is a good point to reassess with a trainer or PT, look at what's working, and decide what to add or change. Maybe it's time to join a group class. Maybe you want to try light weight training at a gym. The foundation you've built in three months makes everything else safer.
 
-I want to be honest here: progress isn't always linear. Some weeks feel like regression, especially if you've had illness, poor sleep, or stress. That's not failure. It's just how bodies work.
+Progress isn't always linear. Some weeks feel like regression, especially if you've had illness, poor sleep, or stress. That's not failure. It's just how bodies work.
 
 ---
 
 ## The gym question (and why it's not the only answer)
 
-A lot of people feel intimidated walking into a commercial gym at 70. Some gyms aren't set up to be welcoming or safe for older adults, and that's real. I don't want to brush past it.
+A lot of people feel intimidated walking into a commercial gym at 70. Some gyms aren't set up to be welcoming or safe for older adults, and that concern is real.
 
 But if you do want to use a gym, specifically look for one with a dedicated senior programming track or that participates in Silver Sneakers. Many YMCAs are genuinely well-equipped for this, and their senior-specific classes tend to be staffed by instructors who understand older adult physiology. A few sessions with a certified personal trainer who has a specific credential in older adult fitness (look for the NASM Certified Senior Fitness Specialist or ACSM credential) can be worth every dollar, particularly in the first month.
 
 For people who'd rather stay home, there are solid options. The "Sit and Be Fit" program has been around for decades and has a legitimate track record. Leslie Sansone's Walk at Home videos are gentle, require no equipment, and are widely available free on YouTube. SilverSneakers also offers a streaming service with live and on-demand classes currently running around $16 a month, though your insurance may cover access at no cost.
 
-What I'd steer most people away from: expensive in-home fitness equipment in the first three months. Figure out what you actually enjoy and will stick with before spending $300 on anything.
+Hold off on expensive in-home fitness equipment in the first three months. Figure out what you actually enjoy and will stick with before spending $300 on anything.
 
 ---
 

@@ -29,7 +29,7 @@ lastmod: 2026-11-16T16:00:00Z
 
 Most post-knee replacement guides hand you a tidy list of "safe" exercises and call it a day. What they skip is the other list: the movements that feel fine, look harmless, and can quietly damage your new joint before you even realize something's going wrong.
 
-That omission costs people. Many people do everything their surgeon told them, then add a "gentle" yoga class or hop on a stair climber at week eight because a friend said it was fine. Some got through it. Others set their recovery back by months.
+That omission matters. It's easy to do everything your surgeon told you, then add a "gentle" yoga class or a stair climber too early because someone said it was fine.
 
 Let's fix that gap.
 
@@ -81,7 +81,7 @@ Partial squats to about 90 degrees, done with control, are a different story. Th
 
 Yoga is the big one. The word "gentle" does a lot of misleading work in fitness marketing. A slow yoga class still includes child's pose (deep knee flexion), hero pose (extreme knee flexion with the foot tucked under the hip), and pigeon variations that torque the knee. These are not safe post-TKR regardless of how slowly you move into them.
 
-Consider, for example, someone six weeks post-op who has been genuinely diligent about their PT protocol. Having practiced yoga for years and missing it badly, they seek out a low-key class. They find a "gentle seniors yoga" class and attend once. They report afterward that they "modified everything." Two weeks later, the result is an inflamed joint and a two-week setback. The instructor had no TKR training, and it can feel too awkward to sit out the kneeling poses entirely.
+A class billed as "gentle seniors yoga" may still include positions that are unsafe after TKR, and the instructor may have no TKR training. Planning to "modify everything" may not be enough to prevent an inflamed joint and a setback. Sit out the kneeling poses entirely, even if that feels awkward.
 
 The lesson: the class label doesn't protect you. Your own knowledge of which positions to refuse does.
 
@@ -97,13 +97,11 @@ The short version of what works well: walking on flat surfaces (building gradual
 
 Strong glutes and hip abductors are, genuinely, the underrated factor in TKR recovery. They offload force from the knee by improving alignment throughout the entire lower extremity kinetic chain. Most rehab protocols underemphasize this. If your PT has you doing clamshells and side-lying hip abduction and it feels too easy, don't assume it doesn't matter. It matters.
 
-The following scenarios illustrate common patterns seen in TKR recovery:
+If your knee swells after you add a stair climber, stop using the machine, go back to walking and pool work, and talk with your physical therapist before progressing again.
 
-For example, if a patient returns to TKR rehab at week 10 with a swollen knee after adding a stair climber at the gym, discontinuing the machine and returning to walking and pool work can resolve swelling within 10 days and allow resumed progression by week 12.
+If your progress stalls and stiffness lingers, check whether your home routine includes enough hip abductor and glute strengthening.
 
-For example, a patient at week 16 complaining of stalled progress and ongoing stiffness may show almost no hip abductor work in their home routine; adding focused glute and hip strengthening three times weekly can produce significantly improved stability and reduced knee fatigue within six weeks.
-
-For example, a patient at 8 months post-op frustrated by a "plateau" who is cleared for the stationary bike but has been avoiding it out of excessive caution can regain meaningful functional range of motion over two months by introducing cycling at proper seat height and low resistance.
+If you've been cleared for the stationary bike but have been avoiding it out of caution, start using it at the proper seat height and low resistance to work on functional range of motion.
 
 ---
 
