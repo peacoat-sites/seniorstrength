@@ -23,7 +23,7 @@ faqs:
   - q: "Does meclizine cure vertigo?"
     a: "No. It can calm nausea and spinning short term, but it doesn't treat the cause of BPPV and can cause drowsiness and unsteadiness in older adults. Ask your prescriber before using it regularly."
   - q: "Should I rest until the dizziness goes away?"
-    a: "Brief rest during a severe spell is reasonable. Staying inactive for days or weeks usually slows recovery, so ask your clinician when and how to resume gentle movement. If dizziness has already caused a stumble or a near-miss, the Fall Risk Assessment is a quick way to gauge where you stand and what to bring up at your next appointment."
+    a: "Brief rest during a severe spell is reasonable. Staying inactive for days or weeks usually slows recovery, so ask your clinician when and how to resume gentle movement."
 ---
 
 Dizziness isn't one problem. It's a symptom with a long list of causes, and the right response depends on what kind of dizzy you are, how long it lasts, and what triggers it. Brief spinning when you roll over in bed points one direction. Lightheadedness on standing points another. Dizziness with slurred speech or facial droop is an emergency, and you call 911.
@@ -64,7 +64,7 @@ Stroke in the back part of the brain can look like "just vertigo," which is why 
 
 Benign paroxysmal positional vertigo happens when tiny calcium crystals in the inner ear drift into the wrong canal. The result is short, intense spinning when you tilt your head: rolling over in bed, looking up at a shelf, bending down. It's common in older adults and it's one of the more treatable causes.
 
-The treatment is a set of head-positioning moves, most famously the Epley maneuver, performed to guide the crystals back out of the canal. The American Academy of Otolaryngology-Head and Neck Surgery clinical guideline on BPPV recommends these repositioning procedures and advises against routine imaging or medication for typical cases. Vestibular suppressant drugs like meclizine don't fix the cause.
+The treatment is a set of head-positioning moves, most famously the Epley maneuver, performed to guide the crystals back out of the canal. The American Academy of Otolaryngology-Head and Neck Surgery [clinical guideline on BPPV](https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/bppv/) recommends these repositioning procedures and advises against routine imaging or medication for typical cases. Vestibular suppressant drugs like meclizine don't fix the cause.
 
 A few cautions before trying anything at home:
 
@@ -125,8 +125,8 @@ A simple dizziness diary is worth keeping: date, time, what you were doing, how 
 
 ## Sources
 
-- [American Academy of Otolaryngology-Head and Neck Surgery Foundation](https://www.entnet.org): Clinical Practice Guideline on Benign Paroxysmal Positional Vertigo.
-- [National Institute on Deafness and Other Communication Disorders (NIDCD)](https://www.nidcd.nih.gov): Patient information on balance disorders, BPPV, and Meniere's disease.
+- [American Academy of Otolaryngology-Head and Neck Surgery Foundation](https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/bppv/): Clinical Practice Guideline on Benign Paroxysmal Positional Vertigo.
+- [National Institute on Deafness and Other Communication Disorders (NIDCD)](https://www.nidcd.nih.gov/health/balance-disorders): Patient information on balance disorders, BPPV, and Meniere's disease.
 - [CDC STEADI initiative](https://www.cdc.gov/steadi): Fall prevention resources, including guidance on checking orthostatic blood pressure.
 - [National Institute on Aging](https://www.nia.nih.gov): Health information on dizziness, balance problems, and falls in older adults.
 - [Vestibular Disorders Association (VeDA)](https://vestibular.org): Plain-language explanations of vestibular conditions and rehabilitation.
