@@ -1,0 +1,16 @@
+{
+ "steps": {
+  "title": "Stand up in stages",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Sit at the bed edge",
+   "Hold a surface after standing",
+   "Pump your ankles or calves",
+   "",
+   "Take care after meals, showers, alcohol"
+  ],
+  "watch": {
+   "4": "What not to do: stop or cut a prescription on your own because you suspect it's the cause."
+  }
+ }
+}
