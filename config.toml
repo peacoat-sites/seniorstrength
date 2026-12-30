@@ -39,7 +39,7 @@ enableEmoji = true
   image_query = "senior fitness exercise healthy elderly"
   author = "Senior Strength Today Editorial Team"
   author_real_name = "Stephen Brenish"
-  author_real_title = "Senior Wellness Researcher"
+  author_real_title = "Site owner"
   primary_color = "#1d4ed8"
   cloudflare_analytics = ""
   hero_color_1 = "#0d0306"
@@ -49,9 +49,9 @@ enableEmoji = true
   trust_extra = "Sources linked in every guide"
   impact_verification = ""
   impact_tracking_id = ""
-  persona_name = "Carol Mitchum"
-  persona_title = "Senior Wellness Editor"
-  persona_bio = "Fitness writer who has spent years researching exercise science and physical wellness for adults over 60. Carol writes evidence-based guides on strength, balance, nutrition, and healthy aging."
+  persona_name = "Senior Strength Today Editorial Team"
+  persona_title = "Editorial team"
+  persona_bio = "Articles are drafted with AI writing tools from public sources and maintained by the site owner. See our editorial standards."
   disclaimer = "This content is for informational purposes only and is not a substitute for professional medical advice. Always consult your physician before starting any new exercise program."
 
 [taxonomies]

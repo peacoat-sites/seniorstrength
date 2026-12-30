@@ -98,43 +98,43 @@ Do each exercise slowly and with control. Aim for 10-15 repetitions per exercise
 
 _Muscles worked: Upper back, shoulders, biceps_
 
-Sit tall in a sturdy chair. Loop the band around both feet or a table leg in front of you. Hold one end in each hand with arms extended. Pull both hands back toward your hips, squeezing your shoulder blades together. Slowly return to start. **[Picture: Senior seated in chair, pulling band handles back toward their sides with upright posture]**
+Sit tall in a sturdy chair. Loop the band around both feet or a table leg in front of you. Hold one end in each hand with arms extended. Pull both hands back toward your hips, squeezing your shoulder blades together. Slowly return to start.
 
 ### 2. Bicep Curl
 
 _Muscles worked: Front of upper arms (biceps)_
 
-Stand on the center of the band with feet shoulder-width apart. Hold one end in each hand, palms facing up. Slowly bend your elbows and curl your hands up toward your shoulders. Lower back down with control. **[Picture: Senior standing, holding band ends with palms up, performing a curl]**
+Stand on the center of the band with feet shoulder-width apart. Hold one end in each hand, palms facing up. Slowly bend your elbows and curl your hands up toward your shoulders. Lower back down with control.
 
 ### 3. Overhead Press
 
 _Muscles worked: Shoulders, upper arms (triceps)_
 
-Stand on the band and hold the handles at shoulder height, palms facing forward. Press both hands straight up above your head until your arms are fully extended. Slowly lower back to shoulder height. **[Picture: Senior pressing both arms overhead while standing on the resistance band]**
+Stand on the band and hold the handles at shoulder height, palms facing forward. Press both hands straight up above your head until your arms are fully extended. Slowly lower back to shoulder height.
 
 ### 4. Standing Hip Abduction
 
 _Muscles worked: Outer hips and glutes, key muscles for balance and fall prevention_
 
-Loop a band around both ankles. Stand near a wall or chair back for balance. Slowly lift one leg out to the side about 12 inches, keeping your toes pointing forward. Hold for one second, then lower. Complete all reps on one side before switching. **[Picture: Senior standing sideways to a wall, lifting one leg outward with a loop band around ankles]**
+Loop a band around both ankles. Stand near a wall or chair back for balance. Slowly lift one leg out to the side about 12 inches, keeping your toes pointing forward. Hold for one second, then lower. Complete all reps on one side before switching.
 
 ### 5. Leg Press (Seated)
 
 _Muscles worked: Quadriceps (front of thighs), glutes_
 
-Sit in a chair and loop the band around one foot. Hold the ends of the band at your chest. Extend your leg straight out, pressing your foot away from you. Slowly bend your knee back to the starting position. **[Picture: Senior sitting in chair with band looped around one foot, extending leg outward]**
+Sit in a chair and loop the band around one foot. Hold the ends of the band at your chest. Extend your leg straight out, pressing your foot away from you. Slowly bend your knee back to the starting position.
 
 ### 6. Chest Press (Seated or Standing)
 
 _Muscles worked: Chest, front shoulders, triceps_
 
-Anchor the band behind you, loop it around a door handle or hold it at your mid-back. Hold one end in each hand at chest level, elbows bent. Press both arms forward until your arms are nearly straight, then slowly return. **[Picture: Senior pressing both arms forward from chest height with band anchored behind them]**
+Anchor the band behind you, loop it around a door handle or hold it at your mid-back. Hold one end in each hand at chest level, elbows bent. Press both arms forward until your arms are nearly straight, then slowly return.
 
 ### 7. Clamshell
 
 _Muscles worked: Outer hips, glutes, great for knee health and stability_
 
-Lie on your side with knees slightly bent and a loop band just above your knees. Keeping your feet together, slowly rotate your top knee upward like a clamshell opening. Hold for one second at the top, then lower. **[Picture: Senior lying on side with loop band above knees, raising top knee upward]**
+Lie on your side with knees slightly bent and a loop band just above your knees. Keeping your feet together, slowly rotate your top knee upward like a clamshell opening. Hold for one second at the top, then lower.
 
 ## How Often Should You Do These Exercises?
 
