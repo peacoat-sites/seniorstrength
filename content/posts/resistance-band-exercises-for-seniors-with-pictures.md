@@ -20,7 +20,7 @@ author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-21T16:00:00Z
+lastmod: 2026-12-30T18:00:00Z
 ---
 You want to stay strong and active, but the gym feels intimidating, and your joints aren't exactly thrilled about heavy weights anymore. Sound familiar? Resistance band exercises for seniors are a safe, affordable, and surprisingly effective way to build strength right from your living room. These stretchy, colorful bands are gentle on your joints, easy to store, and powerful enough to challenge your muscles at any fitness level.
 
@@ -90,7 +90,7 @@ Try this:
 
 You should feel slightly warmer and looser, not tired or out of breath.
 
-## 7 Resistance Band Exercises for Seniors (With Picture Descriptions)
+## 7 Resistance Band Exercises for Seniors (With Pictures)
 
 Do each exercise slowly and with control. Aim for 10-15 repetitions per exercise. Rest 30-60 seconds between. If 10 reps feels too easy, increase resistance. If it hurts (not just challenges), stop and rest.
 
@@ -98,11 +98,15 @@ Do each exercise slowly and with control. Aim for 10-15 repetitions per exercise
 
 _Muscles worked: Upper back, shoulders, biceps_
 
+![Older woman in a chair pulling a band looped around a table leg, elbows back and fists at her waist](/img/heroes/band-seated-row.jpg)
+
 Sit tall in a sturdy chair. Loop the band around both feet or a table leg in front of you. Hold one end in each hand with arms extended. Pull both hands back toward your hips, squeezing your shoulder blades together. Slowly return to start.
 
 ### 2. Bicep Curl
 
 _Muscles worked: Front of upper arms (biceps)_
+
+![Older man standing on the middle of a band with his hands curled up to shoulder height](/img/heroes/band-bicep-curl.jpg)
 
 Stand on the center of the band with feet shoulder-width apart. Hold one end in each hand, palms facing up. Slowly bend your elbows and curl your hands up toward your shoulders. Lower back down with control.
 
@@ -110,11 +114,15 @@ Stand on the center of the band with feet shoulder-width apart. Hold one end in 
 
 _Muscles worked: Shoulders, upper arms (triceps)_
 
+![Older woman standing on a band and holding the ends straight up overhead](/img/heroes/band-overhead-press.jpg)
+
 Stand on the band and hold the handles at shoulder height, palms facing forward. Press both hands straight up above your head until your arms are fully extended. Slowly lower back to shoulder height.
 
 ### 4. Standing Hip Abduction
 
 _Muscles worked: Outer hips and glutes, key muscles for balance and fall prevention_
+
+![Older man beside a chair lifting one straight leg out to the side against a band around his ankles](/img/heroes/band-standing-hip-abduction.jpg)
 
 Loop a band around both ankles. Stand near a wall or chair back for balance. Slowly lift one leg out to the side about 12 inches, keeping your toes pointing forward. Hold for one second, then lower. Complete all reps on one side before switching.
 
@@ -122,17 +130,23 @@ Loop a band around both ankles. Stand near a wall or chair back for balance. Slo
 
 _Muscles worked: Quadriceps (front of thighs), glutes_
 
+![Older woman in a chair holding a band looped around one foot with that leg pressed straight out](/img/heroes/band-seated-leg-press.jpg)
+
 Sit in a chair and loop the band around one foot. Hold the ends of the band at your chest. Extend your leg straight out, pressing your foot away from you. Slowly bend your knee back to the starting position.
 
 ### 6. Chest Press (Seated or Standing)
 
 _Muscles worked: Chest, front shoulders, triceps_
 
+![Older woman in a chair pressing both arms forward with a band around her mid-back](/img/heroes/band-chest-press.jpg)
+
 Anchor the band behind you, loop it around a door handle or hold it at your mid-back. Hold one end in each hand at chest level, elbows bent. Press both arms forward until your arms are nearly straight, then slowly return.
 
 ### 7. Clamshell
 
 _Muscles worked: Outer hips, glutes, great for knee health and stability_
+
+![Older woman lying on her side, feet together, lifting her top knee against a band above the knees](/img/heroes/band-clamshell.jpg)
 
 Lie on your side with knees slightly bent and a loop band just above your knees. Keeping your feet together, slowly rotate your top knee upward like a clamshell opening. Hold for one second at the top, then lower.
 
