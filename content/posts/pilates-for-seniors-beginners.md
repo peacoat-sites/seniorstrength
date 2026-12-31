@@ -1,5 +1,5 @@
 ---
-title: "Pilates for Seniors: Beginner Exercises to Build Strength"
+title: "Pilates for Seniors: 5 Gentle Exercises for Beginners"
 date: 2026-07-30T21:08:20.009162+00:00
 lastmod: 2026-12-31T20:30:00Z
 draft: false
