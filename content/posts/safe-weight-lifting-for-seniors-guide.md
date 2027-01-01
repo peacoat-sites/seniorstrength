@@ -23,7 +23,7 @@ author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:49:34Z
 ---
 Most fitness content aimed at older adults spends three paragraphs warning you about your doctor before it says anything useful. Let's skip that part. You're an adult. You know your own body. What you might not know is how badly the standard "light weights, high reps" advice that gets recycled for seniors actually serves you, and in some cases, actively works against you.
 
@@ -103,7 +103,7 @@ If you're managing osteoporosis specifically, there are additional consideration
 
 Rest between sessions matters more for older adults than younger ones. Muscle protein synthesis after a training session peaks around 24 hours and can stay elevated for 48-72 hours in older adults (compared to roughly 24 hours in younger adults). Three days a week with full rest days between sessions isn't being cautious. That's actually the right call based on recovery physiology.
 
-Protein intake is deeply underappreciated. You need more of it to trigger the same muscle-building response as a younger person, and most people over 60 eat substantially less than the current research suggests (around 1.6 grams per kilogram of body weight per day for someone actively training). If you weigh 170 pounds, that's roughly 123 grams of protein per day. Most people are nowhere near that. Greek yogurt, eggs, cottage cheese, chicken, canned fish. Pick the ones you'll actually eat.
+Protein intake is deeply underappreciated. You need more of it to trigger the same muscle-building response as a younger person, and many people eat less than that. The PROT-AGE expert group recommends [at least 1.2 grams per kilogram of body weight a day](https://pubmed.ncbi.nlm.nih.gov/23867520/) for adults over 65 who exercise. If you weigh 170 pounds, that's at least 93 grams. People with severe kidney disease who are not on dialysis may need to limit protein, so ask your doctor first. Greek yogurt, eggs, cottage cheese, chicken, canned fish. Pick the ones you'll actually eat.
 
 For most people over 60, the biggest obstacle isn't ability or even motivation. It's that the information they've been given was too cautious to be useful. Your body responds to challenge. Give it one.
 

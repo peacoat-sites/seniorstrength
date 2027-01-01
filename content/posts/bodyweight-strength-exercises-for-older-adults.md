@@ -23,7 +23,7 @@ author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:49:34Z
 ---
 Maybe you sat down in a chair recently and noticed it took more effort than it used to. Or you caught yourself gripping the railing on the stairs in a way you never thought twice about before. These moments can feel alarming, but they are incredibly common, and they are not a sign that decline is inevitable. Muscle loss, known clinically as sarcopenia, begins in the 40s and accelerates after 60, but research consistently shows that strength training can reverse meaningful amounts of that loss at virtually any age. The remarkable part is that you don't need a gym membership, a rack of dumbbells, or any equipment at all to start building real strength. Your own bodyweight, used correctly, is a powerful tool.
 
@@ -35,7 +35,7 @@ Muscle grows when it's placed under enough tension to trigger repair and adaptat
 
 For older adults specifically, bodyweight training has real advantages over dumbbells or machines. There's no equipment to purchase, store, or drop on your foot. The movements mirror daily life, so the strength you build transfers directly to getting up from a sofa, reaching overhead, or stepping up a curb. And because you're moving your own body through space, your nervous system and balance systems get trained alongside your muscles. A leg press machine can't do that.
 
-Many people in their 70s and 80s assume their window for building strength has closed. Consistent bodyweight training over eight to twelve weeks can lead to noticeably more confident movement. The key isn't doing anything extreme, but rather staying consistent and gradually progressing.
+Many people in their 70s and 80s assume their window for building strength has closed. Consistent bodyweight training over eight to twelve weeks can lead to noticeably more confident movement. The key isn't doing anything extreme, but rather staying consistent and gradually progressing. Before you begin, count how many times you can stand from a chair in 30 seconds and compare it with the [average for your age](/strength-benchmarks-by-age-gender-2026-how-you-compare/).
 
 ## The Foundational Movements: What to Focus On
 
@@ -103,7 +103,7 @@ Revisit your routine every three to four weeks and introduce at least one of the
 
 ## The Role of Consistency and Rest (Both Matter More Than You Think)
 
-Strength is built during recovery, not during exercise. This is true at every age, but it becomes more significant after 60 because recovery processes slow down. Muscles need adequate protein to rebuild. The American College of Sports Medicine recommends that older adults aim for 1.0 to 1.2 grams of protein per kilogram of body weight daily, and spreading protein intake across meals rather than concentrating it at dinner produces better muscle synthesis.
+Strength is built during recovery, not during exercise. This is true at every age, but it becomes more significant after 60 because recovery processes slow down. Muscles need adequate protein to rebuild. The PROT-AGE expert group recommends [at least 1.0 to 1.2 grams of protein per kilogram of body weight a day](https://pubmed.ncbi.nlm.nih.gov/23867520/) for adults over 65, and at least 1.2 for those who exercise. People with severe kidney disease who are not on dialysis may need to limit protein, so ask your doctor first. Spreading protein intake across meals rather than saving it for dinner may help too.
 
 Sleep isn't a luxury for someone doing strength training. Growth hormone, which plays a central role in muscle repair, is released primarily during deep sleep. Seven to nine hours a night isn't just general health advice; for someone working on rebuilding strength, it's part of the program.
 

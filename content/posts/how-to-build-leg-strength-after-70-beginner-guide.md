@@ -83,7 +83,7 @@ Stick with the same exercises for at least two full weeks before making them har
   * Trying the exercise without holding the chair (when safe to do so)
   * Adding light ankle weights (start with 1 to 2 pounds)
 
-Small, consistent progress is the secret ingredient. You don't need dramatic changes, you just need to keep showing up.
+Small, consistent progress is the secret ingredient. You don't need dramatic changes, you just need to keep showing up. To check how your legs are doing, try the 30-second chair stand and compare it with [average scores by age](/strength-benchmarks-by-age-gender-2026-how-you-compare/).
 
 ## What to Expect in the First Few Weeks
 

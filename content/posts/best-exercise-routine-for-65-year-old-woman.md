@@ -117,7 +117,7 @@ The most common pattern looks like this: a 65-year-old woman decides to get seri
 
 Start with two days of strength work for the first three weeks. That's it. Add the balance day in week four. Add the longer cardio session in week six or seven. This is slower than it sounds but dramatically more sustainable.
 
-Track your weights. Write them down on paper, in a notes app, wherever. It sounds tedious but it's the single most useful thing you can do for progressive strength training, because memory is unreliable and small gains are invisible without a record. Lifting 15 lbs instead of 12 lbs on a row might feel trivial. Four months of that is meaningful.
+Track your weights. Write them down on paper, in a notes app, wherever. It sounds tedious but it's the single most useful thing you can do for progressive strength training, because memory is unreliable and small gains are invisible without a record. Lifting 15 lbs instead of 12 lbs on a row might feel trivial. Four months of that is meaningful. For a second measure, see the [average chair stand and grip scores for women your age](/strength-benchmarks-by-age-gender-2026-how-you-compare/).
 
 Soreness is normal. Pain in a joint is not. Learn the difference between delayed onset muscle soreness (a dull ache in the muscle belly that peaks 24-48 hours after exercise and fades) and something that needs attention.
 

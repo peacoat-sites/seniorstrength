@@ -1,7 +1,7 @@
 ---
 title: "6 Best Strength Exercises for Seniors Over 70"
 date: 2026-07-08T21:09:40.947236+00:00
-lastmod: 2026-12-24T16:00:00Z
+lastmod: 2027-01-01T23:49:34Z
 draft: false
 description: "The best exercises for seniors over 70: goblet squat, row, step-up, hip hinge, push-up and farmer's carry, done 2 to 3 days a week."
 image: "/img/heroes/6922175.jpg"
@@ -19,7 +19,7 @@ faqs:
   - q: "How long before I notice real results?"
     a: "Most people notice improvements in how daily activities feel within four to six weeks, even before visible muscle changes. Measurable strength gains typically show up clearly by weeks eight to twelve. Neurological adaptations (your nervous system getting more efficient at recruiting muscle) happen faster than muscle growth itself, which is why early gains can feel dramatic."
   - q: "Should I eat more protein if I'm doing strength training?"
-    a: "Yes. Protein needs actually increase with age because older adults experience what researchers call 'anabolic resistance,' meaning muscle tissue doesn't respond to protein as efficiently as it once did. Current guidance from the International Society of Sports Nutrition suggests 1.2 to 1.6 grams of protein per kilogram of body weight daily for older adults doing resistance training. For a 160-pound person, that's roughly 87 to 116 grams per day."
+    a: "Yes. Protein needs actually increase with age because older adults experience what researchers call 'anabolic resistance,' meaning muscle tissue doesn't respond to protein as efficiently as it once did. The PROT-AGE expert group recommends at least 1.2 grams of protein per kilogram of body weight a day for adults over 65 who exercise. For a 160-pound person, that's about 87 grams or more. People with severe kidney disease who are not on dialysis may need to limit protein, so ask your doctor first."
   - q: "What if my joints hurt during certain exercises?"
     a: "Pain during exercise (not muscle fatigue, but actual joint pain) is a signal to stop and reassess, not push through. Often the fix is a modification in range of motion, grip, or stance rather than eliminating the exercise entirely. A physical therapist is the right person to help you figure out whether pain is structural, inflammatory, or a movement pattern issue."
   - q: "Can I do this at home without a gym membership?"
@@ -52,6 +52,8 @@ Here is each movement and an easy way to start:
 Leave at least one full rest day between sessions. Once the last few reps stop feeling hard, add a small amount of weight or an extra set. Adding balance work, such as slow single-leg movements or heel-to-toe walking, makes the program more complete.
 
 These starting points are ranges, not rules. With arthritis, osteoporosis, a joint replacement, or a recent injury, a physical therapist can help set safe loads, at least at first.
+
+<p><a class="dw-btn" style="color:var(--dw-paper);text-decoration:none" href="/strength-benchmarks-by-age-gender-2026-how-you-compare/">Compare your strength by age</a></p>
 
 ## Why Most "Senior Exercise" Programs Sell You Short
 

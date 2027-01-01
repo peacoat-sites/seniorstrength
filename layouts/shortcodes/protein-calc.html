@@ -44,43 +44,35 @@
         <input class="pc-input" type="number" id="pc-weight" min="1" max="500" placeholder="e.g. 155" oninput="pcCalc()">
       </label>
       <label class="pc-label">
-        Activity level
+        Your situation
         <select class="pc-select" id="pc-activity" onchange="pcCalc()">
-          <option value="">Select activity level</option>
-          <option value="1.0">Sedentary (little or no exercise)</option>
-          <option value="1.2">Lightly active (light exercise 1–3 days/wk)</option>
-          <option value="1.4">Moderately active (moderate exercise 3–5 days/wk)</option>
-          <option value="1.6">Very active (hard exercise 6–7 days/wk)</option>
+          <option value="">Choose one</option>
+          <option value="rest">I don't exercise regularly</option>
+          <option value="active">I exercise regularly</option>
+          <option value="ill">I have an acute or chronic illness</option>
+          <option value="kidney">I have kidney disease</option>
         </select>
       </label>
     </div>
 
+    <div class="pc-callout" id="pc-msg" role="status">Enter your weight and choose your situation.</div>
     <div id="pc-results-area" style="display:none">
       <div class="pc-results">
         <div class="rc">
-          <span class="rl">Daily Protein Goal</span>
-          <span class="rv" id="pc-daily">—</span>
-          <span class="rs">grams / day</span>
+          <span class="rl">Daily protein goal</span>
+          <span class="rv" id="pc-daily"></span>
+          <span class="rs">grams a day</span>
         </div>
         <div class="rc">
-          <span class="rl">Per Meal Target</span>
-          <span class="rv" id="pc-meal">—</span>
-          <span class="rs">grams (3 meals)</span>
+          <span class="rl">Split across 3 meals</span>
+          <span class="rv" id="pc-meal"></span>
+          <span class="rs">grams per meal</span>
         </div>
         <div class="rc">
-          <span class="rl">Leucine per Meal</span>
-          <span class="rv" id="pc-leucine">2.5–3g</span>
-          <span class="rs">to stimulate MPS</span>
+          <span class="rl">Based on</span>
+          <span class="rv" id="pc-range"></span>
+          <span class="rs">grams per kg of body weight</span>
         </div>
-        <div class="rc">
-          <span class="rl">Range</span>
-          <span class="rv" id="pc-range">—</span>
-          <span class="rs">g/kg body weight</span>
-        </div>
-      </div>
-
-      <div class="pc-callout">
-        <b>Why so much protein?</b> Research shows older adults need <b>25–50% more protein</b> than younger adults to achieve the same muscle protein synthesis response, a phenomenon called "anabolic resistance." Spreading protein across 3&ndash;4 meals (rather than eating it all at once) maximizes absorption and muscle building throughout the day.
       </div>
     </div>
 
@@ -98,7 +90,7 @@
       </div>
     </div>
 
-    <div class="pc-note">Based on 2022 Protein Summit consensus recommendations. Seniors need 1.0–1.6g of protein per kg of body weight daily depending on activity level. Consult your registered dietitian for personalized guidance.</div>
+    <div class="pc-note">Based on the <a href="https://pubmed.ncbi.nlm.nih.gov/23867520/">PROT-AGE expert recommendations</a> for adults over 65. Ask your doctor or dietitian for a personal target if you have a health condition.</div>
   </div>
 </div>
 
@@ -123,30 +115,33 @@
   }
   window.pcSetUnit = pcSetUnit;
 
+  var RANGES = { rest: [1.0, 1.2], active: [1.2, null], ill: [1.2, 1.5] };
+
   function pcCalc() {
-    var w = parseFloat(document.getElementById('pc-weight').value);
-    var actVal = document.getElementById('pc-activity').value;
-    var area = document.getElementById('pc-results-area');
-    if (isNaN(w) || w <= 0 || !actVal) {
-      area.style.display = 'none';
-      return;
-    }
-    var act = parseFloat(actVal);
+    var raw = document.getElementById('pc-weight').value.trim();
+    var w = Number(raw);
+    var sit = document.getElementById('pc-activity').value;
     var wKg = unit === 'kg' ? w : w / 2.2046;
+    var msg = '';
+    if (sit === 'kidney') msg = 'Ask your kidney care team for your protein target. People with severe kidney disease who are not on dialysis may need to eat less protein, so this calculator does not give a number.';
+    else if (!raw && !document.getElementById('pc-weight').validity.badInput) msg = sit ? 'Enter your weight.' : 'Enter your weight and choose your situation.';
+    else if (!(wKg >= 30 && wKg <= 250)) msg = 'Check your weight. This works from 66 to 551 lbs (30 to 250 kg).';
+    else if (!sit) msg = 'Choose your situation.';
 
-    // g/kg range
-    var low = act <= 1.0 ? 1.0 : (act <= 1.2 ? 1.0 : (act <= 1.4 ? 1.2 : 1.4));
-    var high = act <= 1.0 ? 1.2 : (act <= 1.2 ? 1.2 : (act <= 1.4 ? 1.5 : 1.6));
+    var box = document.getElementById('pc-msg');
+    box.textContent = msg;
+    box.style.display = msg ? '' : 'none';
+    document.getElementById('pc-results-area').style.display = msg ? 'none' : '';
+    if (msg) return;
 
-    var dailyLow = Math.round(wKg * low);
-    var dailyHigh = Math.round(wKg * high);
-    var daily = Math.round(wKg * ((low + high) / 2));
-    var perMeal = Math.round(daily / 3);
-
-    document.getElementById('pc-daily').textContent = dailyLow + '–' + dailyHigh + 'g';
-    document.getElementById('pc-meal').textContent = '~' + perMeal + 'g';
-    document.getElementById('pc-range').textContent = low.toFixed(1) + '–' + high.toFixed(1);
-    area.style.display = '';
+    var r = RANGES[sit];
+    function show(div) {
+      var lo = Math.round(wKg * r[0] / div);
+      return r[1] ? lo + ' to ' + Math.round(wKg * r[1] / div) : lo + '+';
+    }
+    document.getElementById('pc-daily').textContent = show(1);
+    document.getElementById('pc-meal').textContent = show(3);
+    document.getElementById('pc-range').textContent = r[1] ? r[0].toFixed(1) + ' to ' + r[1].toFixed(1) : 'At least ' + r[0].toFixed(1);
   }
   window.pcCalc = pcCalc;
 })();

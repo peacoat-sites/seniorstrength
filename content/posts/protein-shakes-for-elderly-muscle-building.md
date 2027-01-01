@@ -1,7 +1,7 @@
 ---
 title: "Protein Shakes for Seniors: Build Muscle After 65"
 date: 2026-07-22T21:08:02.132177+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:49:34Z
 draft: false
 description: "Discover how protein shakes help elderly adults maintain muscle mass and strength. Evidence-based nutrition for aging bodies and active lifestyles."
 image: "/img/heroes/6339725.jpg"
@@ -32,13 +32,13 @@ That's not a scare tactic. Many adults over 60 steadily lose muscle, and for peo
 
 You might be wondering whether protein shakes can actually do anything meaningful about this, or whether they're just expensive flavored powder sold to people who are worried. That's a fair question, and it deserves a real answer, not a sales pitch.
 
-<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Adults over 60 need roughly 1.2–1.6g of protein per kg of bodyweight daily, significantly more than standard guidelines suggest.</li><li>Timing matters: consuming 25–40g of protein within 2 hours post-exercise meaningfully improves muscle protein synthesis in older adults.</li><li>Whey protein outperforms plant-based options for muscle building in older adults due to its leucine content and digestibility.</li><li>Most seniors are undereating protein by 30–40%, making supplementation genuinely useful, not just a marketing gimmick.</li><li>Kidney concerns from high protein intake are largely overstated for people without pre-existing kidney disease, per current nephrology research.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Adults over 65 should aim for at least 1.0 to 1.2 g of protein per kg of body weight a day, and at least 1.2 g if they exercise, according to the PROT-AGE expert group.</li><li>Timing matters: consuming 25–40g of protein within 2 hours post-exercise meaningfully improves muscle protein synthesis in older adults.</li><li>Whey protein outperforms plant-based options for muscle building in older adults due to its leucine content and digestibility.</li><li>A shake helps when food alone leaves you short of your target. If you already reach it, a shake adds little.</li><li>Kidney concerns from high protein intake are largely overstated for people without pre-existing kidney disease, per current nephrology research.</li></ul></div>
 
 ## Why Your Protein Needs Actually Change With Age
 
 The official Recommended Dietary Allowance of 0.8 grams of protein per kilogram of bodyweight per day is often applied to older adults, but this approach misses an important distinction. This number is the minimum to prevent deficiency, not the amount needed to maintain or build muscle in older adults.
 
-The research has shifted decisively on this. The PROT-AGE Study Group recommends 1.2 to 1.6 grams per kilogram per day for healthy older adults, and up to 2.0 grams per kilogram for those dealing with illness or recovering from surgery. For a 160-pound (73 kg) person, that's roughly 88 to 117 grams of protein daily, sometimes more.
+The research has shifted decisively on this. The [PROT-AGE Study Group](https://pubmed.ncbi.nlm.nih.gov/23867520/) recommends at least 1.0 to 1.2 grams per kilogram per day for adults over 65, at least 1.2 for those who exercise, and 1.2 to 1.5 for most people with an acute or chronic illness. For a 160-pound (73 kg) person, 1.0 to 1.2 is roughly 73 to 87 grams a day, and 1.5 is about 109 grams. People with severe kidney disease who are not on dialysis may need to limit protein, so ask your doctor first.
 
 Many older adults aren't close to hitting those numbers. When reduced appetite (which is common with aging), difficulties chewing, and the simple fact that cooking a full protein-rich meal three times a day takes energy are factored in, it becomes clear why supplementation isn't just a convenience. It fills a real gap.
 
@@ -79,7 +79,7 @@ Collagen protein is heavily marketed right now, often with claims that overstate
 
 As of July 2026, the most current consensus from sports nutrition researchers and geriatric dietitians is fairly consistent: aim for 25 to 40 grams of protein per serving, spread across three to four meals or shake opportunities throughout the day. One giant protein hit doesn't work as well. Muscle protein synthesis has a ceiling per meal, somewhere around 35 to 40 grams for most older adults, and anything beyond that is less efficiently used.
 
-A practical starting point is to calculate a simple daily target based on your bodyweight (1.2g per kilogram is a good baseline), track your food protein for just three days to see where you actually land, and then figure out the gap. For most older adults, one shake per day covers the shortfall without turning their whole diet upside down.
+A practical starting point is to calculate a simple daily target based on your bodyweight (1.2 g per kilogram if you exercise), track your food protein for just three days to see where you actually land, and then figure out the gap. For most older adults, one shake per day covers the shortfall without turning their whole diet upside down.
 
 A few practical specifics worth knowing:
 
@@ -95,9 +95,9 @@ A common concern is whether high protein intake damages your kidneys. This quest
 
 For people with existing chronic kidney disease, yes, high protein intake can accelerate decline, and those individuals should absolutely discuss protein intake with their nephrologist before changing anything. That's a real and important exception.
 
-For healthy older adults without kidney disease: the concern is largely not supported by current research. A 2018 review in the *Journal of Nutrition and Metabolism* (Devries et al.) examined protein intakes up to 2.2g/kg/day in healthy adults and found no evidence of kidney damage in people with normal baseline kidney function. The myth traces back partly to studies done in people who already had kidney disease, which obviously skews the outcome.
+For healthy older adults without kidney disease: the concern is largely not supported by current research. A 2018 review in the *Journal of Nutrition* (Devries et al.) examined protein intakes up to 2.2g/kg/day in healthy adults and found no evidence of kidney damage in people with normal baseline kidney function. The myth traces back partly to studies done in people who already had kidney disease, which obviously skews the outcome.
 
-Strong data on very long-term intakes (10+ years) at the higher end of the range remain limited, and that gap is worth acknowledging. But at 1.2 to 1.6g/kg, the current evidence is reassuring for healthy kidneys.
+Strong data on very long-term intakes (10+ years) at the higher end of the range remain limited, and that gap is worth acknowledging. But at the amounts above, the current evidence is reassuring for healthy kidneys.
 
 ## Sources
 

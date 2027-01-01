@@ -3,7 +3,7 @@ title: "Regain Mobility: Essential Exercises After Knee Replacement"
 date: 2026-05-20T09:32:16.339597+00:00
 draft: false
 description: "Discover the best knee replacement recovery exercises for seniors, from gentle week-one movements to strength-building routines that restore mobility."
-image: "/img/heroes/8464567.jpg"
+image: "/img/heroes/6974989.jpg"
 categories: ["Pain Relief"]
 slug: "knee-replacement-recovery-exercises-for-seniors"
 affiliate_disclosure: true
@@ -18,7 +18,7 @@ author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-07-08
+lastmod: 2027-01-01T23:49:34Z
 ---
 Waking up after knee replacement surgery convinced you'll never move freely again is probably the scariest part. The thing is, most people walk independently and feel stronger within weeks if they actually do the exercises. Recovery feels agonizingly slow at first, but movement (done right) is literally your best medicine.
 
@@ -33,7 +33,7 @@ Early exercise delivers real results:
 * Reduces post-surgical swelling and inflammation
 * Restores flexibility and range of motion faster
 * Strengthens the muscles supporting your new joint
-* Lowers your risk of blood clots after surgery
+* Helps circulation, alongside the clot prevention your surgeon prescribes
 * Improves your balance and walking confidence
 
 ## Important Safety Rules Before You Start
@@ -51,8 +51,9 @@ Safety guidelines that matter:
 * Never skip your warm-up, even light ankle pumps count
 * Use a sturdy chair or [walker](https://www.amazon.com/s?k=walker+for+balance+support&tag=contentportfo-20) for balance during standing exercises
 * Wear supportive, non-slip shoes
-* Stop if you see redness, warmth, or sudden swelling
 * Rest days matter. Your body needs them between sessions
+
+**Know the signs of a blood clot.** Call your surgeon right away for [new or increasing calf pain, tenderness or redness above or below the knee, or new swelling in the calf, ankle or foot](https://orthoinfo.aaos.org/en/treatment/total-knee-replacement/). Call 911 for sudden shortness of breath or sudden chest pain.
 
 ## Week One and Two: Gentle Starter Exercises
 
@@ -64,7 +65,7 @@ Most can be done in bed or in a chair from day one home.
 
 ### Ankle Pumps
 
-Lie flat on your back and flex your foot upward toward your shin, then point it back down. Repeat 10 to 20 times every hour you're awake. Blood keeps flowing. Blood clots stay away.
+Lie flat on your back and flex your foot upward toward your shin, then point it back down. Repeat 10 to 20 times every hour you're awake. This helps [blood move through your legs](https://orthoinfo.aaos.org/en/recovery/total-knee-replacement-exercise-guide/), which is one part of preventing clots. It does not replace the blood thinner, compression or walking plan your surgeon prescribed.
 
 ### Quad Sets
 

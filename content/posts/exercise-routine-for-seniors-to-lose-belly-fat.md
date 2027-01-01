@@ -1,7 +1,7 @@
 ---
 title: "Belly Fat Loss Exercises for Seniors: Proven Routines That Work"
 date: 2026-08-15T20:20:31.540420+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:49:34Z
 draft: false
 description: "Discover effective exercise routines designed specifically for seniors to reduce belly fat safely and build strength at any age."
 image: "/img/heroes/6815695.jpg"
@@ -23,7 +23,7 @@ faqs:
   - q: "Is it safe to start resistance training at 70 or older with no prior experience?"
     a: "Yes, with appropriate progressions and ideally a session or two with a certified trainer who specializes in older adults to check your form. The American College of Sports Medicine specifically recommends resistance training for adults over 65 as a primary strategy for maintaining function and reducing chronic disease risk. Chair-assisted and bodyweight movements are a completely valid starting point."
   - q: "Do I need to change my diet, or will exercise alone do it?"
-    a: "Exercise alone will produce some results, but the research is pretty clear that protein intake is the one dietary factor that meaningfully changes outcomes. You don't need a strict diet, but getting enough protein (roughly 1.2-1.6g per kg of body weight) while doing resistance training is what separates people who build muscle while losing fat from people who just lose weight and end up weaker."
+    a: "Exercise alone will produce some results, but the research is pretty clear that protein intake is the one dietary factor that meaningfully changes outcomes. You don't need a strict diet, but getting enough protein (at least 1.2 g per kg of body weight a day if you exercise) while doing resistance training is what separates people who build muscle while losing fat from people who just lose weight and end up weaker."
 ---
 
 Belly fat in your 60s and 70s doesn't behave the way it did when you were 40. Endless crunches are a common first move, and they rarely change much. The fat sitting around your midsection at this stage of life is largely visceral fat, the deep kind wrapped around your organs, and it responds to a very different set of signals than the subcutaneous fat of your younger years. The good news is it does respond. The frustrating news is that the approach most people try first is almost exactly wrong.
@@ -32,7 +32,7 @@ People who make real progress on belly fat often aren't the ones doing the most 
 
 Before we get into the actual routine, one more thing worth knowing: no exercise plan targets belly fat directly. Spot reduction is a myth, and it's been thoroughly debunked. What you can do is create the metabolic and hormonal conditions where your body preferentially sheds visceral fat, and that's exactly what the approach below is designed to do.
 
-<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Strength training 2-3x per week reduces visceral fat more effectively than cardio alone in adults over 60.</li><li>Spot reduction (targeting belly fat with crunches) is a myth; full-body approaches work.</li><li>Short, brisk walks after meals measurably improve blood sugar regulation, which directly affects belly fat.</li><li>Protein intake of roughly 1.2-1.6g per kg of body weight is critical for preserving muscle while losing fat.</li><li>Most older adults see measurable waist reduction in 10-14 weeks when combining resistance training with consistent walking.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Strength training 2-3x per week reduces visceral fat more effectively than cardio alone in adults over 60.</li><li>Spot reduction (targeting belly fat with crunches) is a myth; full-body approaches work.</li><li>Short, brisk walks after meals measurably improve blood sugar regulation, which directly affects belly fat.</li><li>Aim for at least 1.2 g of protein per kg of body weight a day to help keep muscle, unless your doctor has told you to limit protein.</li><li>Most older adults see measurable waist reduction in 10-14 weeks when combining resistance training with consistent walking.</li></ul></div>
 
 ## Why Your Belly Fat Is Different Now
 
@@ -64,9 +64,9 @@ These numbers are general ranges, not the results of a controlled trial, so take
 
 ## The Protein Question
 
-Many older adults aren't eating enough protein to support the muscle they're trying to build. The old RDA of 0.8g per kg of body weight was set to prevent deficiency, not to support muscle synthesis in aging adults. A commonly suggested range for older adults is 1.2-1.6g per kg of body weight per day.
+Many older adults aren't eating enough protein to support the muscle they're trying to build. The old RDA of 0.8g per kg of body weight was set to prevent deficiency, not to support muscle synthesis in aging adults. The PROT-AGE expert group recommends [at least 1.2 g per kg a day](https://pubmed.ncbi.nlm.nih.gov/23867520/) for adults over 65 who exercise. People with severe kidney disease who are not on dialysis may need to limit protein, so ask your doctor first.
 
-For a 170-pound (77 kg) person, that's roughly 92-123 grams of protein daily. A typical breakfast of toast and coffee gets you maybe 5 grams. This is a real gap.
+For a 170-pound (77 kg) person, that's about 92 grams of protein a day or more. A typical breakfast of toast and coffee gets you maybe 5 grams. This is a real gap.
 
 Here's a comparison of how different eating approaches stack up for a 165-pound woman trying to hit 100g of protein per day:
 

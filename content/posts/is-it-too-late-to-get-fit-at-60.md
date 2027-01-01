@@ -59,7 +59,7 @@ Most injuries in new exercisers come from doing too much in week one, not from e
 
 {{< ib "steps" >}}
 1. **Get cleared if you need it.** If you have heart disease, diabetes, kidney disease, uncontrolled blood pressure, recent surgery, or osteoporosis, or you've been inactive and have symptoms, talk to your doctor first. ACSM's pre-participation guidance says medical clearance matters most for people with known cardiovascular, metabolic, or renal disease, or symptoms. Ask specifically: "Are there movements or intensity levels I should avoid?"
-2. **Test one thing.** Try the chair stand: sit in a sturdy chair, arms crossed, and stand up and sit down for 30 seconds, counting reps. Write the number down. It's a baseline, and it's part of the CDC's STEADI fall-risk toolkit.
+2. **Test one thing.** Try the chair stand: sit in a sturdy chair, arms crossed, and stand up and sit down for 30 seconds, counting reps. Write the number down. It's a baseline, and it's part of the CDC's STEADI fall-risk toolkit. You can look up the [average score for your age](/strength-benchmarks-by-age-gender-2026-how-you-compare/).
 3. **Weeks 1 and 2: bodyweight basics.** Two days a week, 1 set of 8 to 10 reps each: sit-to-stands from a chair, wall push-ups, and standing calf raises holding a counter. Stop each set with a couple of reps left in the tank.
 4. **Weeks 3 and 4: add a second set and light weights.** Add rows with a resistance band or light dumbbells. Keep the rest at 1 to 2 minutes.
 5. **Walk on the other days.** Start at 10 to 15 minutes at a pace where you can talk but not sing.
@@ -93,7 +93,7 @@ What can go wrong: soreness that lasts more than two or three days means you ove
 
 ## Protein, sleep, and the unglamorous stuff
 
-Training signals the body to build muscle, but it needs materials. Many older adults eat less protein than they'd benefit from. The old 0.8 g per kg of body weight daily is the minimum to prevent deficiency, and several expert groups, including the PROT-AGE study group, have suggested 1.0 to 1.2 g/kg for healthy older adults, more with illness. If you have kidney disease, check with your doctor before raising intake. The [Protein Calculator](/senior-protein-calculator/) can give you a personal target.
+Training signals the body to build muscle, but it needs materials. Many older adults eat less protein than they'd benefit from. The old 0.8 g per kg of body weight daily is the minimum to prevent deficiency, and several expert groups, including the [PROT-AGE study group](https://pubmed.ncbi.nlm.nih.gov/23867520/), have suggested 1.0 to 1.2 g/kg for healthy older adults, more with illness. If you have kidney disease, check with your doctor before raising intake. The [Protein Calculator](/senior-protein-calculator/) can give you a personal target.
 
 **Example:** At 75 kg (about 165 lb), 1.0 to 1.2 g/kg works out to 75 to 90 g of protein a day. Spread over three meals, that's 25 to 30 g each, roughly a palm-sized portion of chicken, fish, or tofu, or a cup of Greek yogurt plus eggs.
 

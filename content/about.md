@@ -2,9 +2,9 @@
 title: "About Senior Strength"
 hide_title: true
 date: 2026-05-18
-lastmod: 2026-12-18
+lastmod: 2027-01-01
 draft: false
-description: "What Senior Strength covers, who writes it and how articles are produced."
+description: "What Senior Strength covers, who runs it and how articles are produced."
 layout: "about-page"
 ---
 
@@ -12,7 +12,11 @@ layout: "about-page"
 
 Senior Strength covers strength, balance and mobility training for adults over 60, along with the nutrition that helps keep muscle with age.
 
-## Who writes here
+## Who runs this site
+
+Senior Strength is owned and run by Stephen Brenish, who is responsible for everything published here: choosing topics, the tools and data pages, the editorial process, and fixing errors readers report. Articles are not reviewed by a doctor or physical therapist, so check with yours before you start a new exercise.
+
+## Who writes here
 
 Every article is published under one byline, the Senior Strength Today Editorial Team. The site does not use individual author personas or author photos. [See all articles and how the team works](/editorial-team/).
 

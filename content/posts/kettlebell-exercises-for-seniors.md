@@ -38,7 +38,7 @@ Machines isolate muscles. That's not always bad, but isolation is the opposite o
 
 Kettlebells force that coordination. The weight sits off-center in your hand, so stabilizer muscles activate constantly. Your grip works. Your core braces. Your hips load and extend. A single goblet squat trains more of your body than three different leg machines combined.
 
-Many people find that kettlebell work produces more noticeable functional progress than machine-based circuit training. That's not a knock on machines across the board.
+Many people find that kettlebell work produces more noticeable functional progress than machine-based circuit training. That's not a knock on machines across the board. To see your own progress, test yourself before you start and again in six weeks. These [strength benchmarks by age](/strength-benchmarks-by-age-gender-2026-how-you-compare/) show what is average.
 
 The other underappreciated advantage: kettlebells sit on the floor. You load and unload them with a hip hinge, which itself is practice for one of the most important movement patterns in daily life. Every single time you pick up the weight, you're rehearsing how to lift something safely.
 

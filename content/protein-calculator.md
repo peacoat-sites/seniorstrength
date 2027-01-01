@@ -2,8 +2,9 @@
 title: "Senior Protein Calculator: How Much Protein Do You Really Need?"
 hide_title: true
 date: 2026-06-10
+lastmod: 2027-01-01T23:49:34Z
 draft: false
-description: "Calculate your daily protein needs as a senior with our evidence-based tool. Get per-meal targets, leucine guidance, and food source tips tailored for adults over 60."
+description: "Calculate your daily protein needs as a senior as an older adult, based on the PROT-AGE expert recommendations. Get a daily goal, a per-meal amount, and food ideas."
 image: "/img/heroes/10994727.jpg"
 categories: ["Nutrition"]
 tags: ["protein intake", "nutrition", "muscle loss"]
@@ -13,7 +14,7 @@ author_slug: "editorial-team"
 affiliate_disclosure: false
 faqs:
   - q: "How much protein do seniors need per day?"
-    a: "Current evidence, including the 2022 Protein Summit consensus, recommends 1.0 to 1.6 grams of protein per kilogram of body weight daily for adults over 60, depending on activity level. Sedentary older adults need at least 1.0 to 1.2 g/kg, while those who exercise regularly need 1.2 to 1.6 g/kg. This is 25 to 50 percent more than the standard RDA."
+    a: "The PROT-AGE expert group recommends at least 1.0 to 1.2 grams of protein per kilogram of body weight a day for adults over 65. Those who exercise should get at least 1.2, and most people with an acute or chronic illness need 1.2 to 1.5. People with severe kidney disease who are not on dialysis are an exception and may need to limit protein."
   - q: "Why do seniors need more protein than younger adults?"
     a: "Older adults experience a phenomenon called anabolic resistance, the muscles become less responsive to the protein-synthesis signal from dietary protein. To generate the same muscle-building response as a younger person, seniors need to consume more protein per meal. This is why the old RDA of 0.8 g/kg is considered insufficient for older adults by most nutrition researchers."
   - q: "What is leucine and why does it matter for seniors?"
@@ -22,7 +23,7 @@ faqs:
 
 Protein is the most underappreciated nutrient for adults over 60. While the mainstream nutrition conversation often focuses on carbohydrates or fats, research over the past decade has made one thing increasingly clear: older adults need substantially more protein than the standard dietary guidelines suggest, and most are not getting it.
 
-The reason comes down to a process called **anabolic resistance**. As we age, muscles become progressively less sensitive to the amino acid signals that trigger muscle protein synthesis (MPS). A younger adult can build and repair muscle with relatively modest protein intake per meal. An older adult needs a higher dose to achieve the same result. The 2022 Protein Summit, which gathered leading researchers in protein nutrition and muscle biology, concluded that adults over 60 should aim for **1.0 to 1.6 grams of protein per kilogram of body weight daily**, compared to the general RDA of 0.8 g/kg, a 25 to 50 percent increase.
+The reason comes down to a process called **anabolic resistance**. As we age, muscles become progressively less sensitive to the amino acid signals that trigger muscle protein synthesis (MPS). A younger adult can build and repair muscle with relatively modest protein intake per meal. An older adult needs a higher dose to achieve the same result. The [PROT-AGE expert group](https://pubmed.ncbi.nlm.nih.gov/23867520/) recommends that adults over 65 get **at least 1.0 to 1.2 grams of protein per kilogram of body weight a day**, and at least 1.2 if they exercise. The general RDA is 0.8 g/kg.
 
 Getting your protein intake right matters enormously for maintaining the muscle mass that powers every movement you make, from standing up from a chair to climbing stairs to recovering from illness. Muscle loss with age (sarcopenia) is not inevitable, it is significantly modifiable with adequate protein and resistance exercise.
 
@@ -30,9 +31,9 @@ Getting your protein intake right matters enormously for maintaining the muscle 
 
 ### How to Use Your Results
 
-The calculator gives you three key numbers: your **daily protein goal**, your **per-meal target**, and your **leucine threshold per meal**.
+The calculator gives you a **daily protein goal** and the same amount **split across three meals**. The answer that fits you depends on your health, so choose the situation closest to yours. If you have kidney disease, get your number from your care team.
 
-The per-meal number matters because your muscles can only use so much protein at one time for synthesis. Spreading your intake across three to four meals, rather than eating most of it at dinner, means your muscles get a steady supply of amino acids throughout the day.
+The per-meal number is there to help you plan. Spreading your intake across three to four meals, rather than eating most of it at dinner, means your muscles get a steady supply of amino acids throughout the day.
 
 **Leucine** deserves special attention. This branched-chain amino acid acts as the key that unlocks muscle protein synthesis by activating the mTOR signaling pathway. Older adults need approximately 2.5 to 3 grams of leucine per meal to reliably stimulate MPS. A 3-ounce serving of chicken provides roughly 2.2 grams of leucine; a cup of cottage cheese provides about 2.7 grams; two eggs give you around 1 gram. Combining protein sources at each meal makes it easier to hit the threshold.
 

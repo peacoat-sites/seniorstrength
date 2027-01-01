@@ -23,7 +23,7 @@ author: "Senior Strength Today Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Senior Strength Today Editorial Team is the single byline for every article on Senior Strength Today. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:49:34Z
 ---
 You're at the gym, third set of seated leg presses done, and the trainer hands you a protein shake made from some chalky powder that tastes like vanilla-flavored disappointment. "You need at least 30 grams after every workout," he says. You nod, drink it, and wonder if this is really what it takes. Maybe. But here's what most people don't realize: the protein question for adults over 60 is far more nuanced than a post-workout shake, and getting it wrong doesn't just slow your results, it can quietly work against the very muscle you're trying to build.
 
@@ -33,7 +33,7 @@ The standard Recommended Dietary Allowance for protein is 0.8 grams per kilogram
 
 Many people in their late 60s eat what they believe is "plenty of protein" because they've hit the RDA, with chicken salads for lunch and Greek yogurt as a snack. Yet muscle loss can still occur. Why? After about age 60, your body becomes less efficient at converting dietary protein into muscle tissue. Researchers call this anabolic resistance. Your muscles simply don't respond to protein signals the way they did at 40.
 
-The practical fix: most sports nutrition researchers and geriatric dietitians now recommend somewhere between 1.2 and 1.6 grams of protein per kilogram of body weight daily for older adults doing strength training. For a 170-pound person, that's roughly 93 to 123 grams per day. That's a meaningful target, and which foods you use to hit it actually matters.
+The practical fix: the PROT-AGE expert group recommends [at least 1.2 grams of protein per kilogram of body weight a day](https://pubmed.ncbi.nlm.nih.gov/23867520/) for adults over 65 who do strength or endurance exercise. For a 170-pound person, that's at least 93 grams a day. People with severe kidney disease who are not on dialysis may need to limit protein, so ask your doctor first. Which foods you use to reach it matters too.
 
 One more thing most people skip: distribution beats total intake. Spreading your protein across three to four meals, aiming for at least 25 to 40 grams per sitting, maximizes muscle protein synthesis better than loading it all into one or two meals. Your body can only use so much at once. The excess doesn't get stored as muscle.
 

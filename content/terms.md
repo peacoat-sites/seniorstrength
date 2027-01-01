@@ -5,7 +5,7 @@ description: "Terms of Use for Senior Strength Today."
 layout: "page"
 ---
 
-**Effective Date: January 1, 2025**
+**Effective Date: May 22, 2026**
 
 Please read these Terms of Use carefully before using seniorstrength.today (the "Site"). By accessing or using the Site, you agree to be bound by these terms.
 

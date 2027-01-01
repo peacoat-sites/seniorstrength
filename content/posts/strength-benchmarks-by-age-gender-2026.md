@@ -52,6 +52,8 @@ If you have to push up with your arms, stop the test. Your score is 0.
 
 The "below average" cutoffs come from the [CDC's fall prevention program](https://www.nj.gov/humanservices/doas/forms/STEADI-Assessment-30Sec-508.pdf), which treats a low score as a sign of fall risk. The [average ranges](https://www.topendsports.com/testing/tests/chair-stand.htm) come from Jones and Rikli, the researchers behind the test. They cover the middle half of people tested.
 
+<p><a class="dw-btn" style="color:var(--dw-paper);text-decoration:none" href="/fall-risk-assessment/">Check your fall risk</a></p>
+
 ## Grip strength by age
 
 Grip strength is measured with a hand dynamometer, a device you squeeze as hard as you can. Some clinics and gyms have one. These scores come from [a review of 2.4 million adults in 69 countries and regions](https://publikationen.bibliothek.kit.edu/1000183719/163164559).

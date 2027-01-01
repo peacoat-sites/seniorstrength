@@ -75,7 +75,7 @@ Two exercises are worth prioritizing:
 
 ## Grip Strength: The Underdog Metric
 
-Your hand strength is a surprisingly loud signal about your overall musculoskeletal health. Grip strength declines significantly after 65 in most people, but it's also highly trainable.
+Your hand strength is a surprisingly loud signal about your overall musculoskeletal health. Grip strength declines significantly after 65 in most people, but it's also highly trainable. You can compare your score with [average grip strength for your age](/strength-benchmarks-by-age-gender-2026-how-you-compare/).
 
 The practical implications go beyond opening jars. Falls during transfers (getting up from a toilet, stepping out of a tub) often happen because someone couldn't grip a rail firmly enough. Carrying groceries, gardening, managing medications with child-proof caps: grip is everywhere.
 

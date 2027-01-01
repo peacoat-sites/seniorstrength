@@ -32,7 +32,7 @@ faqs:
 
 ## What is a normal grip strength for your age?
 
-These scores come from [a review of 2.4 million adults in 69 countries and regions](https://publikationen.bibliothek.kit.edu/1000183719/163164559).
+These scores come from [a review of 2.4 million adults in 69 countries and regions](https://publikationen.bibliothek.kit.edu/1000183719/163164559). The [strength benchmarks page](/strength-benchmarks-by-age-gender-2026-how-you-compare/) also has chair stand scores, which show leg strength.
 
 | Age | Men: middle score | Men: low | Women: middle score | Women: low |
 | --- | --- | --- | --- | --- |

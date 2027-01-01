@@ -44,6 +44,8 @@ The best resistance band exercises for seniors work the major muscle groups with
 
 Seated options like the row, leg press, and chest press can be done from a sturdy chair, which suits anyone who wants extra support. For a routine you can do without standing, see [seated resistance band exercises](/seated-resistance-band-exercises-for-seniors/). The hip abduction and clamshell work the outer hips and glutes, which help keep you steady when you walk. Do these two to three times per week, after a five-minute warm-up.
 
+<p><a class="dw-btn" style="color:var(--dw-paper);text-decoration:none" href="/strength-benchmarks-by-age-gender-2026-how-you-compare/">Compare your strength by age</a></p>
+
 ## Why Resistance Bands Work Well for Seniors
 
 [Resistance bands](https://www.amazon.com/s?k=resistance+bands+for+seniors&tag=contentportfo-20) work by creating tension your muscles have to push or pull against. Unlike dumbbells or barbells, the resistance builds gradually as you stretch the band.
