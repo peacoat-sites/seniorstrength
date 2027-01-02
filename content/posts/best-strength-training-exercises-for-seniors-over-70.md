@@ -53,7 +53,7 @@ Leave at least one full rest day between sessions. Once the last few reps stop f
 
 These starting points are ranges, not rules. With arthritis, osteoporosis, a joint replacement, or a recent injury, a physical therapist can help set safe loads, at least at first.
 
-<p><a class="dw-btn" style="color:var(--dw-paper);text-decoration:none" href="/strength-benchmarks-by-age-gender-2026-how-you-compare/">Compare your strength by age</a></p>
+<p><a class="dw-btn" href="/strength-benchmarks-by-age-gender-2026-how-you-compare/">Compare your strength by age</a></p>
 
 ## Why Most "Senior Exercise" Programs Sell You Short
 
